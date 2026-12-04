@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.DS_Store
+*.partial-*
+
+# Temporary caches
+cache/
+
+# Private research and production artifacts
+config/
+contracts/
+provenance/
+qa/
+results/
+sources/
+
+# Ignore research data by default; data/analysis is historical-only/private
+data/*
+data/analysis/
+
+# Versioned research analysis is private by default
+# R5/R5.1 retired to research/probabilistic_ocv and no longer approved here.
+analysis/*
+
+# Explicitly approved analysis stages (carry-forward of existing approval)
+!analysis/r1_observability_coverage_v1/
+!analysis/r2_ocv_signatures_v1/
+!analysis/r3_morphology_geometry_v1/
+!analysis/asset_dimension_audit_v1/
+!analysis/morphology_identifiability_v1/
+!analysis/truss_length_matched_v1/
+!analysis/r4_temporal_ocv_variability_v1/
+
+# Shared non-sensitive path resolver used by approved stage code
+!analysis/analysis_paths.py
+
+# Within approved stages, track code and tests only
+analysis/*/*
+!analysis/*/code/
+!analysis/*/tests/
+
+# Never publish generated data or private evidence
+data/21_corrected_ocv_population/
+data/morphology/
+data/observations/
+analysis/*/results/
+analysis/*/provenance/
+analysis/*/figures/
