@@ -1,0 +1,18 @@
+{
+  "compatibility_adapters_inside_pretest": true,
+  "frozen_r1_r4_code_modified": false,
+  "historical_implementations": {
+    "R1": "/home/projects/research/morphology/analysis/r1_observability_coverage_v1/code/r1_coverage.py",
+    "R2": "/home/projects/research/morphology/analysis/r2_ocv_signatures_v1/code/r2_ocv_signatures.py",
+    "R3": "/home/projects/research/morphology/analysis/r3_morphology_geometry_v1/code/r3_morphology_geometry.py",
+    "R4": "/home/projects/research/morphology/analysis/r4_temporal_ocv_variability_v1/code/r4_core.py"
+  },
+  "required_future_versioned_changes": [
+    "R1: corrected status adapter and processing-pending separation.",
+    "R2: exclude S; treat P as pending unless finalized; apply validity eligibility; preserve asset-level weighting.",
+    "R3: exclude S outcome; use A/D/F asset-level outcomes; update freeze-boundary test expectations for new registry stages.",
+    "R4: exclude S; treat P as pending; classify partial snapshots as partial series."
+  ],
+  "schema": "railway-ocv-r1-r4-pretest-v1/analysis-compatibility/1",
+  "stage_id": "RAILWAY_OCV_R1_R4_PRETEST_V1"
+}

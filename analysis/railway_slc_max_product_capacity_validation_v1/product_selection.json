@@ -1,0 +1,98 @@
+{
+  "catalogue": {
+    "content_length_safe_archive": 8629152376,
+    "online": true,
+    "s3_path": "/eodata/Sentinel-1/SAR/IW_SLC__1S/2026/01/03/S1C_IW_SLC__1SDV_20260103T054114_20260103T054142_005735_00B76A_7645.SAFE",
+    "verified_by": "read-only CDSE OData product query"
+  },
+  "expected_maximum_bytes": 4306916456,
+  "frozen_status": "MATERIALIZED",
+  "integrity": {
+    "frozen_population_canonical": "55fe8e363477757a3e8747941805b39fc36c66e7742a6f20715df72cc32573c5",
+    "product_manifest_sha256": "d81c41c8bf9f2f11cb60b48ab7c3ba8765255feff065f154130b2c4bb912e85d"
+  },
+  "inventory_products_scanned": 1776,
+  "matches_expected_maximum": true,
+  "product_name": "S1C_IW_SLC__1SDV_20260103T054114_20260103T054142_005735_00B76A_7645.SAFE",
+  "schema": "railway-slc-max-product-capacity/product-selection/1",
+  "selected_measurement_bytes": 4304024996,
+  "selected_product_id": "37fefbfc-9d0b-4018-a8e3-5654f7837396",
+  "selected_source_bytes": 4306916456,
+  "source_files": [
+    {
+      "bytes": 43650,
+      "path": "manifest.safe",
+      "role": "MANIFEST",
+      "sha256": "7ef2cb3c5dc54da29c3839546f3e4924ba6d944f8af6ef8fb0a8b0623f552a6b"
+    },
+    {
+      "bytes": 1038548,
+      "path": "annotation/s1c-iw1-slc-vv-20260103t054114-20260103t054142-005735-00b76a-004.xml",
+      "role": "ANNOTATION",
+      "sha256": "ed5d2dc169252af6cf394823d67751a1d2db3fb64ea920013b9363cda4ef4521"
+    },
+    {
+      "bytes": 1402512184,
+      "path": "measurement/s1c-iw1-slc-vv-20260103t054114-20260103t054142-005735-00b76a-004.tiff",
+      "role": "MEASUREMENT",
+      "sha256": "30376972d65b0960c54b12adc50f50a6181a9dd0a8cbc05aa29bfa49835278a2"
+    },
+    {
+      "bytes": 953271,
+      "path": "annotation/s1c-iw2-slc-vv-20260103t054115-20260103t054140-005735-00b76a-005.xml",
+      "role": "ANNOTATION",
+      "sha256": "90f85d9cc709a0550500197c40cfe6e850b282dbc2a7f80d68537256a81731fc"
+    },
+    {
+      "bytes": 1477450856,
+      "path": "measurement/s1c-iw2-slc-vv-20260103t054115-20260103t054140-005735-00b76a-005.tiff",
+      "role": "MEASUREMENT",
+      "sha256": "435f742f55f21070475618020d4ebb51fb9082f74b9a72dfdf29c33647314c65"
+    },
+    {
+      "bytes": 855991,
+      "path": "annotation/s1c-iw3-slc-vv-20260103t054116-20260103t054141-005735-00b76a-006.xml",
+      "role": "ANNOTATION",
+      "sha256": "736a4689ba5d735d5665348e069f4a6a9609c1e9ec0b77b5d1b305f769647a5a"
+    },
+    {
+      "bytes": 1424061956,
+      "path": "measurement/s1c-iw3-slc-vv-20260103t054116-20260103t054141-005735-00b76a-006.tiff",
+      "role": "MEASUREMENT",
+      "sha256": "fa724314930bf6a1a6d440f625f32c7a9c8479c52bc68dcd4b515c5c18bee3cd"
+    }
+  ],
+  "stage_id": "RAILWAY_SLC_MAX_PRODUCT_CAPACITY_VALIDATION_V1",
+  "top_candidates": [
+    {
+      "measurement_bytes": 4304024996,
+      "product_id": "37fefbfc-9d0b-4018-a8e3-5654f7837396",
+      "source_bytes": 4306916456,
+      "status": "MATERIALIZED"
+    },
+    {
+      "measurement_bytes": 4304024996,
+      "product_id": "8d04ae2b-607a-4c69-a171-ffb49298f051",
+      "source_bytes": 4306911312,
+      "status": "MATERIALIZED"
+    },
+    {
+      "measurement_bytes": 4304024996,
+      "product_id": "7f6833e8-ad46-46c7-87b6-b0b677e81c2a",
+      "source_bytes": 4306910299,
+      "status": "MATERIALIZED"
+    },
+    {
+      "measurement_bytes": 4303970096,
+      "product_id": "20482c55-80a5-4fbd-8275-d28008de41b8",
+      "source_bytes": 4306856663,
+      "status": "MATERIALIZED"
+    },
+    {
+      "measurement_bytes": 4303970096,
+      "product_id": "812f52ac-b301-4f49-af07-8398542dfcee",
+      "source_bytes": 4306855581,
+      "status": "MATERIALIZED"
+    }
+  ]
+}

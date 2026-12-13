@@ -1,0 +1,63 @@
+{
+  "limitation": "paper3realslc failed: paper3realslc: SOURCE_IDENTITY_MISMATCH IW3|VV: catalogue burst source is ambiguous",
+  "results": {
+    "bursts": [
+      {
+        "burst_id": "5443158",
+        "observation_count": 1,
+        "requirement_id": "req:02d3734c173bd921a403f8d6",
+        "status": "SOURCE_RETRIEVAL_FAILED"
+      }
+    ],
+    "counts": {
+      "database_reads": 0,
+      "database_writes": 0,
+      "no_qualified_echo": 0,
+      "not_assessable": 1,
+      "observations_expected": 1,
+      "observations_reconciled": 1,
+      "ocv_available": 0,
+      "real_ocv_masks": 0,
+      "real_projected_supports": 0,
+      "source_requirements_expected": 1,
+      "source_requirements_reconciled": 1,
+      "support_available": 0
+    },
+    "database": {
+      "reads": 0,
+      "writes": 0
+    },
+    "observations": [
+      {
+        "OCV_status": "NOT_ASSESSABLE",
+        "acquisition_id": "acq:f31090277f99e59f54c510fc",
+        "acquisition_time": "2026-04-27T16:59:53.290427Z",
+        "asset_id": "study-bridge:1773ae0776361dc069d96dd6",
+        "geometry_sha256": "d0579bd86fad485530f0e4e32a2979374d4942c16e129da5778633fa5f6cdd30",
+        "geometry_version_id": "temp:geometry/d0579bd86fad4855",
+        "mask_status": "NOT_ATTEMPTED",
+        "observation_geometry_id": "track:ASCENDING:44:IW3",
+        "orbit_direction": "ASCENDING",
+        "polarization": "VV",
+        "readiness_status": "BLOCKED_SOURCE_RETRIEVAL",
+        "relative_orbit": 44,
+        "subswath": "IW3",
+        "support_status": "NOT_ATTEMPTED",
+        "typed_limitation": "SOURCE_RETRIEVAL_FAILED: paper3realslc failed: paper3realslc: SOURCE_IDENTITY_MISMATCH IW3|VV: catalogue burst source is ambiguous"
+      }
+    ],
+    "source": {
+      "retrieved_bytes": 0,
+      "retrieved_source_sha256": "",
+      "slc_bytes_after_eviction": 0,
+      "source_product_id": "6b1c88a5-7db3-4ec6-87c9-f0be9eb2ca0c",
+      "source_product_name": ""
+    },
+    "status": "FAILED",
+    "temporary": {
+      "complex_window_bytes_after_eviction": 0
+    }
+  },
+  "source_product_id": "6b1c88a5-7db3-4ec6-87c9-f0be9eb2ca0c",
+  "status": "SOURCE_RETRIEVAL_FAILED"
+}

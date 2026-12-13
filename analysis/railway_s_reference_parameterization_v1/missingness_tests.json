@@ -1,0 +1,125 @@
+{
+  "all_pass": true,
+  "cases": [
+    {
+      "case": "S02",
+      "description": "missing railway reference",
+      "expected_reason": "REFERENCE_GEOMETRY_NOT_ESTABLISHED",
+      "expected_status": "NOT_ASSESSABLE",
+      "pass": true,
+      "test": "TestParameterization/S02",
+      "test_status": "pass"
+    },
+    {
+      "case": "S05",
+      "description": "reference outside support",
+      "expected_reason": "REFERENCE_OUTSIDE_SUPPORT",
+      "expected_status": "NOT_ASSESSABLE",
+      "pass": true,
+      "test": "TestParameterization/S05",
+      "test_status": "pass"
+    },
+    {
+      "case": "S05b",
+      "description": "reference hash mismatch",
+      "expected_reason": "REFERENCE_GEOMETRY_HASH_MISMATCH",
+      "expected_status": "NOT_ASSESSABLE",
+      "pass": true,
+      "test": "TestParameterization/S05b",
+      "test_status": "pass"
+    },
+    {
+      "case": "S06",
+      "description": "wrong acquisition annotation",
+      "expected_reason": "ANNOTATION_SHA_MISMATCH",
+      "expected_status": "NOT_ASSESSABLE",
+      "pass": true,
+      "test": "TestParameterization/S06",
+      "test_status": "pass"
+    },
+    {
+      "case": "S07",
+      "description": "wrong measurement support",
+      "expected_reason": "MEASUREMENT_SUPPORT_MISMATCH",
+      "expected_status": "NOT_ASSESSABLE",
+      "pass": true,
+      "test": "TestParameterization/S07",
+      "test_status": "pass"
+    },
+    {
+      "case": "S08",
+      "description": "wrong asset identity",
+      "expected_reason": "ASSET_IDENTITY_MISMATCH",
+      "expected_status": "NOT_ASSESSABLE",
+      "pass": true,
+      "test": "TestParameterization/S08",
+      "test_status": "pass"
+    },
+    {
+      "case": "S09",
+      "description": "empty reference region",
+      "expected_reason": "EMPTY_REFERENCE_REGION",
+      "expected_status": "NOT_ASSESSABLE",
+      "pass": true,
+      "test": "TestParameterization/S09",
+      "test_status": "pass"
+    },
+    {
+      "case": "S10",
+      "description": "empty qualified echo mask",
+      "expected_reason": "NO_QUALIFIED_ECHO",
+      "expected_status": "NO_QUALIFIED_ECHO",
+      "pass": true,
+      "test": "TestParameterization/S10",
+      "test_status": "pass"
+    },
+    {
+      "case": "S13",
+      "description": "no global-peak fallback",
+      "expected_reason": "REFERENCE_GEOMETRY_NOT_ESTABLISHED",
+      "expected_status": "NOT_ASSESSABLE",
+      "pass": true,
+      "test": "TestParameterizationFallbacks/S13",
+      "test_status": "pass"
+    },
+    {
+      "case": "S14",
+      "description": "no Bautzen fallback",
+      "expected_reason": "REFERENCE_GEOMETRY_NOT_ESTABLISHED",
+      "expected_status": "NOT_ASSESSABLE",
+      "pass": true,
+      "test": "TestParameterizationFallbacks/S14",
+      "test_status": "pass"
+    },
+    {
+      "case": "S14b",
+      "description": "Bautzen reference refused by railway",
+      "expected_reason": "BAUTZEN_REFERENCE_NOT_ALLOWED",
+      "expected_status": "NOT_ASSESSABLE",
+      "pass": true,
+      "test": "TestParameterizationFallbacks/S14b",
+      "test_status": "pass"
+    },
+    {
+      "case": "S12",
+      "description": "checkpoint reference mismatch",
+      "expected_reason": "CHECKPOINT_PROFILE_MISMATCH",
+      "expected_status": "RECOMPUTED",
+      "pass": true,
+      "test": "TestS12CheckpointReferenceMismatch",
+      "test_status": "pass"
+    },
+    {
+      "case": "S15",
+      "description": "S unavailable while other dimensions valid",
+      "expected_reason": "REFERENCE_GEOMETRY_NOT_ESTABLISHED",
+      "expected_status": "NOT_ASSESSABLE",
+      "pass": true,
+      "test": "TestS15SUnavailableOtherDimensionsValid",
+      "test_status": "pass"
+    }
+  ],
+  "nan_or_inf_returned": false,
+  "not_assessable_is_zero": false,
+  "schema": "railway-s-reference-parameterization/missingness-tests/1"
+}

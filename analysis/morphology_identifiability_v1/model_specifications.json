@@ -1,0 +1,100 @@
+{
+  "bootstrap": {
+    "replicates": 2000,
+    "unit": "asset"
+  },
+  "classifiers": {
+    "lda": {
+      "covariance": "diagonal shrinkage",
+      "priors": "uniform across classes present in training fold",
+      "shrinkage_grid": [
+        0.0,
+        0.3,
+        0.7,
+        1.0
+      ],
+      "type": "shrinkage linear discriminant analysis"
+    },
+    "logistic": {
+      "class_weighting": "balanced within training fold",
+      "lambda_grid": [
+        0.03,
+        0.1,
+        0.3,
+        1.0
+      ],
+      "optimizer": "L-BFGS-B, deterministic",
+      "regularization": "L2 on coefficients, intercept unpenalized",
+      "type": "regularized multinomial logistic regression"
+    }
+  },
+  "inner_cv": {
+    "folds": 3,
+    "group": "asset",
+    "selection_metric": "log_loss",
+    "stratified": true
+  },
+  "metrics": [
+    "balanced_accuracy",
+    "macro_f1",
+    "top2_accuracy",
+    "multiclass_log_loss",
+    "multiclass_brier",
+    "ece_10bin",
+    "confusion_matrix",
+    "per_class_recall"
+  ],
+  "metrics_note": "No raw accuracy is used as a primary metric.",
+  "models": {
+    "M0": {
+      "description": "empirical class-prior baseline",
+      "hyperparameters": []
+    },
+    "M1": {
+      "description": "geometry + bridge length",
+      "features": "geometry_only"
+    },
+    "M2": {
+      "description": "A/F/S/D medians only",
+      "features": "A,F,S,D"
+    },
+    "M3": {
+      "description": "A/F/S/D + geometry + length",
+      "features": "A,F,S,D,geometry"
+    },
+    "M4": {
+      "description": "A/F/S/D medians and IQRs",
+      "features": "A,F,S,D,A_iqr,F_iqr,S_iqr,D_iqr"
+    },
+    "M5": {
+      "description": "M4 + geometry + length",
+      "features": "M4,geometry"
+    }
+  },
+  "outer_cv": {
+    "folds": 5,
+    "group": "asset",
+    "seed": "identifiability|outer",
+    "stratified": true
+  },
+  "permutation": {
+    "null": "labels exchangeable across assets; complete nested procedure rerun",
+    "permutations": 100,
+    "seed": "identifiability|permutation",
+    "unit": "asset labels"
+  },
+  "preprocessing": {
+    "categorical_encoding": "training-fold one-hot for relative orbit",
+    "imputation": "training-fold median (defensive; no OCV imputation)",
+    "leakage_rule": "all preprocessing fitted inside training folds only",
+    "scaling": "training-fold standardization for continuous features"
+  },
+  "primary_unit": "asset",
+  "schema": "paper3-identifiability-model-specifications/1",
+  "software": {
+    "matplotlib": "3.11.1",
+    "numpy": "2.4.6",
+    "python": "3.13.5",
+    "scipy": "1.18.0"
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "entries": [
+    {
+      "OCV_sha256": "eeff9e401756b4f8f29932cdd1c330f949876c70973cff63dc024dc67cab64f4",
+      "acquisition_id": "acq:6a2f56200939be4204168099",
+      "asset_id": "study-bridge:5a47dbfd2e5d581b3db7a2ef",
+      "geolocation_path": "provenance/geolocation/e218ab0865ee76ec6882d7775312038afa0f609103bbac05d91c8d3db37ada3c.json",
+      "geolocation_sha256": "e218ab0865ee76ec6882d7775312038afa0f609103bbac05d91c8d3db37ada3c",
+      "geometry_version_id": "temp:geometry/f72de45f88dbcfbe",
+      "mask_path": "masks/9b73c5fdd1ed4d7fa47bc93805db0bb8cffd3a27e949739c806da86ee90c6a65.json",
+      "mask_sha256": "9b73c5fdd1ed4d7fa47bc93805db0bb8cffd3a27e949739c806da86ee90c6a65",
+      "observation_geometry_id": "track:DESCENDING:37:IW1",
+      "ocv_path": "observations/394bf7b69409f0c819e112ac.json",
+      "source_product_id": "ce16d54c-efc1-46cd-8ee3-e3aae3efd8d1",
+      "support_path": "supports/0288e8f1fa6f33d4da53a0505e9dfb117d90e7fa734023d238e5f00e40759ffb.json",
+      "support_sha256": "0288e8f1fa6f33d4da53a0505e9dfb117d90e7fa734023d238e5f00e40759ffb",
+      "window_specification_path": "provenance/window_specifications/447456619d401a169aa2b01e9bb91579d8fb673d30bade1be5e5401d8f9c69f5.json",
+      "window_specification_sha256": "447456619d401a169aa2b01e9bb91579d8fb673d30bade1be5e5401d8f9c69f5"
+    }
+  ],
+  "results": {
+    "bursts": [
+      {
+        "burst_id": "117885498",
+        "catalogue_azimuth_time": "2024-07-23T05:51:06.074581Z",
+        "complex_window_bytes": 585757008,
+        "complex_window_evicted": true,
+        "complex_window_sha256": "1c01f21b8a9be6bffc46a6c3acbbec45ea3e7e9ea2234ae2ae5251b968ccbac0",
+        "line_count": 1508,
+        "line_start": 3016,
+        "observation_count": 1,
+        "raster_bins": 22849,
+        "raster_lines": 13572,
+        "requirement_id": "req:24ee5ce0304563464751a7ab",
+        "sample_count": 22849,
+        "sample_start": 0,
+        "status": "SATISFIED"
+      },
+      {
+        "burst_id": "117885499",
+        "catalogue_azimuth_time": "2024-07-23T05:51:08.833138Z",
+        "complex_window_bytes": 585757008,
+        "complex_window_evicted": true,
+        "complex_window_sha256": "a874b9d4650551ed7e0ebfd0877e4b3c45dedca069fb699f02728945fa866cc0",
+        "line_count": 1508,
+        "line_start": 4524,
+        "observation_count": 0,
+        "raster_bins": 22849,
+        "raster_lines": 13572,
+        "requirement_id": "req:7e51650b99213132ab310445",
+        "sample_count": 22849,
+        "sample_start": 0,
+        "status": "SATISFIED"
+      }
+    ],
+    "counts": {
+      "a_reproductions_pass": 0,
+      "complex_window_bytes_after_eviction": 0,
+      "d_reproductions_pass": 0,
+      "database_reads": 0,
+      "database_writes": 0,
+      "f_reproductions_pass": 0,
+      "gamma2_reproductions_pass": 0,
+      "no_qualified_echo": 1,
+      "not_assessable": 0,
+      "observations_expected": 1,
+      "observations_reconciled": 1,
+      "ocv_available": 0,
+      "ocv_hash_reproductions_pass": 0,
+      "p_pending_compatible_series": 0,
+      "p_reproductions_pass": 0,
+      "real_geolocation_artifacts": 1,
+      "real_ocv_masks": 1,
+      "real_projected_supports": 1,
+      "replay_downloads": 0,
+      "s_reproductions_pass": 0,
+      "slc_bytes_after_eviction": 0,
+      "source_products_expected": 1,
+      "source_products_retrieved": 1,
+      "source_requirements_expected": 2,
+      "source_requirements_reconciled": 2,
+      "support_available": 1,
+      "temporary_complex_windows_materialized": 2,
+      "window_specifications": 1
+    },
+    "database": {
+      "reads": 0,
+      "writes": 0
+    },
+    "observations": [
+      {
+        "OCV_path": "observations/394bf7b69409f0c819e112ac.json",
+        "OCV_sha256": "eeff9e401756b4f8f29932cdd1c330f949876c70973cff63dc024dc67cab64f4",
+        "OCV_status": "NOT_AVAILABLE",
+        "P_status": "",
+        "acquisition_id": "acq:6a2f56200939be4204168099",
+        "acquisition_time": "2024-07-23T05:51:07.215557Z",
+        "asset_id": "study-bridge:5a47dbfd2e5d581b3db7a2ef",
+        "burst_id": "117885498",
+        "geolocation_id": "obsgeo:e756fda26298313cbf0ed0f4",
+        "geolocation_path": "provenance/geolocation/e218ab0865ee76ec6882d7775312038afa0f609103bbac05d91c8d3db37ada3c.json",
+        "geolocation_sha256": "e218ab0865ee76ec6882d7775312038afa0f609103bbac05d91c8d3db37ada3c",
+        "geometry_sha256": "f72de45f88dbcfbedc6e853f7862f77e8042a6aef05297469b2d0e6a5aa420f4",
+        "geometry_version_id": "temp:geometry/f72de45f88dbcfbe",
+        "mask_cell_count": 0,
+        "mask_path": "masks/9b73c5fdd1ed4d7fa47bc93805db0bb8cffd3a27e949739c806da86ee90c6a65.json",
+        "mask_sha256": "9b73c5fdd1ed4d7fa47bc93805db0bb8cffd3a27e949739c806da86ee90c6a65",
+        "mask_status": "NO_QUALIFIED_ECHO",
+        "observation_geometry_id": "track:DESCENDING:37:IW1",
+        "orbit_direction": "DESCENDING",
+        "polarization": "VV",
+        "readiness_status": "NO_QUALIFIED_ECHO",
+        "relative_orbit": 37,
+        "reproduction": {
+          "A_pass": false,
+          "D_pass": false,
+          "F_pass": false,
+          "S_pass": false,
+          "applicable": false,
+          "gamma2_pass": false,
+          "mask_hash_pass": false,
+          "sufficient_statistics_hash_pass": false
+        },
+        "requirement_id": "req:24ee5ce0304563464751a7ab",
+        "subswath": "IW1",
+        "support_cell_count": 25,
+        "support_id": "ASSET_PROJECTED_OCV_SUPPORT_V2|erlking-ocv-projected-support/2|0288e8f1fa6f33d4da53a0505e9dfb117d90e7fa734023d238e5f00e40759ffb",
+        "support_path": "supports/0288e8f1fa6f33d4da53a0505e9dfb117d90e7fa734023d238e5f00e40759ffb.json",
+        "support_sha256": "0288e8f1fa6f33d4da53a0505e9dfb117d90e7fa734023d238e5f00e40759ffb",
+        "support_status": "ACCEPTED",
+        "window_specification_id": "winspec:b157a53c5f753458179033b9",
+        "window_specification_path": "provenance/window_specifications/447456619d401a169aa2b01e9bb91579d8fb673d30bade1be5e5401d8f9c69f5.json",
+        "window_specification_sha256": "447456619d401a169aa2b01e9bb91579d8fb673d30bade1be5e5401d8f9c69f5"
+      }
+    ],
+    "permanent": {
+      "geolocation_bytes": 0,
+      "mask_bytes": 0,
+      "sufficient_statistics_bytes": 0,
+      "support_bytes": 0
+    },
+    "schema": "paper3-real-slc-materialization-results/1",
+    "source": {
+      "files": [
+        {
+          "bytes": 43157,
+          "path": "manifest.safe",
+          "role": "MANIFEST",
+          "sha256": "04ffba549fbfa0f4d93ffeec58f4c23423f6dcf44deb31e9479e9e1ed047f2cb"
+        },
+        {
+          "bytes": 961677,
+          "path": "annotation/s1a-iw1-slc-vv-20240723t055100-20240723t055125-054884-06af36-004.xml",
+          "role": "ANNOTATION",
+          "sha256": "38c56c76d55d017bd6f7c4423fa100ec07975ac8625120bcf177b8a7b07472cd"
+        },
+        {
+          "bytes": 1240654520,
+          "path": "measurement/s1a-iw1-slc-vv-20240723t055100-20240723t055125-054884-06af36-004.tiff",
+          "role": "MEASUREMENT",
+          "sha256": "efef4bde77c20a5d384b17a7afe7a5cc94a7d754ba786118e707735427e4f7ab"
+        }
+      ],
+      "product_content_length": 1500000000,
+      "provider": "COPERNICUS_CDSE_S3",
+      "retrieval_downloads": 3,
+      "retrieved_bytes": 1241659354,
+      "retrieved_source_sha256": "a848e00a67c489925a11334e900e176312a78c132c247340bcf9d8013f160637",
+      "slc_bytes_after_eviction": 0,
+      "source_product_id": "ce16d54c-efc1-46cd-8ee3-e3aae3efd8d1",
+      "source_product_name": "S1A_IW_SLC__1SDV_20240723T055100_20240723T055127_054884_06AF36_5F57.SAFE",
+      "source_provenance_scope": "REQUIRED_IW1_VV_CHANNEL_PAYLOAD",
+      "source_retrieved": true,
+      "staging_path_in_canonical_ids": false
+    },
+    "status": "MATERIALIZED",
+    "sufficient_statistics_contract": "erlking-ocv-sufficient-statistics/1",
+    "temporary": {
+      "complex_window_bytes_after_eviction": 0,
+      "complex_window_bytes_written": 1171514016
+    }
+  }
+}

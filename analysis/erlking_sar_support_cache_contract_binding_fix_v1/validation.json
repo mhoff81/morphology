@@ -1,0 +1,26 @@
+{
+  "final_status": "DONE_SUPPORT_CACHE_CONTRACT_BINDING_FIX_VALIDATED",
+  "gates": {
+    "G10_no_hardcoded_v1": "PASS",
+    "G11_no_scientific_missingness_from_cache": "PASS",
+    "G12_scientific_sparse_parity": "PASS",
+    "G13_full_go_tests_race": "PASS",
+    "G14_deterministic_replay": "PASS",
+    "G1_input_integrity": "PASS",
+    "G2_expected_contract_via_selector": "PASS",
+    "G3_contract_in_key": "PASS",
+    "G4_schema_bound": "PASS",
+    "G5_post_hit_verification": "PASS",
+    "G6_canonical_hash_recompute": "PASS",
+    "G7_negative_controls_E_H": "PASS",
+    "G8_valid_v2_reuse": "PASS",
+    "G9_303_artifacts_unchanged": "PASS"
+  },
+  "limitations": [
+    "Targeted pairs used safe sequential fallback under current disk capacity",
+    "Full 20-product endurance not re-run; production not authorized"
+  ],
+  "production_authorized": false,
+  "schema": "erlking-support-cache-fix/validation/1",
+  "stage": "ERLKING_SAR_SUPPORT_CACHE_CONTRACT_BINDING_FIX_V1"
+}

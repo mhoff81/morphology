@@ -1,0 +1,52 @@
+{
+  "criteria_not_used": [
+    "OCV",
+    "Persistence",
+    "morphology-specific observability"
+  ],
+  "missing_acquisitions": "PRESERVE",
+  "no_echo": "PRESERVE",
+  "not_assessable": "PRESERVE",
+  "note": "No temporal_window_contract_v1.json and no observation_plan.csv are created until human approval. No SAR payload was downloaded.",
+  "observation_end": "2026-06-30",
+  "observation_start": "2024-07-01",
+  "primary_analysis_window": true,
+  "recommendation_id": "TW24-2024-07-01_2026-06-30",
+  "same_window_for_all_assets": true,
+  "schema": "paper3-temporal-window-recommendation/1",
+  "selection_criteria_used": [
+    "uniform data availability",
+    "mission acquisition regime",
+    "cross-asset temporal comparability",
+    "platform continuity",
+    "processing feasibility"
+  ],
+  "selection_evidence": {
+    "acquisitions_per_asset_max": 511,
+    "acquisitions_per_asset_median": 382.0,
+    "acquisitions_per_asset_min": 200,
+    "assets_with_at_least_100_acquisitions": 238,
+    "assets_with_at_least_50_acquisitions": 238,
+    "assets_with_at_least_one_acquisition": 238,
+    "assets_with_zero_acquisitions": 0,
+    "platform_acquisition_counts": {
+      "S1A": 50014,
+      "S1C": 28363,
+      "S1D": 5348
+    },
+    "selected_assets": 238,
+    "tracks_per_asset_max": 7,
+    "tracks_per_asset_median": 4.0,
+    "tracks_per_asset_min": 2
+  },
+  "status": "RECOMMENDED_PENDING_HUMAN_APPROVAL",
+  "target_duration_days": 730,
+  "year1_sensitivity_window": {
+    "end": "2025-06-30",
+    "start": "2024-07-01"
+  },
+  "year2_sensitivity_window": {
+    "end": "2026-06-30",
+    "start": "2025-07-01"
+  }
+}

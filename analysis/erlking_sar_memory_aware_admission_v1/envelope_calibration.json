@@ -1,0 +1,60 @@
+{
+  "applied": {
+    "admission_ram_safety_reserve": true,
+    "cli_envelope_rss_default": 5905580032,
+    "cli_envelope_temp_default": 5637144576
+  },
+  "calibrated_disk_envelope_bytes": 5637144576,
+  "calibrated_memory_envelope_bytes": 5905580032,
+  "calibrated_replay": {
+    "c1_count_parity_products": 12,
+    "disk_stats": {
+      "active_reservations": 0,
+      "available_bytes": 12857372672,
+      "backpressure_events": 0,
+      "peak_reserved": 6400899840,
+      "rejected_events": 0,
+      "reserve_bytes": 1073741824,
+      "reserved_bytes": 0,
+      "wait_millis": 0
+    },
+    "memory_stats": {
+      "active_reservations": 0,
+      "available_bytes": 12248162304,
+      "backpressure_events": 0,
+      "peak_reserved": 1827790088,
+      "rejected_events": 0,
+      "reserve_bytes": 1073741824,
+      "reserved_bytes": 0,
+      "wait_millis": 0
+    },
+    "peak_process_tree_rss_bytes": 5038764032,
+    "products_terminal": 12,
+    "scientific_identical_to_run1": 12,
+    "sparse_identical_to_run1": 12,
+    "wall_seconds": 808.146
+  },
+  "disk_understatement_corrected_bytes": 1167144576,
+  "margin": 1.1,
+  "memory_understatement_corrected_bytes": 1905070080,
+  "previous_disk_envelope_bytes": 4470000000,
+  "previous_memory_envelope_bytes": 4000509952,
+  "rounding_bytes": 268435456,
+  "rss_bytes": {
+    "max": 5259927552,
+    "min": 1208578048,
+    "p50": 4672210944,
+    "p90": 5015679385
+  },
+  "schema": "erlking-memory-admission/calibration/1",
+  "shared_grid_note": "ReserveGrid remains once per burst and is shared by its observations; unchanged.",
+  "shared_grid_reservations_preserved": true,
+  "source": "twelve measured C1 products",
+  "stage": "ERLKING_SAR_MEMORY_AWARE_ADMISSION_V1",
+  "temp_bytes": {
+    "max": 5022317565,
+    "min": 1944669939,
+    "p50": 1944677012,
+    "p90": 3481368342
+  }
+}

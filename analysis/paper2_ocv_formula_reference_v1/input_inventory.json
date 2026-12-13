@@ -1,0 +1,168 @@
+{
+  "audit": {
+    "canonical_result_sha256": "d5d958fcc6242c684774fd765242736c523c06a1ac6c50c1e632d50056e60290",
+    "manifest_sha256_declared": "ce9e457977a4ad304ece05637b3a35fdaef1bf4b2949db65d538f5e86339029a",
+    "manifest_sha256_recomputed": "ce9e457977a4ad304ece05637b3a35fdaef1bf4b2949db65d538f5e86339029a",
+    "path": "research/morphology/analysis/morphology_p_mask_implementation_audit_v1"
+  },
+  "checks": {
+    "audit_canonical_matches": true,
+    "audit_manifest_hash_matches": true,
+    "go_sources_present": true,
+    "historical_go_sources_match_frozen_audit": true,
+    "historical_paper3_hash_matches": true,
+    "paper2_contract_sha256": true,
+    "paper2_pdf_present": true,
+    "paper2_pdf_sha256": true,
+    "paper2_reference_code_sha256": true,
+    "population_canonical_matches": true,
+    "population_result_files_match": true,
+    "r5_canonical_matches": true,
+    "zenodo_archive_sha256": true
+  },
+  "created": "2026-12-08",
+  "historical_paper3": {
+    "canonical_sha256": "52137400a47d397d9182dc0c66df561d39ec84be19bbe31b1d74b57b7562377d",
+    "note": "Frozen r5 manifest declares the historical Paper-3 analysis canonical; the private dataset is not recomputed.",
+    "verified_via": "research/probabilistic_ocv/analysis/r5_probabilistic_ocv_trajectory_v1/manifest.json"
+  },
+  "input_integrity": "PASS",
+  "platform_revision": {
+    "git_head": "548d4ccdb83791f67e32ce2aa03547163d1d5a16",
+    "go_version": "go version go1.24.4 linux/amd64",
+    "identity_basis": "content hashes of the calculation sources, not an assumption that HEAD equals the historical calculation revision",
+    "working_tree_dirty": true
+  },
+  "population": {
+    "canonical_declared": "55fe8e363477757a3e8747941805b39fc36c66e7742a6f20715df72cc32573c5",
+    "canonical_match": true,
+    "canonical_recomputed": "55fe8e363477757a3e8747941805b39fc36c66e7742a6f20715df72cc32573c5",
+    "counts": {
+      "a_reproductions_pass": 6832,
+      "assets": 238,
+      "d_reproductions_pass": 6832,
+      "database_reads": 0,
+      "database_writes": 0,
+      "f_reproductions_pass": 6832,
+      "gamma2_reproductions_pass": 6832,
+      "incomplete_measurement_support": 2902,
+      "no_qualified_echo": 7038,
+      "not_assessable": 12017,
+      "observations": 25887,
+      "observations_reconciled": 25887,
+      "ocv_available": 3558,
+      "ocv_hash_reproductions_pass": 16772,
+      "ocv_masks": 16772,
+      "p_calculated": 3558,
+      "p_reproductions_pass": 3558,
+      "partially_available": 3274,
+      "persistence_series": 186,
+      "s_reproductions_pass": 6832,
+      "source_products": 2380,
+      "source_products_retrieved": 1768,
+      "source_products_reused": 8,
+      "source_products_unavailable": 604,
+      "source_requirements_expected": 9585,
+      "source_requirements_reconciled": 9585,
+      "source_requirements_successful": 8204,
+      "support_available": 13870,
+      "typed_failures": 604
+    },
+    "path": "research/morphology/data/21_corrected_ocv_population",
+    "result_file_failures": []
+  },
+  "schema": "paper2-ocv-formula-reference-input-inventory/1",
+  "sources": {
+    "audit_manifest": {
+      "bytes": 6205,
+      "path": "research/morphology/analysis/morphology_p_mask_implementation_audit_v1/manifest.json",
+      "present": true,
+      "sha256": "eb6cd50616ddcd0d42742e8d7367c0f6225b8b2b77e6f1a7671a355a1f903999"
+    },
+    "go_batch": {
+      "bytes": 19767,
+      "path": "erlking_mvp/paper3/tools/go/cmd/paper3realslc/batch.go",
+      "present": true,
+      "sha256": "ff525a50496ded23e6ad55491f598ad3aa1d8fb502451f8f3538239a1ff4eb8d"
+    },
+    "go_builder": {
+      "bytes": 4018,
+      "path": "observability-platform/internal/evidence/ocv/profile/builder.go",
+      "present": true,
+      "sha256": "3b886863a0c271827419a7d43885d0c1e41c2ca3e33c630e5d93534a3e2ef773"
+    },
+    "go_ids": {
+      "bytes": 3828,
+      "path": "observability-platform/internal/evidence/ocv/profile/ids.go",
+      "present": true,
+      "sha256": "5b98e8779c6dbec44b6084cb18cd09af45f4ac2dce7f69477f444c8b4d029f6e"
+    },
+    "go_materialize": {
+      "bytes": 57124,
+      "path": "erlking_mvp/paper3/tools/go/cmd/paper3realslc/materialize.go",
+      "present": true,
+      "sha256": "d3582c593dc473ba72ee0947b9c17e7d71ed700726275914f5f03e6a10318b6f"
+    },
+    "go_metrics": {
+      "bytes": 4416,
+      "path": "observability-platform/internal/evidence/ocv/profile/metrics.go",
+      "present": true,
+      "sha256": "9b28d3ac60ce974f5b4f9e8893220907dffc6e4eefdf6f6ce1de5c69c2fcb818"
+    },
+    "go_peakmedian": {
+      "bytes": 5050,
+      "path": "observability-platform/internal/evidence/ocv/profile/peakmedian.go",
+      "present": true,
+      "sha256": "646b2c70ca7dd3fb89a16480b2cc90dacaa65192ec34aa5695bc307f09a04018"
+    },
+    "go_persistence": {
+      "bytes": 4798,
+      "path": "observability-platform/internal/evidence/ocv/profile/persistence.go",
+      "present": true,
+      "sha256": "caaf3e40f3072d2089c266178327e620f6690f037099c1a33c568c3d712da526"
+    },
+    "paper2_contract": {
+      "bytes": 55718,
+      "path": "research/morphology/contracts/paper2_measurement_metrics_v1.json",
+      "present": true,
+      "sha256": "7b56593cc57db3671c9d05601f22eabe86512946da96c9e33ca76edeaec97067"
+    },
+    "paper2_pdf": {
+      "bytes": 947005,
+      "path": "research/morphology/analysis/paper2_ocv_formula_reference_v1/provenance/paper2_rs-11612080_v1.pdf",
+      "present": true,
+      "sha256": "1d45973c006344f55dd0c31cb617608f2734a4342d13832c7db0736c59e3228e"
+    },
+    "paper2_reference_code": {
+      "bytes": 27149,
+      "path": "research/observability-core-vector/code/bautzen/bautzen_ocv_masks.py",
+      "present": true,
+      "sha256": "9c63b5e89e1f51255c66f8e950bdb506da05f8be90de8cce292028a34ab796a7"
+    },
+    "paper2_text": {
+      "bytes": 106086,
+      "path": "research/morphology/analysis/paper2_ocv_formula_reference_v1/provenance/paper2_text.txt",
+      "present": true,
+      "sha256": "2829e3b15f5d46fff5e30fe380158e0f5a1b8da5e1e61e22db26fa6dbf1d5254"
+    },
+    "population_manifest": {
+      "bytes": 4388542,
+      "path": "research/morphology/data/21_corrected_ocv_population/manifest.json",
+      "present": true,
+      "sha256": "25cf0af6392def23cf236154ff5171c3f2f88557c642f30c1a664fb7772b02a3"
+    },
+    "r5_manifest": {
+      "bytes": 7373,
+      "path": "research/probabilistic_ocv/analysis/r5_probabilistic_ocv_trajectory_v1/manifest.json",
+      "present": true,
+      "sha256": "12d775e42ce2c07507f283bc9cd594dd3c4be8dc764cc8cf8fd982f0c3b5a0ec"
+    },
+    "zenodo_archive": {
+      "bytes": 69053322,
+      "path": "research/morphology/analysis/paper2_ocv_formula_reference_v1/provenance/zenodo_observability-core-vector_v1.0.0.zip",
+      "present": true,
+      "sha256": "4edcaa2cd554de212412dfb554da2eb5f6263ca1649a583ae261bb1299af82a1"
+    }
+  },
+  "stage_id": "PAPER2_OCV_FORMULA_REFERENCE_V1"
+}

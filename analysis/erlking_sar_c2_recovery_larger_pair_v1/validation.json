@@ -1,0 +1,33 @@
+{
+  "final_status": "DONE_RECOVERY_LARGER_PAIR_VALIDATED",
+  "gates": {
+    "G10_c2_bounded_two": "PASS",
+    "G11_no_production": "PASS",
+    "G12_no_c3_c4": "PASS",
+    "G1_bounded_authorization": "PASS",
+    "G2_two_products": "PASS",
+    "G3_calibration": "PASS",
+    "G4_memory_preflight": "PASS",
+    "G5_disk_preflight": "PASS",
+    "G6_actual_overlap": "PASS",
+    "G7_scientific_parity": "PASS",
+    "G8_sparse_parity": "PASS",
+    "G9_no_backpressure": "PASS"
+  },
+  "pair_speedup_for_this_pair": 1.74,
+  "remaining": {
+    "further_pairs": "NOT_EXECUTED",
+    "production": "NOT_AUTHORIZED",
+    "remaining_workload": "NOT_EXECUTED"
+  },
+  "schema": "erlking-c2-larger/validation/1",
+  "speedup_generalized": false,
+  "stage": "ERLKING_SAR_C2_RECOVERY_LARGER_PAIR_V1",
+  "tests": {
+    "git_diff_check": "PASS",
+    "go_build": "PASS",
+    "go_test_all": "PASS",
+    "go_test_race": "PASS",
+    "go_vet": "PASS"
+  }
+}

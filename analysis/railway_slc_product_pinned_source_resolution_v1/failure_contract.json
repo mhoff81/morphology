@@ -1,0 +1,44 @@
+{
+  "cross_product_fallback_after_mismatch": false,
+  "deterministic_identity_conflicts_retried": false,
+  "schema": "railway-slc-product-pinned-source/failure-contract/1",
+  "stage_id": "RAILWAY_SLC_PRODUCT_PINNED_SOURCE_RESOLUTION_V1",
+  "typed_failures": {
+    "ANNOTATION_IDENTITY_MISMATCH": {
+      "fallback": false,
+      "retry": false
+    },
+    "BURST_AMBIGUOUS_WITHIN_PRODUCT": {
+      "fallback": false,
+      "retry": false
+    },
+    "BURST_NOT_FOUND_IN_PINNED_PRODUCT": {
+      "fallback": false,
+      "retry": false
+    },
+    "MEASUREMENT_COMPONENT_AMBIGUOUS": {
+      "fallback": false,
+      "retry": false
+    },
+    "MEASUREMENT_COMPONENT_NOT_FOUND": {
+      "fallback": false,
+      "retry": false
+    },
+    "SOURCE_CHECKSUM_MISMATCH": {
+      "fallback": false,
+      "retry": false
+    },
+    "SOURCE_IDENTITY_MISMATCH": {
+      "fallback": false,
+      "retry": false
+    },
+    "SOURCE_PRODUCT_NOT_FOUND": {
+      "fallback": false,
+      "retry": false
+    },
+    "SOURCE_RETRIEVAL_FAILED": {
+      "fallback": false,
+      "retry": "bounded_transient_only"
+    }
+  }
+}

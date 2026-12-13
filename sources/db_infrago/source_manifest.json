@@ -1,0 +1,70 @@
+{
+  "dataset": "Infrastrukturdaten",
+  "downloaded_at": "2026-11-23",
+  "extracted": [
+    {
+      "columns": 25,
+      "name": "M1 Bahnübergänge.csv",
+      "path": "extracted/M1 Bahnübergänge.csv",
+      "rows": 12198,
+      "sha256": "129d3f03819509146b7e843172a7fb735db7171dbd5f0d2d1c4d7eb6b68965ff",
+      "size_bytes": 5688974
+    },
+    {
+      "columns": 31,
+      "name": "M1 Betriebsstellen.csv",
+      "path": "extracted/M1 Betriebsstellen.csv",
+      "rows": 10743,
+      "sha256": "8d7a4bd395973f6ad78d5fa09a2df8f3885c81ad9f286993704b50ef49cc4f85",
+      "size_bytes": 4258245
+    },
+    {
+      "columns": 19,
+      "name": "M1 Eisenbahnbrücken.csv",
+      "path": "extracted/M1 Eisenbahnbrücken.csv",
+      "rows": 36535,
+      "sha256": "38f3e2abf1db528914ffcada8d208435958f387957fecbc7aef73e7be63ca2be",
+      "size_bytes": 20849616
+    },
+    {
+      "columns": 6,
+      "name": "M1 OE Grenzen.csv",
+      "path": "extracted/M1 OE Grenzen.csv",
+      "rows": 208,
+      "sha256": "7aa31390ec8eaf282edcca72c024236d922864a4bb59d7f837062ac4d1feddd2",
+      "size_bytes": 2436124
+    },
+    {
+      "columns": 22,
+      "name": "M1 Streckennetz.csv",
+      "path": "extracted/M1 Streckennetz.csv",
+      "rows": 34943,
+      "sha256": "2e447810f4d6dcab530703e4c72e5d2da5091318fac23a718cde916ae9142940",
+      "size_bytes": 69997415
+    },
+    {
+      "columns": 18,
+      "name": "M1 Tunnel.csv",
+      "path": "extracted/M1 Tunnel.csv",
+      "rows": 750,
+      "sha256": "16f5959a515cbf438c0e236cb28078a32caea390281ac387567bd9b7aebe15a9",
+      "size_bytes": 985670
+    }
+  ],
+  "notes": [
+    "The raw archive is preserved byte-for-byte; extracted tables are the archive members without modification.",
+    "The bridge table is a downstream enrichment source only. It does not alter Population P0.",
+    "Extracted CSV files are semicolon-delimited UTF-8 with BOM and decimal comma."
+  ],
+  "primary_bridge_table": "extracted/M1 Eisenbahnbrücken.csv",
+  "provider": "DB InfraGO AG",
+  "raw": {
+    "name": "Infrastrukturdaten.csv.zip",
+    "path": "raw/Infrastrukturdaten.csv.zip",
+    "sha256": "a16091f324468930dd5d2f4dea1ecd78d1c768c42a93ff2dbae6ab82a653ccee",
+    "size_bytes": 104216852
+  },
+  "retrieved_from": "Mobilithek, Infrastrukturdaten.csv.zip",
+  "schema": "paper3-db-infrago-source-manifest/1",
+  "source_id": "db-infrago-mobilithek-infrastrukturdaten"
+}

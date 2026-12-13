@@ -1,0 +1,19 @@
+{
+  "authorization_present": false,
+  "note": "The prior 12-product C2 authorization is not reused. No explicit stage-specific operational authorization was supplied; no real C2 execution was started.",
+  "required_fields": {
+    "AUTHORIZATION_TIMESTAMP": "<required>",
+    "AUTHORIZING_IDENTITY": "<required>",
+    "C3_AUTHORIZED": false,
+    "C4_AUTHORIZED": false,
+    "FROZEN_WORKLOAD_SHA256": "<required>",
+    "MAX_COMPUTE_WORKERS": 3,
+    "MAX_CONCURRENT_PRODUCTS": 2,
+    "PRODUCTION_DEPLOYMENT": false,
+    "RECOVERY_MUTATION": false,
+    "STAGE_ID": "ERLKING_SAR_C2_RECOVERY_OPERATIONAL_READINESS_V1"
+  },
+  "schema": "erlking-c2-operational/authorization/1",
+  "stage": "ERLKING_SAR_C2_RECOVERY_OPERATIONAL_READINESS_V1",
+  "state": "AWAITING_OPERATIONAL_TEST_APPROVAL"
+}

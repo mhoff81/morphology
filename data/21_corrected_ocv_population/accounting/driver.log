@@ -1,0 +1,60 @@
+[cycle 1] rc=0
+{
+  "observations_rows": 11,
+  "peak_transient": 2226257381,
+  "products_failed": 2,
+  "products_processed_new": 1,
+  "products_reused": 8,
+  "root": "/home/projects/erlking_mvp/paper3/data/21_corrected_ocv_population",
+  "status": "EXECUTED",
+  "total_retrieved": 15911350970
+}
+
+[cycle 1] start
+STOP: GLOBAL_CAPACITY_INSUFFICIENT: free 5508972544 < required 5940850688
+[cycle 1] rc=2
+[cycle 1] start
+{
+  "observations_rows": 2378,
+  "peak_transient": 5021694178,
+  "products_failed": 607,
+  "products_processed_new": 419,
+  "products_reused": 8,
+  "root": "/home/projects/erlking_mvp/paper3/data/21_corrected_ocv_population",
+  "status": "EXECUTED",
+  "total_retrieved": 3332511893456
+}
+
+[cycle 1] rc=0
+[cycle 2] start
+{
+  "observations_rows": 2378,
+  "peak_transient": 3452728567,
+  "products_failed": 605,
+  "products_processed_new": 2,
+  "products_reused": 8,
+  "root": "/home/projects/erlking_mvp/paper3/data/21_corrected_ocv_population",
+  "status": "EXECUTED",
+  "total_retrieved": 3336674333988
+}
+
+[cycle 2] rc=0
+Traceback (most recent call last):
+  File "/home/projects/erlking_mvp/paper3/scripts/24_corrected_ocv_population.py", line 175, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/projects/erlking_mvp/paper3/scripts/24_corrected_ocv_population.py", line 77, in main
+    finalized = finalize(root, inventory, execution, plan, allow_partial=True)
+  File "/home/projects/erlking_mvp/paper3/scripts/_corrected_ocv_population.py", line 1282, in finalize
+    batch._run_go(binary, ["--output-root", str(root.resolve()),
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                           "--batch-index",
+                           ^^^^^^^^^^^^^^^^
+                           str((root / "work" / "batch_index.json").resolve()),
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                           "--mode", "persist"])
+                           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/projects/erlking_mvp/paper3/scripts/_real_slc_batch.py", line 400, in _run_go
+    raise BatchError(f"paper3realslc failed: {completed.stderr.strip()}")
+_real_slc_batch.BatchError: paper3realslc failed: 
+[finalize] rc=1

@@ -1,0 +1,20 @@
+{
+  "final_status": "DONE_C2_FULL_ENDURANCE_RERUN_VALIDATED",
+  "gates": {
+    "G1_completeness": "PASS",
+    "G2_scientific_sparse_parity": "PASS",
+    "G3_abort_resume": "PASS",
+    "G4_resource_safety": "PASS",
+    "G5_determinism": "PASS",
+    "G6_no_production": "PASS",
+    "G7_no_c3_c4": "PASS"
+  },
+  "limitations": [
+    "6 of 10 pairs used safe sequential fallback under current disk capacity",
+    "Campaign is 20 products; not directly comparable to the 12-product C1 wall time",
+    "Production recovery not authorized; C3/C4 not executed"
+  ],
+  "production_authorized": false,
+  "schema": "erlking-c2-endurance-rerun/validation/1",
+  "stage": "ERLKING_SAR_C2_ENDURANCE_RERUN_V2"
+}

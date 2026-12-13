@@ -1,0 +1,163 @@
+{
+  "checks": {
+    "best_effort": true,
+    "budget": true,
+    "deterministic": true,
+    "evicted": true,
+    "frozen": true,
+    "git": true,
+    "idempotent": true,
+    "input_integrity": true,
+    "numerical_parity": true,
+    "real_artifacts": true,
+    "scientific_unchanged": true,
+    "tests": true
+  },
+  "evidence": {
+    "artifacts": 34,
+    "checkpoints": 34,
+    "committed_bytes": 766054,
+    "index_entries": 34
+  },
+  "external_build_replay": {
+    "canonical_result_sha256": [
+      "629526b8d5a4cd6e016d1b861d7be30e2fc88032ec6341d10ada6dee6745664b",
+      "629526b8d5a4cd6e016d1b861d7be30e2fc88032ec6341d10ada6dee6745664b"
+    ],
+    "identical": true,
+    "method": "two full integration-stage builds from the same bounded run data",
+    "runs": 2
+  },
+  "failure": {
+    "ledger_bytes": 0,
+    "ocv": 6,
+    "statuses": {
+      "EVIDENCE_PERSISTENCE_FAILED": 11,
+      "NOT_SELECTED_BY_RETENTION_POLICY": 1
+    }
+  },
+  "final_status": "DONE_SPARSE_CAPTURE_INTEGRATION_VALIDATED",
+  "git_diff_check": {
+    "erlking_mvp": {
+      "output": "",
+      "status": "PASS"
+    },
+    "research_morphology": {
+      "output": "",
+      "status": "PASS"
+    }
+  },
+  "input_integrity": "PASS",
+  "limitations": [
+    "Raw-source numerical parity was exercised on one designated observation (25 cells); all 34 artifacts were independently decoded and deterministically replayed.",
+    "Source SLC payloads were evicted, so the second materializer execution re-retrieved source bytes.",
+    "This stage does not establish full-population sparse coverage or railway S validity."
+  ],
+  "numerical": [
+    [
+      "study-bridge:0622ea225424b863bd11261a",
+      "acq:6bd55356b1112f41e7939edb",
+      "track:ASCENDING:117:IW1",
+      "PASS:25"
+    ]
+  ],
+  "schema": "railway-s-sparse-capture-materializer-integration/validation/1",
+  "stage_id": "RAILWAY_S_SPARSE_CAPTURE_MATERIALIZER_INTEGRATION_V1",
+  "status": "PASS",
+  "suites": {
+    "go": {
+      "engine": {
+        "race": {
+          "status": "PASS"
+        },
+        "status": "PASS",
+        "test": {
+          "status": "PASS"
+        },
+        "vet": {
+          "status": "PASS"
+        }
+      },
+      "materializer": {
+        "race": {
+          "status": "PASS"
+        },
+        "status": "PASS",
+        "test": {
+          "status": "PASS"
+        },
+        "vet": {
+          "status": "PASS"
+        }
+      },
+      "s_param": {
+        "race": {
+          "status": "PASS"
+        },
+        "status": "PASS",
+        "test": {
+          "status": "PASS"
+        },
+        "vet": {
+          "status": "PASS"
+        }
+      },
+      "sparse": {
+        "race": {
+          "status": "PASS"
+        },
+        "status": "PASS",
+        "test": {
+          "status": "PASS"
+        },
+        "vet": {
+          "status": "PASS"
+        }
+      }
+    },
+    "integration": {
+      "failed": 0,
+      "output": ".........................                                                [100%]\n=============================== warnings summary ===============================\n../../../../usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14\n  /usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.\n  The CallSpec2 alias will be removed in pytest 10.\n  Update imports to use CallSpec instead.\n  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed\n    from _pytest.python import CallSpec2\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n25 passed, 1 warning in 0.18s\n",
+      "passed": 25,
+      "status": "PASS",
+      "summary": "25 passed, 1 warning in 0.18s"
+    },
+    "lifecycle": {
+      "failed": 0,
+      "output": "..................                                                       [100%]\n=============================== warnings summary ===============================\n../../../../usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14\n  /usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.\n  The CallSpec2 alias will be removed in pytest 10.\n  Update imports to use CallSpec instead.\n  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed\n    from _pytest.python import CallSpec2\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n18 passed, 1 warning in 0.08s\n",
+      "passed": 18,
+      "status": "PASS",
+      "summary": "18 passed, 1 warning in 0.08s"
+    },
+    "morphology": {
+      "failed": 0,
+      "output": "..............                                                           [100%]\n=============================== warnings summary ===============================\n../../../../usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14\n  /usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.\n  The CallSpec2 alias will be removed in pytest 10.\n  Update imports to use CallSpec instead.\n  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed\n    from _pytest.python import CallSpec2\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n14 passed, 1 warning in 1.13s\n",
+      "passed": 14,
+      "status": "PASS",
+      "summary": "14 passed, 1 warning in 1.13s"
+    },
+    "paper2": {
+      "failed": 0,
+      "output": "..............................................                           [100%]\n=============================== warnings summary ===============================\n../../../../usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14\n  /usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.\n  The CallSpec2 alias will be removed in pytest 10.\n  Update imports to use CallSpec instead.\n  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed\n    from _pytest.python import CallSpec2\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n46 passed, 1 warning in 0.16s\n",
+      "passed": 46,
+      "status": "PASS",
+      "summary": "46 passed, 1 warning in 0.16s"
+    },
+    "pinning": {
+      "failed": 0,
+      "output": ".......                                                                  [100%]\n=============================== warnings summary ===============================\n../../../../usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14\n  /usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.\n  The CallSpec2 alias will be removed in pytest 10.\n  Update imports to use CallSpec instead.\n  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed\n    from _pytest.python import CallSpec2\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n7 passed, 1 warning in 0.20s\n",
+      "passed": 7,
+      "status": "PASS",
+      "summary": "7 passed, 1 warning in 0.20s"
+    },
+    "sparse": {
+      "failed": 0,
+      "output": "..............................                                           [100%]\n=============================== warnings summary ===============================\n../../../../usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14\n  /usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.\n  The CallSpec2 alias will be removed in pytest 10.\n  Update imports to use CallSpec instead.\n  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed\n    from _pytest.python import CallSpec2\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n30 passed, 1 warning in 0.19s\n",
+      "passed": 30,
+      "status": "PASS",
+      "summary": "30 passed, 1 warning in 0.19s"
+    },
+    "status": "PASS"
+  },
+  "validation_status": "PASS"
+}

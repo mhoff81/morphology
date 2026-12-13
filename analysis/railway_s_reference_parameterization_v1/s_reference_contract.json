@@ -1,0 +1,70 @@
+{
+  "categories": [
+    "ASSET_SPECIFIC_REFERENCE",
+    "ACQUISITION_PROJECTED_REFERENCE",
+    "BAUTZEN_REFERENCE",
+    "LEGACY_REFERENCE"
+  ],
+  "contract_id": "S_REFERENCE_GEOMETRY_V1",
+  "coordinate_system": "native mask row/column; pixel-center; no resampling or interpolation",
+  "optional_fields": [
+    "substructure_id",
+    "reference_anchor",
+    "geometric_uncertainty",
+    "height_reference",
+    "source_document"
+  ],
+  "profile_selection": "explicit AcquisitionSpec.SProfile; no default",
+  "reasons": [
+    "REFERENCE_GEOMETRY_NOT_ESTABLISHED",
+    "REFERENCE_OUTSIDE_SUPPORT",
+    "EMPTY_REFERENCE_REGION",
+    "ANNOTATION_SHA_MISMATCH",
+    "MEASUREMENT_SUPPORT_MISMATCH",
+    "ASSET_IDENTITY_MISMATCH",
+    "ACQUISITION_IDENTITY_MISMATCH",
+    "COORDINATE_SYSTEM_MISMATCH",
+    "REFERENCE_GEOMETRY_HASH_MISMATCH",
+    "REFERENCE_GEOMETRY_INVALID",
+    "NO_REFERENCE_PEAK_CANDIDATE",
+    "LEGACY_REFERENCE_NOT_ALLOWED",
+    "BAUTZEN_REFERENCE_NOT_ALLOWED",
+    "CONTRACT_MISMATCH"
+  ],
+  "required_fields": [
+    "reference_geometry_id",
+    "asset_id",
+    "asset_geometry_version",
+    "acquisition_id",
+    "annotation_sha256",
+    "measurement_support_id",
+    "coordinate_system",
+    "reference_region",
+    "reference_region_type",
+    "reference_geometry_source",
+    "reference_contract_version",
+    "reference_geometry_sha256",
+    "reference_category",
+    "scope"
+  ],
+  "schema": "railway-s-reference-parameterization/s-reference-contract/1",
+  "source_files": [
+    "internal/paper2/s_contract.go",
+    "internal/paper2/s_compute.go"
+  ],
+  "statuses": [
+    "DEFINED",
+    "NO_QUALIFIED_ECHO",
+    "NOT_ASSESSABLE"
+  ],
+  "validation_rules": [
+    "all required identities are non-empty",
+    "asset, acquisition, annotation, support and coordinate system match the acquisition",
+    "reference hash matches its canonical payload",
+    "reference region is non-empty and lies inside the eligible measurement support",
+    "corrected S refuses LEGACY references",
+    "railway S refuses BAUTZEN references",
+    "profile selection is explicit"
+  ],
+  "version": "S_REFERENCE_GEOMETRY_V1"
+}

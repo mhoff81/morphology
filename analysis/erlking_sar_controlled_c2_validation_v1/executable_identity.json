@@ -1,0 +1,39 @@
+{
+  "binary": "/home/projects/observability-platform/sar-executor",
+  "binary_sha256": "ed0e6b2b7db069c3ca86e9149674e2063e2034f461d036b3d0a5211574b21abf",
+  "build_flags": [
+    "-trimpath"
+  ],
+  "child_process_materializer": false,
+  "compile_check": "go build ./... PASS",
+  "concurrency_capability": {
+    "c2_capable": false,
+    "evidence": [
+      "internal/sar/productexecutor/manifest.go: rejects MaxConcurrentSourceProducts != 1",
+      "internal/sar/productexecutor/executor.go ValidateGlobalLimits: rejects MaxConcurrentSourceProducts != 1"
+    ],
+    "max_concurrent_source_products_enforced": 1,
+    "rejects_concurrency_gt_1": true
+  },
+  "dependencies": {
+    "github.com/jackc/pgx/v5": "v5.7.6",
+    "golang.org/x/crypto": "v0.37.0",
+    "golang.org/x/sync": "v0.13.0",
+    "golang.org/x/sys": "v0.32.0",
+    "golang.org/x/text": "v0.24.0"
+  },
+  "git_dirty": true,
+  "git_revision": "5be5f8661c41be8f14686828b97c54583983b73e",
+  "go_version": "go1.24.4",
+  "native_go_executor": true,
+  "schema": "erlking-c2/executable/1",
+  "source_hashes": {
+    "internal/sar/productexecutor/executor.go": "1b1652fad3095100f5fef248775e4cab4ffa5c671f2433d64f0ca507b355bb7e",
+    "internal/sar/productexecutor/memory.go": "8be1d3931f1dc90c9e121cb9940b4f4d235daa68979adb336036b32fa256703f",
+    "sar/materializer/evidence_store.go": "d706c7d531de0581496a46b430982477e80ad57041baba9e32f66b5601425704",
+    "sar/materializer/materialize.go": "b779d87e6cbdbec72bc07094f498e8d8d1a61ed5d6e4fbad74406fd13c90e8b0",
+    "sar/materializer/sparse_capture.go": "27edc9aad0fe99404b1ebfc2a33bb5bca85f78b8bd00b66995564fe4f544c6aa"
+  },
+  "stage": "ERLKING_SAR_CONTROLLED_C2_VALIDATION_V1",
+  "vet_check": "go vet ./... PASS"
+}

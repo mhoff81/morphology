@@ -1,0 +1,31 @@
+{
+  "binds_all_required": true,
+  "error": "SUPPORT_CACHE_IDENTITY_CONFLICT",
+  "fail_closed_on_incompatible_hit": true,
+  "identity_dimensions": [
+    "product",
+    "acquisition",
+    "annotation",
+    "scientific_contract",
+    "profile",
+    "geometry",
+    "observation_geometry",
+    "window"
+  ],
+  "persisted_complex_record_encoding_changed": false,
+  "reuse_validates": [
+    "product_id",
+    "asset_id",
+    "acquisition_id",
+    "annotation_identity",
+    "geometry_version_id",
+    "observation_geometry_id",
+    "contract_id",
+    "contract_version",
+    "profile_id",
+    "profile_version",
+    "window geometry"
+  ],
+  "schema": "erlking-support-cache/identity-contract/1",
+  "stage": "ERLKING_SAR_SUPPORT_CACHE_ACQUISITION_IDENTITY_V1"
+}

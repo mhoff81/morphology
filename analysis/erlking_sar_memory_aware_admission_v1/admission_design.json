@@ -1,0 +1,20 @@
+{
+  "authority": "single process-wide reservation authority",
+  "c2_locked": true,
+  "levels": {
+    "DISK": "product temp envelope + per-window bytes",
+    "GRID": "once per burst, shared by all observations of that burst",
+    "OBSERVATION": "64 MiB per observation working set",
+    "PRODUCT": "Config.MemoryEstimate.ProductBytes per product"
+  },
+  "max_concurrent_source_products": 1,
+  "policy": {
+    "admission_timeout_seconds": 2,
+    "backpressure_poll_millis": 100,
+    "fail_closed": true,
+    "safety_reserve_bytes": 1073741824,
+    "shared_grid_double_counted": false
+  },
+  "schema": "erlking-memory-admission/design/1",
+  "stage": "ERLKING_SAR_MEMORY_AWARE_ADMISSION_V1"
+}

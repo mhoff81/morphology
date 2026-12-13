@@ -1,0 +1,22 @@
+{
+  "c2_approved_for_production_recovery": false,
+  "c2_faster_than_c1": true,
+  "c2_resource_safe_for_tested_tranche": true,
+  "c2_scientifically_correct": true,
+  "c2_stable_across_heterogeneous_products": true,
+  "next_requirements_before_production": [
+    "Sustained multi-tranche run with live Railway recovery data.",
+    "Operational rollback/abort drills and on-call approval.",
+    "Disk headroom policy validated on the production host."
+  ],
+  "production_recovery_decision": "DO_NOT_START_YET",
+  "rationale": [
+    "Scientific correctness is established for the frozen tranche.",
+    "Resource safety is established for the tested pairings with per-pair preflight.",
+    "Stability across heterogeneous products is established for the frozen 12 only.",
+    "C2 is faster than C1 for this workload (1.40x).",
+    "Production recovery approval is a separate operational decision and is NOT granted here."
+  ],
+  "schema": "erlking-c2/decision/1",
+  "stage": "ERLKING_SAR_CONTROLLED_C2_FULL_TRANCHE_V1"
+}

@@ -1,0 +1,47 @@
+{
+  "defects": [
+    {
+      "exact_contract": "support index key and reuse validation",
+      "expected_behaviour": "supports are constructed or matched against the current acquisition annotation",
+      "id": "D1_SUPPORT_CACHE_ACQUISITION_MISMATCH",
+      "independent_fixture": "empty read-support-index isolation",
+      "minimal_scope": "orchestration: empty read index + fresh support output",
+      "reproducible_case": "35d827ba-cbea-40bb-afff-4311bab1c4c6",
+      "scientific_formula_change": false,
+      "status": "CONFIRMED"
+    },
+    {
+      "exact_contract": "V2 persist_p AVAILABLE-only filter and Go keyOf SupportSHA256",
+      "expected_behaviour": "pilot grouping by asset/channel/registration/grid/support rectangle and eligible empty masks in denominator",
+      "id": "D2_P_GROUPING_AND_EMPTY_COHORT",
+      "independent_fixture": "Paper-2 golden P fixtures + sparse parity",
+      "minimal_scope": "new P recovery cohort/grouping; formula reused",
+      "reproducible_case": "V2 P: 1,827 available masks, 0 series",
+      "scientific_formula_change": false,
+      "status": "CONFIRMED"
+    },
+    {
+      "exact_contract": "V2 capacity gate/terminal failure retention",
+      "expected_behaviour": "resource pause and failed-root cleanup",
+      "id": "D3_DISK_CAPACITY_CASCADE",
+      "independent_fixture": "bounded batch after reclaim",
+      "minimal_scope": "recovery orchestration",
+      "reproducible_case": "1,111 DISK_CAPACITY_INSUFFICIENT failures",
+      "scientific_formula_change": false,
+      "status": "CONFIRMED"
+    },
+    {
+      "exact_contract": "pinned materializer eviction/sparse wiring",
+      "expected_behaviour": "BEST_EFFORT optional sparse capture",
+      "id": "D4_SPARSE_SIDECAR_NOT_INVOKED",
+      "independent_fixture": "sparse contract tests",
+      "minimal_scope": "not executed in bounded recovery",
+      "reproducible_case": "0 sparse evidence artifacts",
+      "scientific_formula_change": false,
+      "status": "CONFIRMED_NOT_EXECUTED"
+    }
+  ],
+  "root_cause_not_established": [],
+  "schema": "railway-v2-failure-recovery/defect-confirmation/1",
+  "stage_id": "RAILWAY_V2_FAILURE_RECOVERY_V1"
+}

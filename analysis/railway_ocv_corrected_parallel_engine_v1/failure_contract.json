@@ -1,0 +1,36 @@
+{
+  "bounded_backoff": true,
+  "deterministic_invalidity_retried": false,
+  "failed_counts_as_unavailable": false,
+  "failed_series_status": "NOT_ASSESSABLE",
+  "failure_codes": [
+    "SOURCE_UNAVAILABLE",
+    "SOURCE_READ_FAILED",
+    "ANNOTATION_INVALID",
+    "GEOMETRY_INVALID",
+    "SUPPORT_ACQUISITION_MISMATCH",
+    "MASK_EMPTY",
+    "MASK_INELIGIBLE",
+    "OCV_NOT_ASSESSABLE",
+    "P_SERIES_INCOMPATIBLE",
+    "CONTRACT_MISMATCH",
+    "RESOURCE_LIMIT_EXCEEDED",
+    "CANCELLED"
+  ],
+  "failures_preserved_in_accounting": true,
+  "max_retries_default": 3,
+  "schema": "railway-ocv-corrected-parallel-engine/failure-contract/1",
+  "stage_id": "RAILWAY_OCV_CORRECTED_PARALLEL_ENGINE_V1",
+  "terminal_states": [
+    "SUCCESS_NONEMPTY",
+    "SUCCESS_EMPTY",
+    "UNAVAILABLE",
+    "INELIGIBLE",
+    "FAILED"
+  ],
+  "transient_retryable": [
+    "SOURCE_UNAVAILABLE",
+    "SOURCE_READ_FAILED",
+    "RESOURCE_LIMIT_EXCEEDED"
+  ]
+}

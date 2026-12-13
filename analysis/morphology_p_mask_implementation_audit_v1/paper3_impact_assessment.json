@@ -1,0 +1,56 @@
+{
+  "audit_id": "MORPHOLOGY_P_MASK_IMPLEMENTATION_AUDIT_V1",
+  "claims": {
+    "R1_observability_coverage": {
+      "assessment": "Coverage counts are reproducible, but 7437 mask-bearing observations and 3476 available OCV values are not acquisition-specific physical measurements.",
+      "physical_attribution_validity": "PARTIALLY_INVALID",
+      "statistical_reproducibility": "INTACT",
+      "technical_contract_validity": "FAIL_SUPPORT_BINDING"
+    },
+    "R2_morphology_ocv_signatures": {
+      "assessment": "Signature estimates that use A/D/F/S/gamma2 or P inherit the affected subset.",
+      "physical_attribution_validity": "INVALID_FOR_AFFECTED_SUBSET",
+      "statistical_reproducibility": "INTACT",
+      "technical_contract_validity": "FAIL_SUPPORT_BINDING"
+    },
+    "R3_morphology_geometry_interaction": {
+      "assessment": "Geometry terms are unchanged; OCV inputs for 193 assets carry the support-attribution defect.",
+      "physical_attribution_validity": "QUALIFICATION_REQUIRED",
+      "statistical_reproducibility": "INTACT",
+      "technical_contract_validity": "FAIL_SUPPORT_BINDING"
+    },
+    "R4_temporal_ocv_variability": {
+      "assessment": "Temporal comparability fails because the physical footprint shifts between acquisitions while the support is held fixed; P also has a denominator divergence.",
+      "physical_attribution_validity": "INVALIDATED",
+      "statistical_reproducibility": "INTACT",
+      "technical_contract_validity": "FAIL_P_FORMULA_AND_SUPPORT"
+    },
+    "R5_1_predictive_calibration": {
+      "assessment": "Calibration scores are reproducible; physical calibration readiness is NOT_READY.",
+      "physical_attribution_validity": "NOT_ESTABLISHED",
+      "statistical_reproducibility": "INTACT",
+      "technical_contract_validity": "FAIL_P_FORMULA_AND_SUPPORT"
+    },
+    "R5_probabilistic_ocv_trajectories": {
+      "assessment": "All 1124 unique P predictions map to the 186 invalidated P series; the numerical scores are reproducible but not physically attributable.",
+      "physical_attribution_validity": "INVALIDATED",
+      "statistical_reproducibility": "INTACT",
+      "technical_contract_validity": "FAIL_P_FORMULA_AND_SUPPORT"
+    }
+  },
+  "created": "2026-12-07",
+  "dimensions": {
+    "PHYSICAL_ATTRIBUTION_VALIDITY": "FAIL",
+    "STATISTICAL_REPRODUCIBILITY": "INTACT",
+    "TECHNICAL_CONTRACT_VALIDITY": "FAIL"
+  },
+  "headline": "Statistical reproduction remains intact; technical contract validity and physical attribution fail for the reused-support subset.",
+  "observations_silently_removed": false,
+  "recommended_qualification": [
+    "Do not describe the 186 P series as physically validated.",
+    "Report P and OCV results as statistically reproduced but physically invalidated for the reused-support subset.",
+    "Require acquisition-specific support reconstruction and mask re-materialization before any physical calibration claim."
+  ],
+  "schema": "morphology-p-mask-implementation-audit-paper3-impact-assessment/1",
+  "scientific_results_recomputed": false
+}

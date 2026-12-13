@@ -1,0 +1,2197 @@
+{
+  "audit_id": "MORPHOLOGY_P_MASK_IMPLEMENTATION_AUDIT_V1",
+  "counts_match": {
+    "materialized_observations": true,
+    "observation_records": true,
+    "p_observations": true,
+    "persistence_set_files": true,
+    "railway_assets": true,
+    "unique_persistence_series": true
+  },
+  "created": "2026-12-07",
+  "duplicate_record_count": 12,
+  "duplicate_records": [
+    {
+      "asset_id": "study-bridge:0622ea225424b863bd11261a",
+      "authoritative_file": "441c963a9dd3765fc38f0a9dca0f87af2a65ac9f0e226d5dbd0e4f66ea34b410.json",
+      "files": [
+        {
+          "contributing_set_sha256": "441c963a9dd3765fc38f0a9dca0f87af2a65ac9f0e226d5dbd0e4f66ea34b410",
+          "file": "441c963a9dd3765fc38f0a9dca0f87af2a65ac9f0e226d5dbd0e4f66ea34b410.json",
+          "in_manifest": true,
+          "mask_count": 26,
+          "registration_sha256": "a0fed24f3686e1abdf3808901853bb2c213cdca9682c69dbbaa0ef3411c5c01c",
+          "support_sha256": "8fb5c571a20bc9b8e9ca66b55e4ac239c7aaace0b4537452194b80ff4f1caa53"
+        },
+        {
+          "contributing_set_sha256": "f9766ec416ad5261a4f92c7fd9cbb6b448781abc38173453de5c42f60d6b7fc3",
+          "file": "f9766ec416ad5261a4f92c7fd9cbb6b448781abc38173453de5c42f60d6b7fc3.json",
+          "in_manifest": false,
+          "mask_count": 2,
+          "registration_sha256": "a0fed24f3686e1abdf3808901853bb2c213cdca9682c69dbbaa0ef3411c5c01c",
+          "support_sha256": "8fb5c571a20bc9b8e9ca66b55e4ac239c7aaace0b4537452194b80ff4f1caa53"
+        }
+      ],
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "stale_file_count": 1,
+      "stale_is_subset": true
+    },
+    {
+      "asset_id": "study-bridge:0a88fc48e6bb3c1235ca5286",
+      "authoritative_file": "8bd714e435479f417f286fa28fc8259b3f0320cee496d45523eb23b18b629da1.json",
+      "files": [
+        {
+          "contributing_set_sha256": "8bd714e435479f417f286fa28fc8259b3f0320cee496d45523eb23b18b629da1",
+          "file": "8bd714e435479f417f286fa28fc8259b3f0320cee496d45523eb23b18b629da1.json",
+          "in_manifest": true,
+          "mask_count": 54,
+          "registration_sha256": "a0fed24f3686e1abdf3808901853bb2c213cdca9682c69dbbaa0ef3411c5c01c",
+          "support_sha256": "0979c57f59fb4078fbf6bb9bec046c411109da60c07c79e30ebe43c04d880f62"
+        },
+        {
+          "contributing_set_sha256": "b3b54e7e87bb4d4e64077534d918833dd027b34e22e9996db6070cfc0b60299d",
+          "file": "b3b54e7e87bb4d4e64077534d918833dd027b34e22e9996db6070cfc0b60299d.json",
+          "in_manifest": false,
+          "mask_count": 3,
+          "registration_sha256": "a0fed24f3686e1abdf3808901853bb2c213cdca9682c69dbbaa0ef3411c5c01c",
+          "support_sha256": "0979c57f59fb4078fbf6bb9bec046c411109da60c07c79e30ebe43c04d880f62"
+        }
+      ],
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "stale_file_count": 1,
+      "stale_is_subset": true
+    },
+    {
+      "asset_id": "study-bridge:155a434996ce50fca5ff051d",
+      "authoritative_file": "b3263a80cc0c7ca3e79fd5ce468b85214af1eaee36216da1550a2057fc23a018.json",
+      "files": [
+        {
+          "contributing_set_sha256": "b3263a80cc0c7ca3e79fd5ce468b85214af1eaee36216da1550a2057fc23a018",
+          "file": "b3263a80cc0c7ca3e79fd5ce468b85214af1eaee36216da1550a2057fc23a018.json",
+          "in_manifest": true,
+          "mask_count": 45,
+          "registration_sha256": "a0fed24f3686e1abdf3808901853bb2c213cdca9682c69dbbaa0ef3411c5c01c",
+          "support_sha256": "51a84f7caab8a9d64d79cf4f18ae813957c2a3d6a5cf15654d59c6c1417089e5"
+        },
+        {
+          "contributing_set_sha256": "e83b6ffe7b779ea9ee93a5ba0c9893283dd57e4bc68a030562afd4c252d8329c",
+          "file": "e83b6ffe7b779ea9ee93a5ba0c9893283dd57e4bc68a030562afd4c252d8329c.json",
+          "in_manifest": false,
+          "mask_count": 3,
+          "registration_sha256": "a0fed24f3686e1abdf3808901853bb2c213cdca9682c69dbbaa0ef3411c5c01c",
+          "support_sha256": "51a84f7caab8a9d64d79cf4f18ae813957c2a3d6a5cf15654d59c6c1417089e5"
+        }
+      ],
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "stale_file_count": 1,
+      "stale_is_subset": true
+    },
+    {
+      "asset_id": "study-bridge:1705591896365647042c731d",
+      "authoritative_file": "281d3705f0ad6e74f8d9f1574b19dcc25c11796fe0922bd45a9c20d0ef6bb4be.json",
+      "files": [
+        {
+          "contributing_set_sha256": "281d3705f0ad6e74f8d9f1574b19dcc25c11796fe0922bd45a9c20d0ef6bb4be",
+          "file": "281d3705f0ad6e74f8d9f1574b19dcc25c11796fe0922bd45a9c20d0ef6bb4be.json",
+          "in_manifest": true,
+          "mask_count": 8,
+          "registration_sha256": "631799f33fd47daa09ddf003b45ed8bc76d2c6e1f3ccc79056281494b8162598",
+          "support_sha256": "ff632cb848e9a1177ef69afdbc4bb9acdcf4df0efed970777cf6c1385c80efab"
+        },
+        {
+          "contributing_set_sha256": "3fe7213f98e1f5114d016a4052c8650082c73463ec3e7135705a94ca6c58fdc2",
+          "file": "3fe7213f98e1f5114d016a4052c8650082c73463ec3e7135705a94ca6c58fdc2.json",
+          "in_manifest": false,
+          "mask_count": 7,
+          "registration_sha256": "631799f33fd47daa09ddf003b45ed8bc76d2c6e1f3ccc79056281494b8162598",
+          "support_sha256": "ff632cb848e9a1177ef69afdbc4bb9acdcf4df0efed970777cf6c1385c80efab"
+        }
+      ],
+      "observation_geometry_id": "track:DESCENDING:139:IW1",
+      "stale_file_count": 1,
+      "stale_is_subset": true
+    },
+    {
+      "asset_id": "study-bridge:1d3093ff1e276d60a69769b9",
+      "authoritative_file": "7942365fc58ce0abd58d4eda4d9c175fb5905f54961e08825eff4b7cbc9f71a7.json",
+      "files": [
+        {
+          "contributing_set_sha256": "7942365fc58ce0abd58d4eda4d9c175fb5905f54961e08825eff4b7cbc9f71a7",
+          "file": "7942365fc58ce0abd58d4eda4d9c175fb5905f54961e08825eff4b7cbc9f71a7.json",
+          "in_manifest": true,
+          "mask_count": 26,
+          "registration_sha256": "a0fed24f3686e1abdf3808901853bb2c213cdca9682c69dbbaa0ef3411c5c01c",
+          "support_sha256": "c534fc6f408eb54554fd03ea564e8bd63b7849bb42a88bc6dfaf04af1a64aa03"
+        },
+        {
+          "contributing_set_sha256": "c1148a07d98da42c0b9df83c7bb9893377c142877fab2352243d6465f7b6e4f8",
+          "file": "c1148a07d98da42c0b9df83c7bb9893377c142877fab2352243d6465f7b6e4f8.json",
+          "in_manifest": false,
+          "mask_count": 2,
+          "registration_sha256": "a0fed24f3686e1abdf3808901853bb2c213cdca9682c69dbbaa0ef3411c5c01c",
+          "support_sha256": "c534fc6f408eb54554fd03ea564e8bd63b7849bb42a88bc6dfaf04af1a64aa03"
+        }
+      ],
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "stale_file_count": 1,
+      "stale_is_subset": true
+    },
+    {
+      "asset_id": "study-bridge:1e690d86fbe2587accfd34c8",
+      "authoritative_file": "9b63248be4850606d27d9b39876db5b9c48f86d31a46864b82c51124b9b36cb4.json",
+      "files": [
+        {
+          "contributing_set_sha256": "9b63248be4850606d27d9b39876db5b9c48f86d31a46864b82c51124b9b36cb4",
+          "file": "9b63248be4850606d27d9b39876db5b9c48f86d31a46864b82c51124b9b36cb4.json",
+          "in_manifest": true,
+          "mask_count": 44,
+          "registration_sha256": "a0fed24f3686e1abdf3808901853bb2c213cdca9682c69dbbaa0ef3411c5c01c",
+          "support_sha256": "c8bc0c8226bd9634c5356e4646d40af13fbf30b084d31aadf92a5b9815ae3167"
+        },
+        {
+          "contributing_set_sha256": "f31baae6b6b38f1bf3b1f472afe668015af42317c45ad6f19bf30841253a4861",
+          "file": "f31baae6b6b38f1bf3b1f472afe668015af42317c45ad6f19bf30841253a4861.json",
+          "in_manifest": false,
+          "mask_count": 2,
+          "registration_sha256": "a0fed24f3686e1abdf3808901853bb2c213cdca9682c69dbbaa0ef3411c5c01c",
+          "support_sha256": "c8bc0c8226bd9634c5356e4646d40af13fbf30b084d31aadf92a5b9815ae3167"
+        }
+      ],
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "stale_file_count": 1,
+      "stale_is_subset": true
+    },
+    {
+      "asset_id": "study-bridge:61624f49c656f5c4fe99cec3",
+      "authoritative_file": "ac590fc9ae84e8d6e14d4a045698646866973879da6f04a83b83c2b15853dcd0.json",
+      "files": [
+        {
+          "contributing_set_sha256": "74792a17dc665bc531e4139af49d2432e71eaec16224a77c6358dd97464799fd",
+          "file": "74792a17dc665bc531e4139af49d2432e71eaec16224a77c6358dd97464799fd.json",
+          "in_manifest": false,
+          "mask_count": 3,
+          "registration_sha256": "a0fed24f3686e1abdf3808901853bb2c213cdca9682c69dbbaa0ef3411c5c01c",
+          "support_sha256": "cde490ac9eb45e0e5580827524e398bc5b568a46ab590fa43225ce978db8521d"
+        },
+        {
+          "contributing_set_sha256": "ac590fc9ae84e8d6e14d4a045698646866973879da6f04a83b83c2b15853dcd0",
+          "file": "ac590fc9ae84e8d6e14d4a045698646866973879da6f04a83b83c2b15853dcd0.json",
+          "in_manifest": true,
+          "mask_count": 58,
+          "registration_sha256": "a0fed24f3686e1abdf3808901853bb2c213cdca9682c69dbbaa0ef3411c5c01c",
+          "support_sha256": "cde490ac9eb45e0e5580827524e398bc5b568a46ab590fa43225ce978db8521d"
+        }
+      ],
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "stale_file_count": 1,
+      "stale_is_subset": true
+    },
+    {
+      "asset_id": "study-bridge:762a2ae34586e4dc405fe55d",
+      "authoritative_file": "65ba43bca5388fd6eeefd472e4431f0921131bb784aa0f707ce8e5eabcd090cb.json",
+      "files": [
+        {
+          "contributing_set_sha256": "65ba43bca5388fd6eeefd472e4431f0921131bb784aa0f707ce8e5eabcd090cb",
+          "file": "65ba43bca5388fd6eeefd472e4431f0921131bb784aa0f707ce8e5eabcd090cb.json",
+          "in_manifest": true,
+          "mask_count": 25,
+          "registration_sha256": "a0fed24f3686e1abdf3808901853bb2c213cdca9682c69dbbaa0ef3411c5c01c",
+          "support_sha256": "9f4a8e5c6096e86bf6618b7ff1d7359079e5b26b4ed074111d161761d12dcb74"
+        },
+        {
+          "contributing_set_sha256": "ed0270b4d3ff7b5f230723cfb1f09f58ca172c9590b74670cff45a4d229e9233",
+          "file": "ed0270b4d3ff7b5f230723cfb1f09f58ca172c9590b74670cff45a4d229e9233.json",
+          "in_manifest": false,
+          "mask_count": 2,
+          "registration_sha256": "a0fed24f3686e1abdf3808901853bb2c213cdca9682c69dbbaa0ef3411c5c01c",
+          "support_sha256": "9f4a8e5c6096e86bf6618b7ff1d7359079e5b26b4ed074111d161761d12dcb74"
+        }
+      ],
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "stale_file_count": 1,
+      "stale_is_subset": true
+    },
+    {
+      "asset_id": "study-bridge:a48c271e2a42b1129029bf14",
+      "authoritative_file": "fa9e8877e9282b3aa82e8dbc40669b2854e37c843ba6c019721ce1e3bc059b23.json",
+      "files": [
+        {
+          "contributing_set_sha256": "4760512d07348c8ca4d7824263bb1e084ccdc5e66b8c9a6e8111c49c7e709aa6",
+          "file": "4760512d07348c8ca4d7824263bb1e084ccdc5e66b8c9a6e8111c49c7e709aa6.json",
+          "in_manifest": false,
+          "mask_count": 2,
+          "registration_sha256": "a0fed24f3686e1abdf3808901853bb2c213cdca9682c69dbbaa0ef3411c5c01c",
+          "support_sha256": "09bcd755cf628d205824a8d450afb03923952d552a27d4d57ef54b2d4204bfdb"
+        },
+        {
+          "contributing_set_sha256": "fa9e8877e9282b3aa82e8dbc40669b2854e37c843ba6c019721ce1e3bc059b23",
+          "file": "fa9e8877e9282b3aa82e8dbc40669b2854e37c843ba6c019721ce1e3bc059b23.json",
+          "in_manifest": true,
+          "mask_count": 25,
+          "registration_sha256": "a0fed24f3686e1abdf3808901853bb2c213cdca9682c69dbbaa0ef3411c5c01c",
+          "support_sha256": "09bcd755cf628d205824a8d450afb03923952d552a27d4d57ef54b2d4204bfdb"
+        }
+      ],
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "stale_file_count": 1,
+      "stale_is_subset": true
+    },
+    {
+      "asset_id": "study-bridge:b6689da9362b877d5b70d7fc",
+      "authoritative_file": "0175e61475383b1937c66225079b56395fc6c1d1bd3ec43df27affca4901deca.json",
+      "files": [
+        {
+          "contributing_set_sha256": "0175e61475383b1937c66225079b56395fc6c1d1bd3ec43df27affca4901deca",
+          "file": "0175e61475383b1937c66225079b56395fc6c1d1bd3ec43df27affca4901deca.json",
+          "in_manifest": true,
+          "mask_count": 46,
+          "registration_sha256": "a0fed24f3686e1abdf3808901853bb2c213cdca9682c69dbbaa0ef3411c5c01c",
+          "support_sha256": "a2d9187d3d70ebb2fb471e6db0fac19a59ed2ee9583c43f753d2e59386ce24cd"
+        },
+        {
+          "contributing_set_sha256": "c6e06bf817c4d6573056bf5a820e4e2fad52bc0034389a952e529c70779508da",
+          "file": "c6e06bf817c4d6573056bf5a820e4e2fad52bc0034389a952e529c70779508da.json",
+          "in_manifest": false,
+          "mask_count": 2,
+          "registration_sha256": "a0fed24f3686e1abdf3808901853bb2c213cdca9682c69dbbaa0ef3411c5c01c",
+          "support_sha256": "a2d9187d3d70ebb2fb471e6db0fac19a59ed2ee9583c43f753d2e59386ce24cd"
+        }
+      ],
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "stale_file_count": 1,
+      "stale_is_subset": true
+    },
+    {
+      "asset_id": "study-bridge:be7b1806d34c68d980e1b437",
+      "authoritative_file": "763593c301b8b58636e98227a399978ddd2c4236d6a95eefc45a802387798666.json",
+      "files": [
+        {
+          "contributing_set_sha256": "763593c301b8b58636e98227a399978ddd2c4236d6a95eefc45a802387798666",
+          "file": "763593c301b8b58636e98227a399978ddd2c4236d6a95eefc45a802387798666.json",
+          "in_manifest": true,
+          "mask_count": 44,
+          "registration_sha256": "a0fed24f3686e1abdf3808901853bb2c213cdca9682c69dbbaa0ef3411c5c01c",
+          "support_sha256": "b034e1240cf7e007e8705e005c8005979c741fbb6b7e1c85e911a8bfe2dbef2e"
+        },
+        {
+          "contributing_set_sha256": "e6d423295b7fbbb34e334805de95f126592ac8fa63a3293cdf2b7e67a57eaa83",
+          "file": "e6d423295b7fbbb34e334805de95f126592ac8fa63a3293cdf2b7e67a57eaa83.json",
+          "in_manifest": false,
+          "mask_count": 3,
+          "registration_sha256": "a0fed24f3686e1abdf3808901853bb2c213cdca9682c69dbbaa0ef3411c5c01c",
+          "support_sha256": "b034e1240cf7e007e8705e005c8005979c741fbb6b7e1c85e911a8bfe2dbef2e"
+        }
+      ],
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "stale_file_count": 1,
+      "stale_is_subset": true
+    },
+    {
+      "asset_id": "study-bridge:dcdd32fa1dac4d5f1e6bb59e",
+      "authoritative_file": "c686174b14496b2d4be1222834b382a6939d9dcf97989e52f2c86a661a5157d2.json",
+      "files": [
+        {
+          "contributing_set_sha256": "c686174b14496b2d4be1222834b382a6939d9dcf97989e52f2c86a661a5157d2",
+          "file": "c686174b14496b2d4be1222834b382a6939d9dcf97989e52f2c86a661a5157d2.json",
+          "in_manifest": true,
+          "mask_count": 47,
+          "registration_sha256": "a0fed24f3686e1abdf3808901853bb2c213cdca9682c69dbbaa0ef3411c5c01c",
+          "support_sha256": "03ac5709506d143ce9c7e8da31676e96ee7afe2ead55fbd4c5c1f55025e6c5d4"
+        },
+        {
+          "contributing_set_sha256": "c7ae10a314be2fca45963b035c3c8d57b59bb3522175befa7829fa1b8ca6366c",
+          "file": "c7ae10a314be2fca45963b035c3c8d57b59bb3522175befa7829fa1b8ca6366c.json",
+          "in_manifest": false,
+          "mask_count": 3,
+          "registration_sha256": "a0fed24f3686e1abdf3808901853bb2c213cdca9682c69dbbaa0ef3411c5c01c",
+          "support_sha256": "03ac5709506d143ce9c7e8da31676e96ee7afe2ead55fbd4c5c1f55025e6c5d4"
+        }
+      ],
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "stale_file_count": 1,
+      "stale_is_subset": true
+    }
+  ],
+  "expected": {
+    "materialized_observations": 16772,
+    "observation_records": 25887,
+    "p_observations": 3558,
+    "persistence_set_files": 198,
+    "railway_assets": 238,
+    "unique_persistence_series": 186
+  },
+  "note": "The 12 duplicate persistence-set files are stale partial writes and are not in the frozen manifest; they are not independent series and do not define P.",
+  "schema": "morphology-p-mask-implementation-audit-persistence-series-audit/1",
+  "series": [
+    {
+      "asset_id": "study-bridge:0034b0309f6eecf58b7067f2",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 10,
+      "n_p_observations": 10,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:0034b0309f6eecf58b7067f2|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "d10ecd63ecfbe0ec64b7397b68176e654e6b20c850f5cc7188d2a11b624d0e82"
+    },
+    {
+      "asset_id": "study-bridge:040b807fa8c3a4e7985261e6",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 19,
+      "n_p_observations": 19,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:040b807fa8c3a4e7985261e6|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "18af94f8e547e6cfe6dd8039b07fbf5450ae39ce526c0af152d582c992d43034"
+    },
+    {
+      "asset_id": "study-bridge:0622ea225424b863bd11261a",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 26,
+      "n_p_observations": 26,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:0622ea225424b863bd11261a|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "8fb5c571a20bc9b8e9ca66b55e4ac239c7aaace0b4537452194b80ff4f1caa53"
+    },
+    {
+      "asset_id": "study-bridge:071c71bc656b8fd5932cb00c",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 15,
+      "n_p_observations": 15,
+      "observation_geometry_id": "track:DESCENDING:139:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:071c71bc656b8fd5932cb00c|track:DESCENDING:139:IW2",
+      "support_reference_sha256": "92910e8cda30a70fc553018792829c0c212dbb73226193e04dd5444aea9561f6"
+    },
+    {
+      "asset_id": "study-bridge:082bca97ce78b27d26862a50",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 14,
+      "n_p_observations": 14,
+      "observation_geometry_id": "track:DESCENDING:139:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:082bca97ce78b27d26862a50|track:DESCENDING:139:IW2",
+      "support_reference_sha256": "df3caff893c13ef98cb4894295d2b8161c624f7fbc0761ac824d898c025c7d51"
+    },
+    {
+      "asset_id": "study-bridge:089bf962e410a5583466a9ea",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 13,
+      "n_p_observations": 13,
+      "observation_geometry_id": "track:ASCENDING:73:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:089bf962e410a5583466a9ea|track:ASCENDING:73:IW1",
+      "support_reference_sha256": "bff9ad4c71fed90df71073a50a1f26650119b235587f71082e2aa506252c3252"
+    },
+    {
+      "asset_id": "study-bridge:099c65f6cdb347ae5ea96882",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 12,
+      "n_p_observations": 12,
+      "observation_geometry_id": "track:DESCENDING:66:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:099c65f6cdb347ae5ea96882|track:DESCENDING:66:IW2",
+      "support_reference_sha256": "dbca047f0164f9a617932b56c90dca8b3b6959deb844b3f6ecc43d6a9c464c66"
+    },
+    {
+      "asset_id": "study-bridge:0a88fc48e6bb3c1235ca5286",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 54,
+      "n_p_observations": 54,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:0a88fc48e6bb3c1235ca5286|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "0979c57f59fb4078fbf6bb9bec046c411109da60c07c79e30ebe43c04d880f62"
+    },
+    {
+      "asset_id": "study-bridge:0b3faeb4ed6c67ae2fa5e29d",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 10,
+      "n_p_observations": 10,
+      "observation_geometry_id": "track:DESCENDING:66:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:0b3faeb4ed6c67ae2fa5e29d|track:DESCENDING:66:IW2",
+      "support_reference_sha256": "9ea0a57a4d3c17d1e7ae3358c9fa8a583913fcc9fcb24cf28bf8b78736e14692"
+    },
+    {
+      "asset_id": "study-bridge:0d17d34c4cf6482f7a2d7d36",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 10,
+      "n_p_observations": 10,
+      "observation_geometry_id": "track:DESCENDING:66:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:0d17d34c4cf6482f7a2d7d36|track:DESCENDING:66:IW2",
+      "support_reference_sha256": "972a2e1e205f2e75836e6ab2c545a7f0d783bd97d2f81a3b34d834e6e1fd89fb"
+    },
+    {
+      "asset_id": "study-bridge:0f525701018558c0c117f371",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 12,
+      "n_p_observations": 12,
+      "observation_geometry_id": "track:DESCENDING:139:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:0f525701018558c0c117f371|track:DESCENDING:139:IW1",
+      "support_reference_sha256": "2e6be1d17ecde9bfe55545883fb6bca673b55692403cfa93c40d9217c49463b7"
+    },
+    {
+      "asset_id": "study-bridge:124291f255ca8559236f5ace",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 24,
+      "n_p_observations": 24,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:124291f255ca8559236f5ace|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "d599909e993e5f230a102edc10249a97f3f604786cce5cdcae8537f9ccb37b5f"
+    },
+    {
+      "asset_id": "study-bridge:130bc757c59fb85f729a9dda",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 20,
+      "n_p_observations": 20,
+      "observation_geometry_id": "track:DESCENDING:66:IW3",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:130bc757c59fb85f729a9dda|track:DESCENDING:66:IW3",
+      "support_reference_sha256": "2bc537f9e4e2d7cf995134ce109acc2f8af5bf11aee8520f3a80f90c273ca903"
+    },
+    {
+      "asset_id": "study-bridge:13637a179fe1b8b107b457af",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 14,
+      "n_p_observations": 14,
+      "observation_geometry_id": "track:ASCENDING:146:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:13637a179fe1b8b107b457af|track:ASCENDING:146:IW2",
+      "support_reference_sha256": "4935543418aa0f6ef5db2a38e2305963f98ca6e209c41c55e816989890a578ae"
+    },
+    {
+      "asset_id": "study-bridge:155a434996ce50fca5ff051d",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 45,
+      "n_p_observations": 45,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:155a434996ce50fca5ff051d|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "51a84f7caab8a9d64d79cf4f18ae813957c2a3d6a5cf15654d59c6c1417089e5"
+    },
+    {
+      "asset_id": "study-bridge:1705591896365647042c731d",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 8,
+      "n_p_observations": 8,
+      "observation_geometry_id": "track:DESCENDING:139:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:1705591896365647042c731d|track:DESCENDING:139:IW1",
+      "support_reference_sha256": "ff632cb848e9a1177ef69afdbc4bb9acdcf4df0efed970777cf6c1385c80efab"
+    },
+    {
+      "asset_id": "study-bridge:1773ae0776361dc069d96dd6",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 31,
+      "n_p_observations": 31,
+      "observation_geometry_id": "track:ASCENDING:44:IW3",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:1773ae0776361dc069d96dd6|track:ASCENDING:44:IW3",
+      "support_reference_sha256": "1a09f470ea01e5a91ea5a7e28f5ff3d6d3d07870be1919c6e6e9c5d9f0173889"
+    },
+    {
+      "asset_id": "study-bridge:18f37454da1620a5f1817118",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 13,
+      "n_p_observations": 13,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:18f37454da1620a5f1817118|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "07abfb1d9b46cd65a9a4644437d00140af80586fdbb9a69a5f2d70e8cfe626d4"
+    },
+    {
+      "asset_id": "study-bridge:1bd845ed7ecb8948882caada",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 11,
+      "n_p_observations": 11,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:1bd845ed7ecb8948882caada|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "927b93f2804530f38be96a227af2dafcc29d2f9501ac4b6de9f860f9c5c077f3"
+    },
+    {
+      "asset_id": "study-bridge:1d3093ff1e276d60a69769b9",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 26,
+      "n_p_observations": 26,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:1d3093ff1e276d60a69769b9|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "c534fc6f408eb54554fd03ea564e8bd63b7849bb42a88bc6dfaf04af1a64aa03"
+    },
+    {
+      "asset_id": "study-bridge:1de37f5bcf258a4c2f2fff9f",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 5,
+      "n_p_observations": 5,
+      "observation_geometry_id": "track:ASCENDING:73:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:1de37f5bcf258a4c2f2fff9f|track:ASCENDING:73:IW1",
+      "support_reference_sha256": "26c325d51718b2ff5d1b9fe647c62a7ad13634d4184c1d413bb460245dc3155c"
+    },
+    {
+      "asset_id": "study-bridge:1e690d86fbe2587accfd34c8",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 44,
+      "n_p_observations": 44,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:1e690d86fbe2587accfd34c8|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "c8bc0c8226bd9634c5356e4646d40af13fbf30b084d31aadf92a5b9815ae3167"
+    },
+    {
+      "asset_id": "study-bridge:1f0cb977f33d4b54cad827ee",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 28,
+      "n_p_observations": 28,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:1f0cb977f33d4b54cad827ee|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "a76adb5777c5d4fab3ffb109d9128ae6e05dd48e7354dd0e2f4476d33c96ec1f"
+    },
+    {
+      "asset_id": "study-bridge:1f84e3f1ab343d1a4171a2bd",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 25,
+      "n_p_observations": 25,
+      "observation_geometry_id": "track:DESCENDING:139:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:1f84e3f1ab343d1a4171a2bd|track:DESCENDING:139:IW1",
+      "support_reference_sha256": "aa609ec8ce08c076b7916af9c2ddd08ef52f835db8461628f9da5101846b1ff5"
+    },
+    {
+      "asset_id": "study-bridge:21f9ae157f34acf312018ac1",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 42,
+      "n_p_observations": 42,
+      "observation_geometry_id": "track:DESCENDING:66:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:21f9ae157f34acf312018ac1|track:DESCENDING:66:IW2",
+      "support_reference_sha256": "87bce49a2426991a6cc23402be4910e9f7c3571e40654b5f0c71a0468ec35ec1"
+    },
+    {
+      "asset_id": "study-bridge:24177a4b060ab4467582d7df",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 15,
+      "n_p_observations": 15,
+      "observation_geometry_id": "track:DESCENDING:139:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:24177a4b060ab4467582d7df|track:DESCENDING:139:IW1",
+      "support_reference_sha256": "50ac60f02d6db8e63bb880a0bd1add3171b38cb9dcede942c3a4d81faacaf9ec"
+    },
+    {
+      "asset_id": "study-bridge:264dce53011a99e3b1a3c954",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 31,
+      "n_p_observations": 31,
+      "observation_geometry_id": "track:ASCENDING:146:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:264dce53011a99e3b1a3c954|track:ASCENDING:146:IW2",
+      "support_reference_sha256": "37d77cf40b2f753d7de568a95fe3cd208e48b0af1935e9b40370959a39d8da1a"
+    },
+    {
+      "asset_id": "study-bridge:26db883e7fae0ae81e85fdcb",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 10,
+      "n_p_observations": 10,
+      "observation_geometry_id": "track:DESCENDING:139:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:26db883e7fae0ae81e85fdcb|track:DESCENDING:139:IW2",
+      "support_reference_sha256": "27521ab05de5e8ab431dffe53a5c975175876c5e63fb6d6f4d8e2f6753e91ccf"
+    },
+    {
+      "asset_id": "study-bridge:299c2febbcc6016c99e93773",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 30,
+      "n_p_observations": 30,
+      "observation_geometry_id": "track:ASCENDING:15:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:299c2febbcc6016c99e93773|track:ASCENDING:15:IW2",
+      "support_reference_sha256": "0badbc1a240c116bce41df4a0b477ac284307b9df7aa6516edfae644dcb9b71a"
+    },
+    {
+      "asset_id": "study-bridge:2dde7866fdf14d4de42bd9ee",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 17,
+      "n_p_observations": 17,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:2dde7866fdf14d4de42bd9ee|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "95533e2f9bfbfae50bd859e7d5356f1cef7c29784e9a595d84bc1efe0885ab76"
+    },
+    {
+      "asset_id": "study-bridge:2e90fc82c1328a36b825b2b5",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 14,
+      "n_p_observations": 14,
+      "observation_geometry_id": "track:DESCENDING:66:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:2e90fc82c1328a36b825b2b5|track:DESCENDING:66:IW2",
+      "support_reference_sha256": "e238fbf61742926c977e3614d626690f2e344b578f7729622cb60d04bab0dfff"
+    },
+    {
+      "asset_id": "study-bridge:2ef184aec3bd2398d24874a9",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 32,
+      "n_p_observations": 32,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:2ef184aec3bd2398d24874a9|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "5e059503029557b127063b4e0fd2b6b8930517fbb16f3c3eda7620b443f6a793"
+    },
+    {
+      "asset_id": "study-bridge:2f1cd653e90f82f6f2756f1a",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 16,
+      "n_p_observations": 16,
+      "observation_geometry_id": "track:ASCENDING:146:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:2f1cd653e90f82f6f2756f1a|track:ASCENDING:146:IW2",
+      "support_reference_sha256": "6fa1bc833de489dd56ce9833e8fdd5819f5ff89c1b3740e89dd00a965665df84"
+    },
+    {
+      "asset_id": "study-bridge:2f852ff940f04a1f5986152d",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 16,
+      "n_p_observations": 16,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:2f852ff940f04a1f5986152d|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "fd89c1073f46b606e42bf6e2635209ef5ab2fac91276a0026146b41ea3d0a13e"
+    },
+    {
+      "asset_id": "study-bridge:2fe4b97e07789b32271bcd75",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 10,
+      "n_p_observations": 10,
+      "observation_geometry_id": "track:DESCENDING:139:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:2fe4b97e07789b32271bcd75|track:DESCENDING:139:IW2",
+      "support_reference_sha256": "47b878cbefce39a3e3abcff8b3f902609f63b5cb29f8b9624610337c9479c96a"
+    },
+    {
+      "asset_id": "study-bridge:3246cf61b61b8cc624b62ba2",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 9,
+      "n_p_observations": 9,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:3246cf61b61b8cc624b62ba2|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "42162765fe2b584cc0e4b82bd07d04648b2225d9a87a8617252e794375368da1"
+    },
+    {
+      "asset_id": "study-bridge:32545b9e6bec2b44574d32fa",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 16,
+      "n_p_observations": 16,
+      "observation_geometry_id": "track:DESCENDING:139:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:32545b9e6bec2b44574d32fa|track:DESCENDING:139:IW1",
+      "support_reference_sha256": "a1c069f6c1aeaa13605e2e5b6fdcd0e34299515356e5079b11d1ee23fc920118"
+    },
+    {
+      "asset_id": "study-bridge:3347d8b13aae39d6fe1b820a",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 10,
+      "n_p_observations": 10,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:3347d8b13aae39d6fe1b820a|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "04063e8f98bd86a1bda343671f8b46b48105911ddaed030d8946d3605bc35371"
+    },
+    {
+      "asset_id": "study-bridge:33f26e8590ab181bafa0101b",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 16,
+      "n_p_observations": 16,
+      "observation_geometry_id": "track:ASCENDING:15:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:33f26e8590ab181bafa0101b|track:ASCENDING:15:IW1",
+      "support_reference_sha256": "6848a33cb7542d6cfdc176c4d2976f7717e70b109375033fd66c83de52e82fd1"
+    },
+    {
+      "asset_id": "study-bridge:34efb042337468535b3be464",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 6,
+      "n_p_observations": 6,
+      "observation_geometry_id": "track:ASCENDING:146:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:34efb042337468535b3be464|track:ASCENDING:146:IW2",
+      "support_reference_sha256": "293844326a50f6f916f9a3b913b38444e5fef16d720e0e28d35e7a0ea693aade"
+    },
+    {
+      "asset_id": "study-bridge:354dd1aa2523d8561e704698",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 8,
+      "n_p_observations": 8,
+      "observation_geometry_id": "track:DESCENDING:139:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:354dd1aa2523d8561e704698|track:DESCENDING:139:IW1",
+      "support_reference_sha256": "b94cdacaf4f6edeb69da28fbe4812855b96ece6592f467fd55746be6c9fdb28a"
+    },
+    {
+      "asset_id": "study-bridge:3616f40dcaf7d8f48f907988",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 29,
+      "n_p_observations": 29,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:3616f40dcaf7d8f48f907988|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "60a330ae389be14ddf02f1fa405e6893083f5d456b3d3fed1b14fb498f8c1071"
+    },
+    {
+      "asset_id": "study-bridge:391898e79a5b0dbfb38779ad",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 10,
+      "n_p_observations": 10,
+      "observation_geometry_id": "track:ASCENDING:146:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:391898e79a5b0dbfb38779ad|track:ASCENDING:146:IW1",
+      "support_reference_sha256": "41984f050ff463b36de67d699de1fc8bee1202be14f7c61421acd298991fa210"
+    },
+    {
+      "asset_id": "study-bridge:3bca9db4db7113b324ac6dea",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 33,
+      "n_p_observations": 33,
+      "observation_geometry_id": "track:DESCENDING:139:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:3bca9db4db7113b324ac6dea|track:DESCENDING:139:IW1",
+      "support_reference_sha256": "3f6c02a0c1130b7789ff20ea121e0552c8d08cbd1d16f272f6965c4ed6cb3275"
+    },
+    {
+      "asset_id": "study-bridge:3db55b2de110482f311b9881",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 24,
+      "n_p_observations": 24,
+      "observation_geometry_id": "track:DESCENDING:139:IW3",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:3db55b2de110482f311b9881|track:DESCENDING:139:IW3",
+      "support_reference_sha256": "089ef3435d339d2df445d5d08bb5c90342ded176a04cc845a0830d26a2e4838c"
+    },
+    {
+      "asset_id": "study-bridge:3e368dc8352ee1edcdd95e34",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 16,
+      "n_p_observations": 16,
+      "observation_geometry_id": "track:ASCENDING:15:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:3e368dc8352ee1edcdd95e34|track:ASCENDING:15:IW1",
+      "support_reference_sha256": "b74ef15999796a9b1bebb48a7846922084219f5190ba1471b2f50c6c8615145f"
+    },
+    {
+      "asset_id": "study-bridge:3e6bd31cb8987d8c4ef9a5ac",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 48,
+      "n_p_observations": 48,
+      "observation_geometry_id": "track:DESCENDING:66:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:3e6bd31cb8987d8c4ef9a5ac|track:DESCENDING:66:IW2",
+      "support_reference_sha256": "1ae7e85f74777a7df32a4adfa74f9ce3892f736ae618a0385a09ad8df6f7697e"
+    },
+    {
+      "asset_id": "study-bridge:3f22f3cd629244b91dfd1a30",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 20,
+      "n_p_observations": 20,
+      "observation_geometry_id": "track:DESCENDING:139:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:3f22f3cd629244b91dfd1a30|track:DESCENDING:139:IW1",
+      "support_reference_sha256": "82b5dc4117e51bcbadbef930f32d1015b23250fc6ebcf87965e1c01d187fdc71"
+    },
+    {
+      "asset_id": "study-bridge:3f7d1811aa2c1c937cc4c79c",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 21,
+      "n_p_observations": 21,
+      "observation_geometry_id": "track:DESCENDING:66:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:3f7d1811aa2c1c937cc4c79c|track:DESCENDING:66:IW2",
+      "support_reference_sha256": "97653688ddef603bc8dc8a7c0c83d5944b718b09d820406d63f51eae44c7f16d"
+    },
+    {
+      "asset_id": "study-bridge:4089dc842cbae3b1f6b49bb7",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 13,
+      "n_p_observations": 13,
+      "observation_geometry_id": "track:ASCENDING:15:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:4089dc842cbae3b1f6b49bb7|track:ASCENDING:15:IW2",
+      "support_reference_sha256": "ad22bd2d4a90bfc4982f6b082e404580e2587ff5a9eb21dd6350859e94805301"
+    },
+    {
+      "asset_id": "study-bridge:45811879c640821ee37c70c6",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 4,
+      "n_p_observations": 4,
+      "observation_geometry_id": "track:DESCENDING:139:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:45811879c640821ee37c70c6|track:DESCENDING:139:IW1",
+      "support_reference_sha256": "f88a7bf584067e40bb774443600b8c10886b1f41e781ec17a6de6037117b5884"
+    },
+    {
+      "asset_id": "study-bridge:45d91fa9ec3c336afbeff29f",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 14,
+      "n_p_observations": 14,
+      "observation_geometry_id": "track:ASCENDING:15:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:45d91fa9ec3c336afbeff29f|track:ASCENDING:15:IW1",
+      "support_reference_sha256": "f420349188c3790bbf778cfc621a40cf840e4338f3354b9352b09b806fedd0cb"
+    },
+    {
+      "asset_id": "study-bridge:4803062c6b7c311704cddee6",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 28,
+      "n_p_observations": 28,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:4803062c6b7c311704cddee6|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "f50bec0852fc3eba8a4823b427cc17cac563b311258607586a3c2331484b2cdf"
+    },
+    {
+      "asset_id": "study-bridge:48d709c85dbd3b2cb38a32d2",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 19,
+      "n_p_observations": 19,
+      "observation_geometry_id": "track:ASCENDING:15:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:48d709c85dbd3b2cb38a32d2|track:ASCENDING:15:IW2",
+      "support_reference_sha256": "e6ac853e9f4b6330ac18aa712df47a933101b63730207621c0486afc27458467"
+    },
+    {
+      "asset_id": "study-bridge:4914a2e7b5f43ff930759449",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 22,
+      "n_p_observations": 22,
+      "observation_geometry_id": "track:ASCENDING:15:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:4914a2e7b5f43ff930759449|track:ASCENDING:15:IW2",
+      "support_reference_sha256": "4aef95b3bdb16049e7d81c792f1dc0c3f4a7a69dc2e5892aa0bdb457b6b7e092"
+    },
+    {
+      "asset_id": "study-bridge:4ce9af32eefd8ed3f70edba1",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 17,
+      "n_p_observations": 17,
+      "observation_geometry_id": "track:ASCENDING:146:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:4ce9af32eefd8ed3f70edba1|track:ASCENDING:146:IW2",
+      "support_reference_sha256": "05e852ab054354cac97946345c3a200c69883aa30d554665f24fffe67ad54083"
+    },
+    {
+      "asset_id": "study-bridge:4faccabab6dd30b19db6835e",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 11,
+      "n_p_observations": 11,
+      "observation_geometry_id": "track:ASCENDING:15:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:4faccabab6dd30b19db6835e|track:ASCENDING:15:IW1",
+      "support_reference_sha256": "5756733ed799a752130051d65ab5f7eb481c2e1410e233a7786ed1cbe1b460e3"
+    },
+    {
+      "asset_id": "study-bridge:50843c88d0a16fd53da05aa4",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 26,
+      "n_p_observations": 26,
+      "observation_geometry_id": "track:DESCENDING:139:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:50843c88d0a16fd53da05aa4|track:DESCENDING:139:IW2",
+      "support_reference_sha256": "f3393e2c34a2ed73a0e541d1fad5b9d7aaadd623195da0bcb7eec68ab17dc4ce"
+    },
+    {
+      "asset_id": "study-bridge:50eb4e93830345b4df50756f",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 20,
+      "n_p_observations": 20,
+      "observation_geometry_id": "track:DESCENDING:66:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:50eb4e93830345b4df50756f|track:DESCENDING:66:IW2",
+      "support_reference_sha256": "77c8f7acb8ff8d6f9f3a409e861dd2f5045b635bc16a90f1a22c7a3938c937da"
+    },
+    {
+      "asset_id": "study-bridge:51a76d336be02090f463a2fc",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 6,
+      "n_p_observations": 6,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:51a76d336be02090f463a2fc|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "912f3a42490f79425e5093c827d6a4a9fd0dd957284a7626c487d247c1c92bc2"
+    },
+    {
+      "asset_id": "study-bridge:51b85922289d26494b0ef841",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 23,
+      "n_p_observations": 23,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:51b85922289d26494b0ef841|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "5148aedd1874373f02977339c54442e8a35dd62d6350987515644d4647cf2feb"
+    },
+    {
+      "asset_id": "study-bridge:559f612ae8271d7968959587",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 18,
+      "n_p_observations": 18,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:559f612ae8271d7968959587|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "0d0560fd1a8de1dad69f5fe3054998310925e3836baa56d8540abeacec7499ac"
+    },
+    {
+      "asset_id": "study-bridge:55d4e2b0c7e6f84e6d52f1a4",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 6,
+      "n_p_observations": 6,
+      "observation_geometry_id": "track:DESCENDING:139:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:55d4e2b0c7e6f84e6d52f1a4|track:DESCENDING:139:IW1",
+      "support_reference_sha256": "41a95a76b0da0d64419909658da31bddc6cad41c09882a0cc40f7c1457076abb"
+    },
+    {
+      "asset_id": "study-bridge:58709bb265a635db8ab21de0",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 15,
+      "n_p_observations": 15,
+      "observation_geometry_id": "track:ASCENDING:15:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:58709bb265a635db8ab21de0|track:ASCENDING:15:IW2",
+      "support_reference_sha256": "8f254eb75aa01c8044f2cb80a809c4f53347620d2bb8e4e129eb27d4a5e516ea"
+    },
+    {
+      "asset_id": "study-bridge:5a47dbfd2e5d581b3db7a2ef",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 13,
+      "n_p_observations": 13,
+      "observation_geometry_id": "track:DESCENDING:37:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:5a47dbfd2e5d581b3db7a2ef|track:DESCENDING:37:IW1",
+      "support_reference_sha256": "615c2b672fecb770be8b41c6bbacf407a558da98c0ce68cffaa09e0ed1bf534b"
+    },
+    {
+      "asset_id": "study-bridge:5ac6e3073938e764112cfdbd",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 5,
+      "n_p_observations": 5,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:5ac6e3073938e764112cfdbd|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "a0ddc234d89e5064b4444184e9ffb747cc4214f7c6c55bec5cbe77fd9afdd72e"
+    },
+    {
+      "asset_id": "study-bridge:5b0cf3b826b4c2c5de399db1",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 21,
+      "n_p_observations": 21,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:5b0cf3b826b4c2c5de399db1|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "e7e7e65b7e1dd9831b6429c507c7fca2ae57362e88361f383cc56a9ee485b209"
+    },
+    {
+      "asset_id": "study-bridge:5c317f8e3c795349d4390ed1",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 4,
+      "n_p_observations": 4,
+      "observation_geometry_id": "track:ASCENDING:15:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:5c317f8e3c795349d4390ed1|track:ASCENDING:15:IW1",
+      "support_reference_sha256": "712dc8d4aa392d573f5f5f1d8536e43ff02622529ffae0c6791939c9a358a077"
+    },
+    {
+      "asset_id": "study-bridge:5f11f5065b5945208e77d870",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 30,
+      "n_p_observations": 30,
+      "observation_geometry_id": "track:DESCENDING:139:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:5f11f5065b5945208e77d870|track:DESCENDING:139:IW1",
+      "support_reference_sha256": "63e9f9e623bf59c816f696515f0257c8865d9c99d74666af5b52b87624036704"
+    },
+    {
+      "asset_id": "study-bridge:603e0db7162e74915e9a3540",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 30,
+      "n_p_observations": 30,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:603e0db7162e74915e9a3540|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "f9538017e045455871e19d8f8c8955177ca127cee2357751a67ad0a41326adc6"
+    },
+    {
+      "asset_id": "study-bridge:613a04c1dc98549a0f6d98bc",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 57,
+      "n_p_observations": 57,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:613a04c1dc98549a0f6d98bc|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "24e590ec1b982e2e40475affecaba05d09fa2206501fa9517bf1bf77a0e388ab"
+    },
+    {
+      "asset_id": "study-bridge:61624f49c656f5c4fe99cec3",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 58,
+      "n_p_observations": 58,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:61624f49c656f5c4fe99cec3|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "cde490ac9eb45e0e5580827524e398bc5b568a46ab590fa43225ce978db8521d"
+    },
+    {
+      "asset_id": "study-bridge:61b0d5b32a67b57166790545",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 9,
+      "n_p_observations": 9,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:61b0d5b32a67b57166790545|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "f6a56e8c26532165bc411dfb2132cc08d4a04adee0d71765557ef312ba655c3b"
+    },
+    {
+      "asset_id": "study-bridge:6311f9ff37639fbbfcfcc481",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 8,
+      "n_p_observations": 8,
+      "observation_geometry_id": "track:DESCENDING:168:IW3",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:6311f9ff37639fbbfcfcc481|track:DESCENDING:168:IW3",
+      "support_reference_sha256": "eced9b55994457f84af2689e9e00c822d407c201bd08dbee326f38879adbdc6c"
+    },
+    {
+      "asset_id": "study-bridge:68ee1800bf1371946f389932",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 31,
+      "n_p_observations": 31,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:68ee1800bf1371946f389932|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "6b0ae7d474ef7e780122cfb226874fdc88454fd8daeec58168cfb46290491500"
+    },
+    {
+      "asset_id": "study-bridge:691965949f8152173938271d",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 6,
+      "n_p_observations": 6,
+      "observation_geometry_id": "track:DESCENDING:139:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:691965949f8152173938271d|track:DESCENDING:139:IW1",
+      "support_reference_sha256": "f9805637cd66f812ed76cad6d5d9fcd804a4a1ab1c0f7e159c0bfb0665ca44d2"
+    },
+    {
+      "asset_id": "study-bridge:69a108e58e0f5801d260033c",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 33,
+      "n_p_observations": 33,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:69a108e58e0f5801d260033c|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "e61e2b33a21f0f30eefec9cb6b6bb9cdf68fcdf91db0015c03a69c5dc3d0d394"
+    },
+    {
+      "asset_id": "study-bridge:69a3e5cd3e658998a2cb80c3",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 31,
+      "n_p_observations": 31,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:69a3e5cd3e658998a2cb80c3|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "34b0374e945b210612cc1b8fdceabb8a5d4c90a313d6032328b4413901c6a452"
+    },
+    {
+      "asset_id": "study-bridge:6a84cc9df5834bfd3e11bb75",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 14,
+      "n_p_observations": 14,
+      "observation_geometry_id": "track:DESCENDING:139:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:6a84cc9df5834bfd3e11bb75|track:DESCENDING:139:IW2",
+      "support_reference_sha256": "7ea05aff96585c6057d402bb6b389274fc9e9ba318ac59aada7fb5e31b0fd7f4"
+    },
+    {
+      "asset_id": "study-bridge:6acea60cdabff5e8b1aa7019",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 27,
+      "n_p_observations": 27,
+      "observation_geometry_id": "track:ASCENDING:15:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:6acea60cdabff5e8b1aa7019|track:ASCENDING:15:IW2",
+      "support_reference_sha256": "75a1f6abece68530517a29003b2bae82c744f9f0dd4ba0fef78cd6123e8793b3"
+    },
+    {
+      "asset_id": "study-bridge:6c1bb551c04afd09588dca75",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 24,
+      "n_p_observations": 24,
+      "observation_geometry_id": "track:DESCENDING:95:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:6c1bb551c04afd09588dca75|track:DESCENDING:95:IW2",
+      "support_reference_sha256": "afb17d44e885f68ecefcedb8e8dd539c87da8294cff39caab4691da369f7337f"
+    },
+    {
+      "asset_id": "study-bridge:6f221005f3ac9cddfea49ddf",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 14,
+      "n_p_observations": 14,
+      "observation_geometry_id": "track:ASCENDING:146:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:6f221005f3ac9cddfea49ddf|track:ASCENDING:146:IW2",
+      "support_reference_sha256": "c6d2700231db0ec65b39a7a5ae93885b10ed748b386c1b4cbdb3bf910f87745d"
+    },
+    {
+      "asset_id": "study-bridge:6f9737d32a81eefe10debd21",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 15,
+      "n_p_observations": 15,
+      "observation_geometry_id": "track:ASCENDING:146:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:6f9737d32a81eefe10debd21|track:ASCENDING:146:IW2",
+      "support_reference_sha256": "c0a3ee39410b8975ef670c052296bc7c6a750a118f228f3579eb021129676b30"
+    },
+    {
+      "asset_id": "study-bridge:709471c0595c28e073c2924a",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 18,
+      "n_p_observations": 18,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:709471c0595c28e073c2924a|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "07750909694668933a68b2e434cd64359c430fc0a05c84e8dad16dfe1937298e"
+    },
+    {
+      "asset_id": "study-bridge:70d6e4d2d094661eb6387c97",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 22,
+      "n_p_observations": 22,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:70d6e4d2d094661eb6387c97|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "67c44fb96347402d6ecb9a75138380e179d0630572c26815e2fc77928dfb661f"
+    },
+    {
+      "asset_id": "study-bridge:71cc603149a851567901b95b",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 22,
+      "n_p_observations": 22,
+      "observation_geometry_id": "track:ASCENDING:146:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:71cc603149a851567901b95b|track:ASCENDING:146:IW2",
+      "support_reference_sha256": "1a5fdbf4377757ca63b50b02e85451238b9b4efb11373db2b53fc8d2914ac474"
+    },
+    {
+      "asset_id": "study-bridge:732e3db5b69d4ba76754c493",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 6,
+      "n_p_observations": 6,
+      "observation_geometry_id": "track:ASCENDING:73:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:732e3db5b69d4ba76754c493|track:ASCENDING:73:IW1",
+      "support_reference_sha256": "7490c0193935a27d8941db180fa636b774839cde14f01dac149a5ce4121b549b"
+    },
+    {
+      "asset_id": "study-bridge:74a814dc3bfab5f294faab49",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 53,
+      "n_p_observations": 53,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:74a814dc3bfab5f294faab49|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "fa0a35f12905972b66d91f63737e850ebe702b1cdd354b785a7f1b12e8230a38"
+    },
+    {
+      "asset_id": "study-bridge:760a5abc7093b396926bf820",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 40,
+      "n_p_observations": 40,
+      "observation_geometry_id": "track:DESCENDING:139:IW3",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:760a5abc7093b396926bf820|track:DESCENDING:139:IW3",
+      "support_reference_sha256": "d5bfef2a5146b5a0f321f69e3266911e2e134aef2eb87162e1c8680bd5976d3c"
+    },
+    {
+      "asset_id": "study-bridge:762a2ae34586e4dc405fe55d",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 25,
+      "n_p_observations": 25,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:762a2ae34586e4dc405fe55d|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "9f4a8e5c6096e86bf6618b7ff1d7359079e5b26b4ed074111d161761d12dcb74"
+    },
+    {
+      "asset_id": "study-bridge:7a1138ab28d14006b9c6a400",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 22,
+      "n_p_observations": 22,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:7a1138ab28d14006b9c6a400|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "9255bc661ebbf59d93480fd2c41d3ceed60a73fead618754022942ef926851b8"
+    },
+    {
+      "asset_id": "study-bridge:7df37379ceb18dc795510678",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 36,
+      "n_p_observations": 36,
+      "observation_geometry_id": "track:DESCENDING:66:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:7df37379ceb18dc795510678|track:DESCENDING:66:IW2",
+      "support_reference_sha256": "5acf5fb849163a8cfa7fa40584592a14195b91b1fc8f5581060b32610824056d"
+    },
+    {
+      "asset_id": "study-bridge:7eabed0e6cb91dfb4469d56c",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 4,
+      "n_p_observations": 4,
+      "observation_geometry_id": "track:ASCENDING:15:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:7eabed0e6cb91dfb4469d56c|track:ASCENDING:15:IW2",
+      "support_reference_sha256": "6c44a722630e7f7bd603eae071965dc03f51885d808243f3072d8d4cfb5a1958"
+    },
+    {
+      "asset_id": "study-bridge:81c807219df63921149f5596",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 3,
+      "n_p_observations": 3,
+      "observation_geometry_id": "track:DESCENDING:168:IW3",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:81c807219df63921149f5596|track:DESCENDING:168:IW3",
+      "support_reference_sha256": "2117502f4c1966f6fd5b1f573af7df959c3ba6751f4b284b789e4be562275710"
+    },
+    {
+      "asset_id": "study-bridge:820e3d4cd493b8e9dfd50742",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 13,
+      "n_p_observations": 13,
+      "observation_geometry_id": "track:DESCENDING:139:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:820e3d4cd493b8e9dfd50742|track:DESCENDING:139:IW1",
+      "support_reference_sha256": "6ef7a685d414805b9e9f260ab804ecf4b7b04ded26ed917f1f6e6163cab57dd3"
+    },
+    {
+      "asset_id": "study-bridge:82a804581b99c069fd7cbf5c",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 27,
+      "n_p_observations": 27,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:82a804581b99c069fd7cbf5c|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "4ed07f395110ca47cd5053ae13d04689154f3eb602c19ad945f7607a23218f02"
+    },
+    {
+      "asset_id": "study-bridge:82ecb85e90a999926dc5dc17",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 28,
+      "n_p_observations": 28,
+      "observation_geometry_id": "track:DESCENDING:139:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:82ecb85e90a999926dc5dc17|track:DESCENDING:139:IW1",
+      "support_reference_sha256": "d88e38be5f7da6a338533024e099895e9888e60a085214af77c458f592d4a8e4"
+    },
+    {
+      "asset_id": "study-bridge:83910dd8a0503a6816d0e9be",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 30,
+      "n_p_observations": 30,
+      "observation_geometry_id": "track:ASCENDING:15:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:83910dd8a0503a6816d0e9be|track:ASCENDING:15:IW2",
+      "support_reference_sha256": "309ba9c564185b88c4895ab505d49303cb78bb08ff9b150e4850c25696c97330"
+    },
+    {
+      "asset_id": "study-bridge:842e88816708e4be03003f96",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 7,
+      "n_p_observations": 7,
+      "observation_geometry_id": "track:DESCENDING:66:IW3",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:842e88816708e4be03003f96|track:DESCENDING:66:IW3",
+      "support_reference_sha256": "62350f174c739898765b3db9b2eef1c6b5aeeeab3ec02970124642f6754a27f8"
+    },
+    {
+      "asset_id": "study-bridge:85b8aeb3fedb20d9c7ed6ed2",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 8,
+      "n_p_observations": 8,
+      "observation_geometry_id": "track:ASCENDING:15:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:85b8aeb3fedb20d9c7ed6ed2|track:ASCENDING:15:IW1",
+      "support_reference_sha256": "f4706d72b06341e3f95a602bfe9422bc09d4516015ad33567c05a655b19834c9"
+    },
+    {
+      "asset_id": "study-bridge:85fec8ff1a62c93737bf84e4",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 22,
+      "n_p_observations": 22,
+      "observation_geometry_id": "track:DESCENDING:139:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:85fec8ff1a62c93737bf84e4|track:DESCENDING:139:IW1",
+      "support_reference_sha256": "9843cd9cc3159a4ebf5c63acc93cc078e23d60becd0391c9735bd2130af467aa"
+    },
+    {
+      "asset_id": "study-bridge:86bef4c850e83437ff4609c6",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 22,
+      "n_p_observations": 22,
+      "observation_geometry_id": "track:ASCENDING:146:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:86bef4c850e83437ff4609c6|track:ASCENDING:146:IW2",
+      "support_reference_sha256": "21c05d2f94d4734058025aa191153e187e1a307f17e71515f935351269a6316a"
+    },
+    {
+      "asset_id": "study-bridge:8a0435276fe439d0224f170a",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 20,
+      "n_p_observations": 20,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:8a0435276fe439d0224f170a|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "22d999513fca29aea21615f911c127b1b0bd0119e26794c670a6f9f5ea770298"
+    },
+    {
+      "asset_id": "study-bridge:8a78bb51c705b87a22a3eee2",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 11,
+      "n_p_observations": 11,
+      "observation_geometry_id": "track:DESCENDING:139:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:8a78bb51c705b87a22a3eee2|track:DESCENDING:139:IW2",
+      "support_reference_sha256": "a8d8cd83cedc4c1903ecb1269d92c3c1808b0ca01e40d408711680bd8cd4886c"
+    },
+    {
+      "asset_id": "study-bridge:8af2781fb686456d418ef687",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 23,
+      "n_p_observations": 23,
+      "observation_geometry_id": "track:ASCENDING:146:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:8af2781fb686456d418ef687|track:ASCENDING:146:IW2",
+      "support_reference_sha256": "9ef515ae6472d21dc6cc51273a5fbfd9cf877333d62bf588d96fea0179c5559c"
+    },
+    {
+      "asset_id": "study-bridge:8b16d7f7f71a9a6ea0974a0b",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 9,
+      "n_p_observations": 9,
+      "observation_geometry_id": "track:DESCENDING:139:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:8b16d7f7f71a9a6ea0974a0b|track:DESCENDING:139:IW1",
+      "support_reference_sha256": "92db01950994f249ccd4be428eafcb2ab4a3047dacfc2dfb12adabdc2a3d924d"
+    },
+    {
+      "asset_id": "study-bridge:8b5e0b98942703cd6b912399",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 26,
+      "n_p_observations": 26,
+      "observation_geometry_id": "track:ASCENDING:146:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:8b5e0b98942703cd6b912399|track:ASCENDING:146:IW2",
+      "support_reference_sha256": "9f13692e403d9f8d4c2370df7e8d00442f9d3b6a0fc5e7448c54a52f6e46a893"
+    },
+    {
+      "asset_id": "study-bridge:8c7602a21108be6017e1e12c",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 22,
+      "n_p_observations": 22,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:8c7602a21108be6017e1e12c|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "c65f09479fe928514b309d34711e0149196503d40a1b412cd539b182b877c6b6"
+    },
+    {
+      "asset_id": "study-bridge:8ece41091582add58c06a57a",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 27,
+      "n_p_observations": 27,
+      "observation_geometry_id": "track:DESCENDING:139:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:8ece41091582add58c06a57a|track:DESCENDING:139:IW1",
+      "support_reference_sha256": "720cbdb0ef3dbdd3cd767efbefe0bfdd148bba4ddee7cc6357c35661abbfd13d"
+    },
+    {
+      "asset_id": "study-bridge:92856287a718dd10756065a0",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 5,
+      "n_p_observations": 5,
+      "observation_geometry_id": "track:DESCENDING:139:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:92856287a718dd10756065a0|track:DESCENDING:139:IW1",
+      "support_reference_sha256": "ec7172404202166883eb3311f325bf839c7750457a3f7a8debe59020b80f0bda"
+    },
+    {
+      "asset_id": "study-bridge:93366d12d85b939fd0bb7a07",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 5,
+      "n_p_observations": 5,
+      "observation_geometry_id": "track:DESCENDING:139:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:93366d12d85b939fd0bb7a07|track:DESCENDING:139:IW1",
+      "support_reference_sha256": "a904548f3755dcd2f04183a224cd481819c3c5f677f42b31302736369d3fc0a6"
+    },
+    {
+      "asset_id": "study-bridge:963a56c8a223ee68dec40cae",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 29,
+      "n_p_observations": 29,
+      "observation_geometry_id": "track:ASCENDING:146:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:963a56c8a223ee68dec40cae|track:ASCENDING:146:IW2",
+      "support_reference_sha256": "e9e26b9ca767fc48c98b12b21642bbab9ddc777e4dc5e239aa3875eab874bf00"
+    },
+    {
+      "asset_id": "study-bridge:9d09b207d5637a307687f80b",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 22,
+      "n_p_observations": 22,
+      "observation_geometry_id": "track:ASCENDING:15:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:9d09b207d5637a307687f80b|track:ASCENDING:15:IW2",
+      "support_reference_sha256": "8ae6a6cab0778711e7ebf554627c597e343cf43546dcbc9a396bb0bead587982"
+    },
+    {
+      "asset_id": "study-bridge:9da44a1c98ecbef4d7af2ccc",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 5,
+      "n_p_observations": 5,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:9da44a1c98ecbef4d7af2ccc|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "f77b278a5c095265a27a17e628ae7f88087c0f975395e9848109c59f4d122b3a"
+    },
+    {
+      "asset_id": "study-bridge:9ef8c4b371b432dd230f0ed6",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 8,
+      "n_p_observations": 8,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:9ef8c4b371b432dd230f0ed6|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "fa55e695ad265aea47820245e6e9bb433e2955130d2e2f09a882f0e2444afec1"
+    },
+    {
+      "asset_id": "study-bridge:9fd47f95aef0fac3357b8419",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 3,
+      "n_p_observations": 3,
+      "observation_geometry_id": "track:DESCENDING:139:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:9fd47f95aef0fac3357b8419|track:DESCENDING:139:IW1",
+      "support_reference_sha256": "5c30b7e7da19a1794fa377c5e6c3a149dee86fe319d3420cc5f147d15b80c835"
+    },
+    {
+      "asset_id": "study-bridge:a087735371741528f3af1908",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 24,
+      "n_p_observations": 24,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:a087735371741528f3af1908|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "ac4ef1ce153dd7368eab735cf5a5fb7083a63f9043ac6927f3117ee4eaba28b5"
+    },
+    {
+      "asset_id": "study-bridge:a1b04e48ee129e07508a36ca",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 7,
+      "n_p_observations": 7,
+      "observation_geometry_id": "track:DESCENDING:139:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:a1b04e48ee129e07508a36ca|track:DESCENDING:139:IW2",
+      "support_reference_sha256": "2dc0be499951cfe2bc7d11b6b7de942ba8f2e159b0ccc480b395b65288ed28c0"
+    },
+    {
+      "asset_id": "study-bridge:a48c271e2a42b1129029bf14",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 25,
+      "n_p_observations": 25,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:a48c271e2a42b1129029bf14|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "09bcd755cf628d205824a8d450afb03923952d552a27d4d57ef54b2d4204bfdb"
+    },
+    {
+      "asset_id": "study-bridge:a58ca558b41edeb5428e4792",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 30,
+      "n_p_observations": 30,
+      "observation_geometry_id": "track:ASCENDING:15:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:a58ca558b41edeb5428e4792|track:ASCENDING:15:IW2",
+      "support_reference_sha256": "afa68d33f9e00ac91347015ad88803db20fa25add365f30a0356968f977e26ee"
+    },
+    {
+      "asset_id": "study-bridge:a7f5e4b8ffbcaa7b5b8a179c",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 32,
+      "n_p_observations": 32,
+      "observation_geometry_id": "track:DESCENDING:66:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:a7f5e4b8ffbcaa7b5b8a179c|track:DESCENDING:66:IW2",
+      "support_reference_sha256": "1f02e1db28cf4927d7fbcd7b91f765907ccc2bf9ed6d5c0725a9689d79fff3eb"
+    },
+    {
+      "asset_id": "study-bridge:a88cc2a291bd6ea65a390261",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 15,
+      "n_p_observations": 15,
+      "observation_geometry_id": "track:ASCENDING:15:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:a88cc2a291bd6ea65a390261|track:ASCENDING:15:IW2",
+      "support_reference_sha256": "f9f6394e841366ac183b0f569bb4fae030bb1ad94330b0b02ed04a0b408a65d9"
+    },
+    {
+      "asset_id": "study-bridge:aaa5b3f619768c9ff4d6984f",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 32,
+      "n_p_observations": 32,
+      "observation_geometry_id": "track:DESCENDING:139:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:aaa5b3f619768c9ff4d6984f|track:DESCENDING:139:IW2",
+      "support_reference_sha256": "06a730ba4fe862980bf014fda40d92eac14f8ee47b00f77e1fc0de8194669f27"
+    },
+    {
+      "asset_id": "study-bridge:ac36b98c7920f6082106216a",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 20,
+      "n_p_observations": 20,
+      "observation_geometry_id": "track:DESCENDING:95:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:ac36b98c7920f6082106216a|track:DESCENDING:95:IW2",
+      "support_reference_sha256": "65d745f0f51bd514b2042fca774c9177f5a5f84ee7e956aac527231b7658c093"
+    },
+    {
+      "asset_id": "study-bridge:aca52b399d3b45e70ead429f",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 28,
+      "n_p_observations": 28,
+      "observation_geometry_id": "track:DESCENDING:139:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:aca52b399d3b45e70ead429f|track:DESCENDING:139:IW1",
+      "support_reference_sha256": "be6bc1cd020699f4258d216365b1e4ecef4e48ebe620c884574d07911f884a47"
+    },
+    {
+      "asset_id": "study-bridge:ae4620f4f9e371867f55f6c1",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 38,
+      "n_p_observations": 38,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:ae4620f4f9e371867f55f6c1|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "dd04954d9b6a602779f376c14765bf8adcbe8ca56a37c603fec172b1947365fe"
+    },
+    {
+      "asset_id": "study-bridge:b00bf01ee475aa33cd03cfa6",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 12,
+      "n_p_observations": 12,
+      "observation_geometry_id": "track:ASCENDING:15:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:b00bf01ee475aa33cd03cfa6|track:ASCENDING:15:IW2",
+      "support_reference_sha256": "17bbbf95e6c24f668889829c7f0710258dd3345c8d31faebdbf792f0bd2bae8c"
+    },
+    {
+      "asset_id": "study-bridge:b118642f8bed2527e0ca1646",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 5,
+      "n_p_observations": 5,
+      "observation_geometry_id": "track:DESCENDING:139:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:b118642f8bed2527e0ca1646|track:DESCENDING:139:IW1",
+      "support_reference_sha256": "f3b018369b597dcd291119f6e0ed1a191f470563d943c8ed06d5d08f92386c4d"
+    },
+    {
+      "asset_id": "study-bridge:b167efd21d5e7557aa7e2a4c",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 7,
+      "n_p_observations": 7,
+      "observation_geometry_id": "track:DESCENDING:139:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:b167efd21d5e7557aa7e2a4c|track:DESCENDING:139:IW2",
+      "support_reference_sha256": "3f711c8e336aa70eb59efd469749e6aac5ae82a5227d75d644cc61cff1dc0a20"
+    },
+    {
+      "asset_id": "study-bridge:b6689da9362b877d5b70d7fc",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 46,
+      "n_p_observations": 46,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:b6689da9362b877d5b70d7fc|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "a2d9187d3d70ebb2fb471e6db0fac19a59ed2ee9583c43f753d2e59386ce24cd"
+    },
+    {
+      "asset_id": "study-bridge:b67597091dc08abf6811d85f",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 54,
+      "n_p_observations": 54,
+      "observation_geometry_id": "track:DESCENDING:139:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:b67597091dc08abf6811d85f|track:DESCENDING:139:IW1",
+      "support_reference_sha256": "ae0fb37d1bb89f897f77b4d57a41c95152058689d734db5797c8b750e12b9ec2"
+    },
+    {
+      "asset_id": "study-bridge:b6c5c59e1828f3901a474dcc",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 13,
+      "n_p_observations": 13,
+      "observation_geometry_id": "track:ASCENDING:146:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:b6c5c59e1828f3901a474dcc|track:ASCENDING:146:IW2",
+      "support_reference_sha256": "455570df6227ec123006939994e84fbc6099b8788ba234e265c0a6adcbc4f32a"
+    },
+    {
+      "asset_id": "study-bridge:b91bdd863e8efca99aa72d35",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 27,
+      "n_p_observations": 27,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:b91bdd863e8efca99aa72d35|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "edfe86aca216b532c7fa3b22a7752b4a689f72e121c779420a348a3d7c050292"
+    },
+    {
+      "asset_id": "study-bridge:bb543e35a71b5873a7cc1a93",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 22,
+      "n_p_observations": 22,
+      "observation_geometry_id": "track:DESCENDING:139:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:bb543e35a71b5873a7cc1a93|track:DESCENDING:139:IW1",
+      "support_reference_sha256": "d420a014056fb592e7af5e00841a0ecd15fd5d8b4da5665da440e4ae8158f1ad"
+    },
+    {
+      "asset_id": "study-bridge:bc899fe94b0776e6dff6da17",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 5,
+      "n_p_observations": 5,
+      "observation_geometry_id": "track:DESCENDING:139:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:bc899fe94b0776e6dff6da17|track:DESCENDING:139:IW1",
+      "support_reference_sha256": "2fa7be1077df581442d505f32fbd2ba0340fdb36c70af4375e9b78bfd8a04236"
+    },
+    {
+      "asset_id": "study-bridge:bcffa2643e3994a6bb1a0bdd",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 5,
+      "n_p_observations": 5,
+      "observation_geometry_id": "track:ASCENDING:15:IW3",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:bcffa2643e3994a6bb1a0bdd|track:ASCENDING:15:IW3",
+      "support_reference_sha256": "11433242789c1ae4e24c6e77460db707a04373e0da87a9143773edd2ced56649"
+    },
+    {
+      "asset_id": "study-bridge:be1f1a8cde29b2fe934c3224",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 38,
+      "n_p_observations": 38,
+      "observation_geometry_id": "track:DESCENDING:139:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:be1f1a8cde29b2fe934c3224|track:DESCENDING:139:IW1",
+      "support_reference_sha256": "61f70c51b05cd509f5efbd565a7a758dd781df7676ede1d593516d4d3e325cc8"
+    },
+    {
+      "asset_id": "study-bridge:be7b1806d34c68d980e1b437",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 44,
+      "n_p_observations": 44,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:be7b1806d34c68d980e1b437|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "b034e1240cf7e007e8705e005c8005979c741fbb6b7e1c85e911a8bfe2dbef2e"
+    },
+    {
+      "asset_id": "study-bridge:c2f34acda136e0ec179ae900",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 7,
+      "n_p_observations": 7,
+      "observation_geometry_id": "track:DESCENDING:139:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:c2f34acda136e0ec179ae900|track:DESCENDING:139:IW2",
+      "support_reference_sha256": "b5e587e85bb3ac17fa0e5f43c76dee6ff68b4ba6bf23d519f0f596d750ed4e1d"
+    },
+    {
+      "asset_id": "study-bridge:c3575da1dde6371b8674ae1a",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 40,
+      "n_p_observations": 40,
+      "observation_geometry_id": "track:DESCENDING:139:IW3",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:c3575da1dde6371b8674ae1a|track:DESCENDING:139:IW3",
+      "support_reference_sha256": "f6ea0bcc3eb986e1edb76d51cf597eba4fbe99352a7194297012c3a6c934e32a"
+    },
+    {
+      "asset_id": "study-bridge:c3938bfcc9a4de35ec8e2f26",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 19,
+      "n_p_observations": 19,
+      "observation_geometry_id": "track:ASCENDING:15:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:c3938bfcc9a4de35ec8e2f26|track:ASCENDING:15:IW1",
+      "support_reference_sha256": "3f819ca1539520a4667060359d78143e648d198ac56f4905f0462d798da4d194"
+    },
+    {
+      "asset_id": "study-bridge:c54981f088eb01e877240f3c",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 3,
+      "n_p_observations": 3,
+      "observation_geometry_id": "track:ASCENDING:15:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:c54981f088eb01e877240f3c|track:ASCENDING:15:IW2",
+      "support_reference_sha256": "a6377fc4756beb55583d834268108f93db5236c5a0fc5f35256fdf8cb385043b"
+    },
+    {
+      "asset_id": "study-bridge:c5f0dbf0576eaf7fa4a736c3",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 7,
+      "n_p_observations": 7,
+      "observation_geometry_id": "track:DESCENDING:139:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:c5f0dbf0576eaf7fa4a736c3|track:DESCENDING:139:IW2",
+      "support_reference_sha256": "1362248da1d577ca8749a0d905f58d4be4e1469d5b48da73994db773fe1c2521"
+    },
+    {
+      "asset_id": "study-bridge:c8d7a9c44ea4e6a1f1a14df7",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 2,
+      "n_p_observations": 2,
+      "observation_geometry_id": "track:ASCENDING:15:IW3",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:c8d7a9c44ea4e6a1f1a14df7|track:ASCENDING:15:IW3",
+      "support_reference_sha256": "cc2751afcdc62052efcf5000db4a3deb46b7296e2e3f11c7dbd3b51f3f541907"
+    },
+    {
+      "asset_id": "study-bridge:c9a2884eb73b489713d532a8",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 5,
+      "n_p_observations": 5,
+      "observation_geometry_id": "track:DESCENDING:139:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:c9a2884eb73b489713d532a8|track:DESCENDING:139:IW1",
+      "support_reference_sha256": "1223761c4f1207e442fa7d9b85509f548156f197f533116d53a695afebda3ab1"
+    },
+    {
+      "asset_id": "study-bridge:cbc3c310f98aa8b12c420e92",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 30,
+      "n_p_observations": 30,
+      "observation_geometry_id": "track:ASCENDING:146:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:cbc3c310f98aa8b12c420e92|track:ASCENDING:146:IW2",
+      "support_reference_sha256": "89f2ce1daae0681d06b5581aa7be8c42c860d7e651a42da658abdc9524ce542d"
+    },
+    {
+      "asset_id": "study-bridge:cd31959a9a7f9a58092b9b47",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 18,
+      "n_p_observations": 18,
+      "observation_geometry_id": "track:DESCENDING:139:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:cd31959a9a7f9a58092b9b47|track:DESCENDING:139:IW1",
+      "support_reference_sha256": "05944bf54815ee29ad9e18112e7b63ce56ed6ff3f72cefeb6f28b1d431e4b562"
+    },
+    {
+      "asset_id": "study-bridge:cd3d85b570302ccf33294963",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 4,
+      "n_p_observations": 4,
+      "observation_geometry_id": "track:DESCENDING:139:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:cd3d85b570302ccf33294963|track:DESCENDING:139:IW1",
+      "support_reference_sha256": "2ee138522bcc061a7ddc44e7d5085af97bc2741fd38f73a46069b13fc81a36ca"
+    },
+    {
+      "asset_id": "study-bridge:ce1ebdd450d252e943cf48ef",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 47,
+      "n_p_observations": 47,
+      "observation_geometry_id": "track:DESCENDING:168:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:ce1ebdd450d252e943cf48ef|track:DESCENDING:168:IW2",
+      "support_reference_sha256": "4bb6ce8bb5639b7d510a6df3449eb702c5bf6e8a6563041800e85ade1519098f"
+    },
+    {
+      "asset_id": "study-bridge:ce585810af7c6eeebc60f779",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 6,
+      "n_p_observations": 6,
+      "observation_geometry_id": "track:DESCENDING:139:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:ce585810af7c6eeebc60f779|track:DESCENDING:139:IW1",
+      "support_reference_sha256": "690a6e44a67835426dae118645a79c7b85e2f714fd755262c92427e4959c2b58"
+    },
+    {
+      "asset_id": "study-bridge:ceea5a380331a1e9b8d37c1c",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 54,
+      "n_p_observations": 54,
+      "observation_geometry_id": "track:DESCENDING:139:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:ceea5a380331a1e9b8d37c1c|track:DESCENDING:139:IW1",
+      "support_reference_sha256": "30f93eee05c4fd02b03d2f4abb325dffbada3d4782ea1d0c9c15d2aed64b1ea5"
+    },
+    {
+      "asset_id": "study-bridge:d341d92a4f41576abb932c68",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 30,
+      "n_p_observations": 30,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:d341d92a4f41576abb932c68|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "a2f36c15c0bf16b6dfb9da59ac36472524776ef06e9320f6a0e95625228e9b38"
+    },
+    {
+      "asset_id": "study-bridge:d3d908827b8e5ab6ba4f2438",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 7,
+      "n_p_observations": 7,
+      "observation_geometry_id": "track:ASCENDING:15:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:d3d908827b8e5ab6ba4f2438|track:ASCENDING:15:IW2",
+      "support_reference_sha256": "185a9ee1af795733953cab274bb0afaf6df07bfce77aac2a3c5772b9520ef990"
+    },
+    {
+      "asset_id": "study-bridge:d5f8e07467739fb3fa7f7b2c",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 7,
+      "n_p_observations": 7,
+      "observation_geometry_id": "track:ASCENDING:15:IW3",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:d5f8e07467739fb3fa7f7b2c|track:ASCENDING:15:IW3",
+      "support_reference_sha256": "20168ff9e270757892c8a886d03bf48233f379606cd48781a55b001e3b9e4c45"
+    },
+    {
+      "asset_id": "study-bridge:d63333f2ceb29f7d33f2e861",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 5,
+      "n_p_observations": 5,
+      "observation_geometry_id": "track:ASCENDING:15:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:d63333f2ceb29f7d33f2e861|track:ASCENDING:15:IW2",
+      "support_reference_sha256": "d6b3b3067606c348a323a007bfd8f484e9e5bf027d564cfcdd6639959c3d8f76"
+    },
+    {
+      "asset_id": "study-bridge:d653bc5013dc4ad615a66da5",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 2,
+      "n_p_observations": 2,
+      "observation_geometry_id": "track:DESCENDING:139:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:d653bc5013dc4ad615a66da5|track:DESCENDING:139:IW1",
+      "support_reference_sha256": "81d4f950eec20352b33af0f7529fac9c87730cd9832de4a943623539f5edc93a"
+    },
+    {
+      "asset_id": "study-bridge:d72304e56bab9278faf7bf99",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 13,
+      "n_p_observations": 13,
+      "observation_geometry_id": "track:DESCENDING:139:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:d72304e56bab9278faf7bf99|track:DESCENDING:139:IW1",
+      "support_reference_sha256": "91c4a8b8c3615dd3bda57f5ae64f5e2af487ce8ec05a88c0e2fef6ecdfedb14c"
+    },
+    {
+      "asset_id": "study-bridge:d950b579caa961594ade7a39",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 20,
+      "n_p_observations": 20,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:d950b579caa961594ade7a39|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "8d8abdb57ba60a53e20c84da9e1b29ecf56f7682b69c14621ed5d98592998762"
+    },
+    {
+      "asset_id": "study-bridge:d9d96033b7468dfb2387e1e9",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 3,
+      "n_p_observations": 3,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:d9d96033b7468dfb2387e1e9|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "8908943f159ae8619c069d430e27830e76d7d0b72312ee88f8a2d025e640c3f1"
+    },
+    {
+      "asset_id": "study-bridge:da3402248dbdbbe272043115",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 3,
+      "n_p_observations": 3,
+      "observation_geometry_id": "track:DESCENDING:139:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:da3402248dbdbbe272043115|track:DESCENDING:139:IW1",
+      "support_reference_sha256": "848e26b206b8af674fc8a28a9dbacfcd0048ef3be1d77d142e1a8f06970d4fdf"
+    },
+    {
+      "asset_id": "study-bridge:db83eec84300fdeedb9a1dfe",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 17,
+      "n_p_observations": 17,
+      "observation_geometry_id": "track:ASCENDING:15:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:db83eec84300fdeedb9a1dfe|track:ASCENDING:15:IW1",
+      "support_reference_sha256": "09004b0148d85a44d8cef6124630ec1d559da77f6c061fd6d7f48a9391082e0a"
+    },
+    {
+      "asset_id": "study-bridge:dbc3909351a5ef6a569e9551",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 24,
+      "n_p_observations": 24,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:dbc3909351a5ef6a569e9551|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "75e149dad9562ad7e75dbf4096fef7fe2317ebe024720014e78af4ebe845c5d2"
+    },
+    {
+      "asset_id": "study-bridge:dbe45cbe0fe93efec889a6fe",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 8,
+      "n_p_observations": 8,
+      "observation_geometry_id": "track:ASCENDING:15:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:dbe45cbe0fe93efec889a6fe|track:ASCENDING:15:IW2",
+      "support_reference_sha256": "f9559373df24653c21b58fdf2108bf13d84563417e4162ae89520f0f401f249e"
+    },
+    {
+      "asset_id": "study-bridge:dcdd32fa1dac4d5f1e6bb59e",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 47,
+      "n_p_observations": 47,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:dcdd32fa1dac4d5f1e6bb59e|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "03ac5709506d143ce9c7e8da31676e96ee7afe2ead55fbd4c5c1f55025e6c5d4"
+    },
+    {
+      "asset_id": "study-bridge:de5c354b9a2324e188eb9c90",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 32,
+      "n_p_observations": 32,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:de5c354b9a2324e188eb9c90|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "a5efbf93a069a30c4a515a9a1458eaa37967d3ef2340401779833e7fafc0fa14"
+    },
+    {
+      "asset_id": "study-bridge:e1e857fdc0a7a381458f6d50",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 3,
+      "n_p_observations": 3,
+      "observation_geometry_id": "track:ASCENDING:146:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:e1e857fdc0a7a381458f6d50|track:ASCENDING:146:IW1",
+      "support_reference_sha256": "75cb251073cfe99e48f8d8546645b45dbd18a1af57e7fd7ea02514dc1958248b"
+    },
+    {
+      "asset_id": "study-bridge:e32c1fca6d9a50a61fc9104c",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 29,
+      "n_p_observations": 29,
+      "observation_geometry_id": "track:DESCENDING:139:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:e32c1fca6d9a50a61fc9104c|track:DESCENDING:139:IW1",
+      "support_reference_sha256": "4ef2a60f0c3d49cc008dd5d3b706c0b6d4ac9cb65f8f5dd2113d6a1dcb27e7da"
+    },
+    {
+      "asset_id": "study-bridge:e49be3e83e9c2d48a6d23caa",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 10,
+      "n_p_observations": 10,
+      "observation_geometry_id": "track:ASCENDING:146:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:e49be3e83e9c2d48a6d23caa|track:ASCENDING:146:IW2",
+      "support_reference_sha256": "dc124932d764b6b6fa4e831f002b82118a4078d2a6de97dbe1c52324c0f6c3ef"
+    },
+    {
+      "asset_id": "study-bridge:e623a71db99b3919d50b64de",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 13,
+      "n_p_observations": 13,
+      "observation_geometry_id": "track:ASCENDING:15:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:e623a71db99b3919d50b64de|track:ASCENDING:15:IW1",
+      "support_reference_sha256": "d560602158c4ba9f9a04c66e291142fc82e6cbb6d48c8f5234ac92ab05ff4e88"
+    },
+    {
+      "asset_id": "study-bridge:e9ac74c73d700a9d5ea7f08d",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 23,
+      "n_p_observations": 23,
+      "observation_geometry_id": "track:DESCENDING:139:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:e9ac74c73d700a9d5ea7f08d|track:DESCENDING:139:IW1",
+      "support_reference_sha256": "857f5e460298d6a11374e2f2470b54ce2d05405ce6d1bdc9e3316a4d0e7445e6"
+    },
+    {
+      "asset_id": "study-bridge:ea94277c8a199776e4911e4d",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 5,
+      "n_p_observations": 5,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:ea94277c8a199776e4911e4d|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "d7001e1e66d69b9325050e5336c62152a923803ffb10c4a555f6f23f7eeacac6"
+    },
+    {
+      "asset_id": "study-bridge:ead53223c5e834f2e00c2473",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 18,
+      "n_p_observations": 18,
+      "observation_geometry_id": "track:DESCENDING:95:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:ead53223c5e834f2e00c2473|track:DESCENDING:95:IW2",
+      "support_reference_sha256": "ab47eb6137e865d62828297038f7b87f1bebb8e18c53d8ee8f84ce53bce7a489"
+    },
+    {
+      "asset_id": "study-bridge:eb85eacb4e13d1faff4c4a46",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 17,
+      "n_p_observations": 17,
+      "observation_geometry_id": "track:DESCENDING:139:IW3",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:eb85eacb4e13d1faff4c4a46|track:DESCENDING:139:IW3",
+      "support_reference_sha256": "23834acfa77094f4018538fed0a14c808e4e94280399f683136fb6259b8f5f05"
+    },
+    {
+      "asset_id": "study-bridge:eba2f0a7b54747174ef1e036",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 7,
+      "n_p_observations": 7,
+      "observation_geometry_id": "track:DESCENDING:139:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:eba2f0a7b54747174ef1e036|track:DESCENDING:139:IW2",
+      "support_reference_sha256": "9ac0d6d5efdaf7a1d6dc15ffea1d42cfe3259e2f68c545b28eadee0677daa18c"
+    },
+    {
+      "asset_id": "study-bridge:efbdc6e1f0e7f92609ad57cc",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 28,
+      "n_p_observations": 28,
+      "observation_geometry_id": "track:ASCENDING:146:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:efbdc6e1f0e7f92609ad57cc|track:ASCENDING:146:IW2",
+      "support_reference_sha256": "ad8a3f2e4b01f9ef6ca515df3019c3c28c23095227384df345859f352edb0a26"
+    },
+    {
+      "asset_id": "study-bridge:f0a046cae4d5405f45cee7e7",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 10,
+      "n_p_observations": 10,
+      "observation_geometry_id": "track:DESCENDING:139:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:f0a046cae4d5405f45cee7e7|track:DESCENDING:139:IW2",
+      "support_reference_sha256": "ae24b5f699f86ce83f53661c7b45c6e5646df07df4477f62c956b2d074388368"
+    },
+    {
+      "asset_id": "study-bridge:f0cebcaac9b3467b62c19b14",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 10,
+      "n_p_observations": 10,
+      "observation_geometry_id": "track:DESCENDING:66:IW3",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:f0cebcaac9b3467b62c19b14|track:DESCENDING:66:IW3",
+      "support_reference_sha256": "0b9ef02b82bc0f4dc1740f2f11ababec42e56d356cf41803ef9e3a34f5da545f"
+    },
+    {
+      "asset_id": "study-bridge:f2b3daa84708610582234d48",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 24,
+      "n_p_observations": 24,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:f2b3daa84708610582234d48|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "df005ad707df5cc3faecc7b7232131945238b64ef914dae222c1d915ca80e765"
+    },
+    {
+      "asset_id": "study-bridge:f4ab47365815209c9600beaf",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 12,
+      "n_p_observations": 12,
+      "observation_geometry_id": "track:DESCENDING:139:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:f4ab47365815209c9600beaf|track:DESCENDING:139:IW1",
+      "support_reference_sha256": "8d3687052c5515290e08bf33d61a724e4be96bed50f4248d06c1d06f53c95576"
+    },
+    {
+      "asset_id": "study-bridge:f5d199aa8dc57907835e4c28",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 8,
+      "n_p_observations": 8,
+      "observation_geometry_id": "track:ASCENDING:73:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:f5d199aa8dc57907835e4c28|track:ASCENDING:73:IW1",
+      "support_reference_sha256": "644911cd156c7bcfc335242d2c0586809e610f9ab6702008bc6d11eb221ac93c"
+    },
+    {
+      "asset_id": "study-bridge:f6a71746b2213f46de7f5eb0",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 6,
+      "n_p_observations": 6,
+      "observation_geometry_id": "track:DESCENDING:139:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:f6a71746b2213f46de7f5eb0|track:DESCENDING:139:IW1",
+      "support_reference_sha256": "f0141d72740106fa2e1cd6e5cb79008b5e8b688f78c8992e741dbac61ff2c0c2"
+    },
+    {
+      "asset_id": "study-bridge:f87b04c68ac69bd6d3d1c55c",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 19,
+      "n_p_observations": 19,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:f87b04c68ac69bd6d3d1c55c|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "a30b5d41e885e672404e4679c6c4d4ee0765cc6f3cdb8253dd53672a89a3e38c"
+    },
+    {
+      "asset_id": "study-bridge:f95687aa70da5c898334259c",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 10,
+      "n_p_observations": 10,
+      "observation_geometry_id": "track:DESCENDING:139:IW2",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:f95687aa70da5c898334259c|track:DESCENDING:139:IW2",
+      "support_reference_sha256": "75574d12350d3da715dc11212370eaac359badd77a56328d72483d48e330a202"
+    },
+    {
+      "asset_id": "study-bridge:fdb6e3f4b414249370788265",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 14,
+      "n_p_observations": 14,
+      "observation_geometry_id": "track:DESCENDING:139:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:fdb6e3f4b414249370788265|track:DESCENDING:139:IW1",
+      "support_reference_sha256": "3cb36aa381752cd3317837d66b93c207f8d76cead8368a63e65aa01aa2ec2e99"
+    },
+    {
+      "asset_id": "study-bridge:fe75e39587ca6ca88762590e",
+      "n_annotation_matches": 0,
+      "n_distinct_annotations": 18,
+      "n_p_observations": 18,
+      "observation_geometry_id": "track:ASCENDING:117:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:fe75e39587ca6ca88762590e|track:ASCENDING:117:IW1",
+      "support_reference_sha256": "c98b8ebe533fd296aeff1b8e108e6d1711b9539d6151ac4483bcb7b8b352e4a8"
+    },
+    {
+      "asset_id": "study-bridge:febce476754f431abcc2665a",
+      "n_annotation_matches": 1,
+      "n_distinct_annotations": 2,
+      "n_p_observations": 2,
+      "observation_geometry_id": "track:DESCENDING:66:IW1",
+      "physical_classification": "PHYSICAL_SUPPORT_VIOLATION",
+      "series_id": "study-bridge:febce476754f431abcc2665a|track:DESCENDING:66:IW1",
+      "support_reference_sha256": "80fd318e9f795cf5ed0e4066896bccb21cce11757a682b6839acfc0c506a0df5"
+    }
+  ],
+  "stale_file_count": 12,
+  "verified": {
+    "manifest_persistence_hashes": 186,
+    "materialized_observations": 16772,
+    "observation_records": 25887,
+    "p_observations": 3558,
+    "persistence_set_files": 198,
+    "railway_assets": 238,
+    "unique_persistence_series": 186
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "created": "2026-12-08",
+  "outcome_independence": {
+    "corrected_ocv_used": false,
+    "historical_ocv_used": false,
+    "historical_p_used": false,
+    "statement": "No strategy reads any A/D/F/gamma2/P/S value."
+  },
+  "schema": "railway-ocv-minimum-population-calibration-v1/sampling-strategies/1",
+  "seed": 20261208,
+  "stage_id": "RAILWAY_OCV_MINIMUM_POPULATION_CALIBRATION_V1",
+  "strategies": {
+    "A_SRS": {
+      "inclusion_probability": "n/N (known)",
+      "method": "uniform without replacement over all 238 assets",
+      "name": "Simple random sampling",
+      "population_inference": "supported with design-based variance",
+      "selection_inputs": [
+        "asset identity only"
+      ]
+    },
+    "B_MORPH_STRATIFIED": {
+      "inclusion_probability": "n_h/N_h within class (known)",
+      "method": "proportional allocation across 6 morphology classes with minimum one per class; simple random sample within class",
+      "name": "Morphology-stratified sampling",
+      "population_inference": "supported with stratification weights",
+      "selection_inputs": [
+        "morphology_class"
+      ]
+    },
+    "C_MORPH_LENGTH_STRATIFIED": {
+      "inclusion_probability": "n_cell/N_cell within cell (known)",
+      "method": "proportional allocation across non-empty morphology x length cells with minimum one per cell; simple random sample within cell",
+      "name": "Morphology and length-stratified sampling",
+      "population_inference": "supported with cell weights; requires n >= number of non-empty cells (24)",
+      "selection_inputs": [
+        "morphology_class",
+        "bridge_length_stratum"
+      ]
+    },
+    "D_BALANCED_MORPH_GEOMETRY": {
+      "inclusion_probability": "equal class allocation (known per stratum); requires analysis weights",
+      "method": "near-equal allocation across morphology classes, then length-cell allocation within class; verifies both orbit directions and relative orbits are represented",
+      "name": "Balanced morphology/geometry sampling",
+      "population_inference": "supported with analysis weights (disproportionate)",
+      "selection_inputs": [
+        "morphology_class",
+        "bridge_length_stratum",
+        "geometry"
+      ]
+    },
+    "E_COST_AWARE": {
+      "inclusion_probability": "NOT a simple probability sample; selection is cost-optimized and outcome-independent",
+      "method": "morphology x length allocation, then deterministic randomized greedy selection minimizing marginal new source products within each cell",
+      "name": "Cost-aware stratified sampling",
+      "population_inference": "exploratory only without explicit reweighting; do not treat as design-based population inference",
+      "selection_does_not_read_ocv": true,
+      "selection_inputs": [
+        "morphology_class",
+        "bridge_length_stratum",
+        "source_product dependency set"
+      ]
+    }
+  }
+}

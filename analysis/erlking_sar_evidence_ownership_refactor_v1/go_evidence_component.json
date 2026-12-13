@@ -1,0 +1,51 @@
+{
+  "component": "erlking/sar/materializer.EvidenceStore",
+  "crash_reconcile": "Reconcile()",
+  "index_store": "erlking/internal/sar/productexecutor.EvidenceIndexStore",
+  "phases": [
+    "PREPARED",
+    "BUDGET_RESERVED",
+    "ARTIFACT_STAGED",
+    "ARTIFACT_VERIFIED",
+    "ARTIFACT_PUBLISHED",
+    "INDEX_COMMITTED",
+    "CHECKPOINT_SEALED",
+    "LEDGER_COMMITTED",
+    "TERMINAL"
+  ],
+  "schema": "erlking-evidence-ownership/component/1",
+  "source_files": {
+    "cmd/sar-executor/main.go": {
+      "bytes": 2781,
+      "sha256": "8ce4d45ff8b7ba6b50d5db97750b116a5a23f29d4e2c7efff46122f363baede4"
+    },
+    "internal/sar/productexecutor/evidenceindex.go": {
+      "bytes": 3463,
+      "sha256": "0d94384bbd1561ecbe51616c4cc185050eddcda7db991ed4cc5517201d4498b0"
+    },
+    "internal/sar/productexecutor/executor.go": {
+      "bytes": 8434,
+      "sha256": "82e0682adba3e102cc77ded7cf1acaf9ef6051bd77a0c5abe989eddc73dabaac"
+    },
+    "sar/materializer/evidence_store.go": {
+      "bytes": 19971,
+      "sha256": "a61f1d348f79d9669985ae2591383685057b8393230aefc7bde23e1dabfaa8f0"
+    },
+    "sar/materializer/evidence_store_test.go": {
+      "bytes": 4132,
+      "sha256": "451432af64a956d89f0ec2a4414b03f38fdb2c2c47d1884d391444887596ee66"
+    },
+    "sar/materializer/materialize.go": {
+      "bytes": 59999,
+      "sha256": "a159c1b407e19ba6159d1c4f2325a080f523e5558311e5b9b87184b7a35f1270"
+    },
+    "sar/materializer/sparse_artifact_producer.py": {
+      "bytes": 6252,
+      "sha256": "12e864e0d814ed96410de5133746a05eb56dfc071eb3c2628bc5e4cbac6043af"
+    },
+    "sar/materializer/sparse_capture.go": {
+      "bytes": 13504,
+      "sha256": "27edc9aad0fe99404b1ebfc2a33bb5bca85f78b8bd00b66995564fe4f544c6aa"
+    }
+  }
+}

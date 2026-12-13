@@ -1,0 +1,62 @@
+{
+  "class_representation": {
+    "ARCH": {
+      "all_assets": 50,
+      "full_ocv_assets": 41,
+      "qualified_assets": 47
+    },
+    "BEAM": {
+      "all_assets": 16,
+      "full_ocv_assets": 16,
+      "qualified_assets": 16
+    },
+    "BOX_GIRDER": {
+      "all_assets": 22,
+      "full_ocv_assets": 9,
+      "qualified_assets": 20
+    },
+    "FRAME": {
+      "all_assets": 50,
+      "full_ocv_assets": 38,
+      "qualified_assets": 45
+    },
+    "PLATE_GIRDER": {
+      "all_assets": 50,
+      "full_ocv_assets": 34,
+      "qualified_assets": 44
+    },
+    "TRUSS": {
+      "all_assets": 50,
+      "full_ocv_assets": 48,
+      "qualified_assets": 48
+    }
+  },
+  "complete_case_assets": 186,
+  "metric_presence": {
+    "presence_counts": {
+      "A|AVAILABLE|True": 3558,
+      "A|PARTIALLY_AVAILABLE|True": 3274,
+      "D|AVAILABLE|True": 3558,
+      "D|PARTIALLY_AVAILABLE|True": 3274,
+      "F|AVAILABLE|True": 3558,
+      "F|PARTIALLY_AVAILABLE|True": 3274,
+      "P|AVAILABLE|True": 3558,
+      "P|PARTIALLY_AVAILABLE|False": 3274,
+      "S|AVAILABLE|True": 3558,
+      "S|PARTIALLY_AVAILABLE|True": 3274,
+      "gamma2|AVAILABLE|True": 3558,
+      "gamma2|PARTIALLY_AVAILABLE|True": 3274
+    }
+  },
+  "notes": [
+    "Population B = AVAILABLE + PARTIALLY_AVAILABLE qualified masks.",
+    "Population C = AVAILABLE with all six dimensions.",
+    "P is not imputed for PARTIALLY_AVAILABLE observations."
+  ],
+  "population_a": 25887,
+  "population_b": 6832,
+  "population_b_available": 3558,
+  "population_b_partial": 3274,
+  "population_c": 3558,
+  "schema": "paper3-r2-population-eligibility/1"
+}

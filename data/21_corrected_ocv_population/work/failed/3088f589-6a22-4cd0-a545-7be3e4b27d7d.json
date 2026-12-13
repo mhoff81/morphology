@@ -1,0 +1,92 @@
+{
+  "limitation": "paper3realslc failed: paper3realslc: SOURCE_IDENTITY_MISMATCH IW2|VV: catalogue burst source is ambiguous",
+  "results": {
+    "bursts": [
+      {
+        "burst_id": "11627503",
+        "observation_count": 1,
+        "requirement_id": "req:d387feec66b66a7263b4924e",
+        "status": "SOURCE_RETRIEVAL_FAILED"
+      },
+      {
+        "burst_id": "11627504",
+        "observation_count": 0,
+        "requirement_id": "req:5066703cbff58cc1086ef1c2",
+        "status": "SOURCE_RETRIEVAL_FAILED"
+      },
+      {
+        "burst_id": "11627509",
+        "observation_count": 1,
+        "requirement_id": "req:2af2aba5635976c97d19836c",
+        "status": "SOURCE_RETRIEVAL_FAILED"
+      }
+    ],
+    "counts": {
+      "database_reads": 0,
+      "database_writes": 0,
+      "no_qualified_echo": 0,
+      "not_assessable": 2,
+      "observations_expected": 2,
+      "observations_reconciled": 2,
+      "ocv_available": 0,
+      "real_ocv_masks": 0,
+      "real_projected_supports": 0,
+      "source_requirements_expected": 3,
+      "source_requirements_reconciled": 3,
+      "support_available": 0
+    },
+    "database": {
+      "reads": 0,
+      "writes": 0
+    },
+    "observations": [
+      {
+        "OCV_status": "NOT_ASSESSABLE",
+        "acquisition_id": "acq:0e4712f49dd4db768ba62a6b",
+        "acquisition_time": "2025-12-12T05:25:01.380934Z",
+        "asset_id": "study-bridge:ce1ebdd450d252e943cf48ef",
+        "geometry_sha256": "68d1258031bae8c998513bd28a0e900ebee9965d3764ee56988fe31f24b16951",
+        "geometry_version_id": "temp:geometry/68d1258031bae8c9",
+        "mask_status": "NOT_ATTEMPTED",
+        "observation_geometry_id": "track:DESCENDING:168:IW2",
+        "orbit_direction": "DESCENDING",
+        "polarization": "VV",
+        "readiness_status": "BLOCKED_SOURCE_RETRIEVAL",
+        "relative_orbit": 168,
+        "subswath": "IW2",
+        "support_status": "NOT_ATTEMPTED",
+        "typed_limitation": "SOURCE_RETRIEVAL_FAILED: paper3realslc failed: paper3realslc: SOURCE_IDENTITY_MISMATCH IW2|VV: catalogue burst source is ambiguous"
+      },
+      {
+        "OCV_status": "NOT_ASSESSABLE",
+        "acquisition_id": "acq:0752066aef83f96eee0d75b4",
+        "acquisition_time": "2025-12-12T05:25:19.008633Z",
+        "asset_id": "study-bridge:6311f9ff37639fbbfcfcc481",
+        "geometry_sha256": "a4b58678682b27fce5d9a04bdffef06bcaf422034b8868535e5028788a582c1c",
+        "geometry_version_id": "temp:geometry/a4b58678682b27fc",
+        "mask_status": "NOT_ATTEMPTED",
+        "observation_geometry_id": "track:DESCENDING:168:IW3",
+        "orbit_direction": "DESCENDING",
+        "polarization": "VV",
+        "readiness_status": "BLOCKED_SOURCE_RETRIEVAL",
+        "relative_orbit": 168,
+        "subswath": "IW3",
+        "support_status": "NOT_ATTEMPTED",
+        "typed_limitation": "SOURCE_RETRIEVAL_FAILED: paper3realslc failed: paper3realslc: SOURCE_IDENTITY_MISMATCH IW2|VV: catalogue burst source is ambiguous"
+      }
+    ],
+    "source": {
+      "retrieved_bytes": 0,
+      "retrieved_source_sha256": "",
+      "slc_bytes_after_eviction": 0,
+      "source_product_id": "3088f589-6a22-4cd0-a545-7be3e4b27d7d",
+      "source_product_name": ""
+    },
+    "status": "FAILED",
+    "temporary": {
+      "complex_window_bytes_after_eviction": 0
+    }
+  },
+  "source_product_id": "3088f589-6a22-4cd0-a545-7be3e4b27d7d",
+  "status": "SOURCE_RETRIEVAL_FAILED"
+}

@@ -1,0 +1,202 @@
+{
+  "entrypoints": {
+    "bautzen": "paper2.ComputeBautzen(intensity, valid, context)",
+    "engine": "engine.New(...).Run(ctx, specs)",
+    "generic_s": "paper2.ComputeS(paper2.SInput)",
+    "legacy": "paper2.ComputeLegacy(mask, intensity, support)",
+    "railway": "paper2.ComputeRailway(mask, intensity, support, reference, context)"
+  },
+  "files": [
+    {
+      "lines": 89,
+      "path": "internal/atomicio/atomicio.go",
+      "sha256": "7cab6f485c89ada5e685a5d4b7e2f64f552f2be48d96c46470b98679c95570f8"
+    },
+    {
+      "lines": 68,
+      "path": "internal/atomicio/atomicio_test.go",
+      "sha256": "3272834f82af9e2b94a699ebd894a6d5a3656cac93e86bd5acc3707e6ffa52b9"
+    },
+    {
+      "lines": 37,
+      "path": "internal/canon/canon.go",
+      "sha256": "eb8c1c8b790766ee9105a0e65fe7d8771457658a39fd63778919fe1646f53759"
+    },
+    {
+      "lines": 109,
+      "path": "internal/engine/checkpoint.go",
+      "sha256": "1868319f54d44582e1a1fbffa0699a1be2ece544920bfe8f6967ccdf9cbadf95"
+    },
+    {
+      "lines": 113,
+      "path": "internal/engine/checkpoint_engine.go",
+      "sha256": "f6893779d31afdedd5bdd0e1ac23c1d4162cb7009c645058a7dc5367bb6c8fa4"
+    },
+    {
+      "lines": 162,
+      "path": "internal/engine/compute.go",
+      "sha256": "10d7b62a546f738d480e03ab985ea9559479527b8e05856f07eac5a4aeecc19b"
+    },
+    {
+      "lines": 292,
+      "path": "internal/engine/concurrency_test.go",
+      "sha256": "efaaed5936c1d68cbc950e38a15dffd68147df609781e26a6a42243b29623b2d"
+    },
+    {
+      "lines": 73,
+      "path": "internal/engine/config.go",
+      "sha256": "d54484aee538bd448533bd1bc0f333f55b1a96d4510f7358b8fb1c2fb676d247"
+    },
+    {
+      "lines": 150,
+      "path": "internal/engine/engine.go",
+      "sha256": "45916f7fc007ba8f3fbe5f69a5e5249da029f93a20c31517e5f625cf40e6afe5"
+    },
+    {
+      "lines": 146,
+      "path": "internal/engine/engine_internal_test.go",
+      "sha256": "ec853eb2667df35b3c81036c3a8f4af1dad8664e92c51e7a57a190e6336d74bb"
+    },
+    {
+      "lines": 220,
+      "path": "internal/engine/engine_test.go",
+      "sha256": "bf7aaeba7a0a2451ff52b956f17585d40d09b8d6559938f08a7d7281d0886b45"
+    },
+    {
+      "lines": 34,
+      "path": "internal/engine/failure.go",
+      "sha256": "b5709914b4b720e05782a16f2d92e81ccab482cf78e96b75e669015a8fce5431"
+    },
+    {
+      "lines": 208,
+      "path": "internal/engine/helpers_test.go",
+      "sha256": "6d9837e7f7fc8af4d6ebc2a88a57a89675127b668ce0e71f8de93da0dbeb719c"
+    },
+    {
+      "lines": 42,
+      "path": "internal/engine/identity.go",
+      "sha256": "e6a7efe48ffc826f68e3a1263c29f6fc5b1c277d4cb9b7a4e1455f8185b936e1"
+    },
+    {
+      "lines": 244,
+      "path": "internal/engine/persist.go",
+      "sha256": "c64f71c170b3fae2ee7ceae48d3a3c710cba8cc3d1cd7c481fab3474f47f9f4a"
+    },
+    {
+      "lines": 190,
+      "path": "internal/engine/railway_test.go",
+      "sha256": "3aa932b6ded4cb3aa784917df37d9597e3ad6c2ba5784fd7a27ebdf8b14d9a81"
+    },
+    {
+      "lines": 44,
+      "path": "internal/engine/state.go",
+      "sha256": "fc6257671da089cd408dc7371dfe1a5dffd8cf15f9e92060f9e6369511cf52c5"
+    },
+    {
+      "lines": 45,
+      "path": "internal/engine/stats.go",
+      "sha256": "7540ad0cb847387d2d9aacc49b0db6cb053eee1abccc61811ca4076b3cb4c490"
+    },
+    {
+      "lines": 76,
+      "path": "internal/engine/store.go",
+      "sha256": "490cbedc011e1a8ff463b6addb0c3063c205726aff15f9aea0d22f5454051bbb"
+    },
+    {
+      "lines": 141,
+      "path": "internal/engine/types.go",
+      "sha256": "59289174210d74da6f0dcc7930568521d88653d89b9269c2b6474855229ede92"
+    },
+    {
+      "lines": 200,
+      "path": "internal/engine/workers.go",
+      "sha256": "970db7754f49c262dc7702b4516edb89ed31ff49755ac916adfbd8df46182054"
+    },
+    {
+      "lines": 242,
+      "path": "internal/paper2/bautzen.go",
+      "sha256": "0f84aed093bbfb853b21907d94b67a5c2bbcfbcf78e3619a350fd6472843cf97"
+    },
+    {
+      "lines": 124,
+      "path": "internal/paper2/golden_helpers_test.go",
+      "sha256": "9032461d096acf0c3ed717c5380a754f2387a769d972292dd59dbfa4b144658b"
+    },
+    {
+      "lines": 198,
+      "path": "internal/paper2/golden_test.go",
+      "sha256": "94eabb53f46b0b07fc1befaa75bd1ccaf357676113d3c834759fe318f2229a5f"
+    },
+    {
+      "lines": 78,
+      "path": "internal/paper2/legacy.go",
+      "sha256": "7e109fd4925152a5b8086ac583ec1233106fde7ef8b1b279d7c7e1761901d221"
+    },
+    {
+      "lines": 218,
+      "path": "internal/paper2/p.go",
+      "sha256": "489ac583780529f69e1be2d90990c2d1af033570714290ae33372142a240dbc2"
+    },
+    {
+      "lines": 148,
+      "path": "internal/paper2/p_compute.go",
+      "sha256": "a051c08b692508a374f93a8011baa5f3d54a31bfbb51d0d20e8bae5506542772"
+    },
+    {
+      "lines": 67,
+      "path": "internal/paper2/parameterization_fallbacks_test.go",
+      "sha256": "41bb67852b8815f2e96ee64dacc105871ba303741beed35718ee754bf298afbb"
+    },
+    {
+      "lines": 19,
+      "path": "internal/paper2/parameterization_meta_test.go",
+      "sha256": "b4a3a06fcb2d616e507184d9700af75d01c0bebfbcfc08fb35e11409c66ba89a"
+    },
+    {
+      "lines": 251,
+      "path": "internal/paper2/parameterization_test.go",
+      "sha256": "daadaf26e1fe57bccb2a2808fc3257c7c370954c9871db410b197aad5051630d"
+    },
+    {
+      "lines": 52,
+      "path": "internal/paper2/railway.go",
+      "sha256": "92a10edf881625c55bb6c26a99c867ea8b2ef22ee9905e6c17eb8788ba71bd45"
+    },
+    {
+      "lines": 112,
+      "path": "internal/paper2/s_compute.go",
+      "sha256": "15085a0892b3ad8406048c2f0364e4c85f972accd603ba9ae31d2a6d44a757ab"
+    },
+    {
+      "lines": 236,
+      "path": "internal/paper2/s_contract.go",
+      "sha256": "7d60c9be7d8d61521ac18eeeab74e00e7ccb835e08a555dc21547150444b6515"
+    },
+    {
+      "lines": 153,
+      "path": "internal/support/support.go",
+      "sha256": "4750452c3eb95e2666e8dfcc405eee72f6ef23fc2bd6dc653d98fab8e3d6ef30"
+    },
+    {
+      "lines": 170,
+      "path": "internal/support/support_test.go",
+      "sha256": "b8df78bd6d98c3cad91fb3ecda67c7b8244f5bd966a4e5c0f30b5847253e8e6e"
+    }
+  ],
+  "frozen_engine_modified": false,
+  "go_directive": "1.24.4",
+  "max_file_lines": 292,
+  "module": "railwaysref",
+  "packages": [
+    "internal/paper2 (generic S contract and operator; P unchanged)",
+    "internal/engine (three bounded pools; parameterized S dispatch)",
+    "internal/support",
+    "internal/atomicio",
+    "internal/canon"
+  ],
+  "schema": "railway-s-reference-parameterization/implementation-inventory/1",
+  "stage_id": "RAILWAY_S_REFERENCE_PARAMETERIZATION_V1",
+  "total_files": 35,
+  "total_lines": 4751,
+  "versioned_copy_of": "RAILWAY_OCV_CORRECTED_PARALLEL_ENGINE_V1"
+}

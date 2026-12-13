@@ -1,0 +1,96 @@
+{
+  "TenantID": "tenant:paper3-morphology",
+  "AssetID": "study-bridge:0034b0309f6eecf58b7067f2",
+  "GeometryVersionID": "temp:geometry/ab071cd6a7bbc6be",
+  "ObservationGeometryID": "track:ASCENDING:117:IW1",
+  "AcquisitionID": "acq:120e024a8227f86ae5f4d33f",
+  "Timestamp": "2026-06-24T17:08:08.92848Z",
+  "ProfileID": "PEAK_MEDIAN_NUMPY_V1",
+  "ProfileVersion": "1",
+  "Mask": {
+    "MaskSHA256": "83ec8a2b357d2fdede70b20df042d850a29e479e9b144099729acb98497b1005",
+    "WindowSHA256": "fbb41aff3971df40edc78daca71dec6611f70956ac4f65dc173eade040cae43c",
+    "WindowRegistrationSHA256": "",
+    "SupportSHA256": "d10ecd63ecfbe0ec64b7397b68176e654e6b20c850f5cc7188d2a11b624d0e82"
+  },
+  "Gamma2": {
+    "Value": 0.03421220582369366,
+    "Present": true
+  },
+  "P": {
+    "Value": 0.225,
+    "Present": true
+  },
+  "sufficient_statistics": {
+    "schema": "erlking-ocv-sufficient-statistics/1",
+    "contract_id": "erlking-ocv-sufficient-statistics",
+    "contract_version": "1",
+    "tenant_id": "tenant:paper3-morphology",
+    "asset_id": "study-bridge:0034b0309f6eecf58b7067f2",
+    "geometry_version_id": "temp:geometry/ab071cd6a7bbc6be",
+    "observation_geometry_id": "track:ASCENDING:117:IW1",
+    "acquisition_id": "acq:120e024a8227f86ae5f4d33f",
+    "profile_id": "PEAK_MEDIAN_NUMPY_V1",
+    "profile_version": "1",
+    "mask_sha256": "83ec8a2b357d2fdede70b20df042d850a29e479e9b144099729acb98497b1005",
+    "window_sha256": "fbb41aff3971df40edc78daca71dec6611f70956ac4f65dc173eade040cae43c",
+    "support_sha256": "d10ecd63ecfbe0ec64b7397b68176e654e6b20c850f5cc7188d2a11b624d0e82",
+    "n_masked": 4,
+    "sum_real": 45,
+    "sum_imag": -123,
+    "sum_abs_squared": 125350,
+    "numeric_precision": "FLOAT64_IEEE754_BINARY64",
+    "summation_convention": "SEQUENTIAL_MASK_CELL_ROW_MAJOR_ASCENDING_NO_COMPENSATION",
+    "canonical_sha256": "ba4f6b5df3497b0731bc04b22654a9bb68b1ebe52385379d45cae3acd9af5572"
+  },
+  "D": {
+    "Value": 0.26666666666666666,
+    "Present": true
+  },
+  "F": {
+    "Value": 2,
+    "Present": true
+  },
+  "A": {
+    "Value": 4,
+    "Present": true
+  },
+  "S": {
+    "Value": 2.23606797749979,
+    "Present": true
+  },
+  "Status": "AVAILABLE",
+  "Limitations": [],
+  "ContractID": "erlking-ocv-observation",
+  "ContractVersion": "2",
+  "Implementation": "erlking-ocv-v2/1",
+  "CanonicalSHA256": "f062cc971459411fa8ea9c7137b57a0053b43725c9d106759eedb3172d6baa3e",
+  "Provenance": {
+    "Gamma2Convention": "GAMMA2_RAW_AND_FLOOR_CORRECTED_UNCLAMPED",
+    "PeakConvention": "GLOBAL_WINDOW_PEAK",
+    "PersistenceConvention": "MASK_CELL_FREQUENCY",
+    "Pattern": {
+      "OrbitDirection": "ASCENDING",
+      "RelativeOrbit": 117,
+      "Polarization": "VV"
+    },
+    "PixelSpacing": {
+      "RangeGroundM": 4.19650355837078,
+      "AzimuthSampleM": 13.93251,
+      "Present": true
+    },
+    "PersistenceContributing": [
+      "acq:00056c4f22b8252dc1c08b0e|8b25e09f05d345d63c28ea2e0e7444b966d67cf08aee50638aae3d4d7280c59a",
+      "acq:120e024a8227f86ae5f4d33f|83ec8a2b357d2fdede70b20df042d850a29e479e9b144099729acb98497b1005",
+      "acq:20ac6ba548b47b9a701d08bc|988f17f4cf04762900f7fa0867b53f31f15c3d738f0f5f93dfc7abe88e8db9d4",
+      "acq:36bfbfffad823544d986bba2|86e7a00fbaef99e0ac3fd94efd9aaf06382acaf9b98979ca4a949b5e757e8081",
+      "acq:7182bf0d857d852776720a13|cf759641586db174652780bbac2c7dc55478c351700ada5650633a071dce8342",
+      "acq:9d8f13f89dfe280518b0d08c|2c878655c7aae0e3b6dee363b33e444e1387a7f29df4df564cf53be970286b05",
+      "acq:acb6a249fc712145408fc331|73d8b4956f20344fd4dc578b699a5218463c7d81330146daf017455fb93051da",
+      "acq:da44fff12dd2db7daf0d333b|6a22cfb1505bea87759f5e74764c76c9afa1b24b0b49461a3bea3f226f0345f3",
+      "acq:e3d8cb98b0310dc7558b2eef|31af468fb3a8365074e72c5164105ee28f89d8a012c353d1de9770d47b570a1b",
+      "acq:f9c1741b22f992df88f8ef3c|26c70e7688b12c9bd14a5092ec03b6c611568ed42dcff82a54bbbb43428f454b"
+    ],
+    "PersistenceContributingSHA": "2e7e98bcaf460e156cad4260a22874863e1265bb3734a652af8b0d53eb65e22a"
+  }
+}

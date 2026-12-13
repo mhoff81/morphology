@@ -1,0 +1,77 @@
+{
+  "asset_applicability": "NOT_ESTABLISHED_FOR_RAILWAY",
+  "asset_independent_defaults": true,
+  "bautzen_background_region": "9x9 ROI minus 3x9 band (neighbour rows)",
+  "bautzen_thresholds": {
+    "contrast_detect": 1.5,
+    "k_local": 1.5,
+    "min_n_masked": 2,
+    "reference_fallback": 1.0
+  },
+  "configuration_correctness": "BAUTZEN_IMPLEMENTATION_DEFAULT",
+  "engine_canonical_sha256": "c75b8f7f0b9783b02f277c9aa384343b40f44512a1421d96ec0e873393d12814",
+  "engine_stage": "RAILWAY_OCV_CORRECTED_PARALLEL_ENGINE_V1",
+  "explicit_reference_geometry_input": false,
+  "fixed_chip_center_anchor": true,
+  "formula_correctness": "VALIDATED_FOR_BAUTZEN_BAND_PEAK",
+  "golden_parity": {
+    "all_match": true,
+    "coverage": "centered 3x9 band on 9x9/11x11/9x21 chips plus missing/invalid cases",
+    "does_not_establish": "railway or cross-asset reference geometry",
+    "establishes": "formula and Bautzen configuration only",
+    "fixtures": 12
+  },
+  "hard_coded_3x9": true,
+  "measurement_support_used_for_s": false,
+  "schema": "s-reference-geometry-audit/corrected-engine-s-audit/1",
+  "source": {
+    "anchor_expression": "anchorRow, anchorCol := rows/2, cols/2",
+    "anchor_line": 77,
+    "asset_applicability": "NOT_ESTABLISHED_FOR_RAILWAY",
+    "asset_geometry_input": false,
+    "configuration_correctness": "BAUTZEN_IMPLEMENTATION_DEFAULT",
+    "constants": {
+      "AnchorHalf": {
+        "line": 12,
+        "value": 4.0
+      },
+      "BandHalf": {
+        "line": 14,
+        "value": 1.0
+      },
+      "ColHalf": {
+        "line": 13,
+        "value": 4.0
+      },
+      "ContrastDetect": {
+        "line": 16,
+        "value": 1.5
+      },
+      "KLocal": {
+        "line": 15,
+        "value": 1.5
+      },
+      "MinNMasked": {
+        "line": 17,
+        "value": 2.0
+      },
+      "ReferenceFallback": {
+        "line": 18,
+        "value": 1.0
+      }
+    },
+    "engine_manifest_canonical": "c75b8f7f0b9783b02f277c9aa384343b40f44512a1421d96ec0e873393d12814",
+    "engine_manifest_manifest_sha256": "bc123a5029bf7a8afe6775501215850cde6f56173be27143b2563a9fa8b2524a",
+    "formula_correctness": "VALIDATED_FOR_BAUTZEN_BAND_PEAK",
+    "hard_coded_bautzen": true,
+    "implementation_inventory_sha256": "941fa4e3c9f3f417e88de5b31fc61e40af1c8c33b41de4273915fb4548c2e61f",
+    "reference_fallback_line": 108,
+    "reference_geometry_input": false,
+    "reference_region_parameters": [],
+    "signature": "func Shift(intensity [][]float64, valid [][]bool) (ShiftResult, error)",
+    "source_file": "code/internal/paper2/s.go",
+    "source_sha256": "941fa4e3c9f3f417e88de5b31fc61e40af1c8c33b41de4273915fb4548c2e61f",
+    "support_identity_used_in_s": true
+  },
+  "verdict": "The corrected Go engine is a faithful Bautzen 3x9 band-peak implementation. It accepts no asset reference geometry and does not consume the measurement-support cells for S, so it cannot represent an asset-specific S reference region."
+}

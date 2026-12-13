@@ -1,0 +1,27 @@
+{
+  "endurance_rerun_in_progress": true,
+  "final_status": "DONE_INTERRUPTED_STAGING_RESUME_HARDENED",
+  "gates": {
+    "G10_sparse_parity": "PASS",
+    "G11_no_blanket_delete": "PASS",
+    "G12_separate_parity_roots": "PASS",
+    "G1_partial_staging_detected": "PASS",
+    "G2_source_identity_safe_completeness": "PASS (marker)",
+    "G3_quarantine_under_ownership": "PASS (product-scoped)",
+    "G4_verified_sources_retained": "PASS",
+    "G5_missing_sources_refetched": "PASS",
+    "G6_evidence_reconcile": "PASS (journal/reservations)",
+    "G7_idempotent_resume": "PASS",
+    "G8_abort_resume_drill": "PASS",
+    "G9_scientific_parity": "PASS"
+  },
+  "schema": "erlking-staging-resume/validation/1",
+  "stage": "ERLKING_SAR_INTERRUPTED_STAGING_RESUME_HARDENING_V1",
+  "tests": {
+    "git_diff_check": "PASS",
+    "go_build": "PASS",
+    "go_test_all": "PASS",
+    "go_test_race": "PASS",
+    "go_vet": "PASS"
+  }
+}

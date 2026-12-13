@@ -1,0 +1,50 @@
+{
+  "P_series": {
+    "reason": "P finalization is pending; current snapshot is partial.",
+    "status": "NOT_ESTABLISHED"
+  },
+  "R1": {
+    "functional_tests": "PASS",
+    "reasons": [
+      "adapter from corrected OCV_COMPUTATION_STATUS/mask_status to historical OCV_status semantics",
+      "separate PROCESSING_PENDING from scientific missingness",
+      "handle mask_status NOT_ATTEMPTED as not assessable/eligibility",
+      "exclude S and do not use P as a substitute"
+    ],
+    "status": "READY_WITH_COMPATIBILITY_CHANGES"
+  },
+  "R2": {
+    "freeze_boundary_test": "FAIL_EXPECTED_MUTABLE_V2",
+    "functional_tests": "PASS",
+    "reasons": [
+      "exclude S from METRICS/SPATIAL_METRICS",
+      "treat P as pending/incompatible unless a finalized compatible series exists",
+      "apply computational and geometric eligibility filters",
+      "use asset-level weighting, not observation-independent bridges"
+    ],
+    "status": "READY_WITH_COMPATIBILITY_CHANGES"
+  },
+  "R3": {
+    "freeze_boundary_test": "FAIL_EXPECTED_MUTABLE_V2",
+    "functional_tests": "PASS",
+    "reasons": [
+      "exclude S outcome (corrected railway S is NOT_ASSESSABLE)",
+      "use asset-level A,D,F and preserve missing covariates",
+      "update freeze-boundary test expectations for new stage registry membership"
+    ],
+    "status": "READY_WITH_COMPATIBILITY_CHANGES"
+  },
+  "R4": {
+    "functional_tests": "PASS",
+    "reasons": [
+      "exclude S from SPATIAL_METRICS",
+      "treat P as pending unless finalized series are available",
+      "classify partial snapshots as PARTIAL_SERIES, not complete temporal histories",
+      "apply processing-pending separation"
+    ],
+    "status": "READY_WITH_COMPATIBILITY_CHANGES"
+  },
+  "final_scientific_conclusions_supported_by_this_snapshot": false,
+  "schema": "railway-ocv-r1-r4-pretest-v1/r1-r4-readiness/1",
+  "stage_id": "RAILWAY_OCV_R1_R4_PRETEST_V1"
+}

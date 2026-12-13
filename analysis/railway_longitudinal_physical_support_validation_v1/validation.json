@@ -1,0 +1,84 @@
+{
+  "acceptance": {
+    "all_pass": true,
+    "audit_execution_status": "PASS",
+    "gates": {
+      "G10_p_interpretation_separated_from_technical": true,
+      "G11_independent_validation_attempted": true,
+      "G12_no_frozen_scientific_modification": true,
+      "G13_deterministic_replay": true,
+      "G1_frozen_input_integrity": true,
+      "G2_correct_two_bridge_population": true,
+      "G3_acquisition_specific_geometry_verified": true,
+      "G4_intended_target_identity_established": true,
+      "G5_physical_support_reconstruction_completed": true,
+      "G6_all_pairs_longitudinal_comparison": true,
+      "G7_relative_geolocation_assessed": true,
+      "G8_height_layover_limitations_documented": true,
+      "G9_uncertainty_budget_complete_to_evidence": true
+    },
+    "physical_scatterer_identity_established": false,
+    "physical_support_validated": false,
+    "schema": "railway-longitudinal-physical-support-validation/acceptance/1"
+  },
+  "canonical_result_sha256": "f68bd384b6b1e6598119a0c6a3ead79118b7bbe302c001d026eb8af27c76107d",
+  "checks": {
+    "all_pairs": true,
+    "geometry": true,
+    "height_documented": true,
+    "independent": true,
+    "input_integrity": true,
+    "intended": true,
+    "no_frozen_modification": true,
+    "p_separated": true,
+    "population": true,
+    "reconstruction": true,
+    "relative_geolocation": true,
+    "replay": true,
+    "tests": true,
+    "uncertainty": true
+  },
+  "created": "2026-12-08",
+  "final_status": "DONE_PARTIAL_PHYSICAL_SUPPORT_VALIDATION",
+  "git_diff_check": {
+    "erlking_mvp": {
+      "output": "",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    "observability_platform": {
+      "output": "",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    "research_morphology": {
+      "output": "",
+      "returncode": 0,
+      "status": "PASS"
+    }
+  },
+  "input_integrity": "PASS",
+  "ocv_recomputed": false,
+  "p_recomputed": false,
+  "physical_attribution_validated": false,
+  "replay_status": "PASS",
+  "sar_downloaded": false,
+  "schema": "railway-longitudinal-physical-support-validation/validation/1",
+  "stage_id": "RAILWAY_LONGITUDINAL_PHYSICAL_SUPPORT_VALIDATION_V1",
+  "stage_registration": {
+    "additive_only": true,
+    "canonical": "f68bd384b6b1e6598119a0c6a3ead79118b7bbe302c001d026eb8af27c76107d",
+    "changed": false,
+    "historical_entries_modified": false,
+    "path": "/home/projects/erlking_mvp/paper3/scripts/_ocv_reproducibility.py"
+  },
+  "stage_registration_verification": {
+    "our_stage_pass": true,
+    "status": "PASS"
+  },
+  "status": "PASS",
+  "tests": {
+    "e2e_decoder_tests_pass": true,
+    "geometry_tests_pass": true
+  }
+}

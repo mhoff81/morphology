@@ -1,0 +1,30 @@
+{
+  "classification": "INVALID_SUPPORT_FOR_CURRENT_ACQUISITION_ANNOTATION",
+  "probe_after": {
+    "masks": 12,
+    "ocv": 6
+  },
+  "probe_before": {
+    "masks": 1,
+    "ocv": 0
+  },
+  "projection_mathematics_changed": false,
+  "root_cause": {
+    "code": [
+      "cmd/paper3realslc/materialize.go supportKey(assetID, geometryVersionID, observationGeometryID)",
+      "cmd/paper3realslc/materialize.go reuseSupport does not compare cached annotation_sha256 with the current acquisition annotation"
+    ],
+    "defect": "SUPPORT_CACHE_KEY_OMITS_ACQUISITION_ANNOTATION",
+    "typed_limitation": "SUPPORT_ACQUISITION_MISMATCH",
+    "verified_by": "probe product 35d827ba: 1 mask/0 OCV before; 12 masks/6 OCV after empty read-support-index isolation"
+  },
+  "schema": "railway-v2-failure-recovery/support-failure-analysis/1",
+  "stage_id": "RAILWAY_V2_FAILURE_RECOVERY_V1",
+  "support_expansion_used": false,
+  "v2_support_accepted": 8898,
+  "v2_support_acquisition_mismatch": 5178,
+  "v2_support_incomplete": 2045,
+  "v2_support_not_attempted": 1387,
+  "v2_valid_empty_mask": 1893,
+  "v2_valid_support_and_mask": 1827
+}

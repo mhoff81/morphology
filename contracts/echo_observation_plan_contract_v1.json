@@ -1,0 +1,65 @@
+{
+  "schema": "paper3-echo-observation-plan-contract/1",
+  "contract_id": "paper3-echo-observation-plan",
+  "contract_version": "1.0.0",
+  "status": "FROZEN_FOR_PILOT",
+  "approval": {
+    "scope": "PILOT_ONLY",
+    "human_approved": false,
+    "full_run_requires": "APPROVED"
+  },
+  "study_id": "paper3-morphology-study-v1",
+  "created_at": "2026-11-23T14:49:03Z",
+  "observation_unit": "study asset x acquisition x selected track x selected burst set",
+  "one_canonical_observation_per_acquisition": true,
+  "plan_source": "frozen morphology sample + frozen observation_inventory.csv + frozen track_inventory.csv",
+  "upstream_contracts": {
+    "sample_freeze": "data/morphology/morphology_sample_freeze_v1.json",
+    "observation_inventory": "data/observations/observation_inventory.csv",
+    "track_inventory": "data/observations/track_inventory.csv",
+    "temporal_window": "paper3-temporal-window@1.0.0",
+    "track_selection": "paper3-track-selection@1.0.0",
+    "multi_burst": "paper3-burst-selection-multi-burst@1.0.0",
+    "paper2_processing": "paper3-paper2-echo-mask-processing@1.0.0"
+  },
+  "acquisition_filter": {
+    "study_asset_id_in_frozen_sample": true,
+    "track_equals_canonical_selection": true,
+    "temporal_window": "paper3-temporal-window@1.0.0",
+    "keep_no_intersecting_acquisitions": true,
+    "keep_multi_burst_acquisitions": true,
+    "never_remove_asset_on_processing_outcome": true
+  },
+  "plan_row_fields": [
+    "study_asset_id",
+    "structure_class",
+    "track_id",
+    "relative_orbit",
+    "orbit_direction",
+    "subswath",
+    "acquisition_id",
+    "acquisition_time",
+    "platform",
+    "burst_count_intersecting_asset",
+    "burst_ids",
+    "asset_intersection_status",
+    "temporal_window_id",
+    "inventory_status",
+    "canonical_plan_row_sha256"
+  ],
+  "freeze": {
+    "full_plan_artifact": "data/observations/observation_plan_v1.csv",
+    "pilot_plan_artifact": "data/observations/pilot_observation_plan_v1.csv",
+    "plan_freeze_artifact": "data/observations/observation_plan_freeze_v1.json",
+    "pilot_plan_freeze_artifact": "data/observations/pilot_observation_plan_freeze_v1.json",
+    "hash": "sha256",
+    "volatile_fields_excluded": [
+      "created_at",
+      "generated_at",
+      "execution_started_at"
+    ]
+  },
+  "sample_immutability": "The frozen morphology sample is used exactly as approved; no bridge is replaced or removed because of processing outcome.",
+  "processing_failure_does_not_select_next_ranked_bridge": true,
+  "canonical_result_sha256": "93ae6893ebefdb6a091e963d41c39830d36362c94726166fdf1c5b10700616c9"
+}

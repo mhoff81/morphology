@@ -1,0 +1,293 @@
+{
+  "class_accounting": {
+    "ARCH": {
+      "assets_with_full_ocv": 41,
+      "complete_feature_assets": 47,
+      "median_eligible_observations": 21.5,
+      "missing_feature_assets": 3,
+      "total_assets": 50
+    },
+    "BEAM": {
+      "assets_with_full_ocv": 16,
+      "complete_feature_assets": 16,
+      "median_eligible_observations": 27.0,
+      "missing_feature_assets": 0,
+      "total_assets": 16
+    },
+    "BOX_GIRDER": {
+      "assets_with_full_ocv": 9,
+      "complete_feature_assets": 20,
+      "median_eligible_observations": 38.5,
+      "missing_feature_assets": 2,
+      "total_assets": 22
+    },
+    "FRAME": {
+      "assets_with_full_ocv": 38,
+      "complete_feature_assets": 45,
+      "median_eligible_observations": 15.0,
+      "missing_feature_assets": 5,
+      "total_assets": 50
+    },
+    "PLATE_GIRDER": {
+      "assets_with_full_ocv": 34,
+      "complete_feature_assets": 44,
+      "median_eligible_observations": 15.5,
+      "missing_feature_assets": 6,
+      "total_assets": 50
+    },
+    "TRUSS": {
+      "assets_with_full_ocv": 48,
+      "complete_feature_assets": 48,
+      "median_eligible_observations": 35.5,
+      "missing_feature_assets": 2,
+      "total_assets": 50
+    }
+  },
+  "geometry_completeness": {
+    "ARCH": {
+      "complete": {
+        "direction_counts": {
+          "ASCENDING": 19,
+          "DESCENDING": 28
+        },
+        "median_incidence": 38.988105,
+        "n": 47,
+        "subswath_counts": {
+          "IW1": 25,
+          "IW2": 15,
+          "IW3": 7
+        }
+      },
+      "missing": {
+        "direction_counts": {
+          "UNAVAILABLE": 3
+        },
+        "median_incidence": null,
+        "n": 3,
+        "subswath_counts": {
+          "UNAVAILABLE": 3
+        }
+      }
+    },
+    "BEAM": {
+      "complete": {
+        "direction_counts": {
+          "ASCENDING": 12,
+          "DESCENDING": 4
+        },
+        "median_incidence": 39.028704000000005,
+        "n": 16,
+        "subswath_counts": {
+          "IW1": 5,
+          "IW2": 11
+        }
+      },
+      "missing": {
+        "direction_counts": {},
+        "median_incidence": null,
+        "n": 0,
+        "subswath_counts": {}
+      }
+    },
+    "BOX_GIRDER": {
+      "complete": {
+        "direction_counts": {
+          "ASCENDING": 7,
+          "DESCENDING": 13
+        },
+        "median_incidence": 39.064108,
+        "n": 20,
+        "subswath_counts": {
+          "IW1": 4,
+          "IW2": 16
+        }
+      },
+      "missing": {
+        "direction_counts": {
+          "UNAVAILABLE": 2
+        },
+        "median_incidence": null,
+        "n": 2,
+        "subswath_counts": {
+          "UNAVAILABLE": 2
+        }
+      }
+    },
+    "FRAME": {
+      "complete": {
+        "direction_counts": {
+          "ASCENDING": 20,
+          "DESCENDING": 25
+        },
+        "median_incidence": 33.710659,
+        "n": 45,
+        "subswath_counts": {
+          "IW1": 30,
+          "IW2": 10,
+          "IW3": 5
+        }
+      },
+      "missing": {
+        "direction_counts": {
+          "UNAVAILABLE": 5
+        },
+        "median_incidence": null,
+        "n": 5,
+        "subswath_counts": {
+          "UNAVAILABLE": 5
+        }
+      }
+    },
+    "PLATE_GIRDER": {
+      "complete": {
+        "direction_counts": {
+          "ASCENDING": 18,
+          "DESCENDING": 26
+        },
+        "median_incidence": 33.718447,
+        "n": 44,
+        "subswath_counts": {
+          "IW1": 31,
+          "IW2": 12,
+          "IW3": 1
+        }
+      },
+      "missing": {
+        "direction_counts": {
+          "UNAVAILABLE": 6
+        },
+        "median_incidence": null,
+        "n": 6,
+        "subswath_counts": {
+          "UNAVAILABLE": 6
+        }
+      }
+    },
+    "TRUSS": {
+      "complete": {
+        "direction_counts": {
+          "ASCENDING": 37,
+          "DESCENDING": 11
+        },
+        "median_incidence": 33.742426,
+        "n": 48,
+        "subswath_counts": {
+          "IW1": 34,
+          "IW2": 14
+        }
+      },
+      "missing": {
+        "direction_counts": {
+          "UNAVAILABLE": 2
+        },
+        "median_incidence": null,
+        "n": 2,
+        "subswath_counts": {
+          "UNAVAILABLE": 2
+        }
+      }
+    }
+  },
+  "high_low_availability": {
+    "high_availability": {
+      "balanced_accuracy": 0.5121615226878384,
+      "log_loss": 1.378250302398384,
+      "macro_f1": 0.4445700683984019,
+      "n": 108,
+      "per_class_counts": {
+        "ARCH": 22,
+        "BEAM": 7,
+        "BOX_GIRDER": 13,
+        "FRAME": 15,
+        "PLATE_GIRDER": 13,
+        "TRUSS": 38
+      }
+    },
+    "low_availability": {
+      "balanced_accuracy": 0.4474586106844171,
+      "log_loss": 1.2976851583241962,
+      "macro_f1": 0.42089405262779866,
+      "n": 112,
+      "per_class_counts": {
+        "ARCH": 25,
+        "BEAM": 9,
+        "BOX_GIRDER": 7,
+        "FRAME": 30,
+        "PLATE_GIRDER": 31,
+        "TRUSS": 10
+      }
+    }
+  },
+  "minimum_observation_sensitivity": {
+    "10": {
+      "M2": {
+        "balanced_accuracy": 0.2699504655831644,
+        "log_loss": 1.6879098208912062,
+        "macro_f1": 0.19476280018336092
+      },
+      "M3": {
+        "balanced_accuracy": 0.4918618602214593,
+        "log_loss": 1.420020948222772,
+        "macro_f1": 0.4555535147172094
+      },
+      "class_counts": {
+        "ARCH": 41,
+        "BEAM": 16,
+        "BOX_GIRDER": 20,
+        "FRAME": 38,
+        "PLATE_GIRDER": 37,
+        "TRUSS": 47
+      },
+      "n": 199
+    },
+    "2": {
+      "M2": {
+        "balanced_accuracy": 0.2879419191919192,
+        "log_loss": 1.688446612236472,
+        "macro_f1": 0.2099592937598512
+      },
+      "M3": {
+        "balanced_accuracy": 0.4814997804128239,
+        "log_loss": 1.3698370937077913,
+        "macro_f1": 0.4438779357897005
+      },
+      "class_counts": {
+        "ARCH": 46,
+        "BEAM": 16,
+        "BOX_GIRDER": 20,
+        "FRAME": 44,
+        "PLATE_GIRDER": 44,
+        "TRUSS": 48
+      },
+      "n": 218
+    },
+    "5": {
+      "M2": {
+        "balanced_accuracy": 0.2839285714285714,
+        "log_loss": 1.6833569471962664,
+        "macro_f1": 0.20117377625000551
+      },
+      "M3": {
+        "balanced_accuracy": 0.49763630089717054,
+        "log_loss": 1.3229866962684174,
+        "macro_f1": 0.45583652618135373
+      },
+      "class_counts": {
+        "ARCH": 46,
+        "BEAM": 16,
+        "BOX_GIRDER": 20,
+        "FRAME": 42,
+        "PLATE_GIRDER": 42,
+        "TRUSS": 48
+      },
+      "n": 214
+    }
+  },
+  "notes": [
+    "All 238 assets remain in population accounting; missing A/F/S/D vectors are not imputed.",
+    "Minimum observation thresholds were predeclared before evaluating classification performance.",
+    "High/low availability splits use the overall median eligible observation count.",
+    "Complete-feature assets are not assumed representative of their full class."
+  ],
+  "schema": "paper3-identifiability-selection-bias/1"
+}

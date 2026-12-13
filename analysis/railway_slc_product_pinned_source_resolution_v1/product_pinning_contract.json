@@ -1,0 +1,32 @@
+{
+  "contract": "PRODUCT_PINNED_SOURCE_V1",
+  "identity_fields": {
+    "acquisition_id": "plan observation acquisition_id",
+    "acquisition_timestamp": "plan observation acquisition_time",
+    "annotation_identity": "annotation/<swath>-slc-<pol>-*.xml sha256",
+    "burst_identity": "plan burst_id validated in pinned annotation",
+    "measurement_component_identity": "measurement/<swath>-slc-<pol>-*.tiff sha256",
+    "orbit_direction": "plan burst orbit_direction",
+    "polarization": "plan burst polarization",
+    "relative_orbit": "plan burst relative_orbit",
+    "source_product_id": "plan.source_product_id",
+    "source_product_manifest_identity": "manifest.safe sha256",
+    "source_product_name": "catalogue record ProductName / manifest",
+    "subswath": "plan burst subswath"
+  },
+  "infer_product_from_burst": false,
+  "missing_field_policy": "FAIL_CLOSED_OR_NOT_ESTABLISHED",
+  "resolution_order": [
+    "EXECUTION_PLAN",
+    "PRODUCT_RESOLUTION",
+    "PRODUCT_MANIFEST",
+    "MEASUREMENT_COMPONENT",
+    "ACQUISITION_ANNOTATION",
+    "BURST_SELECTION",
+    "NATIVE_WINDOW",
+    "SOURCE_PROVENANCE"
+  ],
+  "schema": "railway-slc-product-pinned-source/product-pinning-contract/1",
+  "stage_id": "RAILWAY_SLC_PRODUCT_PINNED_SOURCE_RESOLUTION_V1",
+  "substitute_product_name_for_identity": false
+}

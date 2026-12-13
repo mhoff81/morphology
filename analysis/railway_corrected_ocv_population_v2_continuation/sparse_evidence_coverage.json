@@ -1,0 +1,19 @@
+{
+  "EVIDENCE_MODE": "BEST_EFFORT",
+  "S_EVIDENCE_STATUS": "NOT_RETAINED_SCOPE_BOUNDED",
+  "S_reference_geometry_established": false,
+  "contract": "RAILWAY_S_SPARSE_INTENSITY_EVIDENCE_V1",
+  "coverage_fraction_of_tranche": 0.0,
+  "eligible_observations_in_tranche": 1827,
+  "future_s_coverage": "CONDITIONAL",
+  "interpolation_used": false,
+  "reason": "The pinned materializer evicts temporary complex windows before the continuation can run sparse intensity capture, and sparse capture is not wired into the pinned materializer. Under the frozen BEST_EFFORT contract this optional evidence failure does not invalidate corrected A/D/F/gamma2/P.",
+  "retained_artifacts": 0,
+  "retained_observations": 0,
+  "retention_domain": "EXACT_MEASUREMENT_SUPPORT_CELLS",
+  "retention_policy": "/home/projects/research/morphology/analysis/railway_s_sparse_intensity_evidence_v1/retention_policy.json",
+  "retention_policy_sha256": "3a6e8152e100f5e3895a1df60e7148fadeb8aef9e866e6477c0ac3cbc7d6bab5",
+  "schema": "railway-corrected-ocv-population-v2-continuation/sparse-evidence-coverage/1",
+  "stage_id": "RAILWAY_CORRECTED_OCV_POPULATION_V2_CONTINUATION",
+  "support_cells_are_approved_s_reference": false
+}

@@ -1,0 +1,184 @@
+{
+  "corrected_schema": {
+    "fields": [
+      {
+        "compatible": true,
+        "field": "asset_id",
+        "historical_consumer": "R1,R2,R3,R4",
+        "present": true
+      },
+      {
+        "compatible": true,
+        "field": "acquisition_id",
+        "historical_consumer": "R1,R2,R4",
+        "present": true
+      },
+      {
+        "compatible": true,
+        "field": "source_product_id",
+        "historical_consumer": "R1,R4",
+        "present": true
+      },
+      {
+        "compatible": true,
+        "field": "channel_identity",
+        "historical_consumer": "R1,R2,R4",
+        "present": true
+      },
+      {
+        "compatible": true,
+        "field": "acquisition_timestamp",
+        "historical_consumer": "R1,R4",
+        "present": true
+      },
+      {
+        "compatible": true,
+        "field": "support_identity",
+        "historical_consumer": "R1,R2,R3",
+        "present": false
+      },
+      {
+        "compatible": true,
+        "field": "mask_identity",
+        "historical_consumer": "R1,R2,R4",
+        "present": false
+      },
+      {
+        "compatible": "ADAPTER_REQUIRED",
+        "field": "qualification_status",
+        "historical_consumer": "R1,R2,R4",
+        "mapping": "raw OCV_status + mask_status -> historical OCV_status",
+        "present": true
+      },
+      {
+        "compatible": true,
+        "field": "A",
+        "historical_consumer": "R2,R3,R4",
+        "present": true
+      },
+      {
+        "compatible": true,
+        "field": "D",
+        "historical_consumer": "R2,R3,R4",
+        "present": true
+      },
+      {
+        "compatible": true,
+        "field": "F",
+        "historical_consumer": "R2,R3,R4",
+        "present": true
+      },
+      {
+        "compatible": true,
+        "field": "Gamma2",
+        "historical_consumer": "R2,R4",
+        "present": true
+      },
+      {
+        "compatible": false,
+        "field": "S",
+        "historical_consumer": "R2,R3,R4",
+        "policy": "S is null / NOT_ASSESSABLE and must be excluded from numerical R2-R4 calculations.",
+        "present": false
+      },
+      {
+        "compatible": "ADAPTER_REQUIRED",
+        "field": "P",
+        "historical_consumer": "R2,R4",
+        "policy": "P is only eligible for finalized technically compatible series; do not substitute historical P.",
+        "present": false
+      },
+      {
+        "compatible": true,
+        "field": "computational_validity",
+        "historical_consumer": "NEW",
+        "present": true
+      },
+      {
+        "compatible": true,
+        "field": "geometric_association",
+        "historical_consumer": "NEW",
+        "present": true
+      },
+      {
+        "compatible": true,
+        "field": "longitudinal_comparability",
+        "historical_consumer": "NEW",
+        "present": true
+      },
+      {
+        "compatible": true,
+        "field": "absolute_attribution",
+        "historical_consumer": "NEW",
+        "present": true
+      },
+      {
+        "compatible": true,
+        "field": "provenance",
+        "historical_consumer": "ALL",
+        "present": true
+      }
+    ],
+    "non_null_counts": {
+      "A": 947,
+      "D": 947,
+      "F": 947,
+      "Gamma2": 947,
+      "P": 0,
+      "S": 0
+    },
+    "null_semantics": "NULL_IS_NOT_ZERO",
+    "s_policy": "S excluded numerically; P only finalized compatible series"
+  },
+  "incompatible_fields_silently_mapped": false,
+  "per_consumer": {
+    "R1": {
+      "expected_input": "corrected_ocv_acquisitions.csv",
+      "functional_test_status": "PASS",
+      "required": [
+        "adapter from corrected OCV_COMPUTATION_STATUS/mask_status to historical OCV_status semantics",
+        "separate PROCESSING_PENDING from scientific missingness",
+        "handle mask_status NOT_ATTEMPTED as not assessable/eligibility",
+        "exclude S and do not use P as a substitute"
+      ],
+      "status": "READY_WITH_COMPATIBILITY_CHANGES"
+    },
+    "R2": {
+      "expected_input": "corrected_ocv_acquisitions.csv + asset signatures",
+      "freeze_boundary_test_status": "FAIL_EXPECTED_MUTABLE_V2",
+      "functional_test_status": "PASS",
+      "required": [
+        "exclude S from METRICS/SPATIAL_METRICS",
+        "treat P as pending/incompatible unless a finalized compatible series exists",
+        "apply computational and geometric eligibility filters",
+        "use asset-level weighting, not observation-independent bridges"
+      ],
+      "status": "READY_WITH_COMPATIBILITY_CHANGES"
+    },
+    "R3": {
+      "expected_input": "asset-level A,D,F,S outcomes + morphology/geometry",
+      "freeze_boundary_test_status": "FAIL_EXPECTED_MUTABLE_V2",
+      "functional_test_status": "PASS",
+      "required": [
+        "exclude S outcome (corrected railway S is NOT_ASSESSABLE)",
+        "use asset-level A,D,F and preserve missing covariates",
+        "update freeze-boundary test expectations for new stage registry membership"
+      ],
+      "status": "READY_WITH_COMPATIBILITY_CHANGES"
+    },
+    "R4": {
+      "expected_input": "corrected_ocv_acquisitions.csv temporal series",
+      "functional_test_status": "PASS",
+      "required": [
+        "exclude S from SPATIAL_METRICS",
+        "treat P as pending unless finalized series are available",
+        "classify partial snapshots as PARTIAL_SERIES, not complete temporal histories",
+        "apply processing-pending separation"
+      ],
+      "status": "READY_WITH_COMPATIBILITY_CHANGES"
+    }
+  },
+  "schema": "railway-ocv-r1-r4-pretest-v1/schema-compatibility/1",
+  "stage_id": "RAILWAY_OCV_R1_R4_PRETEST_V1",
+  "status": "READY_WITH_COMPATIBILITY_CHANGES"
+}

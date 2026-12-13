@@ -1,0 +1,23 @@
+{
+  "contract_id": "paper3-source-duplicate-grouping",
+  "contract_version": "1.0.0",
+  "created_at": "2026-11-23T14:34:07Z",
+  "identity_anchors": [
+    "source_snapshot_id",
+    "Streckennummer",
+    "Richtung",
+    "km_von_i",
+    "km_bis_i",
+    "canonical WGS84 geometry",
+    "full-record content discriminator"
+  ],
+  "notes": [
+    "This is not a physical-asset merge based on proximity or design.",
+    "Distinct co-located source records remain distinct canonical assets."
+  ],
+  "proximity_merge": false,
+  "rule": "BYTE_IDENTICAL_FULL_SOURCE_RECORDS_ARE_ONE_CANONICAL_ASSET",
+  "schema": "paper3-source-duplicate-grouping-contract/1",
+  "scope": "exact duplicate source records only",
+  "source_record_preservation": "Every source record keeps a unique source_record_id and is listed in morphology_population.source_bridge_ids."
+}

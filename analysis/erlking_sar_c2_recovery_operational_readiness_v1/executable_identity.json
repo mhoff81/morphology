@@ -1,0 +1,34 @@
+{
+  "binary": "/tmp/kilo/sar-executor",
+  "binary_sha256": "2a257d24c72849c3db66000fc328d9a80eb5e0a6c51f29d3eb950d739160171d",
+  "build_flags": [
+    "-trimpath"
+  ],
+  "c2_requires_explicit_flag": true,
+  "capabilities": [
+    "request_specific_product_id",
+    "native_materializer",
+    "global_compute_pool",
+    "global_persistence_pool",
+    "memory_admission",
+    "disk_admission",
+    "go_evidence_transactions",
+    "product_ownership_leases",
+    "checkpoint_resume",
+    "temporary_slc_lifecycle"
+  ],
+  "git_dirty": true,
+  "git_revision": "5be5f8661c41be8f14686828b97c54583983b73e",
+  "go_version": "go1.24.4",
+  "schema": "erlking-c2-operational/executable/1",
+  "source_hashes": {
+    "adapters/sentinel/safe_provider.go": "64f1914a0f68e9c6ef8b249aa0d347e2f40a382e2dda391b41888c35ff790396",
+    "cmd/sar-executor/main.go": "1e012b5e25d5dcc84998fb0612180a29678254232e8be5452b31bc5bd4bd8410",
+    "internal/sar/productexecutor/disk_preflight.go": "d65c9b2cd6020df3f2481d338d8f04ccd8da5694abf74ea8c6c99ca2ab5265bb",
+    "internal/sar/productexecutor/executor.go": "b475c448e3dd57891bbfe98bb8d7fe1850ae49807da66ae07c25f0196740eb7b",
+    "internal/sar/productexecutor/memory.go": "15d12e30a03c448ed1fd5733bc55e26b1a73aa00c1b8a84237aee0f4c7e044e0",
+    "internal/sar/productexecutor/run.go": "0e8a27842ce1ac6717d1d14a668c0828f6d9bbce71a9abeb2f87f70d80bee00c",
+    "sar/materializer/materialize.go": "bbba53b243a268472d86f95a7ce8f4c1922555df08b66e28ba2ad0084b0b8132"
+  },
+  "stage": "ERLKING_SAR_C2_RECOVERY_OPERATIONAL_READINESS_V1"
+}

@@ -1,0 +1,97 @@
+{
+  "categories": {
+    "CDSE_CREDENTIALS_REJECTED": {
+      "assets": 77,
+      "cause_class": "TRANSIENT_OPERATIONAL_FAILURE",
+      "earliest": "2026-12-09T06:02:13Z",
+      "failure_stage": "SOURCE_AUTHENTICATION",
+      "implementation_defect": false,
+      "latest": "2026-12-09T07:27:22Z",
+      "observations": 94,
+      "products": 13,
+      "recoverability": "RECOVERABLE_SOURCE_ACCESS",
+      "retry_count_observed": null
+    },
+    "CDSE_STATUS_500": {
+      "assets": 230,
+      "cause_class": "TRANSIENT_OPERATIONAL_FAILURE",
+      "earliest": "2026-12-09T06:03:00Z",
+      "failure_stage": "SOURCE_RETRIEVAL",
+      "implementation_defect": false,
+      "latest": "2026-12-09T07:25:50Z",
+      "observations": 959,
+      "products": 71,
+      "recoverability": "RECOVERABLE_SOURCE_ACCESS",
+      "retry_count_observed": null
+    },
+    "DISK_CAPACITY_INSUFFICIENT": {
+      "assets": 238,
+      "cause_class": "TRANSIENT_OPERATIONAL_FAILURE",
+      "earliest": "2026-12-09T14:35:42Z",
+      "failure_stage": "EXECUTION_RESOURCE_PREFLIGHT",
+      "implementation_defect": true,
+      "latest": "2026-12-09T17:42:03Z",
+      "observations": 12251,
+      "products": 1111,
+      "recoverability": "RECOVERABLE_TRANSIENT",
+      "retry_count_observed": null
+    },
+    "EMPTY_STDERR": {
+      "assets": 59,
+      "cause_class": "UNRESOLVED",
+      "earliest": "2026-12-09T14:24:19Z",
+      "failure_stage": "UNKNOWN",
+      "implementation_defect": false,
+      "latest": "2026-12-09T14:34:57Z",
+      "observations": 71,
+      "products": 8,
+      "recoverability": "RECOVERABILITY_NOT_ESTABLISHED",
+      "retry_count_observed": null
+    },
+    "PLAN_UNAVAILABLE": {
+      "assets": 40,
+      "cause_class": "UNRESOLVED",
+      "earliest": null,
+      "failure_stage": "PLAN_RESOLUTION",
+      "implementation_defect": false,
+      "latest": null,
+      "observations": 40,
+      "products": 1,
+      "recoverability": "RECOVERABILITY_NOT_ESTABLISHED",
+      "retry_count_observed": null
+    },
+    "SOURCE_IDENTITY_MISMATCH": {
+      "assets": 62,
+      "cause_class": "SOURCE_DATA_INVALID",
+      "earliest": "2026-12-08T16:51:05Z",
+      "failure_stage": "BURST_RESOLUTION",
+      "implementation_defect": false,
+      "latest": "2026-12-09T23:32:50Z",
+      "observations": 98,
+      "products": 16,
+      "recoverability": "NONRECOVERABLE_SOURCE_INVALID",
+      "retry_count_observed": null
+    },
+    "SOURCE_RETRIEVAL_FAILED": {
+      "assets": 1,
+      "cause_class": "TRANSIENT_OPERATIONAL_FAILURE",
+      "earliest": "2026-12-09T07:28:42Z",
+      "failure_stage": "SOURCE_RETRIEVAL",
+      "implementation_defect": false,
+      "latest": "2026-12-09T07:28:42Z",
+      "observations": 1,
+      "products": 1,
+      "recoverability": "RECOVERABLE_TRANSIENT",
+      "retry_count_observed": null
+    }
+  },
+  "disk_cascade": {
+    "failed_roots_retained_bytes": 8250567272,
+    "free_disk_bytes_at_failure": 1714077696,
+    "recovery_after_reclaim": "332 additional scientific products completed in original run",
+    "required_bytes": 2640850688,
+    "verified": true
+  },
+  "schema": "railway-v2-failure-recovery/failure-root-causes/1",
+  "stage_id": "RAILWAY_V2_FAILURE_RECOVERY_V1"
+}

@@ -1,0 +1,132 @@
+{
+  "P": {
+    "components": [
+      {
+        "classification": "MATHEMATICALLY_EQUIVALENT",
+        "component": "P numerator",
+        "historical": "counts of cells over accepted masks",
+        "note": "numerator form is the same; the populations differ",
+        "paper2": "counts of cells over D_majority"
+      },
+      {
+        "classification": "DIFFERENT",
+        "component": "P denominator",
+        "consequence": "historical P biased upward when a series contains empty-mask dates",
+        "historical": "len(accepted): available, compatible, non-empty masks only",
+        "paper2": "n_used = |D_majority| including empty majority-shape dates"
+      },
+      {
+        "classification": "DIFFERENT",
+        "component": "P eligibility",
+        "historical": "masks[0] must be available; !Available() masks are excluded",
+        "paper2": "eligible empty masks are in the temporal set"
+      },
+      {
+        "classification": "DIFFERENT",
+        "component": "P missingness",
+        "historical": "unavailable == excluded; no empty-available state exists",
+        "paper2": "ELIGIBLE_EMPTY_MASK contributes zero but remains in n_used"
+      },
+      {
+        "classification": "DIFFERENT",
+        "component": "P temporal aggregation",
+        "historical": "group by support SHA, window registration, rows, cols and pattern; incompatible masks are never pooled",
+        "paper2": "one asset/channel series with a majority chip shape; non-majority dates get P=null"
+      }
+    ],
+    "source": [
+      {
+        "file": "observability-platform/internal/evidence/ocv/profile/persistence.go",
+        "functions": [
+          "BuildPersistenceField",
+          "ApplyPersistence"
+        ],
+        "lines": "34-73, 90-106",
+        "sha256": "caaf3e40f3072d2089c266178327e620f6690f037099c1a33c568c3d712da526"
+      },
+      {
+        "file": "erlking_mvp/paper3/tools/go/cmd/paper3realslc/batch.go",
+        "functions": [
+          "groupSeries",
+          "persistBatch"
+        ],
+        "lines": "169-185",
+        "sha256": "ff525a50496ded23e6ad55491f598ad3aa1d8fb502451f8f3538239a1ff4eb8d"
+      }
+    ]
+  },
+  "S": {
+    "components": [
+      {
+        "classification": "DIFFERENT",
+        "component": "S peak domain",
+        "consequence": "a larger outside-band peak changes historical S but not Paper-2 S",
+        "historical": "GLOBAL_WINDOW_PEAK over the measurement support scan",
+        "paper2": "BAND_PEAK inside the fixed 3 x 9 deck band"
+      },
+      {
+        "classification": "DIFFERENT",
+        "component": "S mask domain",
+        "historical": "threshold over measurement support",
+        "paper2": "threshold inside the 3 x 9 deck band"
+      },
+      {
+        "classification": "IDENTICAL",
+        "component": "S normalization",
+        "historical": "Euclidean centroid-to-peak distance",
+        "paper2": "Euclidean centroid-to-peak distance"
+      },
+      {
+        "classification": "DIFFERENT",
+        "component": "S boundary behaviour",
+        "historical": "support/window boundary",
+        "paper2": "band boundary anchor-1..anchor+1"
+      }
+    ],
+    "source": [
+      {
+        "file": "observability-platform/internal/evidence/ocv/profile/metrics.go",
+        "functions": [
+          "ComputeMetrics"
+        ],
+        "lines": "76-85",
+        "sha256": "9b28d3ac60ce974f5b4f9e8893220907dffc6e4eefdf6f6ce1de5c69c2fcb818"
+      },
+      {
+        "file": "observability-platform/internal/evidence/ocv/profile/peakmedian.go",
+        "functions": [
+          "BuildMask"
+        ],
+        "lines": "105-150",
+        "sha256": "646b2c70ca7dd3fb89a16480b2cc90dacaa65192ec34aa5695bc307f09a04018"
+      },
+      {
+        "file": "observability-platform/internal/evidence/ocv/profile/builder.go",
+        "functions": [
+          "scanSupport"
+        ],
+        "lines": "94-112",
+        "sha256": "3b886863a0c271827419a7d43885d0c1e41c2ca3e33c630e5d93534a3e2ef773"
+      },
+      {
+        "file": "observability-platform/internal/evidence/ocv/profile/ids.go",
+        "functions": [
+          "PeakReferenceConvention"
+        ],
+        "lines": "72-78",
+        "sha256": "5b98e8779c6dbec44b6084cb18cd09af45f4ac2dce7f69477f444c8b4d029f6e"
+      }
+    ]
+  },
+  "created": "2026-12-08",
+  "historical_revision": {
+    "go_version": "go version go1.24.4 linux/amd64",
+    "observability_platform_head": "548d4ccdb83791f67e32ce2aa03547163d1d5a16",
+    "profile": "PEAK_MEDIAN_NUMPY_V1/1",
+    "profile_evidence": "frozen observation ProfileID PEAK_MEDIAN_NUMPY_V1",
+    "source_identity": "The current platform working tree is not assumed identical to the historical calculation revision. The exact persistence, peak, batch and materialize sources are hashed and match the frozen audit; the harness executes those sources.",
+    "working_tree_dirty": true
+  },
+  "schema": "paper2-ocv-formula-reference-historical-comparison/1",
+  "stage_id": "PAPER2_OCV_FORMULA_REFERENCE_V1"
+}

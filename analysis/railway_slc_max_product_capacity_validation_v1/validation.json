@@ -1,0 +1,86 @@
+{
+  "capacity_status": "MAX_PRODUCT_VALIDATED_WITH_LIMITS",
+  "checks": {
+    "backpressure": true,
+    "checkpoint_resume": true,
+    "consumer_inventory_complete": true,
+    "deterministic_replay": true,
+    "fresh_materialization_blocked": true,
+    "git_diff_check": true,
+    "go_suites": true,
+    "input_integrity": true,
+    "largest_product_identified": true,
+    "lifecycle_tests": true,
+    "morphology_tests": true,
+    "no_deletion_outside_root": true,
+    "no_frozen_modification": true,
+    "ownership_enforced": true,
+    "paper2_golden": true,
+    "payload_fully_verified": true,
+    "peak_disk_measured": true,
+    "peak_memory_measured": true,
+    "safety_reserve_maintained": true,
+    "scientific_regression_not_established": true,
+    "stage_tests": true,
+    "temporary_payload_evicted": true
+  },
+  "created": "2026-12-08",
+  "final_status": "BLOCKED_SOURCE_ACCESS",
+  "frozen_inputs_modified": false,
+  "full_population_reprocessing_executed": false,
+  "git_diff_check": {
+    "erlking_mvp": {
+      "output": "",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    "observability_platform": {
+      "output": "",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    "research_morphology": {
+      "output": "",
+      "returncode": 0,
+      "status": "PASS"
+    }
+  },
+  "go_suites": {
+    "engine": {
+      "go_test_output": "?   \trailwayocv/cmd/ocvbench\t[no test files]\n?   \trailwayocv/cmd/ocvdeterminism\t[no test files]\n?   \trailwayocv/cmd/ocvgolden\t[no test files]\nok  \trailwayocv/internal/atomicio\t(cached)\n?   \trailwayocv/internal/canon\t[no test files]\nok  \trailwayocv/internal/engine\t(cached)\nok  \trailwayocv/internal/paper2\t(cached)\nok  \trailwayocv/internal/support\t(cached)\n",
+      "go_test_pass": true,
+      "go_test_race_output": "?   \trailwayocv/cmd/ocvbench\t[no test files]\n?   \trailwayocv/cmd/ocvdeterminism\t[no test files]\n?   \trailwayocv/cmd/ocvgolden\t[no test files]\nok  \trailwayocv/internal/atomicio\t(cached)\n?   \trailwayocv/internal/canon\t[no test files]\nok  \trailwayocv/internal/engine\t(cached)\nok  \trailwayocv/internal/paper2\t(cached)\nok  \trailwayocv/internal/support\t(cached)\n",
+      "go_test_race_pass": true,
+      "go_vet_output": "",
+      "go_vet_pass": true
+    },
+    "s_param": {
+      "go_test_output": "ok  \trailwaysref/internal/atomicio\t(cached)\n?   \trailwaysref/internal/canon\t[no test files]\nok  \trailwaysref/internal/engine\t(cached)\nok  \trailwaysref/internal/paper2\t(cached)\nok  \trailwaysref/internal/support\t(cached)\n",
+      "go_test_pass": true,
+      "go_test_race_output": "ok  \trailwaysref/internal/atomicio\t(cached)\n?   \trailwaysref/internal/canon\t[no test files]\nok  \trailwaysref/internal/engine\t(cached)\nok  \trailwaysref/internal/paper2\t(cached)\nok  \trailwaysref/internal/support\t(cached)\n",
+      "go_test_race_pass": true,
+      "go_vet_output": "",
+      "go_vet_pass": true
+    }
+  },
+  "input_integrity": "PASS",
+  "materializer_attempt": {
+    "log_tail": "paper3realslc: SOURCE_IDENTITY_MISMATCH IW1|VV: catalogue burst source is ambiguous\n",
+    "returncode": 1,
+    "status": "FAILED"
+  },
+  "python_suites": {
+    "lifecycle_output": "..................                                                       [100%]\n=============================== warnings summary ===============================\n../../../../../../usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14\n  /usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.\n  The CallSpec2 alias will be removed in pytest 10.\n  Update imports to use CallSpec instead.\n  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed\n    from _pytest.python import CallSpec2\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n18 passed, 1 warning in 0.11s\n",
+    "lifecycle_tests_pass": true,
+    "morphology_output": "..............                                                           [100%]\n=============================== warnings summary ===============================\n../../../../../../usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14\n  /usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.\n  The CallSpec2 alias will be removed in pytest 10.\n  Update imports to use CallSpec instead.\n  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed\n    from _pytest.python import CallSpec2\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n14 passed, 1 warning in 1.02s\n",
+    "morphology_pass": true,
+    "paper2_golden_pass": true,
+    "paper2_output": "..............................................                           [100%]\n=============================== warnings summary ===============================\n../../../../../../usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14\n  /usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.\n  The CallSpec2 alias will be removed in pytest 10.\n  Update imports to use CallSpec instead.\n  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed\n    from _pytest.python import CallSpec2\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n46 passed, 1 warning in 0.16s\n",
+    "stage_tests_output": ".......                                                                  [100%]\n=============================== warnings summary ===============================\n../../../../../../usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14\n  /usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.\n  The CallSpec2 alias will be removed in pytest 10.\n  Update imports to use CallSpec instead.\n  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed\n    from _pytest.python import CallSpec2\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n7 passed, 1 warning in 0.04s\n",
+    "stage_tests_pass": true
+  },
+  "readiness_status": "NOT_READY",
+  "schema": "railway-slc-max-product-capacity/validation/1",
+  "stage_id": "RAILWAY_SLC_MAX_PRODUCT_CAPACITY_VALIDATION_V1",
+  "status": "PASS"
+}

@@ -1,0 +1,91 @@
+{
+  "durable_root": "/home/projects/research/morphology/analysis/railway_slc_max_product_capacity_validation_v1/results/max_product_durable",
+  "elapsed_seconds": 2.876,
+  "expected_consumers": 27,
+  "lifecycle": {
+    "cleanup": {
+      "bytes_released": 0,
+      "product_id": "37fefbfc-9d0b-4018-a8e3-5654f7837396",
+      "reason": "DURABLE_VERIFIED_AND_RELEASED",
+      "status": "CLEANED"
+    },
+    "consumer_count": 27,
+    "recovery": {
+      "orphans": [],
+      "products": {
+        "00322109-274e-451d-b326-de97f844000c": {
+          "active_consumers": [],
+          "durable_verified": true,
+          "pending_consumers": [],
+          "staging_present": false,
+          "state": "ALREADY_EVICTED"
+        },
+        "0378eb2a-739e-4b21-8597-feaade9c4ba4": {
+          "active_consumers": [],
+          "durable_verified": true,
+          "pending_consumers": [],
+          "staging_present": false,
+          "state": "ALREADY_EVICTED"
+        },
+        "045c0cee-2cef-4375-9635-0d2143799a52": {
+          "active_consumers": [],
+          "durable_verified": true,
+          "pending_consumers": [],
+          "staging_present": false,
+          "state": "ALREADY_EVICTED"
+        },
+        "11148a9c-3702-47cb-a278-d7ab26f91477": {
+          "active_consumers": [],
+          "durable_verified": true,
+          "pending_consumers": [],
+          "staging_present": false,
+          "state": "ALREADY_EVICTED"
+        },
+        "37fefbfc-9d0b-4018-a8e3-5654f7837396": {
+          "active_consumers": [],
+          "durable_verified": true,
+          "pending_consumers": [],
+          "staging_present": false,
+          "state": "ALREADY_EVICTED"
+        },
+        "4e7dffed-c7c6-49f1-86ec-75822983b1d6": {
+          "active_consumers": [],
+          "durable_verified": true,
+          "pending_consumers": [],
+          "staging_present": false,
+          "state": "ALREADY_EVICTED"
+        }
+      }
+    }
+  },
+  "log_tail": "paper3realslc: SOURCE_IDENTITY_MISMATCH IW1|VV: catalogue burst source is ambiguous\n",
+  "plan_path": "/home/projects/research/morphology/data/21_corrected_ocv_population/work/plans/37fefbfc-9d0b-4018-a8e3-5654f7837396.json",
+  "plan_product_content_length": 4500000000,
+  "product_id": "37fefbfc-9d0b-4018-a8e3-5654f7837396",
+  "product_name": "S1C_IW_SLC__1SDV_20260103T054114_20260103T054142_005735_00B76A_7645.SAFE",
+  "results_summary": {
+    "counts": null,
+    "source": null,
+    "status": null,
+    "temporary": null
+  },
+  "returncode": 1,
+  "sampling": {
+    "final_free_bytes": 12635361280,
+    "initial_free_bytes": 12635693056,
+    "initial_inodes_free": 8951610,
+    "min_free_bytes": 12635602944,
+    "peak_output_bytes": 0,
+    "peak_rss_hwm_kb": 16256,
+    "peak_rss_kb": 16256,
+    "peak_staging_bytes": 43650,
+    "peak_temp_bytes": 43650,
+    "peak_workspace_bytes": 0,
+    "sample_count": 6
+  },
+  "schema": "railway-slc-max-product/run/1",
+  "staging_bytes_after": 43650,
+  "status": "FAILED",
+  "timed_out": false,
+  "window_files_after": 0
+}

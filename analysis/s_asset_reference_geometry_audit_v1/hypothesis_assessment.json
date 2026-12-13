@@ -1,0 +1,27 @@
+{
+  "H1_3x9_is_bautzen_specific": {
+    "evidence": "Bautzen module derives 9 columns from 28.90 m / 3.37 m per px and 3 rows from fused deck edges; README says only the mask layer is swapped; other sites use the project-wide global echo rule.",
+    "result": "SUPPORTED"
+  },
+  "H2_general_s_does_not_require_3x9": {
+    "evidence": "Paper 2 defines centroid-to-reference-peak displacement; published sites use global-window peaks; the 3x9 band is a site configuration.",
+    "result": "SUPPORTED"
+  },
+  "H3_corrected_engine_embeds_bautzen_parameters": {
+    "evidence": "s.go hard-codes AnchorHalf=4, ColHalf=4, BandHalf=1, KLocal=1.5, ContrastDetect=1.5 and anchors at rows//2, cols//2 with no reference-geometry input.",
+    "result": "SUPPORTED"
+  },
+  "H4_historical_railway_uses_different_peak_convention": {
+    "evidence": "Population profile PEAK_MEDIAN_NUMPY_V1 returns GLOBAL_WINDOW_PEAK and selects the global maximum within the projected measurement support, not a band-local peak.",
+    "result": "SUPPORTED"
+  },
+  "H5_golden_fixtures_do_not_establish_cross_asset_applicability": {
+    "evidence": "All 12 fixtures use centered 3x9 bands on 9x9/11x11/9x21 chips (plus missing/invalid cases); no alternative reference geometry or asset-projected support is tested.",
+    "result": "SUPPORTED"
+  },
+  "H6_explicit_asset_reference_contract_required": {
+    "evidence": "No per-asset S reference region is stored; the frozen contract vocabulary conflates the Paper-2 3x9 band with the variable projected measurement support, and the corrected engine cannot accept one.",
+    "result": "SUPPORTED"
+  },
+  "schema": "s-reference-geometry-audit/hypothesis-assessment/1"
+}

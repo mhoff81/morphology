@@ -1,0 +1,37 @@
+{
+  "bridges": 238,
+  "canonical_population_id": "783e70a75258073c5e6532245e9d6f25c1052c2378288a39fc4190afd8d2070d",
+  "cohorts": {
+    "FROZEN": 16772,
+    "RECOVERED_NEW": 4874
+  },
+  "contracts": {
+    "observation": "erlking-ocv-observation/2",
+    "support": "erlking-ocv-projected-support/2",
+    "support_schema": "paper3-real-slc-support/1"
+  },
+  "indexes": {
+    "masks": "data/paper3_population/mask_index.json",
+    "morphology": "data/paper3_population/morphology_index.json",
+    "observations": "data/paper3_population/observation_index.json",
+    "supports": "data/paper3_population/support_index.json"
+  },
+  "limitations": [
+    "recovered conflicts excluded",
+    "partial recovery (unresolved products)",
+    "alternate source windows for recovered-new observations"
+  ],
+  "masks": 28731,
+  "missingness_preserved": true,
+  "observations": 21646,
+  "precedence": "frozen authoritative; recovered fills only new identities; conflicts preserved but excluded",
+  "recovery_conflicts": 4727,
+  "recovery_snapshot_id": "214b0ed7fd0f953617a04e49291ee1c0830fef879367ceae5a586f48ba9b7c2f",
+  "recovery_unresolved_products": 11,
+  "schema": "paper3-population/1",
+  "sources": {
+    "frozen": "data/21_corrected_ocv_population",
+    "recovered": "data/recovered_ocv_population"
+  },
+  "supports": 17803
+}

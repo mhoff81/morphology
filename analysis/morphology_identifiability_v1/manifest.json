@@ -1,0 +1,168 @@
+{
+  "analysis_id": "morphology_identifiability_v1",
+  "artifacts": {
+    "asset_features.csv": {
+      "bytes": 50351,
+      "sha256": "f5f649d34e685f668e829deae33e4216f4c76ac56829baef49521369077373b8"
+    },
+    "confusion_matrices.json": {
+      "bytes": 9528,
+      "sha256": "53944366112449d3c21d223da0f514e8e38aab31f2a922852b2259d5205c0a86"
+    },
+    "cv_folds.json": {
+      "bytes": 21860,
+      "sha256": "d7d800a073f948409a36d10fe65be378ae52b8f54bdc8e641d8e14c7cf1c3302"
+    },
+    "feature_contract.json": {
+      "bytes": 1960,
+      "sha256": "53b5fd849b116de7701df178658c98eb7360f8ab9640f85e2de9cb887e711b07"
+    },
+    "feature_contribution.json": {
+      "bytes": 57448,
+      "sha256": "a4e864301f8ed3f6e8116149955ae27dd9e242767cee522a18374a2b6857d64f"
+    },
+    "geometry_generalization.json": {
+      "bytes": 7732,
+      "sha256": "da62f8fd84e394bc49f03945fd3ba2c77a3f94f0a74feef66472c4ccb61a06c0"
+    },
+    "hypothesis_assessment.json": {
+      "bytes": 28704,
+      "sha256": "66614896a8a8b703469153b047940762539ad7261737e08f6dcb52492cba85f5"
+    },
+    "incremental_information.json": {
+      "bytes": 2340,
+      "sha256": "63e67a9f79c50609f78f968c736642bab1a294500b147a4ec5afcc0f7ecf1a41"
+    },
+    "input_inventory.json": {
+      "bytes": 7935,
+      "sha256": "a60c7f38b5498562c98270fe4b222279aa1f3377c102dedd5c1b6d60183573e3"
+    },
+    "model_results.json": {
+      "bytes": 216430,
+      "sha256": "6ad3192548e53e2932f7631d7310d6b9516051e632895bfb77075d5abe352e22"
+    },
+    "model_specifications.json": {
+      "bytes": 2567,
+      "sha256": "9ec6c9981af27b9fcbb461c70684194caab76603fbfc999926daf9cb1bf28b29"
+    },
+    "out_of_fold_predictions.csv": {
+      "bytes": 166518,
+      "sha256": "1110c5900e6b175a73a63bf605a26bfaeed68749eadf77bfb19ad8a091eb018f"
+    },
+    "permutation_tests.json": {
+      "bytes": 10279,
+      "sha256": "2d571d3413053be05ee07490cdc98ea0795e9169e9ab9360a1d88ac3a91cc1ea"
+    },
+    "population_eligibility.json": {
+      "bytes": 1468,
+      "sha256": "1c66a7494fad59f37e75080c2132dba6dd81685e974cd24f7d13d6773f79116a"
+    },
+    "probability_calibration.json": {
+      "bytes": 3589,
+      "sha256": "0fdc200ac28bf3a7dec5d860ee6b77eb8caaeec540b13d82be2735b95c973892"
+    },
+    "report.md": {
+      "bytes": 3256,
+      "sha256": "0789cc27c939de2bf41647c9f8e2ab98e970bf436ae7878bd52a8b148593cc60"
+    },
+    "selection_bias_analysis.json": {
+      "bytes": 6927,
+      "sha256": "b1a99585fb225de160b8c1ce36f3e5ea45829688f0919de823f49fa194a78ed8"
+    },
+    "validation.json": {
+      "bytes": 2827,
+      "sha256": "d43256c4a4ab235f57a3c73452bf6d1891284d1d7689ebdf98720f83e00af64e"
+    }
+  },
+  "canonical_result_sha256": "ed0acbd6fca505915f46c0f3be3ac3f3f24c99a86f37a4885c988dbecbb4f18d",
+  "counts": {
+    "assets": 238,
+    "classes": 6,
+    "complete_feature_assets": 220,
+    "inner_folds": 3,
+    "outer_folds": 5,
+    "permutations": 100
+  },
+  "figures": {
+    "fig01": {
+      "bytes": 15474,
+      "name": "fig01_class_and_feature_eligibility.svg",
+      "sha256": "71a3b6c3d43ac2401932bff4e8cfe8c2db53eaa248fe0c30fcd4aa7f86ed570f"
+    },
+    "fig02": {
+      "bytes": 80970,
+      "name": "fig02_feature_distributions.svg",
+      "sha256": "3f2007f22a3ad18381325ff0ad6f239383f2e6fcb414435c597120e264832e24"
+    },
+    "fig03": {
+      "bytes": 24829,
+      "name": "fig03_ocv_only_confusion.svg",
+      "sha256": "03b150b15b0f7e2a7f3c906e5f778be94ace1eba422209b63a43eed75cfabbbc"
+    },
+    "fig04": {
+      "bytes": 25288,
+      "name": "fig04_geometry_only_confusion.svg",
+      "sha256": "1dfc74b6aa20161ba38eb8b9c311acf47a1516ab03ef0dc22a34951477d30c63"
+    },
+    "fig05": {
+      "bytes": 23707,
+      "name": "fig05_combined_confusion.svg",
+      "sha256": "5159854132de090d4d89a53a2593a195bdb27595c3dc6bf7e36f3ad0cef4daf9"
+    },
+    "fig06": {
+      "bytes": 14427,
+      "name": "fig06_balanced_accuracy_comparison.svg",
+      "sha256": "c95057d1c82c3ae2ebd80dade5c83a415d609cd9006d0056d8efa37a95c0aa8e"
+    },
+    "fig07": {
+      "bytes": 13202,
+      "name": "fig07_macro_f1_top2.svg",
+      "sha256": "46673db4fceb51ed9f56cfa3272fb228029b00f5b5d19586c55ec250866fd71a"
+    },
+    "fig08": {
+      "bytes": 14980,
+      "name": "fig08_probability_calibration.svg",
+      "sha256": "6fae19241c0f96857a67689879b444c0ced1728cd11210b2ce38067f3fb4a91d"
+    },
+    "fig09": {
+      "bytes": 9665,
+      "name": "fig09_incremental_information.svg",
+      "sha256": "2753d1259842cd7724d7d68f97751ca6add1dd9454de8f33bd9130e684d86933"
+    },
+    "fig10": {
+      "bytes": 12699,
+      "name": "fig10_feature_ablation.svg",
+      "sha256": "62426304ef5e1ce6b3965b56a850989316ce60785abb85855bbb76410602d0e2"
+    },
+    "fig11": {
+      "bytes": 13771,
+      "name": "fig11_truss_box_confusion.svg",
+      "sha256": "721a557135c866c5021817c51a437f8c4fd803b0bb314707fe596ab7fc6ce451"
+    },
+    "fig12": {
+      "bytes": 29375,
+      "name": "fig12_geometry_stratified.svg",
+      "sha256": "52ce8ba7ef927a8867bbab5e9d90af369d015e65c7652aa9ac94fb0c4dc20ec3"
+    },
+    "fig13": {
+      "bytes": 26247,
+      "name": "fig13_permutation_nulls.svg",
+      "sha256": "74bf954b5aa811b3c2903afc11998d2b6688131cb60a922f92f01cc2aa4105a8"
+    }
+  },
+  "input": {
+    "feature_contract_sha256": "53b5fd849b116de7701df178658c98eb7360f8ab9640f85e2de9cb887e711b07",
+    "population_canonical_full_run_sha256": "55fe8e363477757a3e8747941805b39fc36c66e7742a6f20715df72cc32573c5",
+    "r1_canonical_result_sha256": "90cd0d0dcc035d579834c589b026c7ca87a09d7f7a1875e5b8b9643903c75ae2",
+    "r2_canonical_result_sha256": "e0f9c5a8d053a2d727abfd2ade710bb877283c4523f5089f76116f14c75ee2a8"
+  },
+  "manifest_sha256": "c60003c296940248614d8f93d8a795872e56ecbb29286a3750bda54bdfc4b250",
+  "paths": {
+    "platform_root": "/home/projects/observability-platform",
+    "population_root": "/home/projects/research/morphology/data/21_corrected_ocv_population",
+    "r1_root": "/home/projects/research/morphology/data/analysis/r1_observability_coverage_v1",
+    "r2_root": "/home/projects/research/morphology/data/analysis/r2_ocv_signatures_v1"
+  },
+  "schema": "paper3-morphology-identifiability-manifest/1",
+  "status": "PASS"
+}

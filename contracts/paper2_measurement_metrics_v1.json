@@ -1,0 +1,1538 @@
+{
+  "schema": "paper3-paper2-measurement-metrics-contract/1",
+  "contract_id": "paper2-observability-core-vector-measurement-metrics",
+  "contract_version": "1.0.1",
+  "status": "FROZEN",
+  "study_id": "paper3-morphology-study-v1",
+  "created_at": "2026-11-23T16:01:35Z",
+  "authoritative_implementation": {
+    "repository_logical_name": "observability-core-vector",
+    "repository_role": "sole semantic authority for Paper-2 measurement quantities",
+    "source_revision": "e2cd93d5fe4922c175f4215933125b8bc8d9c8f8",
+    "source_revision_date": "2026-11-08T06:33:37Z",
+    "source_revision_subject": "impact support ring and acqisition geometry to SDS",
+    "working_tree_clean_for_metric_sources": true,
+    "tracked_metric_sources_modified": false,
+    "untracked_files_outside_metric_sources": [
+      "code/lumo/lumo_D_bbox_decomposition.py",
+      "data/lumo/lumo_D_bbox_decomposition.csv",
+      "data/lumo/lumo_D_bbox_decomposition.json",
+      "data/lumo/lumo_D_bbox_decomposition.json.sha256",
+      "data/lumo/lumo_D_bbox_decomposition.md"
+    ],
+    "reference_mode": "neighbour",
+    "reference_mode_note": "The committed Paper-2 CSV uses the v1 neighbour-row reference. The ring mode exists in the same module but is not the committed reference.",
+    "source_files": {
+      "code/bautzen/bautzen_ocv_masks.py": {
+        "sha256": "9c63b5e89e1f51255c66f8e950bdb506da05f8be90de8cce292028a34ab796a7",
+        "role": "sole formula source for the Paper-2 deck-edge mask, ADSF, gamma2, house mask and persistence",
+        "functions": [
+          "anchor_of",
+          "reference_mask",
+          "largest_component",
+          "gamma2",
+          "house_mask",
+          "date_mask",
+          "add_persistence"
+        ]
+      },
+      "code/bautzen/bautzen_ocv_channels_csv.py": {
+        "sha256": "3122c3797bd9a6823e77dfd8a586aab950d051ccc1e6225a20a014ae2ebc943a",
+        "role": "committed channel-table assembly: applies the mask, gamma2 and persistence to each series and writes the reference CSV",
+        "functions": [
+          "build",
+          "_pixels_str",
+          "_ring_for"
+        ]
+      },
+      "code/bautzen/bautzen_ocv_stats.py": {
+        "sha256": "2f689f95cf5c10c97dbe9320d646db19be1f3141c2ff38365c78ff94608dbe00",
+        "role": "supporting statistical helpers and state labels; no ADSF/P/gamma2 formula",
+        "functions": [
+          "median_iqr",
+          "wilson"
+        ]
+      },
+      "code/bautzen/bautzen_ocv_core.py": {
+        "sha256": "34719a0190a418a95e546a1f4e8bccf0365731c68279d44fb025c89e2cc877cf",
+        "role": "dimension labels, series definitions and state metadata; no metric formula",
+        "functions": [
+          "geom_of",
+          "state_of",
+          "month_of"
+        ]
+      }
+    },
+    "reference_outputs": {
+      "data/bautzen/bautzen_ocv_channels.csv": {
+        "sha256": "32b2180cc28551ae85056c8b5994d6dedf02cc724353b2d130880230078c37fa",
+        "role": "immutable Paper-2 reference observations"
+      },
+      "data/bautzen/bautzen_ocv_channels_meta.json": {
+        "sha256": "115ebf82a235326c7a26f378fafafce3f046fb1dab6350eb7eb9e2a7ed1b81dc",
+        "role": "frozen reference mask-definition metadata"
+      },
+      "data/bautzen/bautzen_rects_asc_iw2.txt": {
+        "sha256": "8657db203cfca7e7324b498f515b377963cbab66bc9c8ad3bac6386542fb4ab5",
+        "role": "ASC bridge reference chips"
+      },
+      "data/bautzen/bautzen_rects_desc_iw3.txt": {
+        "sha256": "ea430cb8338f972fbe8313937ba5724b2f9fa68e5fde587fb2503f293c2ec021",
+        "role": "DESC bridge reference chips"
+      },
+      "data/bautzen/bautzen_rects_asc_ctrl_500m_east.txt": {
+        "sha256": "54da6d5f1d8d9cbecdfa62d04b46dc9390f7738a45002e5f60febd07700dc2c3",
+        "role": "ASC control reference chips"
+      },
+      "data/bautzen/bautzen_rects_ctrl_500m_east.txt": {
+        "sha256": "1653ba18064c91815910fd8a980e2b50b5c2cdc3941b09e620736e097c294751",
+        "role": "DESC control reference chips"
+      },
+      "data/bautzen/reference/bautzen_deck_edge_mask.json": {
+        "sha256": "bb1d78b8fff06c87ff4b739695844d6a1968e3722e1ba467105c27e0041094ea",
+        "role": "committed mask-reference observations"
+      },
+      "data/bautzen/reference/bautzen_deck_edge_state.json": {
+        "sha256": "f03e7014b0319125d16ab9bcec3155f4b0b82230c77dfe309baf0031952e0dab",
+        "role": "committed state-reference observations"
+      }
+    },
+    "reference_chip_shape": {
+      "ASC": [
+        80,
+        80
+      ],
+      "DESC": [
+        80,
+        80
+      ],
+      "anchor": "rows//2, cols//2"
+    },
+    "function_names": [
+      "anchor_of",
+      "reference_mask",
+      "largest_component",
+      "gamma2",
+      "house_mask",
+      "date_mask",
+      "add_persistence"
+    ],
+    "measurement_contract_canonical_hash_definition": "top-level canonical_result_sha256 and provenance/paper2_measurement_contract_identity_v1.json"
+  },
+  "band_domain": {
+    "definition": "the Paper-2 deck band: a 3 x 9 block at the chip anchor",
+    "anchor": "anchor_row = rows//2, anchor_col = cols//2",
+    "roi": "rows anchor-4..anchor+4 inclusive (9 rows), cols anchor-4..anchor+4 inclusive (9 cols)",
+    "band": "ROI rows at ANCHOR_HALF-BAND_HALF..ANCHOR_HALF+BAND_HALF (3 rows) x all 9 ROI columns",
+    "local_reference": "median(intensity over ROI minus band), 9x9 minus 3x9 = 54 cells; fallback 1.0 when zero",
+    "threshold": "mask_roi = band & (roi >= K_LOCAL * reference); K_LOCAL=1.5",
+    "constants": {
+      "ANCHOR_HALF": 4,
+      "COL_HALF": 4,
+      "BAND_HALF": 1,
+      "K_LOCAL": 1.5,
+      "MIN_N_MASKED": 2,
+      "CONTRAST_DETECT": 1.5
+    },
+    "paper3_mapping": "ADAPTER_REQUIRED",
+    "is_not": [
+      "the whole 9x9 ROI",
+      "the bridge footprint",
+      "the 30 m guard",
+      "the 200 m background annulus"
+    ],
+    "geometric_band": {
+      "definition": "the anchored 3 x 9 deck band",
+      "anchor": "anchor_row = rows//2, anchor_col = cols//2",
+      "rows": "anchor_row-1..anchor_row+1 (3 rows)",
+      "cols": "anchor_col-4..anchor_col+4 (9 columns)",
+      "maximum_pixels": 27,
+      "role": "candidate domain for local echo qualification only",
+      "is_gamma2_sample_population": false
+    },
+    "qualified_echo_mask": {
+      "definition": "m_t = band AND (intensity >= K_LOCAL * local_reference_median)",
+      "construction": "mask_roi = band & (roi >= 1.5 * median(ROI minus band)); full[ROI] = mask_roi",
+      "subset_boundary": "m_t is a subset of the geometric 3 x 9 band",
+      "role": [
+        "A/D/F/S mask",
+        "gamma2_band sample population",
+        "P own-mask population"
+      ],
+      "maximum_pixels": 27,
+      "is_gamma2_sample_population": true
+    },
+    "gamma2_band_sample_population": "QUALIFIED_ECHO_MASK_WITHIN_GEOMETRIC_BAND",
+    "geometric_band_is_sample_population": false,
+    "paper3_adapter_contract": {
+      "name": "PAPER3_SUPPORT_TO_PAPER2_BAND_ADAPTER",
+      "status": "VERIFIED",
+      "chain": [
+        "Paper-3 canonical bridge geometry",
+        "Paper-3 Measurement Support / Guard / Background",
+        "Paper-2-compatible chip and anchor adapter",
+        "3 x 9 geometric deck band",
+        "qualified deck-edge echo mask",
+        "A/D/F/S and gamma2_band",
+        "series-level P"
+      ],
+      "inputs": [
+        "study_asset_id",
+        "canonical track",
+        "burst grid and annotation",
+        "asset anchor"
+      ],
+      "outputs": [
+        "native burst chip",
+        "3 x 9 geometric band at chip centre",
+        "local neighbour reference",
+        "qualified echo mask"
+      ],
+      "invariants": [
+        "m_t subset geometric_band",
+        "n_band = n_masked",
+        "E_t subset measurement_support_* as recorded"
+      ],
+      "does_not_change": [
+        "thresholds",
+        "formulas",
+        "normalization",
+        "floor correction",
+        "null behaviour",
+        "ADSFP semantics",
+        "gamma2 semantics"
+      ],
+      "implementation": [
+        "_echo_geometry.native_chip_grid",
+        "_echo_io.S3BurstSource.fetch_chip",
+        "tools.rects_common.chip_geometry",
+        "tools.rects_common.chip_masks"
+      ],
+      "identity_note": "Paper-3 Measurement Support is the canonical bridge-geometry domain. The Paper-2 3 x 9 band is a chip-level candidate domain produced by this adapter; they are not claimed identical."
+    }
+  },
+  "house_domain": {
+    "definition": "global signal-based house/peak mask over the whole chip",
+    "thresholds": "intensity >= GAMMA2_PEAK_FRAC*peak AND intensity >= GAMMA2_MEDIAN_MULT*median(intensity); peak=max intensity; median=np.median(intensity)",
+    "min_pixels": 2,
+    "empty_rule": "if fewer than 2 pixels pass, the house mask is empty",
+    "constants": {
+      "GAMMA2_PEAK_FRAC": 0.3,
+      "GAMMA2_MEDIAN_MULT": 5.0,
+      "GAMMA2_MIN_MASKED": 2
+    },
+    "structural_attribution": false,
+    "is_not": [
+      "the bridge footprint",
+      "the deck band",
+      "the Paper-3 measurement support",
+      "a deck-edge statement"
+    ],
+    "paper3_mapping": "DIFFERENT: Paper-3 does not map the global house mask to measurement_support, guard, or background. It is an internal Paper-2 diagnostic.",
+    "changed": false,
+    "preserved": true
+  },
+  "metrics": {
+    "A": {
+      "symbol": "A",
+      "scientific_name": "Area — number of deck-edge pixels",
+      "formula": "A = n_masked = sum_{r,c} mask_roi[r,c]",
+      "implementation_reference": {
+        "file": "code/bautzen/bautzen_ocv_masks.py",
+        "function": "date_mask",
+        "lines": "307-342",
+        "assembly": "code/bautzen/bautzen_ocv_channels_csv.py:164-176"
+      },
+      "source_file_sha256": "9c63b5e89e1f51255c66f8e950bdb506da05f8be90de8cce292028a34ab796a7",
+      "inputs": [
+        "complex SLC chip",
+        "intensity = |z|^2",
+        "band domain",
+        "reference median"
+      ],
+      "domain": "3 x 9 anchored deck band (anchor = (rows//2, cols//2); rows anchor-1..anchor+1; cols anchor-4..anchor+4) inside a 9 x 9 ROI",
+      "normalization": "none (count)",
+      "constants": {
+        "K_LOCAL": 1.5,
+        "BAND_HALF": 1,
+        "COL_HALF": 4,
+        "ANCHOR_HALF": 4
+      },
+      "thresholds": {
+        "K_LOCAL": 1.5
+      },
+      "valid_range": "integer 0..27",
+      "unit": "pixels",
+      "empty_domain_semantics": "0",
+      "NO_ECHO_semantics": "0; has_mask is false",
+      "NOT_ASSESSABLE_semantics": "not produced by the metric function; Paper-3 status only",
+      "null_semantics": "never null; empty mask is A=0",
+      "dependencies": [
+        "band mask",
+        "nearest-neighbour reference"
+      ],
+      "notes": ""
+    },
+    "D": {
+      "symbol": "D",
+      "scientific_name": "Density — mask area divided by bounding-box area",
+      "formula": "D = n_masked / bbox_area; bbox_area = row_span * col_span; row_span = max(row)-min(row)+1; col_span = max(col)-min(col)+1 over the full-chip mask",
+      "implementation_reference": {
+        "file": "code/bautzen/bautzen_ocv_masks.py",
+        "function": "date_mask",
+        "lines": "343-361"
+      },
+      "source_file_sha256": "9c63b5e89e1f51255c66f8e950bdb506da05f8be90de8cce292028a34ab796a7",
+      "inputs": [
+        "n_masked",
+        "full-chip mask non-zero row/column bounds"
+      ],
+      "domain": "same deck-edge mask as A; bounding box in full-chip pixel coordinates",
+      "normalization": "area ratio",
+      "constants": {},
+      "thresholds": {},
+      "valid_range": "(0, 1] when n_masked>0; null otherwise",
+      "unit": "dimensionless",
+      "empty_domain_semantics": "null",
+      "NO_ECHO_semantics": "null",
+      "NOT_ASSESSABLE_semantics": "not produced by the metric function; Paper-3 status only",
+      "null_semantics": "null when n_masked=0 or bbox_area=0; never 0.0 as a substitute for undefined",
+      "dependencies": [
+        "A",
+        "mask bounding box",
+        "row_span",
+        "col_span"
+      ],
+      "notes": ""
+    },
+    "F": {
+      "symbol": "F",
+      "scientific_name": "Fragmentation — number of 8-connected mask components",
+      "formula": "F = n_components(mask_roi) using an 8-neighbourhood flood fill",
+      "implementation_reference": {
+        "file": "code/bautzen/bautzen_ocv_masks.py",
+        "function": "largest_component (returns (n_components, largest_size))",
+        "lines": "201-226"
+      },
+      "source_file_sha256": "9c63b5e89e1f51255c66f8e950bdb506da05f8be90de8cce292028a34ab796a7",
+      "inputs": [
+        "mask_roi"
+      ],
+      "domain": "deck-edge mask",
+      "normalization": "count",
+      "constants": {},
+      "thresholds": {},
+      "valid_range": "integer 0..A",
+      "unit": "components",
+      "empty_domain_semantics": "0",
+      "NO_ECHO_semantics": "0",
+      "NOT_ASSESSABLE_semantics": "not produced by the metric function; Paper-3 status only",
+      "null_semantics": "never null; empty mask is F=0",
+      "dependencies": [
+        "mask_roi"
+      ],
+      "notes": ""
+    },
+    "S": {
+      "symbol": "S",
+      "scientific_name": "Shift — distance from mask centroid to deck-band peak",
+      "formula": "S = hypot(centroid_row - band_peak_r, centroid_col - band_peak_c)",
+      "implementation_reference": {
+        "file": "code/bautzen/bautzen_ocv_masks.py",
+        "function": "date_mask",
+        "lines": "333-361"
+      },
+      "source_file_sha256": "9c63b5e89e1f51255c66f8e950bdb506da05f8be90de8cce292028a34ab796a7",
+      "inputs": [
+        "mask centroid (full-chip coordinates)",
+        "band peak = argmax intensity inside the band (full-chip coordinates)"
+      ],
+      "domain": "deck-edge mask and band; the peak is the brightest pixel inside the band, NOT the global chip peak",
+      "normalization": "Euclidean pixel distance",
+      "constants": {},
+      "thresholds": {},
+      "valid_range": "S >= 0 pixels; no explicit upper bound",
+      "unit": "pixels",
+      "empty_domain_semantics": "null",
+      "NO_ECHO_semantics": "null",
+      "NOT_ASSESSABLE_semantics": "not produced by the metric function; Paper-3 status only",
+      "null_semantics": "null when n_masked=0; never 0.0 as a substitute for undefined",
+      "dependencies": [
+        "mask centroid",
+        "band_peak_r",
+        "band_peak_c"
+      ],
+      "notes": "S remains the Paper-2 scalar and is not the Paper-3 Measurement Support domain"
+    },
+    "P": {
+      "symbol": "P",
+      "scientific_name": "Persistence — mean pixel frequency inside the own mask",
+      "formula": "P = mean_{p in m} freq[p]; freq[p] = (sum_{d in D_majority} m_d[p]) / n_used; D_majority = dates of the same series with the majority chip shape; n_used = |D_majority|; m is the own full-chip deck mask",
+      "implementation_reference": {
+        "file": "code/bautzen/bautzen_ocv_masks.py",
+        "function": "add_persistence",
+        "lines": "410-451",
+        "assembly": "code/bautzen/bautzen_ocv_channels_csv.py:186"
+      },
+      "source_file_sha256": "9c63b5e89e1f51255c66f8e950bdb506da05f8be90de8cce292028a34ab796a7",
+      "inputs": [
+        "full-chip deck masks of all dates of one series",
+        "chip shape of each date"
+      ],
+      "domain": "one series (Paper-2 bridge/control x ASC/DESC; Paper-3 study asset x canonical track); majority chip shape; own qualified deck-edge echo mask pixels",
+      "normalization": "per-pixel frequency in [0,1], then mean over the own mask",
+      "constants": {},
+      "thresholds": {
+        "P_frac_ge_50pct": 0.5,
+        "P_frac_ge_30pct": 0.3
+      },
+      "valid_range": "[0, 1] when defined",
+      "unit": "probability",
+      "empty_domain_semantics": "null",
+      "NO_ECHO_semantics": "null (no deck-edge pixel; no own mask to average over)",
+      "NOT_ASSESSABLE_semantics": "not computed; null",
+      "null_semantics": "null when the chip shape is not the majority shape or the own mask is empty; never 0.0",
+      "dependencies": [
+        "mask",
+        "shape",
+        "series membership",
+        "add_persistence"
+      ],
+      "notes": "P is a series-level temporal persistence, not an isolated-acquisition output. It uses the acquisition-specific qualified echo masks m_t. Empty-mask dates with the majority shape remain in the frequency-map denominator and contribute zero. An empty own mask or a non-majority chip shape gives P = null. Paper-3 may mark P as PENDING_SERIES_FINALIZATION until all planned acquisitions of the asset/track are terminal."
+    },
+    "P_frac_ge_50pct": {
+      "symbol": "P_frac_ge_50pct",
+      "scientific_name": "Fraction of own-mask pixels with persistence >= 50%",
+      "formula": "P_frac_ge_50pct = mean(freq[m] >= 0.5); denominator = |m| = number of own-mask pixels",
+      "implementation_reference": {
+        "file": "code/bautzen/bautzen_ocv_masks.py",
+        "function": "add_persistence",
+        "lines": "447-449"
+      },
+      "source_file_sha256": "9c63b5e89e1f51255c66f8e950bdb506da05f8be90de8cce292028a34ab796a7",
+      "inputs": [
+        "freq map",
+        "own-mask boolean array"
+      ],
+      "domain": "own-mask pixels of the same date; not all series pixels",
+      "normalization": "fraction of own-mask pixels, thresholded per pixel",
+      "constants": {},
+      "thresholds": {
+        "threshold": 0.5,
+        "comparison": ">="
+      },
+      "valid_range": "[0, 1] when defined",
+      "unit": "fraction",
+      "empty_domain_semantics": "null",
+      "NO_ECHO_semantics": "null",
+      "NOT_ASSESSABLE_semantics": "not computed; null",
+      "null_semantics": "null when the own mask is empty or the chip shape is not the majority shape; empty population is null, not 0/0",
+      "dependencies": [
+        "P frequency map",
+        "own mask"
+      ],
+      "notes": "Inclusive >= comparison. Denominator is the own-mask pixel count, not n_masked of other dates and not the chip area."
+    },
+    "P_frac_ge_30pct": {
+      "symbol": "P_frac_ge_30pct",
+      "scientific_name": "Fraction of own-mask pixels with persistence >= 30%",
+      "formula": "P_frac_ge_30pct = mean(freq[m] >= 0.3); denominator = |m| = number of own-mask pixels",
+      "implementation_reference": {
+        "file": "code/bautzen/bautzen_ocv_masks.py",
+        "function": "add_persistence",
+        "lines": "447-449"
+      },
+      "source_file_sha256": "9c63b5e89e1f51255c66f8e950bdb506da05f8be90de8cce292028a34ab796a7",
+      "inputs": [
+        "freq map",
+        "own-mask boolean array"
+      ],
+      "domain": "own-mask pixels of the same date; not all series pixels",
+      "normalization": "fraction of own-mask pixels, thresholded per pixel",
+      "constants": {},
+      "thresholds": {
+        "threshold": 0.3,
+        "comparison": ">="
+      },
+      "valid_range": "[0, 1] when defined",
+      "unit": "fraction",
+      "empty_domain_semantics": "null",
+      "NO_ECHO_semantics": "null",
+      "NOT_ASSESSABLE_semantics": "not computed; null",
+      "null_semantics": "null when the own mask is empty or the chip shape is not the majority shape; empty population is null, not 0/0",
+      "dependencies": [
+        "P frequency map",
+        "own mask"
+      ],
+      "notes": "Inclusive >= comparison. Denominator is the own-mask pixel count, not n_masked of other dates and not the chip area."
+    },
+    "gamma2_band_raw": {
+      "symbol": "gamma2_band_raw",
+      "scientific_name": "Complex coherence magnitude squared on the qualified deck-edge echo mask",
+      "formula": "gamma2_band_raw = |sum_{p in m_t} z_t[p]|^2 / (N * sum_{p in m_t} |z_t[p]|^2); m_t = qualified deck-edge echo mask within the 3 x 9 geometric band; N = n_band = |m_t| = n_masked",
+      "implementation_reference": {
+        "file": "code/bautzen/bautzen_ocv_masks.py",
+        "function": "gamma2",
+        "lines": "229-244",
+        "assembly": "code/bautzen/bautzen_ocv_channels_csv.py:162-172"
+      },
+      "source_file_sha256": "9c63b5e89e1f51255c66f8e950bdb506da05f8be90de8cce292028a34ab796a7",
+      "inputs": [
+        "complex SLC chip z_t",
+        "qualified deck-edge echo mask m_t"
+      ],
+      "domain": "the acquisition-specific qualified deck-edge echo mask inside the anchored 3 x 9 band; m_t subset band; NOT all 27 geometric band pixels",
+      "normalization": "ratio of coherent to total energy; raw finite-N value",
+      "constants": {},
+      "thresholds": {},
+      "valid_range": "[0, 1] when defined",
+      "unit": "dimensionless (coherence squared)",
+      "empty_domain_semantics": "raw=null and corrected=null with n_band preserved; n_band<2 or zero total energy",
+      "NO_ECHO_semantics": "n_band=0 and raw/corrected null; n_band is preserved",
+      "NOT_ASSESSABLE_semantics": "not computed; null",
+      "null_semantics": "raw=null and corrected=null; n_band is never null when a chip exists",
+      "dependencies": [
+        "complex chip",
+        "qualified deck-edge echo mask",
+        "n_band"
+      ],
+      "notes": "Call path: build -> date_mask -> full -> gamma2(z[full]). The actual mask argument is the qualified echo mask, not the geometric band. The geometric band only defines where pixels may qualify."
+    },
+    "gamma2_band_floor_corrected": {
+      "symbol": "gamma2_band_floor_corrected",
+      "scientific_name": "Finite-N floor-corrected qualified deck-band coherence",
+      "formula": "gamma2_band_floor_corrected = (N * gamma2_band_raw - 1) / (N - 1); no clipping",
+      "implementation_reference": {
+        "file": "code/bautzen/bautzen_ocv_masks.py",
+        "function": "gamma2",
+        "lines": "229-244",
+        "assembly": "code/bautzen/bautzen_ocv_channels_csv.py:162-172"
+      },
+      "source_file_sha256": "9c63b5e89e1f51255c66f8e950bdb506da05f8be90de8cce292028a34ab796a7",
+      "inputs": [
+        "gamma2_band_raw",
+        "N = n_band"
+      ],
+      "domain": "qualified deck-edge echo mask inside the anchored 3 x 9 band; same pixels as gamma2_band_raw",
+      "normalization": "finite-N incoherent floor 1/N is removed by the unbiased correction",
+      "constants": {
+        "floor_estimator": "1/N",
+        "correction": "(N*raw - 1)/(N - 1)",
+        "clipping": "none"
+      },
+      "thresholds": {},
+      "valid_range": "[-(1/(N-1)), 1] when defined; negative values retained",
+      "unit": "dimensionless (coherence squared)",
+      "empty_domain_semantics": "raw=null and corrected=null with n_band preserved; n_band<2 or zero total energy",
+      "NO_ECHO_semantics": "n_band=0 and raw/corrected null",
+      "NOT_ASSESSABLE_semantics": "not computed; null",
+      "null_semantics": "raw=null and corrected=null; n_band is never null when a chip exists",
+      "dependencies": [
+        "gamma2_band_raw",
+        "n_band"
+      ],
+      "notes": "Floor estimator 1/N; (N*raw-1)/(N-1); no clipping; negative values retained. The domain is the qualified echo mask m_t."
+    },
+    "gamma2_house_raw": {
+      "symbol": "gamma2_house_raw",
+      "scientific_name": "Complex coherence magnitude squared on the signal-based house mask",
+      "formula": "gamma2_house_raw = |sum_{p in house_mask} z[p]|^2 / (N * sum_{p in house_mask} |z[p]|^2); N = n_house",
+      "implementation_reference": {
+        "file": "code/bautzen/bautzen_ocv_masks.py",
+        "function": "gamma2",
+        "lines": "229-244",
+        "assembly": "code/bautzen/bautzen_ocv_channels_csv.py:162-172"
+      },
+      "source_file_sha256": "9c63b5e89e1f51255c66f8e950bdb506da05f8be90de8cce292028a34ab796a7",
+      "inputs": [
+        "complex SLC chip z",
+        "global signal-based house mask"
+      ],
+      "domain": "house mask over the whole chip: intensity >= 0.30*peak AND intensity >= 5.0*median(intensity); at least 2 pixels else empty",
+      "normalization": "ratio of coherent to total energy; raw finite-N value",
+      "constants": {
+        "GAMMA2_PEAK_FRAC": 0.3,
+        "GAMMA2_MEDIAN_MULT": 5.0,
+        "GAMMA2_MIN_MASKED": 2
+      },
+      "thresholds": {
+        "GAMMA2_PEAK_FRAC": 0.3,
+        "GAMMA2_MEDIAN_MULT": 5.0,
+        "GAMMA2_MIN_MASKED": 2
+      },
+      "valid_range": "[0, 1] when defined",
+      "unit": "dimensionless (coherence squared)",
+      "empty_domain_semantics": "raw=null and corrected=null with N preserved (n_band/n_house); N<2 or zero energy",
+      "NO_ECHO_semantics": "null when the selected domain is empty (N=0); N is still recorded",
+      "NOT_ASSESSABLE_semantics": "not computed; null",
+      "null_semantics": "raw=null and corrected=null; N (n_band/n_house) is never null",
+      "dependencies": [
+        "complex chip",
+        "house mask",
+        "n_house"
+      ],
+      "notes": "The house mask is signal-based and not structurally attributed; it is not the bridge footprint and gamma2_house is not a deck-edge statement."
+    },
+    "gamma2_house_floor_corrected": {
+      "symbol": "gamma2_house_floor_corrected",
+      "scientific_name": "Finite-N floor-corrected house-mask coherence",
+      "formula": "gamma2_house_floor_corrected = (N * gamma2_house_raw - 1) / (N - 1); no clipping",
+      "implementation_reference": {
+        "file": "code/bautzen/bautzen_ocv_masks.py",
+        "function": "gamma2",
+        "lines": "229-244",
+        "assembly": "code/bautzen/bautzen_ocv_channels_csv.py:162-172"
+      },
+      "source_file_sha256": "9c63b5e89e1f51255c66f8e950bdb506da05f8be90de8cce292028a34ab796a7",
+      "inputs": [
+        "gamma2_house_raw",
+        "N = n_house"
+      ],
+      "domain": "house mask; same pixels as gamma2_house_raw",
+      "normalization": "finite-N incoherent floor 1/N is removed by the unbiased correction",
+      "constants": {
+        "floor_estimator": "1/N",
+        "correction": "(N*raw - 1)/(N - 1)",
+        "clipping": "none"
+      },
+      "thresholds": {},
+      "valid_range": "[-(1/(N-1)), 1] when defined; negative values retained",
+      "unit": "dimensionless (coherence squared)",
+      "empty_domain_semantics": "raw=null and corrected=null with N preserved (n_band/n_house); N<2 or zero energy",
+      "NO_ECHO_semantics": "null when the selected domain is empty (N=0); N is still recorded",
+      "NOT_ASSESSABLE_semantics": "not computed; null",
+      "null_semantics": "raw=null and corrected=null; N (n_band/n_house) is never null",
+      "dependencies": [
+        "gamma2_house_raw",
+        "n_house"
+      ],
+      "notes": "Negative values are retained and mean 'below the finite-N noise floor', not negative coherence."
+    },
+    "n_band": {
+      "symbol": "n_band",
+      "scientific_name": "Number of complex samples in the qualified deck-edge echo mask",
+      "formula": "n_band = |{p : m_t[p] = true}| = n_masked",
+      "implementation_reference": {
+        "file": "code/bautzen/bautzen_ocv_masks.py",
+        "function": "gamma2",
+        "lines": "229-244",
+        "assembly": "code/bautzen/bautzen_ocv_channels_csv.py:162-172"
+      },
+      "source_file_sha256": "9c63b5e89e1f51255c66f8e950bdb506da05f8be90de8cce292028a34ab796a7",
+      "inputs": [
+        "qualified deck-edge echo mask m_t"
+      ],
+      "domain": "qualified deck-edge echo mask inside the anchored 3 x 9 band",
+      "normalization": "count",
+      "constants": {},
+      "thresholds": {},
+      "valid_range": "integer 0..27",
+      "unit": "samples",
+      "empty_domain_semantics": "0 when m_t is empty",
+      "NO_ECHO_semantics": "n_band = 0",
+      "NOT_ASSESSABLE_semantics": "not computed; null only if no chip exists",
+      "null_semantics": "never null when a chip exists",
+      "dependencies": [
+        "qualified deck-edge echo mask"
+      ],
+      "notes": "n_band is the number of pixels selected by the qualified echo mask, not the 27-pixel geometric band. The reference CSV has n_band == n_masked for all 142 rows.",
+      "invariant": "n_band = n_masked",
+      "n_band_equals_n_masked": true
+    },
+    "n_house": {
+      "symbol": "n_house",
+      "scientific_name": "Number of complex samples in the house-mask gamma2 domain",
+      "formula": "n_house = N = |{p : house_mask[p] = true}| = size(z[house_mask(intensity)])",
+      "implementation_reference": {
+        "file": "code/bautzen/bautzen_ocv_masks.py",
+        "function": "gamma2",
+        "lines": "229-244",
+        "assembly": "code/bautzen/bautzen_ocv_channels_csv.py:162-172"
+      },
+      "source_file_sha256": "9c63b5e89e1f51255c66f8e950bdb506da05f8be90de8cce292028a34ab796a7",
+      "inputs": [
+        "house mask",
+        "complex chip"
+      ],
+      "domain": "global signal-based house mask",
+      "normalization": "count",
+      "constants": {
+        "GAMMA2_PEAK_FRAC": 0.3,
+        "GAMMA2_MEDIAN_MULT": 5.0,
+        "GAMMA2_MIN_MASKED": 2
+      },
+      "thresholds": {
+        "GAMMA2_PEAK_FRAC": 0.3,
+        "GAMMA2_MEDIAN_MULT": 5.0,
+        "GAMMA2_MIN_MASKED": 2
+      },
+      "valid_range": "integer 0..chip cell count",
+      "unit": "samples",
+      "empty_domain_semantics": "0",
+      "NO_ECHO_semantics": "0 when the house mask is empty",
+      "NOT_ASSESSABLE_semantics": "not computed; null only if no chip exists",
+      "null_semantics": "never null when a chip exists",
+      "dependencies": [
+        "house mask"
+      ],
+      "notes": ""
+    },
+    "n_masked": {
+      "symbol": "n_masked",
+      "scientific_name": "Deck-edge mask count",
+      "formula": "n_masked = sum(mask_roi)",
+      "implementation_reference": {
+        "file": "code/bautzen/bautzen_ocv_masks.py",
+        "function": "date_mask",
+        "lines": "307-342"
+      },
+      "source_file_sha256": "9c63b5e89e1f51255c66f8e950bdb506da05f8be90de8cce292028a34ab796a7",
+      "inputs": [
+        "band domain",
+        "reference median"
+      ],
+      "domain": "3 x 9 anchored deck band",
+      "normalization": "count",
+      "constants": {
+        "K_LOCAL": 1.5
+      },
+      "thresholds": {
+        "K_LOCAL": 1.5
+      },
+      "valid_range": "integer 0..27",
+      "unit": "pixels",
+      "empty_domain_semantics": "0",
+      "NO_ECHO_semantics": "0",
+      "NOT_ASSESSABLE_semantics": "not produced",
+      "null_semantics": "never null",
+      "dependencies": [
+        "band domain"
+      ],
+      "notes": ""
+    },
+    "n_masked_house": {
+      "symbol": "n_masked_house",
+      "scientific_name": "Band-local house diagnostic count",
+      "formula": "n_masked_house = sum(band & (roi >= 0.30*band_peak) & (roi >= 5.0*band_median))",
+      "implementation_reference": {
+        "file": "code/bautzen/bautzen_ocv_masks.py",
+        "function": "date_mask",
+        "lines": "309-328"
+      },
+      "source_file_sha256": "9c63b5e89e1f51255c66f8e950bdb506da05f8be90de8cce292028a34ab796a7",
+      "inputs": [
+        "band values"
+      ],
+      "domain": "3 x 9 band",
+      "normalization": "count",
+      "constants": {
+        "GAMMA2_PEAK_FRAC": 0.3,
+        "GAMMA2_MEDIAN_MULT": 5.0
+      },
+      "thresholds": {
+        "GAMMA2_PEAK_FRAC": 0.3,
+        "GAMMA2_MEDIAN_MULT": 5.0
+      },
+      "valid_range": "integer 0..27",
+      "unit": "pixels",
+      "empty_domain_semantics": "0",
+      "NO_ECHO_semantics": "0",
+      "NOT_ASSESSABLE_semantics": "not produced",
+      "null_semantics": "never null",
+      "dependencies": [
+        "band values"
+      ],
+      "notes": "This is NOT the global house_mask count and NOT the house gamma2 domain."
+    },
+    "n_components": {
+      "symbol": "n_components",
+      "scientific_name": "Number of 8-connected mask components",
+      "formula": "n_components from largest_component(mask_roi)",
+      "implementation_reference": {
+        "file": "code/bautzen/bautzen_ocv_masks.py",
+        "function": "largest_component",
+        "lines": "201-226"
+      },
+      "source_file_sha256": "9c63b5e89e1f51255c66f8e950bdb506da05f8be90de8cce292028a34ab796a7",
+      "inputs": [
+        "mask_roi"
+      ],
+      "domain": "deck-edge mask",
+      "normalization": "count",
+      "constants": {},
+      "thresholds": {},
+      "valid_range": "integer 0..n_masked",
+      "unit": "components",
+      "empty_domain_semantics": "0",
+      "NO_ECHO_semantics": "0",
+      "NOT_ASSESSABLE_semantics": "not produced",
+      "null_semantics": "never null",
+      "dependencies": [
+        "mask_roi"
+      ],
+      "notes": ""
+    },
+    "largest_component": {
+      "symbol": "largest_component",
+      "scientific_name": "Largest 8-connected mask component size",
+      "formula": "largest_component = max component size from largest_component(mask_roi)",
+      "implementation_reference": {
+        "file": "code/bautzen/bautzen_ocv_masks.py",
+        "function": "largest_component",
+        "lines": "201-226"
+      },
+      "source_file_sha256": "9c63b5e89e1f51255c66f8e950bdb506da05f8be90de8cce292028a34ab796a7",
+      "inputs": [
+        "mask_roi"
+      ],
+      "domain": "deck-edge mask",
+      "normalization": "count",
+      "constants": {},
+      "thresholds": {},
+      "valid_range": "integer 0..n_masked",
+      "unit": "pixels",
+      "empty_domain_semantics": "0",
+      "NO_ECHO_semantics": "0",
+      "NOT_ASSESSABLE_semantics": "not produced",
+      "null_semantics": "never null",
+      "dependencies": [
+        "mask_roi"
+      ],
+      "notes": ""
+    },
+    "has_mask": {
+      "symbol": "has_mask",
+      "scientific_name": "Paper-2 deck-edge availability gate",
+      "formula": "has_mask = (n_masked >= MIN_N_MASKED) AND (band_contrast >= CONTRAST_DETECT)",
+      "implementation_reference": {
+        "file": "code/bautzen/bautzen_ocv_masks.py",
+        "function": "date_mask",
+        "lines": "331"
+      },
+      "source_file_sha256": "9c63b5e89e1f51255c66f8e950bdb506da05f8be90de8cce292028a34ab796a7",
+      "inputs": [
+        "n_masked",
+        "band_contrast"
+      ],
+      "domain": "deck-edge mask",
+      "normalization": "boolean conjunction",
+      "constants": {
+        "MIN_N_MASKED": 2,
+        "CONTRAST_DETECT": 1.5
+      },
+      "thresholds": {
+        "MIN_N_MASKED": 2,
+        "CONTRAST_DETECT": 1.5
+      },
+      "valid_range": "boolean",
+      "unit": "flag",
+      "empty_domain_semantics": "false",
+      "NO_ECHO_semantics": "false",
+      "NOT_ASSESSABLE_semantics": "not produced",
+      "null_semantics": "never null",
+      "dependencies": [
+        "A",
+        "band_contrast"
+      ],
+      "notes": ""
+    },
+    "band_contrast": {
+      "symbol": "band_contrast",
+      "scientific_name": "Median band intensity divided by the local reference median",
+      "formula": "band_contrast = median(band intensities) / ref; ref = median(ROI minus band), or 1.0 if zero",
+      "implementation_reference": {
+        "file": "code/bautzen/bautzen_ocv_masks.py",
+        "function": "date_mask",
+        "lines": "294-314"
+      },
+      "source_file_sha256": "9c63b5e89e1f51255c66f8e950bdb506da05f8be90de8cce292028a34ab796a7",
+      "inputs": [
+        "band intensities",
+        "neighbour-row reference"
+      ],
+      "domain": "3 x 9 band and 9 x 9 ROI minus band (54 cells)",
+      "normalization": "ratio",
+      "constants": {
+        "K_LOCAL": 1.5,
+        "ANCHOR_HALF": 4,
+        "COL_HALF": 4,
+        "BAND_HALF": 1
+      },
+      "thresholds": {
+        "K_LOCAL": 1.5
+      },
+      "valid_range": "[0, inf) when defined",
+      "unit": "ratio",
+      "empty_domain_semantics": "NaN/undefined only if ref<=0 (the code falls back to 1.0 when ref is zero)",
+      "NO_ECHO_semantics": "may be < 1.5",
+      "NOT_ASSESSABLE_semantics": "not produced",
+      "null_semantics": "never null when a chip exists",
+      "dependencies": [
+        "band",
+        "reference median"
+      ],
+      "notes": ""
+    },
+    "mask_rows": {
+      "symbol": "mask_rows",
+      "scientific_name": "Full-chip mask row count",
+      "formula": "mask_rows = full.shape[0]",
+      "implementation_reference": {
+        "file": "code/bautzen/bautzen_ocv_masks.py",
+        "function": "date_mask",
+        "lines": "283-316"
+      },
+      "source_file_sha256": "9c63b5e89e1f51255c66f8e950bdb506da05f8be90de8cce292028a34ab796a7",
+      "inputs": [
+        "chip shape"
+      ],
+      "domain": "full chip",
+      "normalization": "none",
+      "constants": {
+        "chips": "80 x 80 committed; variable Paper-3 native chips"
+      },
+      "thresholds": {},
+      "valid_range": "positive integer",
+      "unit": "pixels",
+      "empty_domain_semantics": "not applicable",
+      "NO_ECHO_semantics": "chip shape",
+      "NOT_ASSESSABLE_semantics": "not produced",
+      "null_semantics": "never null",
+      "dependencies": [
+        "chip"
+      ],
+      "notes": ""
+    },
+    "mask_cols": {
+      "symbol": "mask_cols",
+      "scientific_name": "Full-chip mask column count",
+      "formula": "mask_cols = full.shape[1]",
+      "implementation_reference": {
+        "file": "code/bautzen/bautzen_ocv_masks.py",
+        "function": "date_mask",
+        "lines": "283-316"
+      },
+      "source_file_sha256": "9c63b5e89e1f51255c66f8e950bdb506da05f8be90de8cce292028a34ab796a7",
+      "inputs": [
+        "chip shape"
+      ],
+      "domain": "full chip",
+      "normalization": "none",
+      "constants": {
+        "chips": "80 x 80 committed; variable Paper-3 native chips"
+      },
+      "thresholds": {},
+      "valid_range": "positive integer",
+      "unit": "pixels",
+      "empty_domain_semantics": "not applicable",
+      "NO_ECHO_semantics": "chip shape",
+      "NOT_ASSESSABLE_semantics": "not produced",
+      "null_semantics": "never null",
+      "dependencies": [
+        "chip"
+      ],
+      "notes": ""
+    },
+    "bbox_area": {
+      "symbol": "bbox_area",
+      "scientific_name": "Mask bounding-box area",
+      "formula": "bbox_area = row_span * col_span",
+      "implementation_reference": {
+        "file": "code/bautzen/bautzen_ocv_masks.py",
+        "function": "date_mask",
+        "lines": "343-361"
+      },
+      "source_file_sha256": "9c63b5e89e1f51255c66f8e950bdb506da05f8be90de8cce292028a34ab796a7",
+      "inputs": [
+        "mask row/column spans"
+      ],
+      "domain": "deck-edge mask",
+      "normalization": "pixel count",
+      "constants": {},
+      "thresholds": {},
+      "valid_range": "integer 0..chip cell count",
+      "unit": "pixels^2",
+      "empty_domain_semantics": "0",
+      "NO_ECHO_semantics": "0",
+      "NOT_ASSESSABLE_semantics": "not produced",
+      "null_semantics": "never null",
+      "dependencies": [
+        "row_span",
+        "col_span"
+      ],
+      "notes": ""
+    },
+    "row_span": {
+      "symbol": "row_span",
+      "scientific_name": "Mask row span",
+      "formula": "row_span = max(row)-min(row)+1",
+      "implementation_reference": {
+        "file": "code/bautzen/bautzen_ocv_masks.py",
+        "function": "date_mask",
+        "lines": "345-361"
+      },
+      "source_file_sha256": "9c63b5e89e1f51255c66f8e950bdb506da05f8be90de8cce292028a34ab796a7",
+      "inputs": [
+        "mask rows"
+      ],
+      "domain": "deck-edge mask",
+      "normalization": "pixel count",
+      "constants": {},
+      "thresholds": {},
+      "valid_range": "integer 0..mask_rows",
+      "unit": "pixels",
+      "empty_domain_semantics": "0",
+      "NO_ECHO_semantics": "0",
+      "NOT_ASSESSABLE_semantics": "not produced",
+      "null_semantics": "never null",
+      "dependencies": [
+        "mask"
+      ],
+      "notes": ""
+    },
+    "col_span": {
+      "symbol": "col_span",
+      "scientific_name": "Mask column span",
+      "formula": "col_span = max(col)-min(col)+1",
+      "implementation_reference": {
+        "file": "code/bautzen/bautzen_ocv_masks.py",
+        "function": "date_mask",
+        "lines": "345-361"
+      },
+      "source_file_sha256": "9c63b5e89e1f51255c66f8e950bdb506da05f8be90de8cce292028a34ab796a7",
+      "inputs": [
+        "mask columns"
+      ],
+      "domain": "deck-edge mask",
+      "normalization": "pixel count",
+      "constants": {},
+      "thresholds": {},
+      "valid_range": "integer 0..mask_cols",
+      "unit": "pixels",
+      "empty_domain_semantics": "0",
+      "NO_ECHO_semantics": "0",
+      "NOT_ASSESSABLE_semantics": "not produced",
+      "null_semantics": "never null",
+      "dependencies": [
+        "mask"
+      ],
+      "notes": ""
+    },
+    "centroid_row": {
+      "symbol": "centroid_row",
+      "scientific_name": "Mask centroid row (full-chip coordinates)",
+      "formula": "centroid_row = mean(row indices of nonzero mask_roi) + ROI row offset",
+      "implementation_reference": {
+        "file": "code/bautzen/bautzen_ocv_masks.py",
+        "function": "date_mask",
+        "lines": "333-336"
+      },
+      "source_file_sha256": "9c63b5e89e1f51255c66f8e950bdb506da05f8be90de8cce292028a34ab796a7",
+      "inputs": [
+        "mask_roi"
+      ],
+      "domain": "deck-edge mask",
+      "normalization": "mean",
+      "constants": {},
+      "thresholds": {},
+      "valid_range": "float within chip rows",
+      "unit": "pixels",
+      "empty_domain_semantics": "null",
+      "NO_ECHO_semantics": "null",
+      "NOT_ASSESSABLE_semantics": "not produced",
+      "null_semantics": "null when n_masked=0",
+      "dependencies": [
+        "mask_roi"
+      ],
+      "notes": ""
+    },
+    "centroid_col": {
+      "symbol": "centroid_col",
+      "scientific_name": "Mask centroid column (full-chip coordinates)",
+      "formula": "centroid_col = mean(col indices of nonzero mask_roi) + ROI column offset",
+      "implementation_reference": {
+        "file": "code/bautzen/bautzen_ocv_masks.py",
+        "function": "date_mask",
+        "lines": "333-336"
+      },
+      "source_file_sha256": "9c63b5e89e1f51255c66f8e950bdb506da05f8be90de8cce292028a34ab796a7",
+      "inputs": [
+        "mask_roi"
+      ],
+      "domain": "deck-edge mask",
+      "normalization": "mean",
+      "constants": {},
+      "thresholds": {},
+      "valid_range": "float within chip cols",
+      "unit": "pixels",
+      "empty_domain_semantics": "null",
+      "NO_ECHO_semantics": "null",
+      "NOT_ASSESSABLE_semantics": "not produced",
+      "null_semantics": "null when n_masked=0",
+      "dependencies": [
+        "mask_roi"
+      ],
+      "notes": ""
+    },
+    "band_peak_r": {
+      "symbol": "band_peak_r",
+      "scientific_name": "Brightest band pixel row",
+      "formula": "band_peak_r = row of argmax(intensity where band else -inf)",
+      "implementation_reference": {
+        "file": "code/bautzen/bautzen_ocv_masks.py",
+        "function": "date_mask",
+        "lines": "337-341"
+      },
+      "source_file_sha256": "9c63b5e89e1f51255c66f8e950bdb506da05f8be90de8cce292028a34ab796a7",
+      "inputs": [
+        "band intensities"
+      ],
+      "domain": "3 x 9 band",
+      "normalization": "argmax",
+      "constants": {},
+      "thresholds": {},
+      "valid_range": "integer within chip rows",
+      "unit": "pixels",
+      "empty_domain_semantics": "defined",
+      "NO_ECHO_semantics": "defined",
+      "NOT_ASSESSABLE_semantics": "not produced",
+      "null_semantics": "never null when a chip exists",
+      "dependencies": [
+        "band"
+      ],
+      "notes": ""
+    },
+    "band_peak_c": {
+      "symbol": "band_peak_c",
+      "scientific_name": "Brightest band pixel column",
+      "formula": "band_peak_c = column of argmax(intensity where band else -inf)",
+      "implementation_reference": {
+        "file": "code/bautzen/bautzen_ocv_masks.py",
+        "function": "date_mask",
+        "lines": "337-341"
+      },
+      "source_file_sha256": "9c63b5e89e1f51255c66f8e950bdb506da05f8be90de8cce292028a34ab796a7",
+      "inputs": [
+        "band intensities"
+      ],
+      "domain": "3 x 9 band",
+      "normalization": "argmax",
+      "constants": {},
+      "thresholds": {},
+      "valid_range": "integer within chip cols",
+      "unit": "pixels",
+      "empty_domain_semantics": "defined",
+      "NO_ECHO_semantics": "defined",
+      "NOT_ASSESSABLE_semantics": "not produced",
+      "null_semantics": "never null when a chip exists",
+      "dependencies": [
+        "band"
+      ],
+      "notes": ""
+    },
+    "peak_row": {
+      "symbol": "peak_row",
+      "scientific_name": "Row-profile maximum row (diagnostic)",
+      "formula": "peak_row = ROI row offset + argmax(mean ROI intensity by row)",
+      "implementation_reference": {
+        "file": "code/bautzen/bautzen_ocv_masks.py",
+        "function": "date_mask",
+        "lines": "291-293"
+      },
+      "source_file_sha256": "9c63b5e89e1f51255c66f8e950bdb506da05f8be90de8cce292028a34ab796a7",
+      "inputs": [
+        "ROI intensities"
+      ],
+      "domain": "9 x 9 ROI",
+      "normalization": "row-profile argmax",
+      "constants": {},
+      "thresholds": {},
+      "valid_range": "integer within chip rows",
+      "unit": "pixels",
+      "empty_domain_semantics": "defined",
+      "NO_ECHO_semantics": "defined",
+      "NOT_ASSESSABLE_semantics": "not produced",
+      "null_semantics": "never null when a chip exists",
+      "dependencies": [
+        "ROI"
+      ],
+      "notes": ""
+    },
+    "peak_row_offset": {
+      "symbol": "peak_row_offset",
+      "scientific_name": "Peak row minus anchor row",
+      "formula": "peak_row_offset = peak_row - anchor_row; anchor_row = rows//2",
+      "implementation_reference": {
+        "file": "code/bautzen/bautzen_ocv_masks.py",
+        "function": "date_mask",
+        "lines": "318-322"
+      },
+      "source_file_sha256": "9c63b5e89e1f51255c66f8e950bdb506da05f8be90de8cce292028a34ab796a7",
+      "inputs": [
+        "peak_row",
+        "anchor_row"
+      ],
+      "domain": "full chip",
+      "normalization": "difference",
+      "constants": {},
+      "thresholds": {},
+      "valid_range": "integer",
+      "unit": "pixels",
+      "empty_domain_semantics": "defined",
+      "NO_ECHO_semantics": "defined",
+      "NOT_ASSESSABLE_semantics": "not produced",
+      "null_semantics": "never null when a chip exists",
+      "dependencies": [
+        "peak_row",
+        "anchor"
+      ],
+      "notes": ""
+    }
+  },
+  "groups": {
+    "ADSF": {
+      "members": [
+        "A",
+        "D",
+        "F",
+        "S"
+      ],
+      "function": "date_mask",
+      "domain": "band_domain",
+      "regression_fields": [
+        "A",
+        "D",
+        "F",
+        "S"
+      ]
+    },
+    "P": {
+      "members": [
+        "P"
+      ],
+      "function": "add_persistence",
+      "population": "all dates of one series with the majority chip shape; n_used includes empty-mask dates; P denominator is own-mask pixels",
+      "regression_fields": [
+        "P"
+      ]
+    },
+    "P_thresholds": {
+      "members": [
+        "P_frac_ge_50pct",
+        "P_frac_ge_30pct"
+      ],
+      "comparison": ">=",
+      "denominator": "own-mask pixels",
+      "empty_population": "null",
+      "regression_fields": [
+        "P_frac_ge_50pct",
+        "P_frac_ge_30pct"
+      ]
+    },
+    "gamma2_raw": {
+      "members": [
+        "gamma2_band_raw",
+        "gamma2_house_raw"
+      ],
+      "function": "gamma2",
+      "input": "complex SLC samples",
+      "epsilon": 0.0,
+      "regression_fields": [
+        "gamma2_band_raw",
+        "gamma2_house_raw",
+        "n_band",
+        "n_house"
+      ]
+    },
+    "gamma2_floor_correction": {
+      "members": [
+        "gamma2_band_floor_corrected",
+        "gamma2_house_floor_corrected"
+      ],
+      "formula": "(N*raw - 1)/(N - 1)",
+      "floor_estimator": "1/N",
+      "clipping": "none",
+      "regression_fields": [
+        "gamma2_band_floor_corrected",
+        "gamma2_house_floor_corrected"
+      ]
+    },
+    "band_domain": {
+      "members": [
+        "A",
+        "D",
+        "F",
+        "S",
+        "band_contrast",
+        "n_masked",
+        "n_masked_house",
+        "n_components",
+        "largest_component",
+        "has_mask",
+        "mask_rows",
+        "mask_cols",
+        "bbox_area",
+        "row_span",
+        "col_span",
+        "mask_pixels"
+      ]
+    },
+    "house_domain": {
+      "members": [
+        "gamma2_house_raw",
+        "gamma2_house_floor_corrected",
+        "n_house"
+      ]
+    }
+  },
+  "regression": {
+    "reference_dates_required_asc_bridge": [
+      "2025-04-02",
+      "2025-04-08",
+      "2025-04-14",
+      "2025-04-20"
+    ],
+    "reference_series": [
+      "ASC Brücke",
+      "DESC Brücke",
+      "ASC Kontrolle 500 m östlich",
+      "DESC Kontrolle 500 m östlich"
+    ],
+    "reference_rows": 142,
+    "comparison_fields": [
+      "A",
+      "D",
+      "F",
+      "S",
+      "P",
+      "P_frac_ge_50pct",
+      "P_frac_ge_30pct",
+      "gamma2_band_raw",
+      "gamma2_band_floor_corrected",
+      "n_band",
+      "gamma2_house_raw",
+      "gamma2_house_floor_corrected",
+      "n_house",
+      "n_masked",
+      "n_masked_house",
+      "n_components",
+      "largest_component",
+      "has_mask",
+      "mask_rows",
+      "mask_cols",
+      "bbox_area",
+      "row_span",
+      "col_span",
+      "mask_pixels",
+      "band_contrast",
+      "peak_row",
+      "peak_row_offset",
+      "centroid_row",
+      "centroid_col",
+      "band_peak_r",
+      "band_peak_c"
+    ],
+    "tolerances": {
+      "floating_absolute": 1e-09,
+      "floating_relative": 1e-12,
+      "integers": "exact",
+      "booleans": "exact",
+      "strings": "exact",
+      "masks": "exact"
+    },
+    "fail_closed": {
+      "ADSF": "ADSF_SEMANTIC_REGRESSION",
+      "P": "P_SEMANTIC_REGRESSION",
+      "P_THRESHOLDS": "P_THRESHOLD_SEMANTIC_REGRESSION",
+      "GAMMA2": "GAMMA2_SEMANTIC_REGRESSION",
+      "UPSTREAM_ECHO_MASK": "PAPER2_ECHO_MASK_SEMANTIC_REGRESSION",
+      "DOMAIN_MAPPING": "PAPER2_PAPER3_DOMAIN_MISMATCH",
+      "GAMMA2_BAND_DOMAIN": "GAMMA2_BAND_DOMAIN_REGRESSION"
+    },
+    "reference_values_must_not_be_updated_automatically": true,
+    "band_sample_count_consistency": {
+      "reference_rows": 142,
+      "n_band_equals_n_masked": 142,
+      "n_band_differs_from_n_masked": 0,
+      "n_band_or_n_masked_unavailable": 0,
+      "evidence_note": "Consistency evidence only; the semantic authority is the traced call path."
+    }
+  },
+  "null_and_no_echo": {
+    "metric_functions_do_not_emit_not_assessable": true,
+    "not_assessable_is_a_paper3_classification_only": true,
+    "empty_domain_is_not_zero": true,
+    "NO_ECHO_is_not_null_for_upstream_counts": true,
+    "D_and_S_are_null_when_mask_empty": true,
+    "P_and_P_thresholds_are_null_when_own_mask_empty_or_shape_mismatch": true,
+    "gamma2_raw_and_corrected_are_null_when_N_lt_2_or_zero_energy": true,
+    "n_band_and_n_house_are_never_null_when_a_chip_exists": true
+  },
+  "dependencies": {
+    "A": [],
+    "D": [
+      "A",
+      "mask bounding box"
+    ],
+    "F": [
+      "mask"
+    ],
+    "S": [
+      "mask centroid",
+      "band_peak"
+    ],
+    "P": [
+      "mask",
+      "shape",
+      "series"
+    ],
+    "P_frac_ge_50pct": [
+      "P frequency map",
+      "own mask"
+    ],
+    "P_frac_ge_30pct": [
+      "P frequency map",
+      "own mask"
+    ],
+    "gamma2_band_raw": [
+      "complex chip",
+      "qualified deck-edge echo mask",
+      "n_band"
+    ],
+    "gamma2_band_floor_corrected": [
+      "gamma2_band_raw",
+      "n_band"
+    ],
+    "gamma2_house_raw": [
+      "complex chip",
+      "house mask",
+      "n_house"
+    ],
+    "gamma2_house_floor_corrected": [
+      "gamma2_house_raw",
+      "n_house"
+    ],
+    "n_band": [
+      "qualified deck-edge echo mask"
+    ],
+    "n_house": [
+      "house mask"
+    ]
+  },
+  "canonical_result_sha256": "00de4e5a7a5dc67666617f1efac5a1e6506fc2ecf47b4d2d9bdf1b4de7f78983",
+  "call_path_trace": {
+    "assembly_file": "code/bautzen/bautzen_ocv_channels_csv.py",
+    "assembly_function": "build",
+    "assembly_lines": "156-172",
+    "mask_call": "info, full = masks.date_mask(inten, ref_mask=ref_mask)",
+    "gamma2_band_call": "raw_b, corr_b, n_b = masks.gamma2(z[full])",
+    "gamma2_house_call": "raw_h, corr_h, n_h = masks.gamma2(z[masks.house_mask(inten)])",
+    "mask_construction_file": "code/bautzen/bautzen_ocv_masks.py",
+    "mask_construction_function": "date_mask",
+    "mask_construction_lines": "307-316",
+    "mask_construction": "mask_roi = band & (roi >= K_LOCAL * ref); full[ROI] = mask_roi",
+    "actual_mask_argument": "full (the acquisition-specific qualified deck-edge echo mask)",
+    "actual_mask_semantics": "QUALIFIED_ECHO_MASK_WITHIN_BAND",
+    "not_the_mask_argument": "geometric 3 x 9 band (all 27 pixels)",
+    "n_band_equals_n_masked_by_construction": true
+  },
+  "p_definition_changed": false,
+  "formula_changed": false,
+  "numerical_outputs_changed": false,
+  "domain_semantics": "CLARIFIED",
+  "n_band_equals_n_masked": true,
+  "gamma2_band_sample_population": "QUALIFIED_ECHO_MASK_WITHIN_BAND",
+  "geometric_band_is_sample_population": false,
+  "paper3_measurement_support_mapping": "ADAPTER_REQUIRED",
+  "adapter_required": true,
+  "invariants": {
+    "n_band_equals_n_masked": true,
+    "gamma2_band_sample_population": "QUALIFIED_ECHO_MASK_WITHIN_BAND",
+    "geometric_band_is_not_sample_population": true,
+    "m_t_subset_of_geometric_band": true,
+    "house_domain_unchanged": true,
+    "p_definition_unchanged": true
+  },
+  "paper3_processing_order": {
+    "per_acquisition": [
+      "complex chip",
+      "geometric band + local reference",
+      "qualified echo mask m_t",
+      "A / D / F / S",
+      "gamma2_band from z_t[m_t]",
+      "gamma2_house from z_t[house_mask_t]"
+    ],
+    "before_transient_delete": [
+      "study_asset_id",
+      "acquisition_id",
+      "track and burst identity",
+      "grid identity",
+      "chip shape",
+      "qualified echo mask",
+      "mask_pixels",
+      "n_masked",
+      "n_band",
+      "A",
+      "D",
+      "F",
+      "S",
+      "gamma2_band_raw",
+      "gamma2_band_floor_corrected",
+      "gamma2_house_raw",
+      "gamma2_house_floor_corrected",
+      "n_house",
+      "processing contracts",
+      "canonical result hash"
+    ],
+    "after_all_series_acquisitions_terminal": [
+      "majority chip-shape population",
+      "frequency map",
+      "P",
+      "P_frac_ge_50pct",
+      "P_frac_ge_30pct"
+    ],
+    "p_pending_state": "PENDING_SERIES_FINALIZATION",
+    "p_finalization_must_not_recompute": [
+      "A",
+      "D",
+      "F",
+      "S",
+      "gamma2_band_raw",
+      "gamma2_band_floor_corrected",
+      "gamma2_house_raw",
+      "gamma2_house_floor_corrected",
+      "n_band",
+      "n_house"
+    ]
+  },
+  "p_series_finalization": {
+    "scope": "complete planned series for the relevant asset/track",
+    "population": "all valid/terminal acquisition masks with the majority chip shape",
+    "empty_mask": "P = null; remains in the frequency-map denominator and contributes zero",
+    "shape_mismatch": "P = null",
+    "finalization_operation": "canonical bautzen_ocv_masks.add_persistence",
+    "does_not_recompute_per_acquisition_metrics": true
+  },
+  "change_record": {
+    "change_type": "DOMAIN_DESCRIPTION_CORRECTION",
+    "previous_contract": {
+      "contract_id": "paper2-observability-core-vector-measurement-metrics",
+      "contract_version": "1.0.0",
+      "canonical_sha256": "f3f0873feeaac392cbb7c7b28bcd4d51932fdaf75f45a58c4037b310c74f1241",
+      "file_sha256": "20890fb64e281ca7c622e36807a3d2490ea4f3f193d9618c0b9a77fd2e8a13e3",
+      "file": "contracts/paper2_measurement_metrics_v1_0_0_superseded.json"
+    },
+    "corrected_contract": {
+      "contract_id": "paper2-observability-core-vector-measurement-metrics",
+      "contract_version": "1.0.1",
+      "file_sha256_definition": "see provenance/paper2_measurement_contract_identity_v1.json",
+      "canonical_sha256_definition": "top-level canonical_result_sha256 and provenance/paper2_measurement_contract_identity_v1.json"
+    },
+    "formula_changed": false,
+    "reference_outputs_changed": false,
+    "numerical_values_changed": false,
+    "domain_semantics": "CLARIFIED",
+    "reason": "gamma2_band operates on z[full], the qualified deck-edge echo mask, not on all 27 geometric band pixels; n_band = n_masked.",
+    "reference_evidence": "142/142 reference rows have n_band == n_masked."
+  }
+}

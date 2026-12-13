@@ -1,0 +1,44 @@
+{
+  "final_status": "DONE_GLOBAL_WORKER_EVIDENCE_INTEGRATION_WITH_LIMITATIONS",
+  "gates": {
+    "G10_go_python_writer": true,
+    "G11_atomic_index": true,
+    "G12_ledger": true,
+    "G13_best_effort": true,
+    "G14_checkpoint_resume": true,
+    "G15_scientific_parity": true,
+    "G16_sparse_parity": true,
+    "G17_p_inputs": true,
+    "G18_los": true,
+    "G19_race": true,
+    "G1_input_integrity": true,
+    "G20_resource_safety": true,
+    "G21_frozen": true,
+    "G22_no_C2": true,
+    "G2_native_executor": true,
+    "G3_compute_overlap": true,
+    "G4_compute_bound": true,
+    "G5_persistence_overlap": true,
+    "G6_persistence_bound": true,
+    "G7_io_bound": true,
+    "G8_determinism": true,
+    "G9_index_authority": true
+  },
+  "limitations": [
+    "Sparse-enabled C1 peak RSS rose to ~4.0 GB because observations now run concurrently; two products would approach the 8 GB RAM envelope.",
+    "External Python processes can still bypass the shared evidence-index lock; the executor path itself is serialized.",
+    "Only C1 was executed; C2 remains unauthorized."
+  ],
+  "schema": "erlking-worker-evidence/validation/1",
+  "status": "PASS",
+  "tests": {
+    "go_test": "PASS",
+    "lifecycle": "PASS",
+    "morphology": "PASS",
+    "paper2": "PASS",
+    "race": "PASS",
+    "sparse": "PASS",
+    "vet": "PASS"
+  },
+  "validation_status": "PASS"
+}

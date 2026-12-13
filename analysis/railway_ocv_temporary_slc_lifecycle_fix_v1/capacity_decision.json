@@ -1,0 +1,17 @@
+{
+  "additional_bounded_tests_required": true,
+  "capacity_status": "SUFFICIENT_WITH_THROTTLING",
+  "documented_max_individual_slc_bytes": 4306916456,
+  "full_population_capacity_declared": false,
+  "max_concurrent_source_jobs": 1,
+  "measured_validation_peak_staged_bytes": 60053,
+  "rationale": "Peak demand is one product's temporary extraction plus workspace overhead and safety reserve, not the cumulative archive. At source concurrency 1 the documented maximum product plus reserve fits; the maximum-product envelope must still be exercised in V2.",
+  "required_peak_local_storage_bytes": 5447767144,
+  "schema": "railway-ocv-temporary-slc-lifecycle-fix/capacity-decision/1",
+  "stage_id": "RAILWAY_OCV_TEMPORARY_SLC_LIFECYCLE_FIX_V1",
+  "validated_envelope": {
+    "largest_documented_product_bytes": 4306916456,
+    "largest_staged_product_bytes": 60053,
+    "max_product_envelope_tested": false
+  }
+}

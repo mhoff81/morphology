@@ -1,0 +1,15 @@
+{
+  "controls": {
+    "A_same_asset_different_product": "REJECTED (key ProductID)",
+    "B_same_burst_different_acquisition": "REJECTED (key AcquisitionID)",
+    "C_same_acquisition_different_annotation": "REJECTED (key AnnotationIdentity)",
+    "D_same_geometry_different_profile": "REJECTED (key ProfileID/Version)",
+    "E_same_support_different_contract_version": "NOT_REJECTED (contract absent from key/verify)",
+    "F_different_window_origin": "REJECTED (key + verify window)",
+    "G_different_window_dimensions": "REJECTED (key + verify window)",
+    "H_same_key_incompatible_artifact_schema": "NOT_REJECTED (schema not verified)"
+  },
+  "result": "E and H are open gaps; A-D,F,G pass.",
+  "schema": "erlking-support-cache-audit/negative/1",
+  "stage": "ERLKING_SAR_SUPPORT_CACHE_CONTRACT_COMPATIBILITY_AUDIT_V1"
+}

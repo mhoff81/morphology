@@ -1,0 +1,198 @@
+{
+  "acquisition_geometry": "Sentinel-1 IW ASC IW2 and DESC IW3, VV; 80x80 native chips cut around the deck anchor",
+  "asset": "Bautzen openLAB bridge",
+  "band_position": "chip center = rect center = deck center (CENTER_ROW=CENTER_COL=40)",
+  "bautzen_specific": true,
+  "classification": "BAUTZEN_S_CONFIGURATION",
+  "dimensions_fixed_in_pixels_derived_from_geometry": true,
+  "metric_derivation": {
+    "azimuth_extent_m": 37.14,
+    "azimuth_m_per_px": 12.38,
+    "band_columns": 9,
+    "band_rows": 3,
+    "deck_span_m": 28.9,
+    "deck_span_px": 8.58,
+    "deck_width_m": 5.9,
+    "range_extent_m": 30.33,
+    "range_m_per_px": 3.37
+  },
+  "other_published_sites": {
+    "carola": {
+      "median_mult": 5.0,
+      "mentions_band_peak": false,
+      "peak_frac": 0.3,
+      "sha256": "952b5cef1c8dff015b5401d8853fcaaff941523bb8cb465d00e4b4effa3f4fa5",
+      "source_file": "code/carola/carola_ocv_masks.py",
+      "uses_global_peak_for_s": true,
+      "uses_project_wide_echo_rule": true
+    },
+    "cts": {
+      "median_mult": 5.0,
+      "mentions_band_peak": false,
+      "peak_frac": 0.3,
+      "sha256": "e9346fc1b011bb7ac8e6d2c405a19cbeed2d28b9e6ea1a7d276fbcefe727675b",
+      "source_file": "code/cts/cts_ocv_masks.py",
+      "uses_global_peak_for_s": true,
+      "uses_project_wide_echo_rule": true
+    },
+    "haltern": {
+      "median_mult": 5.0,
+      "mentions_band_peak": false,
+      "peak_frac": 0.3,
+      "sha256": "557e1f4e3bdf99b105611509fd2142bc07271d20805e9d19d619a1a46cb2134d",
+      "source_file": "code/haltern/haltern_ocv_masks.py",
+      "uses_global_peak_for_s": false,
+      "uses_project_wide_echo_rule": true
+    },
+    "kdlo": {
+      "median_mult": 5.0,
+      "mentions_band_peak": false,
+      "peak_frac": 0.3,
+      "sha256": "8f9bec97da45e8fcf980b2c90b173d84853d6550fc4ec07be7864e678ecfe5ee",
+      "source_file": "code/kdlo/kdlo_ocv_masks.py",
+      "uses_global_peak_for_s": true,
+      "uses_project_wide_echo_rule": true
+    },
+    "lumo": {
+      "median_mult": 5.0,
+      "mentions_band_peak": false,
+      "peak_frac": 0.3,
+      "sha256": "a1e7a34972521190915d620d0f57c0c46aac17662ae90eaab407f3fa09b6ce3a",
+      "source_file": "code/lumo/lumo_ocv_masks.py",
+      "uses_global_peak_for_s": false,
+      "uses_project_wide_echo_rule": true
+    },
+    "morandi": {
+      "median_mult": 5.0,
+      "mentions_band_peak": false,
+      "peak_frac": 0.3,
+      "sha256": "833b3b1f8f7f1a7ac65852c8b42caae856c73766c9b83f25ef2022675596551c",
+      "source_file": "code/morandi/morandi_ocv_masks.py",
+      "uses_global_peak_for_s": true,
+      "uses_project_wide_echo_rule": true
+    },
+    "werder_havel": {
+      "median_mult": 5.0,
+      "mentions_band_peak": false,
+      "peak_frac": 0.3,
+      "sha256": "567878987c5354e4d3b4d2aa6fce89e29c27ce22dd60a4eb146ab7139452f300",
+      "source_file": "code/werder_havel/werder_havel_ocv_masks.py",
+      "uses_global_peak_for_s": false,
+      "uses_project_wide_echo_rule": true
+    }
+  },
+  "other_sites_using_band_peak": [],
+  "other_sites_using_project_wide_global_peak": [
+    "carola",
+    "cts",
+    "haltern",
+    "kdlo",
+    "lumo",
+    "morandi",
+    "werder_havel"
+  ],
+  "paper_claims_transferability": false,
+  "reference_config": {
+    "config": {
+      "ANCHOR_HALF": 4,
+      "BAND_HALF": 1,
+      "COL_HALF": 4,
+      "CONTRAST_DETECT": 1.5,
+      "K_LOCAL": 1.5,
+      "MIN_N_MASKED": 2,
+      "REFERENCE_FALLBACK": 1.0
+    },
+    "source": "data/bautzen/reference/bautzen_deck_edge_mask.json (published archive)"
+  },
+  "represents_the_deck": true,
+  "schema": "s-reference-geometry-audit/bautzen-s-configuration/1",
+  "source": {
+    "constant_lines": {
+      "ANCHOR_HALF": 55,
+      "AZIMUTH_M_PER_PX": 50,
+      "BAND_HALF": 57,
+      "CENTER_COL": 54,
+      "CENTER_ROW": 53,
+      "COL_HALF": 56,
+      "CONTRAST_DETECT": 60,
+      "DECK_SPAN_M": 51,
+      "DECK_WIDTH_M": 52,
+      "GAMMA2_MEDIAN_MULT": 147,
+      "GAMMA2_MIN_MASKED": 148,
+      "GAMMA2_PEAK_FRAC": 146,
+      "K_LOCAL": 58,
+      "LOW_N_GATE": 149,
+      "MIN_N_MASKED": 59,
+      "RANGE_M_PER_PX": 49,
+      "RING_GUARD_M": 73,
+      "RING_M": 74
+    },
+    "constants": {
+      "ANCHOR_HALF": 4.0,
+      "AZIMUTH_M_PER_PX": 12.38,
+      "BAND_HALF": 1.0,
+      "CENTER_COL": 40.0,
+      "CENTER_ROW": 40.0,
+      "COL_HALF": 4.0,
+      "CONTRAST_DETECT": 1.5,
+      "DECK_SPAN_M": 28.9,
+      "DECK_WIDTH_M": 5.9,
+      "GAMMA2_MEDIAN_MULT": 5.0,
+      "GAMMA2_MIN_MASKED": 2.0,
+      "GAMMA2_PEAK_FRAC": 0.3,
+      "K_LOCAL": 1.5,
+      "LOW_N_GATE": 5.0,
+      "MIN_N_MASKED": 2.0,
+      "RANGE_M_PER_PX": 3.37,
+      "REFERENCE_FALLBACK": 1.0,
+      "RING_GUARD_M": 30.0,
+      "RING_M": 200.0
+    },
+    "docstring_excerpt": "\"\"\"OCV-Paper (Bautzen bridge site) \u2014 mask layer (the *swapped* layer).\n\nThis is the one layer that differs from the LUMO package; everything else of\nthis site mirrors it. The *echo mask* of the LUMO site\n(``|z|^2 >= 0.30 * peak`` and ``>= 5.0 * median``, at least 2 px) is replaced by\nthe **deck-edge mask** of the openBridgeLAB bridge at Bautzen.\n\nWhy the echo mask cannot be used here (recomputed, see the mask reference JSON):\nthe rect chips are clutter-dominated, so the global ``0.30*peak and 5*median``\nrule fires far away from the bridge and yields ``n ~ 0`` at the deck; no\necho-mask vector of the deck exists. The deck line is only reachable through the\n*local, geometrically anchored* band:\n\n  anchor     row 40 (rect centre = deck centre, deliberately NOT searched: a\n             data-driven anchor self-selects, because the brightest row band\n             would be declared \"the\" band and the control area would answer too)\n  length     columns 36..44 (deck axis 28.90 m / 3.37 m per px -> 8.6 px)\n  band       anchor row +/-1 (the two long deck edges are < 1 px apart and not\n             separable at S1-SLC resolution, so the mask captures the *fused*\n             deck dihedral line, not both edges)\n  threshold  |z|^2 >= 1.5 * median(neighbouring azimuth rows) (rest of the ROI)\n  gate       n_masked >= 2 and band contrast >= 1.5 => \"deck edge present\"\n\nPorts (verbatim, all thresholds included) from\n``analyze_bautzen_deck_edge_mask.py``: ``load_intensity``, ``load_complex``,\n``largest_component``, ``date_mask``, ``analyse_series``; and from\n``analyze_bautzen_deck_edge_vs_state.py``: ``gamma2``, ``house_mask``.\n\nOne documented deviation from the LUMO vector definition (and only one):\n  the peak pixel behind ``S`` and ``peak_r``/``peak_c`` is the **deck-local peak\n  inside the band**, not the global chip maximum. The global maximum is clutter\n  (see above); an ``S`` measured against it would describe the distance to the\n  chip's brightest clutter cell, not the geometry of the deck line. The\n  deck-local peak is stored as ``band_peak_r`` / ``band_peak_c`` and is pinned\n  explicitly against the reference.",
+    "documented_purpose": "deck-edge mask of the openBridgeLAB bridge at Bautzen",
+    "geometry_statement": "anchor row 40 = deck centre = rect centre; length columns 36..44 (deck axis 28.90 m / 3.37 m per px -> 8.6 px); band anchor row +/-1 because the deck edges are <1 px apart at S1-SLC resolution",
+    "line_count": 611,
+    "peak_statement": "deck-local peak inside the band, not the global chip maximum; the global maximum is clutter",
+    "sha256": "9c63b5e89e1f51255c66f8e950bdb506da05f8be90de8cce292028a34ab796a7",
+    "site_swap_statement": "the LUMO echo mask is replaced by the deck-edge mask of the openBridgeLAB bridge at Bautzen",
+    "source_file": "code/bautzen/bautzen_ocv_masks.py",
+    "source_references": {
+      "anchor_of": 86,
+      "band_construction": 289,
+      "band_peak": 339,
+      "date_mask": 263,
+      "geometry_constants": [
+        49,
+        57
+      ],
+      "local_reference": 295,
+      "module_docstring": [
+        1,
+        37
+      ],
+      "qualified_mask": 307,
+      "reference_mask": 104,
+      "shift": 353
+    }
+  },
+  "source_references": {
+    "anchor_of": 86,
+    "band_construction": 289,
+    "band_peak": 339,
+    "date_mask": 263,
+    "geometry_constants": [
+      49,
+      57
+    ],
+    "local_reference": 295,
+    "module_docstring": [
+      1,
+      37
+    ],
+    "qualified_mask": 307,
+    "reference_mask": 104,
+    "shift": 353
+  },
+  "transferability_statement": "The published archive documents the 3x9 band as the Bautzen deck-edge mask and says only this mask layer is swapped relative to the LUMO package. It presents Bautzen as a case study, not as a universal S reference.",
+  "why_the_band": "the deck is a bright, geometrically known line; a global echo rule collapses to n~0 at the deck because scene clutter raises the median"
+}

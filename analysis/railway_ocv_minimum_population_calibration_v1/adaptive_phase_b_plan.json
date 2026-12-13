@@ -1,0 +1,41 @@
+{
+  "created": "2026-12-08",
+  "expansion_increments": [
+    25
+  ],
+  "failure_conditions": [
+    "a required stratum cannot be filled without reusing an asset",
+    "corrected missingness is so high that a class lacks minimum observations",
+    "source-selection bias cannot be bounded",
+    "a critical scientific validity gate fails"
+  ],
+  "maximum_sample_size": 238,
+  "no_minimum_declared_in_phase_a": true,
+  "precision_criteria": [
+    "per-class mean CI95 half-width <= 0.25 x between-asset SD (provisional)",
+    "morphology contrast SMD 0.5 detectable at 80% power (provisional)",
+    "length slope and temporal ICC achieve predeclared half-widths"
+  ],
+  "principle": "Phase A defines a staged design; the final corrected population size is decided only from corrected-outcome precision in Phase B.",
+  "schema": "railway-ocv-minimum-population-calibration-v1/adaptive-phase-b-plan/1",
+  "stage_id": "RAILWAY_OCV_MINIMUM_POPULATION_CALIBRATION_V1",
+  "stages": {
+    "B1_INITIAL_CORRECTED_SAMPLE": {
+      "purpose": "produce the first corrected observations and variance estimates",
+      "size": 75,
+      "strategy": "C_MORPH_LENGTH_STRATIFIED"
+    },
+    "B2_FIRST_PRECISION_ASSESSMENT": {
+      "purpose": "estimate between-asset variance, ICC, corrected missingness and source-availability selection bias",
+      "uses_only_corrected_observations": true
+    },
+    "B3_STRATIFIED_EXPANSION": {
+      "increment": 25,
+      "max_size": 238,
+      "rule": "add assets from under-covered strata by the predeclared allocation, never selected by OCV outcome"
+    },
+    "B4_FINAL_CORRECTED_SAMPLE": {
+      "rule": "stop when the stopping rule is satisfied or the maximum size is reached"
+    }
+  }
+}

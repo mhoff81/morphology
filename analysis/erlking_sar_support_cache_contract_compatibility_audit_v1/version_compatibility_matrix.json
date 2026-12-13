@@ -1,0 +1,31 @@
+{
+  "matrix": [
+    {
+      "class": "INCOMPATIBLE",
+      "left": "erlking-ocv-projected-support/1",
+      "reason": "area vs linear projected support semantics",
+      "right": "erlking-ocv-projected-support/2"
+    },
+    {
+      "class": "EXACT_COMPATIBLE",
+      "left": "erlking-ocv-projected-support/2",
+      "reason": "identical contract",
+      "right": "erlking-ocv-projected-support/2"
+    },
+    {
+      "class": "EXACT_COMPATIBLE",
+      "left": "schema paper3-real-slc-support/1",
+      "reason": "identical artifact schema",
+      "right": "schema paper3-real-slc-support/1"
+    },
+    {
+      "class": "NOT_ESTABLISHED",
+      "left": "schema paper3-real-slc-support/1",
+      "reason": "no schema validation in cache verification",
+      "right": "unknown other schema"
+    }
+  ],
+  "migration": "none documented/performed",
+  "schema": "erlking-support-cache-audit/matrix/1",
+  "stage": "ERLKING_SAR_SUPPORT_CACHE_CONTRACT_COMPATIBILITY_AUDIT_V1"
+}

@@ -1,0 +1,70 @@
+{
+  "canonical_result_sha256": "fb3ffe2015cb1af71e6e7189a755e2c4698c8b04245abc3b6940d6140419ad61",
+  "checks": {
+    "acquisition_specific_support": true,
+    "corrected_masks": true,
+    "deterministic_replay": true,
+    "git_diff_check": true,
+    "go_test": true,
+    "go_test_race": true,
+    "go_vet": true,
+    "input_integrity": true,
+    "no_historical_modification": true,
+    "ocv_mathematically_valid": true,
+    "p_compatible_only": true,
+    "paper2_p_golden": true,
+    "population_frozen_before_processing": true,
+    "provenance_complete": true,
+    "real_sar_source_adapter": true,
+    "s_not_assessable": true
+  },
+  "created": "2026-12-08",
+  "final_status": "DONE_CORRECTED_PILOT_VALIDATED",
+  "full_population_reprocessing_executed": false,
+  "git_diff_check": {
+    "erlking_mvp": {
+      "output": "",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    "observability_platform": {
+      "output": "",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    "research_morphology": {
+      "output": "",
+      "returncode": 0,
+      "status": "PASS"
+    }
+  },
+  "go_suites": {
+    "go_test_json_pass": true,
+    "go_test_pass": true,
+    "go_test_race_pass": true,
+    "go_vet_pass": true
+  },
+  "golden_parity": {
+    "p": true,
+    "s": true
+  },
+  "input_integrity": "PASS",
+  "private_root": "/home/projects/railway_ocv_corrected_pilot_private_v1",
+  "railway_reprocessing_executed": true,
+  "railway_s_readiness_claimed": false,
+  "replay_status": "PASS",
+  "schema": "railway-corrected-ocv-reprocessing-pilot/validation/1",
+  "stage_id": "RAILWAY_CORRECTED_OCV_REPROCESSING_PILOT_V1",
+  "stage_registration": {
+    "additive_only": true,
+    "canonical": "fb3ffe2015cb1af71e6e7189a755e2c4698c8b04245abc3b6940d6140419ad61",
+    "changed": false,
+    "historical_entries_modified": false,
+    "path": "/home/projects/erlking_mvp/paper3/scripts/_ocv_reproducibility.py"
+  },
+  "stage_registration_verification": {
+    "our_stage_pass": true,
+    "status": "PASS"
+  },
+  "status": "PASS"
+}

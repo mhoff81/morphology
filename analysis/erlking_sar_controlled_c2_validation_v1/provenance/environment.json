@@ -1,0 +1,41 @@
+{
+  "commands_executed": [
+    "go build ./...",
+    "go vet ./...",
+    "git diff --check",
+    "go test ./internal/sar/productexecutor/... -count=1",
+    "git rev-parse HEAD",
+    "git status --porcelain"
+  ],
+  "frozen_stages_modified": false,
+  "generated_at": "2026-12-11T08:05:52Z",
+  "host": {
+    "active_processes": 226,
+    "cpu_cores": 8,
+    "disk": {
+      "available_bytes": 13380001792,
+      "fragment_size": 4096,
+      "free_bytes": 19970945024,
+      "inodes_free": 8874667,
+      "inodes_total": 9771504,
+      "path": "/home/projects",
+      "total_bytes": 160980459520
+    },
+    "load_average": {
+      "15m": 0.25830078125,
+      "1m": 1.3037109375,
+      "5m": 0.54638671875
+    },
+    "measured_at": "2026-12-11T08:05:52Z",
+    "mem_available_bytes": 12773085184,
+    "mem_free_bytes": 6012174336,
+    "mem_total_bytes": 16379600896,
+    "swap_total_bytes": 0
+  },
+  "implementation_root": "/home/projects/observability-platform",
+  "product_execution_performed": false,
+  "production_checkpoints_modified": false,
+  "real_products_executed_concurrently": false,
+  "schema": "erlking-c2/provenance/1",
+  "validation_root": "/home/projects/research/morphology/analysis/erlking_sar_controlled_c2_validation_v1"
+}

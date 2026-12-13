@@ -1,0 +1,173 @@
+{
+  "counts": {
+    "a_reproductions_pass": 9,
+    "complex_window_bytes_after_eviction": 0,
+    "d_reproductions_pass": 9,
+    "database_reads": 0,
+    "database_writes": 0,
+    "f_reproductions_pass": 9,
+    "gamma2_reproductions_pass": 9,
+    "no_qualified_echo": 15,
+    "not_assessable": 3,
+    "observations_expected": 27,
+    "observations_reconciled": 27,
+    "ocv_available": 9,
+    "ocv_hash_reproductions_pass": 0,
+    "p_pending_compatible_series": 9,
+    "p_reproductions_pass": 0,
+    "real_geolocation_artifacts": 8,
+    "real_ocv_masks": 26,
+    "real_projected_supports": 26,
+    "replay_downloads": 0,
+    "s_reproductions_pass": 9,
+    "slc_bytes_after_eviction": 0,
+    "source_products_expected": 1,
+    "source_products_retrieved": 1,
+    "source_requirements_expected": 8,
+    "source_requirements_reconciled": 8,
+    "support_available": 24,
+    "temporary_complex_windows_materialized": 8,
+    "window_specifications": 26
+  },
+  "durable_root": "/home/projects/research/morphology/analysis/railway_slc_product_pinned_source_resolution_v1/results/durable",
+  "elapsed_seconds": 322.314,
+  "final_free_bytes": 12545441792,
+  "initial_free_bytes": 12546613248,
+  "lifecycle": {
+    "cleanup": {
+      "bytes_released": 0,
+      "product_id": "37fefbfc-9d0b-4018-a8e3-5654f7837396",
+      "reason": "ALREADY_EVICTED",
+      "status": "CLEANED"
+    },
+    "consumer_count": 27,
+    "recovery": {
+      "orphans": [],
+      "products": {
+        "00322109-274e-451d-b326-de97f844000c": {
+          "active_consumers": [],
+          "durable_verified": true,
+          "pending_consumers": [],
+          "staging_present": false,
+          "state": "ALREADY_EVICTED"
+        },
+        "0378eb2a-739e-4b21-8597-feaade9c4ba4": {
+          "active_consumers": [],
+          "durable_verified": true,
+          "pending_consumers": [],
+          "staging_present": false,
+          "state": "ALREADY_EVICTED"
+        },
+        "045c0cee-2cef-4375-9635-0d2143799a52": {
+          "active_consumers": [],
+          "durable_verified": true,
+          "pending_consumers": [],
+          "staging_present": false,
+          "state": "ALREADY_EVICTED"
+        },
+        "11148a9c-3702-47cb-a278-d7ab26f91477": {
+          "active_consumers": [],
+          "durable_verified": true,
+          "pending_consumers": [],
+          "staging_present": false,
+          "state": "ALREADY_EVICTED"
+        },
+        "37fefbfc-9d0b-4018-a8e3-5654f7837396": {
+          "active_consumers": [],
+          "durable_verified": true,
+          "pending_consumers": [],
+          "staging_present": false,
+          "state": "ALREADY_EVICTED"
+        },
+        "4e7dffed-c7c6-49f1-86ec-75822983b1d6": {
+          "active_consumers": [],
+          "durable_verified": true,
+          "pending_consumers": [],
+          "staging_present": false,
+          "state": "ALREADY_EVICTED"
+        }
+      }
+    }
+  },
+  "log_tail": "",
+  "peak": {
+    "min_free_bytes": 7376007168,
+    "peak_output_bytes": 698112462,
+    "peak_rss_hwm_kb": 6623864,
+    "peak_rss_kb": 6623832,
+    "peak_staging_bytes": 4306916456,
+    "peak_temp_bytes": 5170231544,
+    "peak_workspace_bytes": 165132747
+  },
+  "product_id": "37fefbfc-9d0b-4018-a8e3-5654f7837396",
+  "results_status": "MATERIALIZED",
+  "returncode": 0,
+  "sample_count": 639,
+  "schema": "railway-slc-product-pinned/run/1",
+  "scientific_mismatch_count": 1,
+  "source": {
+    "files": [
+      {
+        "bytes": 43650,
+        "path": "manifest.safe",
+        "role": "MANIFEST",
+        "sha256": "7ef2cb3c5dc54da29c3839546f3e4924ba6d944f8af6ef8fb0a8b0623f552a6b"
+      },
+      {
+        "bytes": 1038548,
+        "path": "annotation/s1c-iw1-slc-vv-20260103t054114-20260103t054142-005735-00b76a-004.xml",
+        "role": "ANNOTATION",
+        "sha256": "ed5d2dc169252af6cf394823d67751a1d2db3fb64ea920013b9363cda4ef4521"
+      },
+      {
+        "bytes": 1402512184,
+        "path": "measurement/s1c-iw1-slc-vv-20260103t054114-20260103t054142-005735-00b76a-004.tiff",
+        "role": "MEASUREMENT",
+        "sha256": "30376972d65b0960c54b12adc50f50a6181a9dd0a8cbc05aa29bfa49835278a2"
+      },
+      {
+        "bytes": 953271,
+        "path": "annotation/s1c-iw2-slc-vv-20260103t054115-20260103t054140-005735-00b76a-005.xml",
+        "role": "ANNOTATION",
+        "sha256": "90f85d9cc709a0550500197c40cfe6e850b282dbc2a7f80d68537256a81731fc"
+      },
+      {
+        "bytes": 1477450856,
+        "path": "measurement/s1c-iw2-slc-vv-20260103t054115-20260103t054140-005735-00b76a-005.tiff",
+        "role": "MEASUREMENT",
+        "sha256": "435f742f55f21070475618020d4ebb51fb9082f74b9a72dfdf29c33647314c65"
+      },
+      {
+        "bytes": 855991,
+        "path": "annotation/s1c-iw3-slc-vv-20260103t054116-20260103t054141-005735-00b76a-006.xml",
+        "role": "ANNOTATION",
+        "sha256": "736a4689ba5d735d5665348e069f4a6a9609c1e9ec0b77b5d1b305f769647a5a"
+      },
+      {
+        "bytes": 1424061956,
+        "path": "measurement/s1c-iw3-slc-vv-20260103t054116-20260103t054141-005735-00b76a-006.tiff",
+        "role": "MEASUREMENT",
+        "sha256": "fa724314930bf6a1a6d440f625f32c7a9c8479c52bc68dcd4b515c5c18bee3cd"
+      }
+    ],
+    "product_content_length": 4500000000,
+    "provider": "COPERNICUS_CDSE_S3",
+    "retrieval_downloads": 7,
+    "retrieved_bytes": 4306916456,
+    "retrieved_source_sha256": "b882f64b4226232dc8fd2d926224544bdd740c41e635a20816849f7ab437c3d7",
+    "slc_bytes_after_eviction": 0,
+    "source_product_id": "37fefbfc-9d0b-4018-a8e3-5654f7837396",
+    "source_product_name": "S1C_IW_SLC__1SDV_20260103T054114_20260103T054142_005735_00B76A_7645.SAFE",
+    "source_provenance_scope": "REQUIRED_MULTI_CHANNEL_PAYLOAD_UNION",
+    "source_retrieved": true,
+    "staging_path_in_canonical_ids": false
+  },
+  "staging_bytes_after": 0,
+  "status": "SUCCESS",
+  "temporary": {
+    "complex_window_bytes_after_eviction": 0,
+    "complex_window_bytes_written": 4945702419
+  },
+  "timed_out": false,
+  "window_files_after": 0
+}

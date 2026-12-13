@@ -1,0 +1,19 @@
+{
+  "blocking_conditions": [
+    "no explicit C2 authorization",
+    "memory-aware admission stage absent (C2_RESOURCE_READINESS=NOT_ESTABLISHED)",
+    "current executable hard-rejects MAX_CONCURRENT_SOURCE_PRODUCTS != 1"
+  ],
+  "decision": "C2_NOT_ESTABLISHED",
+  "decision_categories": [
+    "C2_SAFE_AND_BENEFICIAL",
+    "C2_SAFE_NOT_BENEFICIAL",
+    "C2_RESOURCE_LIMITED",
+    "C2_UNSAFE",
+    "C2_NOT_ESTABLISHED"
+  ],
+  "production_deployment_authorized": false,
+  "recommend_c2_for_production": false,
+  "schema": "erlking-c2/decision/1",
+  "stage": "ERLKING_SAR_CONTROLLED_C2_VALIDATION_V1"
+}

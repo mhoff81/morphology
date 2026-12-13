@@ -1,0 +1,31 @@
+{
+  "checks": {
+    "cumulative_volume_used_as_peak": false,
+    "free_exceeds_peak_concurrency_1": true,
+    "inodes_available": true,
+    "protected_roots_configured": true,
+    "temp_root_isolated": true
+  },
+  "full_population_not_declared": true,
+  "lifecycle_aware": true,
+  "measured": {
+    "existing_private_cache_bytes": 23349704,
+    "existing_private_cache_files": 841,
+    "free_bytes": 12638388224,
+    "inodes_free": 8951624,
+    "inodes_total": 9771504,
+    "temporary_workspace_bytes": 1650560,
+    "total_bytes": 160980459520,
+    "used_bytes": 141751128064
+  },
+  "planned": {
+    "durable_output_reserve_bytes": 1073741824,
+    "max_concurrent_source_jobs": 1,
+    "max_expected_temporary_artifact_bytes": 4306916456,
+    "required_peak_local_storage_bytes": 5447767144,
+    "workspace_overhead_bytes": 67108864
+  },
+  "resource_status": "SUFFICIENT_WITH_THROTTLING",
+  "schema": "railway-ocv-temporary-slc-lifecycle-fix/resource-preflight-v2/1",
+  "stage_id": "RAILWAY_OCV_TEMPORARY_SLC_LIFECYCLE_FIX_V1"
+}

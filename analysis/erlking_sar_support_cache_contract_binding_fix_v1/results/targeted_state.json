@@ -1,0 +1,563 @@
+{
+  "drills": {
+    "abort_resume": {
+      "parity": {
+        "scientific_identical": true,
+        "sparse_artifact_files_identical": true,
+        "sparse_identical": true,
+        "support_mask_observation_files_identical": true,
+        "terminal_observation_ids_identical": true
+      },
+      "quarantine_entries": 55,
+      "status": "DONE",
+      "victim": "9484cbcc-c1d0-48d8-0de6-0107566d1215"
+    },
+    "rollback": {
+      "status": "DONE"
+    }
+  },
+  "finished": 1797005925.0860941,
+  "order": [
+    "9484cbcc-c1d0-48d8-0de6-0107566d1215",
+    "3ecfb707-6c6f-4be5-8586-67335bbf1fb5",
+    "bda8f11c-36a5-4f1f-a12e-5f5e7f802a70",
+    "57b8a39c-8aa2-4963-b7a5-94bef8f6cb75",
+    "9484cbcc-c1d0-48d8-0de6-0107560831c4",
+    "5de0e56e-abf4-4770-866b-e91933aac63e"
+  ],
+  "pairs": {
+    "pair0": {
+      "parity": {
+        "3ecfb707-6c6f-4be5-8586-67335bbf1fb5": {
+          "scientific_identical": true,
+          "sparse_artifact_files_identical": true,
+          "sparse_identical": true,
+          "support_mask_observation_files_identical": true,
+          "terminal_observation_ids_identical": true
+        },
+        "9484cbcc-c1d0-48d8-0de6-0107566d1215": {
+          "scientific_identical": true,
+          "sparse_artifact_files_identical": true,
+          "sparse_identical": true,
+          "support_mask_observation_files_identical": true,
+          "terminal_observation_ids_identical": true
+        }
+      },
+      "products": [
+        "9484cbcc-c1d0-48d8-0de6-0107566d1215",
+        "3ecfb707-6c6f-4be5-8586-67335bbf1fb5"
+      ],
+      "reason": "pair failure/contention; sequential fallback",
+      "runs": [
+        {
+          "disk_preflight": null,
+          "disk_stats": {
+            "active_reservations": 0,
+            "available_bytes": 12160077824,
+            "backpressure_events": 0,
+            "capacity_blocked_events": 0,
+            "peak_reserved": 6375659090,
+            "rejected_events": 0,
+            "reserve_bytes": 1073741824,
+            "reserved_bytes": 0,
+            "wait_millis": 0
+          },
+          "failures": {},
+          "label": "pair0_fallback_9484cbcc-1215",
+          "max_products": 1,
+          "memory_stats": {
+            "active_reservations": 0,
+            "available_bytes": 12241305600,
+            "backpressure_events": 0,
+            "capacity_blocked_events": 0,
+            "peak_reserved": 1409603154,
+            "rejected_events": 0,
+            "reserve_bytes": 1073741824,
+            "reserved_bytes": 0,
+            "wait_millis": 0
+          },
+          "observations": 2,
+          "peak_process_tree_rss_bytes": 1589833728,
+          "per_product": [
+            {
+              "Backpressure": 0,
+              "CanonicalSHA": "",
+              "ElapsedSeconds": 34.532866902,
+              "EndUnixNano": 1797005364019221936,
+              "OutputRoot": "/home/projects/_erlking_sar_c2_operational_readiness_private/endurance/c2/9484cbcc-c1d0-48d8-0de6-0107566d1215",
+              "PeakRSSBytes": 1589833728,
+              "PeakTempBytes": 2253274298,
+              "ProductID": "9484cbcc-c1d0-48d8-0de6-0107566d1215",
+              "Rejected": 0,
+              "ResultsPath": "/home/projects/_erlking_sar_c2_operational_readiness_private/endurance/c2/9484cbcc-c1d0-48d8-0de6-0107566d1215/results/materialization_results.json",
+              "StartUnixNano": 1797005329486297002,
+              "Status": "MATERIALIZED",
+              "WaitMillis": 0
+            }
+          ],
+          "pool_stats": {
+            "compute_peak_active": 2,
+            "compute_tasks": 2,
+            "persist_peak_active": 2,
+            "persist_peak_configured": 4,
+            "persist_tasks": 13
+          },
+          "products": [
+            "9484cbcc-c1d0-48d8-0de6-0107566d1215"
+          ],
+          "returncode": 0,
+          "stderr": "",
+          "wall_seconds": 34.707
+        },
+        {
+          "disk_preflight": null,
+          "disk_stats": {
+            "active_reservations": 0,
+            "available_bytes": 12160065536,
+            "backpressure_events": 0,
+            "capacity_blocked_events": 0,
+            "peak_reserved": 6394889575,
+            "rejected_events": 0,
+            "reserve_bytes": 1073741824,
+            "reserved_bytes": 0,
+            "wait_millis": 0
+          },
+          "failures": {},
+          "label": "pair0_fallback_3ecfb707-1fb5",
+          "max_products": 1,
+          "memory_stats": {
+            "active_reservations": 0,
+            "available_bytes": 12162510848,
+            "backpressure_events": 0,
+            "capacity_blocked_events": 0,
+            "peak_reserved": 1361724775,
+            "rejected_events": 0,
+            "reserve_bytes": 1073741824,
+            "reserved_bytes": 0,
+            "wait_millis": 0
+          },
+          "observations": 2,
+          "peak_process_tree_rss_bytes": 1621991424,
+          "per_product": [
+            {
+              "Backpressure": 0,
+              "CanonicalSHA": "",
+              "ElapsedSeconds": 67.592039256,
+              "EndUnixNano": 1797005431832599805,
+              "OutputRoot": "/home/projects/_erlking_sar_c2_operational_readiness_private/endurance/c2/3ecfb707-6c6f-4be5-8586-67335bbf1fb5",
+              "PeakRSSBytes": 1621983232,
+              "PeakTempBytes": 3729979525,
+              "ProductID": "3ecfb707-6c6f-4be5-8586-67335bbf1fb5",
+              "Rejected": 0,
+              "ResultsPath": "/home/projects/_erlking_sar_c2_operational_readiness_private/endurance/c2/3ecfb707-6c6f-4be5-8586-67335bbf1fb5/results/materialization_results.json",
+              "StartUnixNano": 1797005364240508650,
+              "Status": "MATERIALIZED",
+              "WaitMillis": 0
+            }
+          ],
+          "pool_stats": {
+            "compute_peak_active": 1,
+            "compute_tasks": 2,
+            "persist_peak_active": 1,
+            "persist_peak_configured": 4,
+            "persist_tasks": 12
+          },
+          "products": [
+            "3ecfb707-6c6f-4be5-8586-67335bbf1fb5"
+          ],
+          "returncode": 0,
+          "stderr": "",
+          "wall_seconds": 67.674
+        }
+      ],
+      "status": "SEQUENTIAL_FALLBACK"
+    },
+    "pair1": {
+      "parity": {
+        "57b8a39c-8aa2-4963-b7a5-94bef8f6cb75": {
+          "scientific_identical": true,
+          "sparse_artifact_files_identical": true,
+          "sparse_identical": true,
+          "support_mask_observation_files_identical": true,
+          "terminal_observation_ids_identical": true
+        },
+        "bda8f11c-36a5-4f1f-a12e-5f5e7f802a70": {
+          "scientific_identical": true,
+          "sparse_artifact_files_identical": true,
+          "sparse_identical": true,
+          "support_mask_observation_files_identical": true,
+          "terminal_observation_ids_identical": true
+        }
+      },
+      "products": [
+        "bda8f11c-36a5-4f1f-a12e-5f5e7f802a70",
+        "57b8a39c-8aa2-4963-b7a5-94bef8f6cb75"
+      ],
+      "reason": "pair failure/contention; sequential fallback",
+      "runs": [
+        {
+          "disk_preflight": null,
+          "disk_stats": {
+            "active_reservations": 0,
+            "available_bytes": 10902679552,
+            "backpressure_events": 0,
+            "capacity_blocked_events": 0,
+            "peak_reserved": 6395130992,
+            "rejected_events": 0,
+            "reserve_bytes": 1073741824,
+            "reserved_bytes": 0,
+            "wait_millis": 0
+          },
+          "failures": {},
+          "label": "pair1_fallback_bda8f11c-2a70",
+          "max_products": 1,
+          "memory_stats": {
+            "active_reservations": 0,
+            "available_bytes": 12293689344,
+            "backpressure_events": 0,
+            "capacity_blocked_events": 0,
+            "peak_reserved": 1429075056,
+            "rejected_events": 0,
+            "reserve_bytes": 1073741824,
+            "reserved_bytes": 0,
+            "wait_millis": 0
+          },
+          "observations": 4,
+          "peak_process_tree_rss_bytes": 1555439616,
+          "per_product": [
+            {
+              "Backpressure": 0,
+              "CanonicalSHA": "",
+              "ElapsedSeconds": 69.604907922,
+              "EndUnixNano": 1797005599215169379,
+              "OutputRoot": "/home/projects/_erlking_sar_c2_operational_readiness_private/endurance/c2/bda8f11c-36a5-4f1f-a12e-5f5e7f802a70",
+              "PeakRSSBytes": 1555808256,
+              "PeakTempBytes": 3730680766,
+              "ProductID": "bda8f11c-36a5-4f1f-a12e-5f5e7f802a70",
+              "Rejected": 0,
+              "ResultsPath": "/home/projects/_erlking_sar_c2_operational_readiness_private/endurance/c2/bda8f11c-36a5-4f1f-a12e-5f5e7f802a70/results/materialization_results.json",
+              "StartUnixNano": 1797005529610187987,
+              "Status": "MATERIALIZED",
+              "WaitMillis": 0
+            }
+          ],
+          "pool_stats": {
+            "compute_peak_active": 2,
+            "compute_tasks": 4,
+            "persist_peak_active": 2,
+            "persist_peak_configured": 4,
+            "persist_tasks": 22
+          },
+          "products": [
+            "bda8f11c-36a5-4f1f-a12e-5f5e7f802a70"
+          ],
+          "returncode": 0,
+          "stderr": "",
+          "wall_seconds": 69.771
+        },
+        {
+          "disk_preflight": null,
+          "disk_stats": {
+            "active_reservations": 0,
+            "available_bytes": 12159991808,
+            "backpressure_events": 0,
+            "capacity_blocked_events": 0,
+            "peak_reserved": 6297408940,
+            "rejected_events": 0,
+            "reserve_bytes": 1073741824,
+            "reserved_bytes": 0,
+            "wait_millis": 0
+          },
+          "failures": {},
+          "label": "pair1_fallback_57b8a39c-cb75",
+          "max_products": 1,
+          "memory_stats": {
+            "active_reservations": 0,
+            "available_bytes": 12439674880,
+            "backpressure_events": 0,
+            "capacity_blocked_events": 0,
+            "peak_reserved": 1398461868,
+            "rejected_events": 0,
+            "reserve_bytes": 1073741824,
+            "reserved_bytes": 0,
+            "wait_millis": 0
+          },
+          "observations": 4,
+          "peak_process_tree_rss_bytes": 2323243008,
+          "per_product": [
+            {
+              "Backpressure": 0,
+              "CanonicalSHA": "",
+              "ElapsedSeconds": 35.397582018,
+              "EndUnixNano": 1797005634817429819,
+              "OutputRoot": "/home/projects/_erlking_sar_c2_operational_readiness_private/endurance/c2/57b8a39c-8aa2-4963-b7a5-94bef8f6cb75",
+              "PeakRSSBytes": 2300518400,
+              "PeakTempBytes": 1991121310,
+              "ProductID": "57b8a39c-8aa2-4963-b7a5-94bef8f6cb75",
+              "Rejected": 0,
+              "ResultsPath": "/home/projects/_erlking_sar_c2_operational_readiness_private/endurance/c2/57b8a39c-8aa2-4963-b7a5-94bef8f6cb75/results/materialization_results.json",
+              "StartUnixNano": 1797005599419780292,
+              "Status": "MATERIALIZED",
+              "WaitMillis": 0
+            }
+          ],
+          "pool_stats": {
+            "compute_peak_active": 3,
+            "compute_tasks": 4,
+            "persist_peak_active": 3,
+            "persist_peak_configured": 4,
+            "persist_tasks": 26
+          },
+          "products": [
+            "57b8a39c-8aa2-4963-b7a5-94bef8f6cb75"
+          ],
+          "returncode": 0,
+          "stderr": "",
+          "wall_seconds": 35.54
+        }
+      ],
+      "status": "SEQUENTIAL_FALLBACK"
+    },
+    "pair2": {
+      "parity": {
+        "5de0e56e-abf4-4770-866b-e91933aac63e": {
+          "scientific_identical": true,
+          "sparse_artifact_files_identical": true,
+          "sparse_identical": true,
+          "support_mask_observation_files_identical": true,
+          "terminal_observation_ids_identical": true
+        },
+        "9484cbcc-c1d0-48d8-0de6-0107560831c4": {
+          "scientific_identical": true,
+          "sparse_artifact_files_identical": true,
+          "sparse_identical": true,
+          "support_mask_observation_files_identical": true,
+          "terminal_observation_ids_identical": true
+        }
+      },
+      "products": [
+        "9484cbcc-c1d0-48d8-0de6-0107560831c4",
+        "5de0e56e-abf4-4770-866b-e91933aac63e"
+      ],
+      "reason": "pair failure/contention; sequential fallback",
+      "runs": [
+        {
+          "disk_preflight": null,
+          "disk_stats": {
+            "active_reservations": 0,
+            "available_bytes": 10913501184,
+            "backpressure_events": 0,
+            "capacity_blocked_events": 0,
+            "peak_reserved": 6398624424,
+            "rejected_events": 0,
+            "reserve_bytes": 1073741824,
+            "reserved_bytes": 0,
+            "wait_millis": 0
+          },
+          "failures": {},
+          "label": "pair2_fallback_9484cbcc-31c4",
+          "max_products": 1,
+          "memory_stats": {
+            "active_reservations": 0,
+            "available_bytes": 12306391040,
+            "backpressure_events": 0,
+            "capacity_blocked_events": 0,
+            "peak_reserved": 1499677352,
+            "rejected_events": 0,
+            "reserve_bytes": 1073741824,
+            "reserved_bytes": 0,
+            "wait_millis": 0
+          },
+          "observations": 8,
+          "peak_process_tree_rss_bytes": 2643001344,
+          "per_product": [
+            {
+              "Backpressure": 0,
+              "CanonicalSHA": "",
+              "ElapsedSeconds": 64.157455104,
+              "EndUnixNano": 1797005824016255065,
+              "OutputRoot": "/home/projects/_erlking_sar_c2_operational_readiness_private/endurance/c2/9484cbcc-c1d0-48d8-0de6-0107560831c4",
+              "PeakRSSBytes": 2643001344,
+              "PeakTempBytes": 3588979884,
+              "ProductID": "9484cbcc-c1d0-48d8-0de6-0107560831c4",
+              "Rejected": 0,
+              "ResultsPath": "/home/projects/_erlking_sar_c2_operational_readiness_private/endurance/c2/9484cbcc-c1d0-48d8-0de6-0107560831c4/results/materialization_results.json",
+              "StartUnixNano": 1797005759858674160,
+              "Status": "MATERIALIZED",
+              "WaitMillis": 0
+            }
+          ],
+          "pool_stats": {
+            "compute_peak_active": 3,
+            "compute_tasks": 8,
+            "persist_peak_active": 3,
+            "persist_peak_configured": 4,
+            "persist_tasks": 42
+          },
+          "products": [
+            "9484cbcc-c1d0-48d8-0de6-0107560831c4"
+          ],
+          "returncode": 0,
+          "stderr": "",
+          "wall_seconds": 64.19
+        },
+        {
+          "disk_preflight": null,
+          "disk_stats": {
+            "active_reservations": 0,
+            "available_bytes": 12159782912,
+            "backpressure_events": 0,
+            "capacity_blocked_events": 0,
+            "peak_reserved": 6292215100,
+            "rejected_events": 0,
+            "reserve_bytes": 1073741824,
+            "reserved_bytes": 0,
+            "wait_millis": 0
+          },
+          "failures": {},
+          "label": "pair2_fallback_5de0e56e-c63e",
+          "max_products": 1,
+          "memory_stats": {
+            "active_reservations": 0,
+            "available_bytes": 12040646656,
+            "backpressure_events": 0,
+            "capacity_blocked_events": 0,
+            "peak_reserved": 1393268028,
+            "rejected_events": 0,
+            "reserve_bytes": 1073741824,
+            "reserved_bytes": 0,
+            "wait_millis": 0
+          },
+          "observations": 21,
+          "peak_process_tree_rss_bytes": 2666770432,
+          "per_product": [
+            {
+              "Backpressure": 0,
+              "CanonicalSHA": "",
+              "ElapsedSeconds": 52.455322194,
+              "EndUnixNano": 1797005876568341336,
+              "OutputRoot": "/home/projects/_erlking_sar_c2_operational_readiness_private/endurance/c2/5de0e56e-abf4-4770-866b-e91933aac63e",
+              "PeakRSSBytes": 2663489536,
+              "PeakTempBytes": 1974123155,
+              "ProductID": "5de0e56e-abf4-4770-866b-e91933aac63e",
+              "Rejected": 0,
+              "ResultsPath": "/home/projects/_erlking_sar_c2_operational_readiness_private/endurance/c2/5de0e56e-abf4-4770-866b-e91933aac63e/results/materialization_results.json",
+              "StartUnixNano": 1797005824112902780,
+              "Status": "MATERIALIZED",
+              "WaitMillis": 0
+            }
+          ],
+          "pool_stats": {
+            "compute_peak_active": 3,
+            "compute_tasks": 21,
+            "persist_peak_active": 3,
+            "persist_peak_configured": 4,
+            "persist_tasks": 104
+          },
+          "products": [
+            "5de0e56e-abf4-4770-866b-e91933aac63e"
+          ],
+          "returncode": 0,
+          "stderr": "",
+          "wall_seconds": 52.507
+        }
+      ],
+      "status": "SEQUENTIAL_FALLBACK"
+    }
+  },
+  "products": {
+    "3ecfb707-6c6f-4be5-8586-67335bbf1fb5": {
+      "rss": 1558315008,
+      "status": "CALIBRATED",
+      "temp": 3729916447,
+      "terminal_observations": 2,
+      "wall": 80.685
+    },
+    "57b8a39c-8aa2-4963-b7a5-94bef8f6cb75": {
+      "rss": 2181861376,
+      "status": "CALIBRATED",
+      "temp": 1991106474,
+      "terminal_observations": 4,
+      "wall": 37.716
+    },
+    "5de0e56e-abf4-4770-866b-e91933aac63e": {
+      "rss": 2652590080,
+      "status": "CALIBRATED",
+      "temp": 1974062717,
+      "terminal_observations": 21,
+      "wall": 61.573
+    },
+    "9484cbcc-c1d0-48d8-0de6-0107560831c4": {
+      "rss": 2652237824,
+      "status": "CALIBRATED",
+      "temp": 3588950700,
+      "terminal_observations": 8,
+      "wall": 81.278
+    },
+    "9484cbcc-c1d0-48d8-0de6-0107566d1215": {
+      "rss": 1472802816,
+      "status": "CALIBRATED",
+      "temp": 2253264911,
+      "terminal_observations": 2,
+      "wall": 43.534
+    },
+    "bda8f11c-36a5-4f1f-a12e-5f5e7f802a70": {
+      "rss": 1574285312,
+      "status": "CALIBRATED",
+      "temp": 3730606461,
+      "terminal_observations": 4,
+      "wall": 84.97
+    }
+  },
+  "reconciliation": {
+    "failed_products": 0,
+    "pending_observations": 0,
+    "planned_observations": 41,
+    "products": [
+      {
+        "failure_type": null,
+        "planned": 2,
+        "product_id": "3ecfb707-6c6f-4be5-8586-67335bbf1fb5",
+        "status": "CALIBRATED",
+        "terminal": 2
+      },
+      {
+        "failure_type": null,
+        "planned": 4,
+        "product_id": "57b8a39c-8aa2-4963-b7a5-94bef8f6cb75",
+        "status": "CALIBRATED",
+        "terminal": 4
+      },
+      {
+        "failure_type": null,
+        "planned": 21,
+        "product_id": "5de0e56e-abf4-4770-866b-e91933aac63e",
+        "status": "CALIBRATED",
+        "terminal": 21
+      },
+      {
+        "failure_type": null,
+        "planned": 8,
+        "product_id": "9484cbcc-c1d0-48d8-0de6-0107560831c4",
+        "status": "CALIBRATED",
+        "terminal": 8
+      },
+      {
+        "failure_type": null,
+        "planned": 2,
+        "product_id": "9484cbcc-c1d0-48d8-0de6-0107566d1215",
+        "status": "CALIBRATED",
+        "terminal": 2
+      },
+      {
+        "failure_type": null,
+        "planned": 4,
+        "product_id": "bda8f11c-36a5-4f1f-a12e-5f5e7f802a70",
+        "status": "CALIBRATED",
+        "terminal": 4
+      }
+    ],
+    "terminal_observations": 41
+  },
+  "started": 0
+}

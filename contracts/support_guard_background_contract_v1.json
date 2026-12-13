@@ -1,0 +1,90 @@
+{
+  "schema": "paper3-support-guard-background-contract/1",
+  "contract_id": "paper3-support-guard-background",
+  "contract_version": "1.0.0",
+  "status": "FROZEN_FOR_PILOT",
+  "study_id": "paper3-morphology-study-v1",
+  "created_at": "2026-11-23T14:49:03Z",
+  "pipeline": [
+    "bridge geometry",
+    "measurement support S_domain",
+    "guard G",
+    "background B",
+    "echo qualification",
+    "acquisition-specific echo mask E_t"
+  ],
+  "measurement_support": {
+    "definition": "PAPER2_ANCHORED_DECK_BAND",
+    "shape_lines": 3,
+    "shape_bins": 9,
+    "band_half_lines": 1,
+    "band_half_bins": 4,
+    "anchor": "native chip centre rows // 2, cols // 2",
+    "derivation": "canonical bridge geometry anchor projected into the burst native grid; the band is the structural measurement support and is not the whole extraction ROI",
+    "is_bridge_echo": true,
+    "echo_mask_is_subset": true
+  },
+  "guard": {
+    "definition": "CANONICAL_GUARD_30M",
+    "derivation": "measurement support expanded by ceil(30 m / axis spacing) on each axis, minus the support",
+    "guard_m": 30.0,
+    "role": "contextual/reference domain recorded and hashed",
+    "is_bridge_echo": false,
+    "note": "The 30 m guard is the canonical contextual domain. It is not the 9x9 neighbour-row population used by the frozen Paper-2 mask rule."
+  },
+  "background": {
+    "definition": "DISJOINT_ANNULUS",
+    "guard_m": 30.0,
+    "ring_m": 200.0,
+    "derivation": "annulus outside the 30 m guard out to 200 m, converted per axis with the channel's ground range and azimuth spacing",
+    "role": "contextual/background reference domain recorded for provenance",
+    "is_bridge_echo": false,
+    "used_by_frozen_paper2_mask": false,
+    "note": "The frozen Paper-2 mask uses the neighbour-row guard reference. The background annulus is recorded and hashed but is not substituted into the Paper-2 threshold, which would change the numerical meaning."
+  },
+  "disjointness": {
+    "support_intersect_guard": "EMPTY",
+    "support_intersect_background": "EMPTY",
+    "guard_intersect_background": "EMPTY",
+    "echo_mask_subset_of_support": true
+  },
+  "field_naming": {
+    "do_not_use": "support_S for the spatial Measurement Support domain",
+    "use": [
+      "measurement_support_result_id",
+      "measurement_support_sha256",
+      "measurement_support_area_m2",
+      "measurement_support_pixel_count",
+      "guard_result_id",
+      "guard_sha256",
+      "guard_area_m2",
+      "guard_pixel_count",
+      "background_result_id",
+      "background_sha256",
+      "background_area_m2",
+      "background_pixel_count"
+    ]
+  },
+  "paper2_metric_S": {
+    "field": "S",
+    "meaning": "centroid-to-band-peak shift",
+    "unchanged": true,
+    "not_the_measurement_support_domain": true
+  },
+  "ring_completeness": "A chip whose background annulus is clipped is refused, not silently measured against a truncated reference.",
+  "no_separate_paper3_mask_algorithm": true,
+  "notes": [
+    "Guard and Background are contextual/reference domains, not bridge echo pixels.",
+    "The mathematical boundary E_t subset S_domain is enforced and validated."
+  ],
+  "canonical_result_sha256": "b9271bbea6875e1b51853c3468d2d230576081f3d255f77edb45410864d88283",
+  "paper2_local_reference": {
+    "definition": "PAPER2_NEIGHBOUR_ROWS",
+    "shape_lines": 9,
+    "shape_bins": 9,
+    "derivation": "9 x 9 extraction ROI minus the 3 x 9 measurement support",
+    "used_by_frozen_paper2_mask": true,
+    "is_a_recorded_domain": false,
+    "note": "Internal to the frozen Paper-2 mask rule; the recorded guard/background fields are the canonical 30 m guard and 30-200 m annulus."
+  }
+}

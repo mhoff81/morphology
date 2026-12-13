@@ -1,0 +1,48 @@
+{
+  "adapter_id": "RAILWAY_OCV_V2_ANALYSIS_ADAPTER_V1",
+  "collapsed_axes": false,
+  "mask_not_attempted_equals_no_qualified_echo": false,
+  "processing_pending_equals_scientific_missingness": false,
+  "processing_state_counts": {
+    "COMPLETED": 6251,
+    "PROCESSING_PENDING": 18483,
+    "SOURCE_UNRESOLVED": 43,
+    "TERMINAL_FAILURE": 1110
+  },
+  "processing_states_mutually_exclusive": [
+    "COMPLETED",
+    "PROCESSING_PENDING",
+    "SOURCE_UNRESOLVED",
+    "TERMINAL_FAILURE"
+  ],
+  "rules": [
+    "PROCESSING_PENDING, COMPLETED, TERMINAL_FAILURE and SOURCE_UNRESOLVED are mutually exclusive.",
+    "SUPPORT_*, MASK_*, OCV_* and P_* are independent scientific axes.",
+    "MASK_NOT_ATTEMPTED_TERMINAL is not NO_QUALIFIED_ECHO.",
+    "PROCESSING_PENDING is not scientific missingness."
+  ],
+  "schema": "railway-ocv-v2-analysis-adapter/1/status-normalization/1",
+  "scientific_axes": {
+    "mask_state_counts": {
+      "MASK_AVAILABLE": 947,
+      "MASK_FAILED": 2232,
+      "MASK_NOT_ATTEMPTED_TERMINAL": 3222,
+      "MASK_NO_QUALIFIED_ECHO": 1003,
+      "MASK_PENDING": 18483
+    },
+    "ocv_state_counts": {
+      "OCV_AVAILABLE": 947,
+      "OCV_NOT_ASSESSABLE": 24940
+    },
+    "p_status_counts": {
+      "NOT_ASSESSABLE": 19636,
+      "PENDING_FINALIZATION": 6251
+    },
+    "support_state_counts": {
+      "NOT_APPLICABLE": 19636,
+      "SUPPORT_ACCEPTED": 4536,
+      "SUPPORT_INCOMPLETE": 1079,
+      "SUPPORT_INVALID": 636
+    }
+  }
+}

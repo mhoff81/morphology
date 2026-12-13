@@ -1,0 +1,126 @@
+{
+  "checks": {
+    "executable": true,
+    "executed_jobs_terminal": true,
+    "frozen_inputs_unchanged": true,
+    "input_integrity": true,
+    "no_p": true,
+    "no_s": true,
+    "patch": true,
+    "remaining_jobs_documented": true,
+    "sparse_budget": true,
+    "startup_contract": true,
+    "startup_gate": true,
+    "tests": true
+  },
+  "final_status": "DONE_PARTIAL_TARGETED_RECOVERY_EXECUTION",
+  "limitations": [
+    "Sequential source retrieval is a multi-day workload; this execution ran the startup gate and a bounded tranche.",
+    "1776 planned product jobs remain unexecuted.",
+    "Full source-level replay is not possible after SLC eviction; sealed-artifact replay was used.",
+    "Sparse evidence is optional BEST_EFFORT; railway S remains NOT_ASSESSABLE.",
+    "Final population P was not calculated."
+  ],
+  "schema": "railway-v2-targeted-recovery-execution/validation/1",
+  "stage_id": "RAILWAY_V2_TARGETED_RECOVERY_EXECUTION_V1",
+  "status": "PASS",
+  "tests": {
+    "executed": true,
+    "execution": {
+      "failed": 0,
+      "passed": 28,
+      "status": "PASS",
+      "summary": "28 passed, 1 warning in 0.31s"
+    },
+    "git_diff_check": {
+      "erlking_mvp": {
+        "status": "PASS"
+      },
+      "research_morphology": {
+        "status": "PASS"
+      }
+    },
+    "go": {
+      "engine": {
+        "race": {
+          "status": "PASS"
+        },
+        "status": "PASS",
+        "test": {
+          "status": "PASS"
+        },
+        "vet": {
+          "status": "PASS"
+        }
+      },
+      "materializer": {
+        "race": {
+          "status": "PASS"
+        },
+        "status": "PASS",
+        "test": {
+          "status": "PASS"
+        },
+        "vet": {
+          "status": "PASS"
+        }
+      },
+      "s_param": {
+        "race": {
+          "status": "PASS"
+        },
+        "status": "PASS",
+        "test": {
+          "status": "PASS"
+        },
+        "vet": {
+          "status": "PASS"
+        }
+      },
+      "sparse": {
+        "race": {
+          "status": "PASS"
+        },
+        "status": "PASS",
+        "test": {
+          "status": "PASS"
+        },
+        "vet": {
+          "status": "PASS"
+        }
+      }
+    },
+    "lifecycle": {
+      "failed": 0,
+      "passed": 18,
+      "status": "PASS",
+      "summary": "18 passed, 1 warning in 0.08s"
+    },
+    "morphology": {
+      "failed": 0,
+      "passed": 14,
+      "status": "PASS",
+      "summary": "14 passed, 1 warning in 0.98s"
+    },
+    "paper2": {
+      "failed": 0,
+      "passed": 46,
+      "status": "PASS",
+      "summary": "46 passed, 1 warning in 0.16s"
+    },
+    "pinning": {
+      "failed": 0,
+      "passed": 7,
+      "status": "PASS",
+      "summary": "7 passed, 1 warning in 0.21s"
+    },
+    "sparse": {
+      "failed": 0,
+      "passed": 30,
+      "status": "PASS",
+      "summary": "30 passed, 1 warning in 0.17s"
+    },
+    "status": "PASS"
+  },
+  "validation_status": "PASS"
+}

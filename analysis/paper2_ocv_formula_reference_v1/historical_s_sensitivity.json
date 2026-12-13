@@ -1,0 +1,21 @@
+{
+  "SENSITIVITY_STATUS": "NOT_QUANTIFIED",
+  "affected_observations": null,
+  "created": "2026-12-08",
+  "difference_distribution": null,
+  "evidence": {
+    "audit_classification": "FORMULA_DIFFERENT",
+    "audit_reason": "Paper 2 uses the deck-band peak; the historical profile uses GLOBAL_WINDOW_PEAK over the support scan (profile/builder.go:97-112).",
+    "available_ocv_observations": 6832,
+    "available_on_multi_annotation_supports": 3562,
+    "numeric_delta_available": false,
+    "other_dimensions_S_formula": "centroid to GLOBAL_WINDOW_PEAK distance",
+    "other_dimensions_S_note": "Paper 2 defines the band peak, not the global window peak."
+  },
+  "maximum_difference": null,
+  "missingness": null,
+  "reason": "The existing audit records S as FORMULA_DIFFERENT (GLOBAL_WINDOW_PEAK vs BAND_PEAK) but does not compute a per-observation S difference. No full railway S recomputation is permitted, so no distribution is invented.",
+  "relevant_asset_classes": null,
+  "schema": "paper2-ocv-formula-reference-historical-s-sensitivity/1",
+  "stage_id": "PAPER2_OCV_FORMULA_REFERENCE_V1"
+}

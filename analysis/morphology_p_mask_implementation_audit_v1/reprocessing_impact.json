@@ -1,0 +1,54 @@
+{
+  "audit_id": "MORPHOLOGY_P_MASK_IMPLEMENTATION_AUDIT_V1",
+  "classification": "TARGETED_ACQUISITION_REPROCESSING",
+  "created": "2026-12-07",
+  "do_not_assume": [
+    "P cannot be fixed by rerunning the same formula on the same masks, because the masks are physically misattributed.",
+    "The corrected population must not be declared physically validated without acquisition-specific support evidence."
+  ],
+  "execution": "NOT_EXECUTED",
+  "full_population_reprocessing": false,
+  "materialization_requirement": {
+    "note": "No download or reprocessing was performed by this audit.",
+    "reason": "The complex windows and source payloads were transient and were evicted; A/D/F/S/gamma2 and mask re-qualification need the complex SAR evidence.",
+    "sar_redownload_required_for_correction": true
+  },
+  "no_reprocessing": false,
+  "required_corrections": {
+    "FORMULA_CORRECTION": {
+      "affected_p_observations": 3211,
+      "reason": "Align the P denominator and series population with Paper 2.",
+      "required": true
+    },
+    "MASK_CORRECTION": {
+      "affected_observations": 3476,
+      "reason": "Masks are a subset of the support; a corrected support requires re-qualification of the complex window.",
+      "required": true
+    },
+    "PROVENANCE_CORRECTION": {
+      "reason": "Bind AnnotationSHA256 in support identity or store and validate it on reuse; remove stale duplicate persistence files from the active surface.",
+      "required": true
+    },
+    "SUPPORT_CORRECTION": {
+      "affected_observations": 7437,
+      "reason": "Build one support per acquisition annotation (or reject reuse) and bind the annotation identity.",
+      "required": true
+    }
+  },
+  "schema": "morphology-p-mask-implementation-audit-reprocessing-impact/1",
+  "scope": {
+    "assets": 193,
+    "available_ocv_observations": 3476,
+    "mask_bearing_observations": 7437,
+    "p_observations": 3558,
+    "p_series": 186,
+    "supports": 193
+  },
+  "targeted_acquisition_reprocessing": true,
+  "targeted_p_reprocessing": true,
+  "unaffected_scope": {
+    "assets_unaffected": 45,
+    "available_ocv_on_single_acquisition_supports": 3270,
+    "single_acquisition_supports": 6433
+  }
+}

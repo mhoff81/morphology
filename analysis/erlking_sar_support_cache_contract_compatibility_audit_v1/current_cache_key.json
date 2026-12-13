@@ -1,0 +1,28 @@
+{
+  "collision_risk": "Geometry correlates with V1/V2 today, but a different contract version with identical geometry/profile/window would produce the same key.",
+  "excluded": [
+    "ScientificContractID",
+    "ScientificContractVersion",
+    "artifact schema",
+    "registration identity"
+  ],
+  "included": [
+    "ProductID",
+    "AssetID",
+    "AcquisitionID",
+    "AnnotationIdentity",
+    "GeometryVersionID",
+    "GeometrySHA256",
+    "ObservationGeometryID",
+    "ProfileID",
+    "ProfileVersion",
+    "WindowLineOrigin",
+    "WindowBinOrigin",
+    "WindowWidth",
+    "WindowHeight"
+  ],
+  "missing_value_handling": "empty strings included with separators",
+  "schema": "erlking-support-cache-audit/key/1",
+  "serialization": "sha256(legacyName('canonical_support') || fields joined by NUL), hex[:32]",
+  "stage": "ERLKING_SAR_SUPPORT_CACHE_CONTRACT_COMPATIBILITY_AUDIT_V1"
+}

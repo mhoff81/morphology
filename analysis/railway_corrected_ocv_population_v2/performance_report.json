@@ -1,0 +1,35 @@
+{
+  "bounded_subset_executed": true,
+  "full_population_executed": false,
+  "historical_reference": {
+    "acquisitions_processed": 25887,
+    "permanent_reproducibility_bytes": 406438353,
+    "source_retrieval_bytes": 3339381809816,
+    "unique_source_products": 2380
+  },
+  "measured": {
+    "bounded_acquisitions": 8,
+    "bounded_engine_elapsed_ns": [
+      39258355,
+      30695447
+    ],
+    "bounded_engine_median_elapsed_ns": 39258355,
+    "bounded_observations": 8,
+    "bounded_series": 4,
+    "bytes_transferred_this_stage": 0,
+    "cache_hits": "reused frozen private complex byte ranges",
+    "failure_count": 0,
+    "peak_memory_kb": 283112,
+    "retry_count": 0
+  },
+  "note": "Only the bounded real-SLC subset was measured. Full-population throughput is not substituted.",
+  "schema": "railway-corrected-ocv-population-v2/performance-report/1",
+  "stage_id": "RAILWAY_CORRECTED_OCV_POPULATION_V2",
+  "synthetic_benchmarks_used": false,
+  "worker_configuration": {
+    "OCV_COMPUTE_WORKERS": 8,
+    "PERSISTENCE_WORKERS": 4,
+    "QUEUE_CAPACITY": 32,
+    "SAR_IO_WORKERS": 4
+  }
+}

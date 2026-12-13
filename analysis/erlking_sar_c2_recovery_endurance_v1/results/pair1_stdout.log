@@ -1,0 +1,76 @@
+{
+  "disk_preflight": {
+    "path": "/home/projects/_erlking_sar_c2_operational_readiness_private/endurance/c2",
+    "available_bytes": 12139450368,
+    "free_bytes": 18730393600,
+    "free_inodes": 8837452,
+    "required_bytes": 8442450944,
+    "required_inodes": 200000,
+    "passed": true
+  },
+  "disk_stats": {
+    "active_reservations": 0,
+    "available_bytes": 12139073536,
+    "backpressure_events": 0,
+    "capacity_blocked_events": 0,
+    "peak_reserved": 6029508984,
+    "rejected_events": 0,
+    "reserve_bytes": 1073741824,
+    "reserved_bytes": 0,
+    "wait_millis": 0
+  },
+  "memory_stats": {
+    "active_reservations": 0,
+    "available_bytes": 12272848896,
+    "backpressure_events": 0,
+    "capacity_blocked_events": 0,
+    "peak_reserved": 1868759416,
+    "rejected_events": 0,
+    "reserve_bytes": 1073741824,
+    "reserved_bytes": 0,
+    "wait_millis": 0
+  },
+  "pool_stats": {
+    "compute_peak_active": 3,
+    "compute_tasks": 11,
+    "persist_peak_active": 1,
+    "persist_peak_configured": 4,
+    "persist_tasks": 16
+  },
+  "result": {
+    "ExecutionID": "exec:endurance:pair1",
+    "Products": [
+      {
+        "ProductID": "fe61b0d8-901a-4c40-9f72-6707a8351fb7",
+        "Status": "MATERIALIZED",
+        "OutputRoot": "/home/projects/_erlking_sar_c2_operational_readiness_private/endurance/c2/fe61b0d8-901a-4c40-9f72-6707a8351fb7",
+        "ResultsPath": "/home/projects/_erlking_sar_c2_operational_readiness_private/endurance/c2/fe61b0d8-901a-4c40-9f72-6707a8351fb7/results/materialization_results.json",
+        "CanonicalSHA": "",
+        "ElapsedSeconds": 30.578146521,
+        "StartUnixNano": 1797007413129325638,
+        "EndUnixNano": 1797007443707651240,
+        "PeakRSSBytes": 1709182976,
+        "PeakTempBytes": 1992878400,
+        "WaitMillis": 0,
+        "Backpressure": 0,
+        "Rejected": 0
+      },
+      {
+        "ProductID": "4922e1a8-c250-402b-b42a-5275ec3bff12",
+        "Status": "MATERIALIZED",
+        "OutputRoot": "/home/projects/_erlking_sar_c2_operational_readiness_private/endurance/c2/4922e1a8-c250-402b-b42a-5275ec3bff12",
+        "ResultsPath": "/home/projects/_erlking_sar_c2_operational_readiness_private/endurance/c2/4922e1a8-c250-402b-b42a-5275ec3bff12/results/materialization_results.json",
+        "CanonicalSHA": "",
+        "ElapsedSeconds": 36.724949939,
+        "StartUnixNano": 1797007413128216466,
+        "EndUnixNano": 1797007449853243941,
+        "PeakRSSBytes": 1709178880,
+        "PeakTempBytes": 2244808941,
+        "WaitMillis": 0,
+        "Backpressure": 0,
+        "Rejected": 0
+      }
+    ],
+    "Failures": {}
+  }
+}

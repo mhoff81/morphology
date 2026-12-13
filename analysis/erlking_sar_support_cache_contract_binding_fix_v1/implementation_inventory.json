@@ -1,0 +1,38 @@
+{
+  "changes": [
+    "expected contract via application.ExpectedSupportContract -> projected.ContractForGeometry",
+    "ContractID/Version + Schema in cache key",
+    "legacy key read-only fallback for existing V2 entries",
+    "post-hit contract/schema verification",
+    "canonical support hash recompute via projected.CanonicalSupportSHA",
+    "typed mismatch/corrupt statuses; safe recompute"
+  ],
+  "files": {
+    "internal/evidence/ocv/application/support.go": {
+      "lines": 147,
+      "sha256": "9cd081575acb4b2eea3527d69c3f5aab294c3654730656e088bcb01cc6bb4aaf"
+    },
+    "internal/evidence/ocv/projected/hash.go": {
+      "lines": 142,
+      "sha256": "e3fd92fa519ffbce11492cceecf449da04be2387f81b4b5dcaf5d276e66175f5"
+    },
+    "sar/materializer/geometry_support.go": {
+      "lines": 155,
+      "sha256": "064667d01fe2a592532d715f28d946f0d4f6ec013aad64dd98bb67f7b256ea61"
+    },
+    "sar/materializer/support_cache.go": {
+      "lines": 80,
+      "sha256": "152131a5d8401e2d9b5310156db785dcf0e3ef8a3f73cfabb6ed28bc1ad99e50"
+    },
+    "sar/materializer/support_cache_identity_test.go": {
+      "lines": 196,
+      "sha256": "9796298c5181c67dd3650604b81828b44811830965dff396139fe70cfa770685"
+    },
+    "sar/materializer/support_cache_lookup.go": {
+      "lines": 182,
+      "sha256": "b748a915ec1590952c71f74045f01a2e27df64f11f0bad65e9e102a5b5ccc03b"
+    }
+  },
+  "schema": "erlking-support-cache-fix/impl/1",
+  "stage": "ERLKING_SAR_SUPPORT_CACHE_CONTRACT_BINDING_FIX_V1"
+}

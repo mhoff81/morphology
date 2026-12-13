@@ -1,0 +1,25 @@
+{
+  "applied_concurrency": 1,
+  "config_change_authorized": false,
+  "currently_enforced_configuration": {
+    "GLOBAL_OCV_COMPUTE_WORKERS": 8,
+    "GLOBAL_PERSISTENCE_WORKERS": 4,
+    "GLOBAL_SAR_IO_WORKERS": 1,
+    "MAX_CONCURRENT_SOURCE_PRODUCTS": 1,
+    "QUEUE_CAPACITY": 32,
+    "source": "sar-executor hard guard + C1 worker_configuration.json"
+  },
+  "intended_c2_configuration": {
+    "GLOBAL_OCV_COMPUTE_WORKERS": 8,
+    "GLOBAL_PERSISTENCE_WORKERS": 4,
+    "GLOBAL_SAR_IO_WORKERS": 2,
+    "MAX_CONCURRENT_SOURCE_PRODUCTS": 2,
+    "QUEUE_CAPACITY": 32,
+    "global_compute_pool": true,
+    "global_persistence_pool": true,
+    "per_product_pools": false
+  },
+  "note": "The C2 worker configuration is specified but not authorized or applied.",
+  "schema": "erlking-c2/workers/1",
+  "stage": "ERLKING_SAR_CONTROLLED_C2_VALIDATION_V1"
+}

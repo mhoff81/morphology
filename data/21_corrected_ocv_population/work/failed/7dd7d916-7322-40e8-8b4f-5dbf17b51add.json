@@ -1,0 +1,69 @@
+{
+  "limitation": "paper3realslc failed: paper3realslc: SOURCE_IDENTITY_MISMATCH IW2|VV: catalogue burst source is ambiguous",
+  "results": {
+    "bursts": [
+      {
+        "burst_id": "9372178",
+        "observation_count": 1,
+        "requirement_id": "req:9c48c1a271cf78da9b8c2819",
+        "status": "SOURCE_RETRIEVAL_FAILED"
+      },
+      {
+        "burst_id": "9372179",
+        "observation_count": 0,
+        "requirement_id": "req:75f68f7b744a363f3577ff5a",
+        "status": "SOURCE_RETRIEVAL_FAILED"
+      }
+    ],
+    "counts": {
+      "database_reads": 0,
+      "database_writes": 0,
+      "no_qualified_echo": 0,
+      "not_assessable": 1,
+      "observations_expected": 1,
+      "observations_reconciled": 1,
+      "ocv_available": 0,
+      "real_ocv_masks": 0,
+      "real_projected_supports": 0,
+      "source_requirements_expected": 2,
+      "source_requirements_reconciled": 2,
+      "support_available": 0
+    },
+    "database": {
+      "reads": 0,
+      "writes": 0
+    },
+    "observations": [
+      {
+        "OCV_status": "NOT_ASSESSABLE",
+        "acquisition_id": "acq:7f3c5b0e9bf4a0243f962b19",
+        "acquisition_time": "2025-10-01T05:25:02.897415Z",
+        "asset_id": "study-bridge:ce1ebdd450d252e943cf48ef",
+        "geometry_sha256": "68d1258031bae8c998513bd28a0e900ebee9965d3764ee56988fe31f24b16951",
+        "geometry_version_id": "temp:geometry/68d1258031bae8c9",
+        "mask_status": "NOT_ATTEMPTED",
+        "observation_geometry_id": "track:DESCENDING:168:IW2",
+        "orbit_direction": "DESCENDING",
+        "polarization": "VV",
+        "readiness_status": "BLOCKED_SOURCE_RETRIEVAL",
+        "relative_orbit": 168,
+        "subswath": "IW2",
+        "support_status": "NOT_ATTEMPTED",
+        "typed_limitation": "SOURCE_RETRIEVAL_FAILED: paper3realslc failed: paper3realslc: SOURCE_IDENTITY_MISMATCH IW2|VV: catalogue burst source is ambiguous"
+      }
+    ],
+    "source": {
+      "retrieved_bytes": 0,
+      "retrieved_source_sha256": "",
+      "slc_bytes_after_eviction": 0,
+      "source_product_id": "7dd7d916-7322-40e8-8b4f-5dbf17b51add",
+      "source_product_name": ""
+    },
+    "status": "FAILED",
+    "temporary": {
+      "complex_window_bytes_after_eviction": 0
+    }
+  },
+  "source_product_id": "7dd7d916-7322-40e8-8b4f-5dbf17b51add",
+  "status": "SOURCE_RETRIEVAL_FAILED"
+}

@@ -1,0 +1,100 @@
+{
+  "schema": "paper3-burst-selection-multi-burst-contract/1",
+  "contract_id": "paper3-burst-selection-multi-burst",
+  "contract_version": "1.0.0",
+  "status": "FROZEN_FOR_PILOT",
+  "approval": {
+    "scope": "PILOT_ONLY",
+    "human_approved": false,
+    "full_run_requires": "APPROVED"
+  },
+  "study_id": "paper3-morphology-study-v1",
+  "created_at": "2026-11-23T14:49:03Z",
+  "intersection_classes": [
+    "SINGLE_INTERSECTING_BURST",
+    "MULTI_INTERSECTING_BURST",
+    "NO_INTERSECTING_BURST",
+    "AMBIGUOUS_BURST_MAPPING"
+  ],
+  "burst_presence_rule": "A_BURST_PRESENT_IN_THE_SOURCE_PRODUCT_IS_NOT_A_BURST_INTERSECTING_THE_ASSET_DOMAIN",
+  "multi_burst_policy": "MULTI_BURST_SEPARATE_THEN_AGGREGATE",
+  "multi_burst_is_valid_study_input": true,
+  "excluded_multi_burst_is_not_asset_not_assessable": true,
+  "pipeline": [
+    "per-burst prepare",
+    "per-burst native georeferencing grid",
+    "per-burst Support / Guard / Background",
+    "per-burst Paper-2 echo mask",
+    "versioned acquisition aggregation",
+    "one canonical acquisition-level observation"
+  ],
+  "aggregation": {
+    "common_grid": {
+      "scope": "one canonical acquisition grid per study asset x acquisition x track x burst set",
+      "crs": "WGS84 / UTM zone of the asset anchor",
+      "orientation": "north-up",
+      "pixel_size_m": "minimum ground spacing of the intersecting bursts, rounded to 3 decimals",
+      "extent": "union of mapped native chip corners plus a one-pixel margin",
+      "resampling": "nearest-neighbour mapping of discrete masks and selected complex values; no interpolation, filtering or mosaicking of continuous rasters",
+      "seam_policy": "no seam blending; a cell is occupied by the first burst in deterministic order"
+    },
+    "overlap_handling": "BOOLEAN_MASKS_UNION; COMPLEX_VALUES_FIRST_WRITER_WINS",
+    "duplicate_pixel_handling": "DEDUPLICATE_BY_COMMON_GRID_CELL; FIRST_BURST_BY_BURST_INDEX_THEN_BURST_ID_WINS",
+    "union_intersection_semantics": {
+      "support": "union of per-burst support cells",
+      "guard": "union of per-burst guard cells minus aggregated support",
+      "background": "union of per-burst background cells minus aggregated support and guard",
+      "echo_mask": "union of per-burst echo cells, intersected with aggregated support",
+      "house_mask": "union of per-burst house cells, intersected with aggregated support"
+    },
+    "support_normalization": "AGGREGATED_SUPPORT_IS_THE_UNION_OF_BURST_SUPPORTS_ON_THE_COMMON_GRID",
+    "component_handling": "8-CONNECTIVITY_COMPONENTS_COMPUTED_ON_THE_AGGREGATED_ECHO_MASK_ACROSS_BURST_BOUNDARIES",
+    "centroid_calculation": "centroid of the aggregated echo mask on the common grid",
+    "metric_aggregation": {
+      "n_masked": "cell count of the aggregated echo mask",
+      "A": "n_masked",
+      "D": "A / bbox_area",
+      "F": "number of 8-connected components of the aggregated echo mask",
+      "S": "distance from the aggregated centroid to the band peak of the burst with the highest band_contrast, mapped to the common grid",
+      "band_contrast": "maximum per-burst band_contrast; ties resolved by lowest burst_index then burst_id",
+      "gamma2_band_raw": "Paper-2 gamma2 over the aggregated selected complex values (first-writer-wins)",
+      "gamma2_band_floor_corrected": "(N*raw-1)/(N-1), no clipping",
+      "gamma2_house_raw": "Paper-2 gamma2 over the aggregated house-mask complex values",
+      "n_band": "number of aggregated echo pixels",
+      "n_house": "number of aggregated house pixels",
+      "peak_row": "peak row of the highest-band_contrast burst mapped to the common grid",
+      "peak_row_offset": "peak_row minus the aggregated anchor row"
+    },
+    "missing_burst_handling": {
+      "all_required_bursts_unavailable": "SOURCE_UNAVAILABLE",
+      "some_required_bursts_unavailable_or_failed": "PARTIAL_MULTI_BURST",
+      "partial_observation_retained": true,
+      "no_silent_imputation": true
+    },
+    "partial_acquisition_status": "PARTIAL_MULTI_BURST",
+    "canonical_hashing": {
+      "algorithm": "sha256",
+      "payload": "canonical JSON of the acquisition observation excluding volatile timestamps and retention execution fields",
+      "includes": [
+        "study_asset_id",
+        "acquisition_id",
+        "track_id",
+        "burst_set_id",
+        "burst_ids",
+        "grid_id",
+        "support/guard/background hashes",
+        "echo mask hash",
+        "Paper-2 metrics",
+        "statuses",
+        "contract identities",
+        "source product identity"
+      ]
+    }
+  },
+  "single_burst_semantics": "The native anchored chip is the acquisition grid; Paper-2 metrics are computed directly on it without resampling.",
+  "notes": [
+    "Multi-burst acquisitions are never counted as multiple independent bridge observations.",
+    "Do not silently mosaic bursts without this frozen resampling and seam policy."
+  ],
+  "canonical_result_sha256": "a62454ade82587ec7065daa2d90f7dd4f08e74691b4efb74c26bd9905ef0a9c4"
+}

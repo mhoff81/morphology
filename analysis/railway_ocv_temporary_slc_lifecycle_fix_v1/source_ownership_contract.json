@@ -1,0 +1,31 @@
+{
+  "cleanup_rule": "delete staged product bytes only when sealed, no active consumer, no pending consumer, and every completed consumer durable output hash is re-verified",
+  "concurrency_control": {
+    "atomic_record_write": "tmp file + os.replace",
+    "cross_process": "fcntl.flock on ownership/<product>.lock",
+    "fencing_token": "monotonic increment on acquire",
+    "in_process": "per-product threading.Lock"
+  },
+  "fields": [
+    "product_id",
+    "source_identity",
+    "temp_artifact_identity",
+    "active_consumers",
+    "pending_consumers",
+    "completed_consumers",
+    "cleanup_eligible",
+    "payload_retention",
+    "eviction_state",
+    "bytes_staged",
+    "bytes_released",
+    "fencing_token",
+    "stage_owner",
+    "sealed"
+  ],
+  "ownership_record": "/home/projects/railway_ocv_corrected_temp_v1/ownership/<product>.json",
+  "schema": "railway-ocv-temporary-slc-lifecycle-fix/source-ownership-contract/1",
+  "shared_product_rule": "multiple consumers share one staged product; no consumer deletes the product while another is active or pending",
+  "stage_id": "RAILWAY_OCV_TEMPORARY_SLC_LIFECYCLE_FIX_V1",
+  "unit": "source product",
+  "worker_order_influence": false
+}

@@ -1,0 +1,19 @@
+{
+  "railway_recovery_checkpoints_modified": false,
+  "reason": "Concurrency-2 failure injection requires authorization.",
+  "scenarios": [
+    "product A retrieval failure",
+    "product B continuation",
+    "product A sparse failure",
+    "product B sparse success",
+    "product A cancellation",
+    "product B continuation",
+    "stale lease",
+    "duplicate evidence ID",
+    "disk-pressure pause",
+    "memory backpressure"
+  ],
+  "schema": "erlking-c2/failure-isolation/1",
+  "stage": "ERLKING_SAR_CONTROLLED_C2_VALIDATION_V1",
+  "status": "NOT_EXECUTED"
+}

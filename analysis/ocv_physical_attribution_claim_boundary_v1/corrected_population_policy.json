@@ -1,0 +1,21 @@
+{
+  "requirements": {
+    "absolute_physical_attribution": "ABSOLUTELY_ATTRIBUTED",
+    "descriptive_radar_measurement": "COMPUTATION_VALID",
+    "geometric_asset_claim": "GEOMETRICALLY_ASSOCIATED",
+    "railway_s_claim": "REFERENCE_GEOMETRY_APPROVED",
+    "relative_longitudinal_claim": "LONGITUDINALLY_COMPARABLE",
+    "structural_state_claim": "ABSOLUTELY_ATTRIBUTED_PLUS_INDEPENDENT_EVIDENCE"
+  },
+  "scatterer_identity_universal_prerequisite": false,
+  "schema": "ocv-physical-attribution-claim-boundary/corrected-population-policy/1",
+  "statuses": {
+    "ABSOLUTELY_ATTRIBUTED": "independent footprint/elevation/geodetic evidence established",
+    "COMPUTATION_VALID": "computed from verified source with formula parity and provenance",
+    "GEOMETRICALLY_ASSOCIATED": "acquisition-specific support associated with the intended asset",
+    "LONGITUDINALLY_COMPARABLE": "technical and relative support compatibility established",
+    "NOT_ASSESSABLE": "required evidence absent; no claim permitted"
+  },
+  "unknown_directories_fail_closed": true,
+  "unsupported_physical_claims_from_geometric_association": false
+}

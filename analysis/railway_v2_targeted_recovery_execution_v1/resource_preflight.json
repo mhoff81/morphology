@@ -1,0 +1,27 @@
+{
+  "available_inodes": 8946639,
+  "available_ram_bytes": 11054997504,
+  "checkpoint_bytes": 0,
+  "cumulative_source_volume_fits_locally": false,
+  "durable_output_bytes": 4038811,
+  "evidence_budget_bytes": 2000000000,
+  "evidence_ledger_bytes": 333604,
+  "free_disk_bytes": 10469859328,
+  "free_disk_bytes_reported_historically": 8900000000,
+  "lifecycle_eviction_required": true,
+  "peak_accounting_formula": "TEMPORARY_SOURCE_BYTES + PENDING_OUTPUT_BYTES + DURABLE_EVIDENCE_BYTES + CHECKPOINT_BYTES + SAFETY_RESERVE_BYTES <= AVAILABLE_DISK_CAPACITY",
+  "safety_reserve_bytes": 1073741824,
+  "schema": "railway-v2-targeted-recovery-execution/resource-preflight/1",
+  "single_source_peak_bytes_measured": 5170231544,
+  "source_and_output_growth_accounted": true,
+  "stage_id": "RAILWAY_V2_TARGETED_RECOVERY_EXECUTION_V1",
+  "temporary_workspace_bytes": 0,
+  "verdict": "PASS",
+  "worker_configuration": {
+    "MAX_CONCURRENT_SOURCE_PRODUCTS": 1,
+    "OCV_COMPUTE_WORKERS": 8,
+    "PERSISTENCE_WORKERS": 4,
+    "QUEUE_CAPACITY": 32,
+    "SAR_IO_WORKERS": 1
+  }
+}

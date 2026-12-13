@@ -1,0 +1,74 @@
+{
+  "all_gates_defined": true,
+  "canonical_semantics_changed": false,
+  "created": "2026-12-08",
+  "critical_S02_distinguished": true,
+  "gates": [
+    {
+      "evidence": "golden_p_reference.json; differential_test_results.P",
+      "id": "G1",
+      "requirement": "Every corrected P observation is computed with the majority-shape denominator including eligible empty masks.",
+      "title": "Paper-2 P formula parity"
+    },
+    {
+      "evidence": "golden_s_reference.json; differential_test_results.S",
+      "id": "G2",
+      "requirement": "Every corrected S value uses the band peak, not the global window peak.",
+      "title": "Paper-2 S formula parity"
+    },
+    {
+      "evidence": "prior audit F1/F3; acceptance is read-only here.",
+      "id": "G3",
+      "requirement": "A support may be reused only when built from the current acquisition annotation; otherwise rebuild.",
+      "title": "Acquisition-specific support validity"
+    },
+    {
+      "evidence": "canonical_s_contract.json",
+      "id": "G4",
+      "requirement": "The qualified mask is the band-restricted threshold mask with the frozen constants.",
+      "title": "Correct qualified echo masks"
+    },
+    {
+      "evidence": "canonical_p_contract.json",
+      "id": "G5",
+      "requirement": "P series membership is by asset x channel x majority shape, not by support hash alone.",
+      "title": "Temporal mask compatibility"
+    },
+    {
+      "evidence": "P04/P05/P06/P09/P14/P15",
+      "id": "G6",
+      "requirement": "Eligible empty masks remain in n_used and contribute zero; unavailable dates are excluded.",
+      "title": "Correct empty-mask handling"
+    },
+    {
+      "evidence": "input_inventory.json; prior audit F3",
+      "id": "G7",
+      "requirement": "Every observation carries AcquisitionID, annotation identity, support identity and source product.",
+      "title": "Complete acquisition provenance"
+    },
+    {
+      "evidence": "independent_validation.json",
+      "id": "G8",
+      "requirement": "The corrected pipeline reproduces every golden fixture within tolerance.",
+      "title": "Independent reference parity"
+    },
+    {
+      "evidence": "validation.json two_replay_status",
+      "id": "G9",
+      "requirement": "Two isolated replays produce identical contracts, golden fixtures, differential results and hashes.",
+      "title": "Deterministic replay"
+    },
+    {
+      "evidence": "input_inventory.json freeze checks",
+      "id": "G10",
+      "requirement": "No frozen population, Paper-3 result, mask, support, Go source or contract is modified.",
+      "title": "No frozen historical modifications"
+    }
+  ],
+  "golden_p_fixtures": 15,
+  "golden_s_fixtures": 12,
+  "pilot_implemented": false,
+  "schema": "paper2-ocv-formula-reference-reprocessing-acceptance-contract/1",
+  "scope": "next corrected railway pilot only; not implemented here",
+  "stage_id": "PAPER2_OCV_FORMULA_REFERENCE_V1"
+}

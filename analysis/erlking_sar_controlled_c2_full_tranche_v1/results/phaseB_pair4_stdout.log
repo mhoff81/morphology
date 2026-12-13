@@ -1,0 +1,74 @@
+{
+  "disk_preflight": {
+    "path": "/home/projects/_erlking_sar_c2_full_private/out",
+    "available_bytes": 12593233920,
+    "free_bytes": 19184177152,
+    "free_inodes": 8849412,
+    "required_bytes": 7368709120,
+    "required_inodes": 200000,
+    "passed": true
+  },
+  "disk_stats": {
+    "active_reservations": 0,
+    "available_bytes": 12589056000,
+    "backpressure_events": 0,
+    "peak_reserved": 5587350620,
+    "rejected_events": 0,
+    "reserve_bytes": 1073741824,
+    "reserved_bytes": 0,
+    "wait_millis": 0
+  },
+  "memory_stats": {
+    "active_reservations": 0,
+    "available_bytes": 11835056128,
+    "backpressure_events": 0,
+    "peak_reserved": 2567451740,
+    "rejected_events": 0,
+    "reserve_bytes": 1073741824,
+    "reserved_bytes": 0,
+    "wait_millis": 0
+  },
+  "pool_stats": {
+    "compute_peak_active": 3,
+    "compute_tasks": 80,
+    "persist_peak_active": 3,
+    "persist_peak_configured": 4,
+    "persist_tasks": 472
+  },
+  "result": {
+    "ExecutionID": "exec:c2-full:phaseB:pair4",
+    "Products": [
+      {
+        "ProductID": "1a0ef2a0-bb38-45df-b146-13d8cd7fbdaa",
+        "Status": "MATERIALIZED",
+        "OutputRoot": "/home/projects/_erlking_sar_c2_full_private/out/1a0ef2a0-bb38-45df-b146-13d8cd7fbdaa",
+        "ResultsPath": "/home/projects/_erlking_sar_c2_full_private/out/1a0ef2a0-bb38-45df-b146-13d8cd7fbdaa/results/materialization_results.json",
+        "CanonicalSHA": "",
+        "ElapsedSeconds": 97.734386281,
+        "StartUnixNano": 1796986268863712122,
+        "EndUnixNano": 1796986366598281231,
+        "PeakRSSBytes": 3996319744,
+        "PeakTempBytes": 1944676405,
+        "WaitMillis": 0,
+        "Backpressure": 0,
+        "Rejected": 0
+      },
+      {
+        "ProductID": "da5d93d6-2eb7-4172-9961-bd30180c554f",
+        "Status": "MATERIALIZED",
+        "OutputRoot": "/home/projects/_erlking_sar_c2_full_private/out/da5d93d6-2eb7-4172-9961-bd30180c554f",
+        "ResultsPath": "/home/projects/_erlking_sar_c2_full_private/out/da5d93d6-2eb7-4172-9961-bd30180c554f/results/materialization_results.json",
+        "CanonicalSHA": "",
+        "ElapsedSeconds": 93.134006077,
+        "StartUnixNano": 1796986268862732226,
+        "EndUnixNano": 1796986361996869493,
+        "PeakRSSBytes": 3996319744,
+        "PeakTempBytes": 1944675510,
+        "WaitMillis": 0,
+        "Backpressure": 0,
+        "Rejected": 0
+      }
+    ],
+    "Failures": {}
+  }
+}

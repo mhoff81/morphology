@@ -1,0 +1,63 @@
+{
+  "categories": {
+    "CANCELLED": {
+      "cleanup": "RELEASE_IF_SAFE",
+      "retain_source": false,
+      "retry": "on resume",
+      "transient": false
+    },
+    "CHECKPOINT_FAILED": {
+      "cleanup": "DEFER_UNTIL_SEALED",
+      "retain_source": true,
+      "retry": "bounded",
+      "transient": true
+    },
+    "CHECKSUM_MISMATCH": {
+      "cleanup": "RELEASE_INVALID_STAGING",
+      "retain_source": false,
+      "retry": "no",
+      "transient": false
+    },
+    "OUTPUT_COMMIT_FAILED": {
+      "cleanup": "DEFER_UNTIL_DURABLE",
+      "retain_source": true,
+      "retry": "bounded",
+      "transient": true
+    },
+    "PROCESSING_FAILED": {
+      "cleanup": "RETAIN_FOR_RECOVERY",
+      "retain_source": true,
+      "retry": "no",
+      "transient": false
+    },
+    "RESOURCE_LIMIT_EXCEEDED": {
+      "cleanup": "DEFER",
+      "retain_source": true,
+      "retry": "after_backpressure",
+      "transient": true
+    },
+    "SOURCE_READ_FAILED": {
+      "cleanup": "RETRY_THEN_CLEANUP_IF_UNUSED",
+      "retain_source": true,
+      "retry": "bounded",
+      "transient": true
+    },
+    "SOURCE_UNAVAILABLE": {
+      "cleanup": "NO_TEMP_ARTIFACT_CREATED",
+      "retain_source": false,
+      "retry": "no",
+      "transient": false
+    },
+    "WORKER_TERMINATED": {
+      "cleanup": "DEFER_RECOVERY_SCAN",
+      "retain_source": true,
+      "retry": "on resume",
+      "transient": true
+    }
+  },
+  "deferred_status": "CLEANUP_DEFERRED",
+  "failure_accounting_preserved": true,
+  "no_indefinite_retention_of_released_bytes": true,
+  "schema": "railway-ocv-temporary-slc-lifecycle-fix/failure-cleanup-contract/1",
+  "stage_id": "RAILWAY_OCV_TEMPORARY_SLC_LIFECYCLE_FIX_V1"
+}

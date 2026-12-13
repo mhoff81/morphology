@@ -1,0 +1,287 @@
+{
+  "chip_shapes": [
+    [
+      8,
+      8
+    ],
+    [
+      9,
+      9
+    ],
+    [
+      9,
+      21
+    ],
+    [
+      11,
+      11
+    ]
+  ],
+  "conclusion": "The 12 fixtures validate the Bautzen fixed-band operator, its centroid/distance arithmetic and boundary/missingness behaviour. They do not test alternative reference-region size or position, asset-projected support, asset-specific anchors, or different acquisition projections, and therefore do not establish cross-asset applicability.",
+  "coverage": {
+    "alternative_reference_region_position": false,
+    "alternative_reference_region_size": false,
+    "ambiguous_reference_geometry": false,
+    "asset_projected_measurement_support": false,
+    "asset_specific_anchor": false,
+    "bautzen_3x9_geometry": true,
+    "different_acquisition_projection": false,
+    "general_centroid_calculation": true,
+    "general_euclidean_distance": true,
+    "missing_reference_geometry_as_configuration_input": false,
+    "peak_selection_inside_fixed_band": true
+  },
+  "fixture_count": 12,
+  "fixtures": [
+    {
+      "band": [
+        3,
+        5,
+        0,
+        8
+      ],
+      "chip_shape": [
+        9,
+        9
+      ],
+      "expected_S": 3.1622776601683795,
+      "expected_band_peak": [
+        3,
+        1
+      ],
+      "expected_provenance": "AUTHORITATIVE_MANUAL_BAUTZEN_FIXTURE",
+      "expected_status": "DEFINED",
+      "fixture_id": "S01",
+      "reference_geometry": "centered 3x9 band",
+      "tested_property": "centroid and distance with a single band echo"
+    },
+    {
+      "band": [
+        3,
+        5,
+        0,
+        8
+      ],
+      "chip_shape": [
+        9,
+        9
+      ],
+      "expected_S": 0.0,
+      "expected_band_peak": [
+        4,
+        4
+      ],
+      "expected_provenance": "AUTHORITATIVE_MANUAL_BAUTZEN_FIXTURE",
+      "expected_status": "DEFINED",
+      "fixture_id": "S02",
+      "reference_geometry": "centered 3x9 band",
+      "tested_property": "global maximum outside the band is ignored; band-only peak"
+    },
+    {
+      "band": [
+        3,
+        5,
+        0,
+        8
+      ],
+      "chip_shape": [
+        9,
+        9
+      ],
+      "expected_S": 3.1622776601683795,
+      "expected_band_peak": [
+        3,
+        1
+      ],
+      "expected_provenance": "AUTHORITATIVE_MANUAL_BAUTZEN_FIXTURE",
+      "expected_status": "DEFINED",
+      "fixture_id": "S03",
+      "reference_geometry": "centered 3x9 band",
+      "tested_property": "column offset of the band centroid"
+    },
+    {
+      "band": [
+        3,
+        5,
+        0,
+        8
+      ],
+      "chip_shape": [
+        9,
+        9
+      ],
+      "expected_S": null,
+      "expected_band_peak": [
+        3,
+        0
+      ],
+      "expected_provenance": "AUTHORITATIVE_MANUAL_BAUTZEN_FIXTURE",
+      "expected_status": "NO_QUALIFIED_ECHO",
+      "fixture_id": "S04",
+      "reference_geometry": "centered 3x9 band",
+      "tested_property": "empty qualified mask -> S null"
+    },
+    {
+      "band": [
+        3,
+        5,
+        0,
+        8
+      ],
+      "chip_shape": [
+        9,
+        9
+      ],
+      "expected_S": 0.0,
+      "expected_band_peak": [
+        4,
+        2
+      ],
+      "expected_provenance": "AUTHORITATIVE_MANUAL_BAUTZEN_FIXTURE",
+      "expected_status": "DEFINED",
+      "fixture_id": "S05",
+      "reference_geometry": "centered 3x9 band",
+      "tested_property": "single-cell mask admits a defined S while has_mask is false"
+    },
+    {
+      "band": [
+        3,
+        5,
+        0,
+        8
+      ],
+      "chip_shape": [
+        9,
+        9
+      ],
+      "expected_S": 4.123105625617661,
+      "expected_band_peak": [
+        3,
+        0
+      ],
+      "expected_provenance": "AUTHORITATIVE_MANUAL_BAUTZEN_FIXTURE",
+      "expected_status": "DEFINED",
+      "fixture_id": "S06",
+      "reference_geometry": "centered 3x9 band",
+      "tested_property": "peak at the band edge; centroid-to-edge distance"
+    },
+    {
+      "band": [
+        4,
+        6,
+        1,
+        9
+      ],
+      "chip_shape": [
+        11,
+        11
+      ],
+      "expected_S": 4.123105625617661,
+      "expected_band_peak": [
+        4,
+        1
+      ],
+      "expected_provenance": "AUTHORITATIVE_MANUAL_BAUTZEN_FIXTURE",
+      "expected_status": "DEFINED",
+      "fixture_id": "S07",
+      "reference_geometry": "centered 3x9 band",
+      "tested_property": "non-square 11x11 chip; anchored band and ROI"
+    },
+    {
+      "band": [
+        3,
+        5,
+        6,
+        14
+      ],
+      "chip_shape": [
+        9,
+        21
+      ],
+      "expected_S": 4.123105625617661,
+      "expected_band_peak": [
+        3,
+        6
+      ],
+      "expected_provenance": "AUTHORITATIVE_MANUAL_BAUTZEN_FIXTURE",
+      "expected_status": "DEFINED",
+      "fixture_id": "S08",
+      "reference_geometry": "centered 3x9 band",
+      "tested_property": "wide 9x21 chip; anchored band and ROI"
+    },
+    {
+      "band": null,
+      "chip_shape": [
+        8,
+        8
+      ],
+      "expected_S": null,
+      "expected_band_peak": null,
+      "expected_provenance": "AUTHORITATIVE_MANUAL_BAUTZEN_FIXTURE",
+      "expected_status": "MISSING_BAND_SUPPORT",
+      "fixture_id": "S09",
+      "reference_geometry": "none (chip too small)",
+      "tested_property": "chip too small for the 9x9 ROI -> MISSING_BAND_SUPPORT"
+    },
+    {
+      "band": [
+        3,
+        5,
+        0,
+        8
+      ],
+      "chip_shape": [
+        9,
+        9
+      ],
+      "expected_S": null,
+      "expected_band_peak": null,
+      "expected_provenance": "AUTHORITATIVE_MANUAL_BAUTZEN_FIXTURE",
+      "expected_status": "INVALID_MEASUREMENT_SUPPORT",
+      "fixture_id": "S10",
+      "reference_geometry": "centered 3x9 band",
+      "tested_property": "invalid measurement support inside the ROI"
+    },
+    {
+      "band": [
+        3,
+        5,
+        0,
+        8
+      ],
+      "chip_shape": [
+        9,
+        9
+      ],
+      "expected_S": null,
+      "expected_band_peak": null,
+      "expected_provenance": "AUTHORITATIVE_MANUAL_BAUTZEN_FIXTURE",
+      "expected_status": "INVALID_INPUT",
+      "fixture_id": "S11",
+      "reference_geometry": "centered 3x9 band",
+      "tested_property": "nonfinite intensity -> INVALID_INPUT"
+    },
+    {
+      "band": [
+        3,
+        5,
+        0,
+        8
+      ],
+      "chip_shape": [
+        9,
+        9
+      ],
+      "expected_S": 4.123105625617661,
+      "expected_band_peak": [
+        3,
+        0
+      ],
+      "expected_provenance": "AUTHORITATIVE_MANUAL_BAUTZEN_FIXTURE",
+      "expected_status": "DEFINED",
+      "fixture_id": "S12",
+      "reference_geometry": "centered 3x9 band",
+      "tested_property": "zero local reference fallback to 1.0"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "admission_rejected": 0,
+  "c1_replay_peak_rss_bytes": 5905006592,
+  "c1_whole_run_peak_tree_rss_bytes": 5378686976,
+  "c2_admission_gate": "FAIL",
+  "measured_mem_available_bytes": 12773085184,
+  "oom": false,
+  "projected_headroom_bytes": 2015711232,
+  "projected_two_product_rss_bytes": 10757373952,
+  "projection_basis": "erlking_sar_full_c1_benchmark_v1/c2_resource_feasibility.json",
+  "reason": "No independently validated memory-aware admission mechanism is available, so C2 admission cannot be gated. Projected two-product RSS (10757373952 B) versus measured MemAvailable (12773085184 B) leaves 2015711232 B headroom.",
+  "reservation_covers": [
+    "product base memory",
+    "native-grid memory",
+    "observation working memory",
+    "sparse capture memory",
+    "persistence backlog",
+    "go runtime overhead",
+    "system safety reserve"
+  ],
+  "result": "NOT_ESTABLISHED",
+  "safety_reserve_bytes": 1073741824,
+  "schema": "erlking-c2/memory/1",
+  "stage": "ERLKING_SAR_CONTROLLED_C2_VALIDATION_V1",
+  "validated_admission_mechanism": false
+}

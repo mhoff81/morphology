@@ -1,0 +1,89 @@
+{
+  "all_pass": true,
+  "determinism_tests": {
+    "TestCancellation": "pass",
+    "TestDeterministicAggregationIndependentOfWorkersAndOrder": "pass",
+    "TestNoGoroutineLeaks": "pass",
+    "TestQueueBackpressureSingleWorker": "pass",
+    "TestWorkerBounds": "pass"
+  },
+  "engine_race_tests": {
+    "TestCancellation": "pass",
+    "TestCheckpointRecovery": "pass",
+    "TestCheckpointTamperDetected": "pass",
+    "TestConfigValidation": "pass",
+    "TestDeterministicAggregationIndependentOfWorkersAndOrder": "pass",
+    "TestDuplicateAcquisitionRejected": "pass",
+    "TestEmptyEligibleStaysInDenominator": "pass",
+    "TestEndToEndPersistenceAndStates": "pass",
+    "TestExplicitProfileRequired": "pass",
+    "TestLegacyCheckpointNotReused": "pass",
+    "TestLegacyRequiresExplicitCompatibility": "pass",
+    "TestNoGoroutineLeaks": "pass",
+    "TestPartialFailureAccounting": "pass",
+    "TestQueueBackpressureSingleWorker": "pass",
+    "TestResumeCannotBypassSupportValidation": "pass",
+    "TestResumeRejectsStaleContract": "pass",
+    "TestRetryOnlyTransientFailures": "pass",
+    "TestS12CheckpointReferenceMismatch": "pass",
+    "TestS15SUnavailableOtherDimensionsValid": "pass",
+    "TestSeriesRegistrationIncompatibilityNotAssessable": "pass",
+    "TestStaleCheckpointRejected": "pass",
+    "TestUnavailableExcludedFromDenominator": "pass",
+    "TestWorkerBounds": "pass"
+  },
+  "engine_tests": {
+    "TestCancellation": "pass",
+    "TestCheckpointRecovery": "pass",
+    "TestCheckpointTamperDetected": "pass",
+    "TestConfigValidation": "pass",
+    "TestDeterministicAggregationIndependentOfWorkersAndOrder": "pass",
+    "TestDuplicateAcquisitionRejected": "pass",
+    "TestEmptyEligibleStaysInDenominator": "pass",
+    "TestEndToEndPersistenceAndStates": "pass",
+    "TestExplicitProfileRequired": "pass",
+    "TestLegacyCheckpointNotReused": "pass",
+    "TestLegacyRequiresExplicitCompatibility": "pass",
+    "TestNoGoroutineLeaks": "pass",
+    "TestPartialFailureAccounting": "pass",
+    "TestQueueBackpressureSingleWorker": "pass",
+    "TestResumeCannotBypassSupportValidation": "pass",
+    "TestResumeRejectsStaleContract": "pass",
+    "TestRetryOnlyTransientFailures": "pass",
+    "TestS12CheckpointReferenceMismatch": "pass",
+    "TestS15SUnavailableOtherDimensionsValid": "pass",
+    "TestSeriesRegistrationIncompatibilityNotAssessable": "pass",
+    "TestStaleCheckpointRejected": "pass",
+    "TestUnavailableExcludedFromDenominator": "pass",
+    "TestWorkerBounds": "pass"
+  },
+  "p_regression_tests": {
+    "TestEmptyEligibleStaysInDenominator": "pass",
+    "TestEndToEndPersistenceAndStates": "pass",
+    "TestPartialFailureAccounting": "pass",
+    "TestSeriesRegistrationIncompatibilityNotAssessable": "pass",
+    "TestUnavailableExcludedFromDenominator": "pass"
+  },
+  "race_pass": true,
+  "schema": "railway-s-reference-parameterization/worker-regression/1",
+  "worker_concurrency_semantics_changed": false,
+  "worker_core": {
+    "all_core_identical": true,
+    "driver_files_identical": {
+      "config.go": true,
+      "identity.go": true,
+      "stats.go": true,
+      "store.go": true
+    },
+    "p_operator_files_identical": {
+      "p.go": true,
+      "p_compute.go": true
+    },
+    "worker_functions_identical": {
+      "func (e *Engine) computeWorker(": true,
+      "func (e *Engine) ioWorker(": true,
+      "func (e *Engine) runPools(": true,
+      "func send[": true
+    }
+  }
+}

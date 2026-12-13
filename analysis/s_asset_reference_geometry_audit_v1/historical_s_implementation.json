@@ -1,0 +1,101 @@
+{
+  "classification": "GLOBAL_WINDOW_PEAK",
+  "contract_note": "The support_guard_background contract names a PAPER2_ANCHORED_DECK_BAND 3x9 measurement support, but the population's accepted supports are variable asset-projected footprints (25-4347 cells). The historical S therefore used the projected support with a global-window peak, not a 3x9 band.",
+  "explicit_railway_reference_contract": false,
+  "measurement_support": {
+    "builder": "scripts/09_build_measurement_support.py",
+    "definition": "ASSET_PROJECTED_OCV_SUPPORT_V2",
+    "derivation": "rasterized projected canonical asset geometry; guard 30 m; background annulus 30-200 m",
+    "support_cell_counts": {
+      "distinct": 51,
+      "max": 4347,
+      "mean": 99.832,
+      "median": 35.0,
+      "min": 25,
+      "top": [
+        {
+          "cells": 25,
+          "observations": 6254
+        },
+        {
+          "cells": 35,
+          "observations": 2303
+        },
+        {
+          "cells": 45,
+          "observations": 1064
+        },
+        {
+          "cells": 77,
+          "observations": 550
+        },
+        {
+          "cells": 49,
+          "observations": 491
+        },
+        {
+          "cells": 63,
+          "observations": 328
+        },
+        {
+          "cells": 55,
+          "observations": 324
+        },
+        {
+          "cells": 65,
+          "observations": 222
+        },
+        {
+          "cells": 81,
+          "observations": 220
+        },
+        {
+          "cells": 85,
+          "observations": 155
+        }
+      ]
+    }
+  },
+  "population_path": "/home/projects/research/morphology/data/21_corrected_ocv_population",
+  "profile": {
+    "classification": "GLOBAL_WINDOW_PEAK",
+    "explicit_railway_reference_contract": false,
+    "historical_revision": "548d4ccdb83791f67e32ce2aa03547163d1d5a16",
+    "mask_reference": "global 0.30 * peak and 5.0 * median within the measurement support",
+    "peak_convention_constant": "GLOBAL_WINDOW_PEAK",
+    "peak_convention_source": {
+      "file": "internal/evidence/ocv/profile/ids.go",
+      "line": 76
+    },
+    "peak_scan": {
+      "domain": "measurement support only",
+      "file": "internal/evidence/ocv/profile/builder.go",
+      "line": 97
+    },
+    "population_profile": "PEAK_MEDIAN_NUMPY_V1/1",
+    "population_s_observations": 6832,
+    "population_scientific_contracts": {
+      "mask": "OCVEchoMaskV2",
+      "ocv_profile": "PEAK_MEDIAN_NUMPY_V1/1",
+      "persistence": "EXACT_CHANNEL_COMPATIBLE_MASK_SERIES",
+      "projected_support": "ASSET_PROJECTED_OCV_SUPPORT_V2",
+      "sufficient_statistics": "erlking-ocv-sufficient-statistics/1"
+    },
+    "profile_id": "PEAK_MEDIAN_NUMPY_V1/1",
+    "profile_peak_return": {
+      "file": "internal/evidence/ocv/profile/peakmedian.go",
+      "line": 46
+    },
+    "railway_s_present": true,
+    "runner": "/home/projects/erlking_mvp/paper3/tools/go/cmd/paper3realslc",
+    "shift_formula": {
+      "file": "internal/evidence/ocv/profile/metrics.go",
+      "formula": "Hypot(centroid.Row - mask.PeakCell.Row, centroid.Col - mask.PeakCell.Col)",
+      "line": 81
+    },
+    "support_source": "ASSET_PROJECTED_OCV_SUPPORT_V2"
+  },
+  "railway_s_present": true,
+  "s_observation_count": 6832,
+  "schema": "s-reference-geometry-audit/historical-s-implementation/1"
+}

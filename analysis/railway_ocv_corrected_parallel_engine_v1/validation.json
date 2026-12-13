@@ -1,0 +1,58 @@
+{
+  "canonical_result_sha256": "c75b8f7f0b9783b02f277c9aa384343b40f44512a1421d96ec0e873393d12814",
+  "checks": {
+    "concurrency_tests": true,
+    "determinism": true,
+    "frozen_golden_unmodified": true,
+    "frozen_manifests_artifacts_intact": true,
+    "frozen_population_unmodified": true,
+    "go_test": true,
+    "go_vet": true,
+    "historical_audit_tests": true,
+    "historical_paper2_tests": true,
+    "input_integrity": true,
+    "no_frozen_research_modification": true,
+    "paper2_golden_parity": true,
+    "paper2_golden_two_process_replay": true,
+    "pilot_not_executed": true,
+    "race_detector": true,
+    "support_validation_tests": true
+  },
+  "counts": {
+    "benchmark_configurations": 3,
+    "engine_tests": 18,
+    "go_tests": 66,
+    "p_fixtures": 15,
+    "race_tests": 66,
+    "s_fixtures": 12
+  },
+  "created": "2026-12-08",
+  "final_status": "DONE_CORRECTED_ENGINE_VALIDATED",
+  "freeze_boundary": {
+    "audit_modified": false,
+    "frozen_support_hashes_changed": false,
+    "golden_modified": false,
+    "historical_go_modified": false,
+    "historical_paper3_modified": false,
+    "observability_platform_modified_by_stage": false,
+    "paper2_reference_modified": false,
+    "population_modified": false
+  },
+  "full_population_executed": false,
+  "pilot_authorized": false,
+  "schema": "railway-ocv-corrected-parallel-engine/validation/1",
+  "stage_id": "RAILWAY_OCV_CORRECTED_PARALLEL_ENGINE_V1",
+  "stage_registration": {
+    "additive_only": true,
+    "canonical": "c75b8f7f0b9783b02f277c9aa384343b40f44512a1421d96ec0e873393d12814",
+    "changed": false,
+    "historical_entries_modified": false,
+    "path": "/home/projects/erlking_mvp/paper3/scripts/_ocv_reproducibility.py"
+  },
+  "stage_registration_verification": {
+    "our_stage_pass": true,
+    "status": "PASS"
+  },
+  "status": "PASS",
+  "two_replay_status": "PASS"
+}

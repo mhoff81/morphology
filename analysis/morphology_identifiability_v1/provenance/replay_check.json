@@ -1,0 +1,54 @@
+{
+  "analysis_id": "morphology_identifiability_v1",
+  "comparisons": [
+    {
+      "artifacts_equal": true,
+      "canonical_result_equal": true,
+      "figures_equal": true,
+      "file_differences": [],
+      "manifest_file_equal": true,
+      "manifest_hash_equal": true,
+      "run": "replay_a",
+      "status": "PASS",
+      "validation_equal": true
+    },
+    {
+      "artifacts_equal": true,
+      "canonical_result_equal": true,
+      "figures_equal": true,
+      "file_differences": [],
+      "manifest_file_equal": true,
+      "manifest_hash_equal": true,
+      "run": "replay_b",
+      "status": "PASS",
+      "validation_equal": true
+    }
+  ],
+  "notes": [
+    "Two independent replays were executed into separate output directories.",
+    "Compared canonical result, manifest hash, manifest file, all artifact hashes, all figure hashes, and fold/prediction artifacts.",
+    "No frozen population, R1, or R2 artifact was modified."
+  ],
+  "runs": {
+    "canonical": {
+      "canonical_result_sha256": "ed0acbd6fca505915f46c0f3be3ac3f3f24c99a86f37a4885c988dbecbb4f18d",
+      "manifest_file_sha256": "521ab80e2d41afbb957630bb1b5bd3616e0c992efd288c978e6dde6363d8c5eb",
+      "manifest_sha256": "c60003c296940248614d8f93d8a795872e56ecbb29286a3750bda54bdfc4b250",
+      "validation_status": "PASS"
+    },
+    "replay_a": {
+      "canonical_result_sha256": "ed0acbd6fca505915f46c0f3be3ac3f3f24c99a86f37a4885c988dbecbb4f18d",
+      "manifest_file_sha256": "521ab80e2d41afbb957630bb1b5bd3616e0c992efd288c978e6dde6363d8c5eb",
+      "manifest_sha256": "c60003c296940248614d8f93d8a795872e56ecbb29286a3750bda54bdfc4b250",
+      "validation_status": "PASS"
+    },
+    "replay_b": {
+      "canonical_result_sha256": "ed0acbd6fca505915f46c0f3be3ac3f3f24c99a86f37a4885c988dbecbb4f18d",
+      "manifest_file_sha256": "521ab80e2d41afbb957630bb1b5bd3616e0c992efd288c978e6dde6363d8c5eb",
+      "manifest_sha256": "c60003c296940248614d8f93d8a795872e56ecbb29286a3750bda54bdfc4b250",
+      "validation_status": "PASS"
+    }
+  },
+  "schema": "paper3-identifiability-replay-check/1",
+  "status": "PASS"
+}

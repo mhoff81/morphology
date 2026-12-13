@@ -1,0 +1,54 @@
+{
+  "analysis_id": "r1_observability_coverage_v1",
+  "comparisons": [
+    {
+      "artifacts_equal": true,
+      "canonical_result_equal": true,
+      "figures_equal": true,
+      "file_differences": [],
+      "manifest_file_equal": true,
+      "manifest_hash_equal": true,
+      "run": "replay_a",
+      "status": "PASS",
+      "validation_equal": true
+    },
+    {
+      "artifacts_equal": true,
+      "canonical_result_equal": true,
+      "figures_equal": true,
+      "file_differences": [],
+      "manifest_file_equal": true,
+      "manifest_hash_equal": true,
+      "run": "replay_b",
+      "status": "PASS",
+      "validation_equal": true
+    }
+  ],
+  "notes": [
+    "Two independent replays were executed into separate output directories.",
+    "Replays compare canonical result hash, manifest hash, manifest file hash, all artifact hashes, and all figure hashes.",
+    "No frozen population artifact was modified."
+  ],
+  "runs": {
+    "canonical": {
+      "canonical_result_sha256": "90cd0d0dcc035d579834c589b026c7ca87a09d7f7a1875e5b8b9643903c75ae2",
+      "manifest_file_sha256": "085f561ad81d92d3a021ff8c5b17fefedea91d94c61dce969e017254b04030fe",
+      "manifest_sha256": "4f8755a174d7e73954720d5cb1ee4066cf84cd96e56ff8a577124c9b65fde5e0",
+      "validation_status": "PASS"
+    },
+    "replay_a": {
+      "canonical_result_sha256": "90cd0d0dcc035d579834c589b026c7ca87a09d7f7a1875e5b8b9643903c75ae2",
+      "manifest_file_sha256": "085f561ad81d92d3a021ff8c5b17fefedea91d94c61dce969e017254b04030fe",
+      "manifest_sha256": "4f8755a174d7e73954720d5cb1ee4066cf84cd96e56ff8a577124c9b65fde5e0",
+      "validation_status": "PASS"
+    },
+    "replay_b": {
+      "canonical_result_sha256": "90cd0d0dcc035d579834c589b026c7ca87a09d7f7a1875e5b8b9643903c75ae2",
+      "manifest_file_sha256": "085f561ad81d92d3a021ff8c5b17fefedea91d94c61dce969e017254b04030fe",
+      "manifest_sha256": "4f8755a174d7e73954720d5cb1ee4066cf84cd96e56ff8a577124c9b65fde5e0",
+      "validation_status": "PASS"
+    }
+  },
+  "schema": "paper3-r1-replay-check/1",
+  "status": "PASS"
+}

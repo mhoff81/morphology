@@ -1,0 +1,88 @@
+{
+  "aggregation": {
+    "asset": "numerator sums and denominator sums over the asset's observations",
+    "bootstrap": "resample independent assets within class, 2000 replicates",
+    "class_primary": "equal asset weighting; median/IQR of asset-level rates",
+    "class_secondary": "observation-weighted pooled rate"
+  },
+  "analysis_id": "r1_observability_coverage_v1",
+  "assessability": {
+    "contract": {
+      "contract_id": "paper3-echo-status",
+      "contract_version": "1.0.0",
+      "declared_canonical_result_sha256": "8400d2c4ae75f1b41cb47e96ccd9db5cb5d3ecaa6cfe4d5c5f471ecb19a3d4b0",
+      "file_sha256": "b7a87807a26949e7e2be3f4f03df1d72e960dcc04838c5bf87e59e7d4c53e1ef",
+      "path": "/home/projects/research/morphology/contracts/echo_status_contract_v1.json",
+      "rules_verified": true
+    },
+    "definition": "support_status == ACCEPTED",
+    "equivalences": [
+      "mask_status in {AVAILABLE, NO_QUALIFIED_ECHO}",
+      "OCV status != NOT_ASSESSABLE"
+    ]
+  },
+  "deterministic_serialization": {
+    "bootstrap_seed": "sha256(class|metric), first 16 hex digits",
+    "csv": "sorted rows and fixed six-decimal floats",
+    "json": "sort_keys=True, separators=(',', ':'), ensure_ascii=True for hashes"
+  },
+  "eligibility": {
+    "definition": "every canonical observation record in the frozen corrected OCV population",
+    "excluded": 0,
+    "n_eligible": 25887
+  },
+  "levels": {
+    "A_observation": "one canonical OCV observation record",
+    "B_asset_geometry": "asset x ObservationGeometryID",
+    "C_morphology_class": "aggregation across independent assets"
+  },
+  "metrics": {
+    "assessability": {
+      "denominator": "eligible observations",
+      "meaning": "observation has measurement support and can be assessed",
+      "numerator": "assessable observations"
+    },
+    "echo_qualification": {
+      "denominator": "assessable observations",
+      "meaning": "assessable observation contains qualified echo cells",
+      "numerator": "assessable observations with mask_status AVAILABLE"
+    },
+    "full_ocv_availability": {
+      "denominator": "eligible observations",
+      "meaning": "full OCV including compatible persistence",
+      "numerator": "observations with OCV status AVAILABLE"
+    },
+    "no_qualified_echo": {
+      "denominator": "assessable observations",
+      "meaning": "valid negative echo assessment, not a technical failure",
+      "numerator": "assessable observations with NO_QUALIFIED_ECHO"
+    },
+    "not_assessable": {
+      "denominator": "eligible observations",
+      "meaning": "measurement support absent or incomplete",
+      "numerator": "observations with status NOT_ASSESSABLE"
+    },
+    "partial_availability": {
+      "denominator": "eligible observations",
+      "meaning": "qualified mask but no compatible persistence series",
+      "numerator": "observations with OCV status PARTIALLY_AVAILABLE"
+    }
+  },
+  "primary_unit": "asset",
+  "rate_rule": "rate = numerator / denominator; denominator 0 -> UNAVAILABLE (never 0)",
+  "readiness_thresholds": {
+    "limited_min_assets_qualified": 3,
+    "min_assets_assessable_for_next_stage": 10,
+    "min_assets_full_ocv_for_next_stage": 5,
+    "min_assets_qualified_for_next_stage": 10,
+    "min_assets_repeated_assessable": 5
+  },
+  "schema": "paper3-r1-metric-contract/1",
+  "status_normalization": {
+    "AVAILABLE": "AVAILABLE",
+    "NOT_ASSESSABLE": "NOT_ASSESSABLE",
+    "NOT_AVAILABLE": "NO_QUALIFIED_ECHO",
+    "PARTIALLY_AVAILABLE": "PARTIALLY_AVAILABLE",
+    "evidence": "mask_status NO_QUALIFIED_ECHO maps 1:1 to OCV_status NOT_AVAILABLE (7,038)"
+  }
+}

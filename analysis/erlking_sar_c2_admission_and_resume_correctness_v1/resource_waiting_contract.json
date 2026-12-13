@@ -1,0 +1,14 @@
+{
+  "backoff": "exponential up to 1s",
+  "busy_wait": false,
+  "cancellation_safe": true,
+  "context_aware": true,
+  "interval_ms": 100,
+  "max_wait_seconds": 60,
+  "schema": "erlking-c2-correctness/resource-wait/1",
+  "stage": "ERLKING_SAR_C2_ADMISSION_AND_RESUME_CORRECTNESS_V1",
+  "tests": [
+    "TestReserveTemporaryTimeoutIsRetryable",
+    "TestReserveCancellationDuringWait"
+  ]
+}

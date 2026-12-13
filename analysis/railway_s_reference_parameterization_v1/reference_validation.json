@@ -1,0 +1,47 @@
+{
+  "all_pass": true,
+  "array_shape_only_validation": false,
+  "checks": [
+    "required identities non-empty",
+    "asset identity",
+    "acquisition identity",
+    "annotation SHA",
+    "measurement support identity",
+    "coordinate system",
+    "reference hash",
+    "region non-empty",
+    "region inside eligible support",
+    "provenance complete",
+    "category allowed for the profile"
+  ],
+  "cross_acquisition_reuse_without_equivalence": false,
+  "fallback_to_bautzen_or_global": false,
+  "schema": "railway-s-reference-parameterization/reference-validation/1",
+  "tests": {
+    "annotation_mismatch": "pass",
+    "asset_mismatch": "pass",
+    "bautzen_refused": "pass",
+    "checkpoint_mismatch": "pass",
+    "empty_mask": "pass",
+    "empty_region": "pass",
+    "hash_mismatch": "pass",
+    "outside_support": "pass",
+    "support_mismatch": "pass"
+  },
+  "typed_reasons": [
+    "REFERENCE_GEOMETRY_NOT_ESTABLISHED",
+    "REFERENCE_OUTSIDE_SUPPORT",
+    "EMPTY_REFERENCE_REGION",
+    "ANNOTATION_SHA_MISMATCH",
+    "MEASUREMENT_SUPPORT_MISMATCH",
+    "ASSET_IDENTITY_MISMATCH",
+    "ACQUISITION_IDENTITY_MISMATCH",
+    "COORDINATE_SYSTEM_MISMATCH",
+    "REFERENCE_GEOMETRY_HASH_MISMATCH",
+    "REFERENCE_GEOMETRY_INVALID",
+    "NO_REFERENCE_PEAK_CANDIDATE",
+    "LEGACY_REFERENCE_NOT_ALLOWED",
+    "BAUTZEN_REFERENCE_NOT_ALLOWED",
+    "CONTRACT_MISMATCH"
+  ]
+}

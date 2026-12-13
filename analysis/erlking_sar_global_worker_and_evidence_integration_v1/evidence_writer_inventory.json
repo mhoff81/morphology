@@ -1,0 +1,11 @@
+{
+  "external_python_writer_bypass_possible": true,
+  "result": "PASS_WITH_LIMITATION",
+  "schema": "erlking-worker-evidence/writers/1",
+  "writers": {
+    "go_materializer": "serializes the Python sidecar with the same index lock",
+    "legacy_cli": "same library path; no independent index writer",
+    "native_go_executor": "atomic flock + rename index",
+    "python_sidecar": "artifact writer; index update executed only while Go holds the shared lock"
+  }
+}

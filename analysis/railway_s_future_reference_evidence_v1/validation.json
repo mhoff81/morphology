@@ -1,0 +1,65 @@
+{
+  "checks": {
+    "checkpoints_verified": true,
+    "complete_retained_domain": true,
+    "deterministic_replay": true,
+    "durable_before_eviction": true,
+    "evidence_contract_versioned": true,
+    "exact_intensity": true,
+    "git_diff_check": true,
+    "go_suites": true,
+    "identity_complete": true,
+    "independent_decoder": true,
+    "input_integrity": true,
+    "lifecycle_tests": true,
+    "morphology_tests": true,
+    "no_frozen_modification": true,
+    "no_s_computation": true,
+    "paper2_golden": true,
+    "reference_lookup": true,
+    "scientific_regression": true,
+    "stage_tests": true
+  },
+  "created": "2026-12-08",
+  "final_status": "DONE_PARTIAL_S_EVIDENCE_PERSISTENCE",
+  "full_population_executed": false,
+  "git_diff_check": {
+    "erlking_mvp": {
+      "returncode": 0,
+      "status": "PASS"
+    },
+    "observability_platform": {
+      "returncode": 0,
+      "status": "PASS"
+    },
+    "research_morphology": {
+      "returncode": 0,
+      "status": "PASS"
+    }
+  },
+  "go_suites": {
+    "engine": {
+      "go_test_pass": true,
+      "go_test_race_pass": true,
+      "go_vet_pass": true
+    },
+    "s_param": {
+      "go_test_pass": true,
+      "go_test_race_pass": true,
+      "go_vet_pass": true
+    }
+  },
+  "input_integrity": "PASS",
+  "population_storage_fits": false,
+  "python_suites": {
+    "lifecycle_tests_pass": true,
+    "morphology_pass": true,
+    "paper2_golden_pass": true,
+    "stage_tests_output": "...............                                                          [100%]\n=============================== warnings summary ===============================\n../../../../../../usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14\n  /usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.\n  The CallSpec2 alias will be removed in pytest 10.\n  Update imports to use CallSpec instead.\n  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed\n    from _pytest.python import CallSpec2\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n15 passed, 1 warning in 0.94s\n",
+    "stage_tests_pass": true
+  },
+  "s_computed": false,
+  "schema": "railway-s-future-reference-evidence/validation/1",
+  "stage_id": "RAILWAY_S_FUTURE_REFERENCE_EVIDENCE_V1",
+  "status": "PASS"
+}

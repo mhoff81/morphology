@@ -1,0 +1,174 @@
+{
+  "dem_values": {
+    "eudem25m": {
+      "48.8786": 303.9450378417969,
+      "48.895": 247.32423400878906
+    },
+    "eudem_snapshot": "/home/projects/research/morphology/analysis/railway_bridge_geometry_reference_validation_v1/provenance/reference_snapshots/opentopodata_eudem25m_20261208.json",
+    "srtm90m": {
+      "48.8786": 302.0,
+      "48.895": 268.0
+    },
+    "srtm_snapshot": "/home/projects/research/morphology/analysis/railway_bridge_geometry_reference_validation_v1/provenance/reference_snapshots/opentopodata_srtm90m_20261208.json"
+  },
+  "schema": "railway-bridge-geometry-reference-validation/reference-source-inventory/1",
+  "snapshot_files": {
+    "eudem": {
+      "bytes": 348,
+      "path": "provenance/reference_snapshots/opentopodata_eudem25m_20261208.json",
+      "sha256": "8f7bbafdc5f6557a33fbda1ff3cd4f40bb118c621b893c6852863b14875b92d3"
+    },
+    "osm_a": {
+      "bytes": 808346,
+      "path": "provenance/reference_snapshots/osm_bridge_a_bbox_20261208.osm",
+      "sha256": "a272fe381b6cff66c01a559581d1205db6ab3d3f1f7f5a5ccf288ac006a93664"
+    },
+    "osm_b": {
+      "bytes": 5908,
+      "path": "provenance/reference_snapshots/osm_bridge_b_overpass_20261208.json",
+      "sha256": "aa91c6e3c0febe9bca2514200fe6ae8ee8866a1cdf27bee2c8454b6ec64f7123"
+    },
+    "srtm": {
+      "bytes": 321,
+      "path": "provenance/reference_snapshots/opentopodata_srtm90m_20261208.json",
+      "sha256": "236fe5799cbd8ca8274c5d9b741a31ae9f6154488f2c8e1ec4935cba14179678"
+    }
+  },
+  "source_count": 6,
+  "sources": [
+    {
+      "access_date": "2026-11-23",
+      "crs": [
+        "EPSG:4326",
+        "EPSG:31467",
+        "EPSG:25832"
+      ],
+      "dataset": "Infrastrukturdaten",
+      "dataset_version": "UNVERSIONED_MOBILITHEK_SNAPSHOT",
+      "independence": "DERIVED_FROM_EXISTING_ASSET_GEOMETRY",
+      "license": "UNVERIFIED_REQUIRES_PROVIDER_TERMS",
+      "positional_accuracy": "UNSTATED",
+      "provider": "DB InfraGO AG",
+      "publication_date": "UNSTATED",
+      "snapshot_sha256": "38f3e2abf1db528914ffcada8d208435958f387957fecbc7aef73e7be63ca2be",
+      "source_id": "db-infrago-mobilithek-infrastrukturdaten",
+      "source_identity": "db-infrago-mobilithek-sha256:38f3e2abf1db528914ffcada8d208435958f387957fecbc7aef73e7be63ca2be",
+      "spatial_resolution": null,
+      "used_for": [
+        "identity",
+        "frozen_centerline_provenance"
+      ],
+      "vertical_datum": null
+    },
+    {
+      "access_date": "2026-12-08",
+      "crs": [
+        "EPSG:4326"
+      ],
+      "dataset": "OpenStreetMap",
+      "dataset_version": "OSM_API_BBOX_SNAPSHOT_2026-12-08",
+      "independence": "INDEPENDENT_MAPPING_SOURCE",
+      "license": "ODbL-1.0",
+      "positional_accuracy": "UNSTATED",
+      "provider": "OpenStreetMap contributors",
+      "publication_date": "LIVE_OSM",
+      "snapshot_sha256": "a272fe381b6cff66c01a559581d1205db6ab3d3f1f7f5a5ccf288ac006a93664",
+      "source_id": "openstreetmap-bridge-a-bbox-snapshot",
+      "source_identity": "https://api.openstreetmap.org/api/0.6/map?bbox=9.1841,48.8776,9.1861,48.8796",
+      "spatial_resolution": null,
+      "used_for": [
+        "identity",
+        "railway_centerline_context"
+      ],
+      "vertical_datum": null
+    },
+    {
+      "access_date": "2026-12-08",
+      "crs": [
+        "EPSG:4326"
+      ],
+      "dataset": "OpenStreetMap",
+      "dataset_version": "OVERPAST_SNAPSHOT_2026-12-08T09:56:58Z",
+      "independence": "INDEPENDENT_MAPPING_SOURCE",
+      "license": "ODbL-1.0",
+      "positional_accuracy": "UNSTATED",
+      "provider": "OpenStreetMap contributors",
+      "publication_date": "LIVE_OSM",
+      "snapshot_sha256": "aa91c6e3c0febe9bca2514200fe6ae8ee8866a1cdf27bee2c8454b6ec64f7123",
+      "source_id": "openstreetmap-bridge-b-overpass-snapshot",
+      "source_identity": "Overpass API around 48.8950,9.0602",
+      "spatial_resolution": null,
+      "used_for": [
+        "identity",
+        "approximate_footprint",
+        "documented_height_tag"
+      ],
+      "vertical_datum": null
+    },
+    {
+      "access_date": "2026-12-08",
+      "crs": [
+        "EPSG:4326"
+      ],
+      "dataset": "SRTM v3",
+      "dataset_version": "srtm90m",
+      "independence": "INDEPENDENT_MAPPING_SOURCE",
+      "license": "US_GOVERNMENT_PUBLIC_DOMAIN_VIA_SERVICE",
+      "positional_accuracy": "UNQUANTIFIED",
+      "provider": "NASA/USGS SRTM via OpenTopoData",
+      "publication_date": "DATASET_DOCUMENTED",
+      "snapshot_sha256": "236fe5799cbd8ca8274c5d9b741a31ae9f6154488f2c8e1ec4935cba14179678",
+      "source_id": "opentopodata-srtm90m",
+      "source_identity": "https://api.opentopodata.org/v1/srtm90m",
+      "spatial_resolution": "90 m",
+      "used_for": [
+        "terrain_elevation_reference"
+      ],
+      "vertical_datum": "NOT_STATED_IN_API_RESPONSE"
+    },
+    {
+      "access_date": "2026-12-08",
+      "crs": [
+        "EPSG:4326",
+        "EPSG:3035"
+      ],
+      "dataset": "EU-DEM v1.1",
+      "dataset_version": "eudem25m",
+      "independence": "INDEPENDENT_MAPPING_SOURCE",
+      "license": "COPERNICUS_OPEN_ACCESS",
+      "positional_accuracy": "VERTICAL_RMSE_7M_DOCUMENTED",
+      "provider": "European Environment Agency / Copernicus via OpenTopoData",
+      "publication_date": "DATASET_V1_1",
+      "snapshot_sha256": "8f7bbafdc5f6557a33fbda1ff3cd4f40bb118c621b893c6852863b14875b92d3",
+      "source_id": "opentopodata-eudem25m",
+      "source_identity": "https://api.opentopodata.org/v1/eudem25m",
+      "spatial_resolution": "25 m",
+      "used_for": [
+        "terrain_elevation_reference",
+        "documented_vertical_datum"
+      ],
+      "vertical_datum": "EVRS2000"
+    },
+    {
+      "access_date": "2026-12-08",
+      "crs": [
+        "EPSG:4326"
+      ],
+      "dataset": "Sentinel-1 acquisition geolocation grid",
+      "dataset_version": "FROZEN_END_TO_END",
+      "independence": "DERIVED_FROM_SAR",
+      "license": "RESEARCH_INTERNAL",
+      "positional_accuracy": "ESTIMATED_RELATIVE_HALF_PIXEL_7.06_M",
+      "provider": "Existing corrected SAR projection",
+      "publication_date": null,
+      "snapshot_sha256": "5b70941387ec03a25ecc358820cb4170a93b256d7eb0a404cace3426ad7d58c9",
+      "source_id": "frozen-sar-geolocation-grid",
+      "source_identity": "railway_ocv_end_to_end_slc_validation_v1",
+      "spatial_resolution": "range 2.33 m / azimuth 13.93 m",
+      "used_for": [
+        "relative_geolocation_comparison"
+      ],
+      "vertical_datum": null
+    }
+  ]
+}

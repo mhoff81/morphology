@@ -1,0 +1,44 @@
+{
+  "echo_population_redefined": false,
+  "generic_api": "ComputeS(qualified_mask, intensity, measurement_support, reference_geometry)",
+  "nan_or_inf_as_scientific_value": false,
+  "not_assessable_encoded_as_zero": false,
+  "profile_adapters": {
+    "bautzen": "internal/paper2/bautzen.go",
+    "legacy": "internal/paper2/legacy.go",
+    "railway": "internal/paper2/railway.go"
+  },
+  "qualified_echo_mask_redefined": false,
+  "result_fields": [
+    "S or null",
+    "status",
+    "reason",
+    "reference_geometry_id",
+    "reference_geometry_sha256",
+    "reference_contract_version",
+    "reference_category"
+  ],
+  "schema": "railway-s-reference-parameterization/parameterized-operator/1",
+  "stages": {
+    "A_reference_geometry": {
+      "entrypoint": "ValidateReference",
+      "file": "internal/paper2/s_contract.go",
+      "responsibility": "validate the explicit reference search region"
+    },
+    "B_reference_peak_selection": {
+      "entrypoint": "selectReferencePeak",
+      "file": "internal/paper2/s_compute.go",
+      "responsibility": "select the peak inside the validated region, row-major tie"
+    },
+    "C_qualified_echo_centroid": {
+      "entrypoint": "ComputeS (centroid of the supplied authoritative mask)",
+      "file": "internal/paper2/s_compute.go",
+      "responsibility": "mean row/column of qualified echo cells"
+    },
+    "D_spatial_distance": {
+      "entrypoint": "ComputeS (hypot)",
+      "file": "internal/paper2/s_compute.go",
+      "responsibility": "Euclidean pixel distance"
+    }
+  }
+}

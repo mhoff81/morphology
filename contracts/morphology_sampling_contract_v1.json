@@ -1,0 +1,81 @@
+{
+  "anti_bias_declarations": {
+    "ocv_results_used_for_sampling": false,
+    "persistence_results_used_for_sampling": false,
+    "sampling_defined_before_ocv": true,
+    "sampling_defined_before_sar": true,
+    "sar_results_used_for_sampling": false,
+    "sentinel_availability_used_for_sampling": false
+  },
+  "contract_id": "paper3-morphology-sampling",
+  "contract_ref": "paper3-morphology-sampling@1.0.0",
+  "contract_version": "1.0.0",
+  "created_at": "2026-11-23T14:34:07Z",
+  "deterministic_selection": {
+    "full_ranking_retained": true,
+    "hash": "sha256",
+    "payload_order": [
+      "source_snapshot_id",
+      "structure_class",
+      "study_asset_id",
+      "sampling_contract_ref"
+    ],
+    "sort": "ascending_selection_hash"
+  },
+  "notes": [
+    "Class targets are maxima, not quotas to be forced.",
+    "A class shortage caused by the per-line cap is reported, never silently relaxed.",
+    "BEAM is exploratory and all available assets are eligible up to the line cap."
+  ],
+  "per_line_cap": {
+    "policy": "HARD",
+    "shortage_policy": "REPORT_DO_NOT_RELAX",
+    "unit": "sampled_bridges_per_streckennummer_per_structure_class",
+    "value": 5
+  },
+  "sampling_must_not_use": [
+    "Sentinel availability",
+    "SAR geometry",
+    "OCV",
+    "Persistence",
+    "LOS",
+    "F01.5 outcome"
+  ],
+  "schema": "paper3-morphology-sampling-contract/1",
+  "source_snapshot_id": "db-infrago-mobilithek-sha256:38f3e2abf1db528914ffcada8d208435958f387957fecbc7aef73e7be63ca2be",
+  "study_id": "paper3-morphology-study-v1",
+  "target_stage": "PRE_F01_5",
+  "targets": {
+    "ARCH": {
+      "count": 50,
+      "exploratory": false,
+      "mode": "FIXED"
+    },
+    "BEAM": {
+      "exploratory": true,
+      "max": null,
+      "mode": "ALL_AVAILABLE"
+    },
+    "BOX_GIRDER": {
+      "exploratory": false,
+      "max": 50,
+      "mode": "ALL_AVAILABLE"
+    },
+    "FRAME": {
+      "count": 50,
+      "exploratory": false,
+      "mode": "FIXED"
+    },
+    "PLATE_GIRDER": {
+      "count": 50,
+      "exploratory": false,
+      "mode": "FIXED"
+    },
+    "TRUSS": {
+      "count": 50,
+      "exploratory": false,
+      "mode": "FIXED"
+    }
+  },
+  "taxonomy_contract_ref": "paper3-morphology-taxonomy@1.0.0"
+}

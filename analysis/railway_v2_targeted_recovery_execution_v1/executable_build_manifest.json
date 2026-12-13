@@ -1,0 +1,36 @@
+{
+  "baseline_source_hashes": {
+    "go.mod": "676dde8848ff957d1d54b701e1c2b81dd794d62de3d23cd2972a50233af86c45",
+    "main.go": "c2b51727e666ab90ef55d938b3ede4cfa33fb0f37cc677eafaaf7c9caa1df790",
+    "materialize.go": "d3582c593dc473ba72ee0947b9c17e7d71ed700726275914f5f03e6a10318b6f",
+    "types.go": "c5ab205c602dde3800cec33e8c2b585940f966b1c6ca8e3dcae64e4fda9561f4"
+  },
+  "binary_identical_to_integration": false,
+  "build_flags": [
+    "-trimpath"
+  ],
+  "build_workspace": "/home/projects/_railway_v2_targeted_recovery_execution_private/build/tools/go",
+  "compiler": "go version go1.24.4 linux/amd64",
+  "dependency_versions": "module erlking/paper3tools\n\ngo 1.24.4\n\nrequire (\n\terlking v0.0.0\n\tsparsecapture v0.0.0\n)\n\nreplace erlking => ../../../../observability-platform\n\nreplace sparsecapture => /home/projects/research/morphology/analysis/railway_s_sparse_intensity_evidence_v1/code/go\n",
+  "documented_build_environment_change": "absolute module replacements and -trimpath in an isolated workspace; full bounded regression required",
+  "executable_path": "/home/projects/_railway_v2_targeted_recovery_execution_private/bin/paper3realslc_sparse_recovery",
+  "executable_sha256": "9189f8b0f85a2d83945b4ac5ad270c926f667bd29632713151fe865979e0ffa3",
+  "integration_binary_sha256": "892f82f918858ebb00ed457e14f45bdea74d23da16e81191023dad6978417210",
+  "patch_sha256": "8e1e6897094c279ad837be38faeae0dc70d17f35585bcd78ea737bd3c925df24",
+  "patched_source_hashes": {
+    "main.go": "1d2adf88450e41f68cdf87837adb3244ef711ef15fef666e1e626d9724bf6f58",
+    "materialize.go": "ba285fef4a0e91711e33dd9d422ece64684f1427c841fba8b0487482e94fb3d2",
+    "sparse_capture.go": "851f1a6a09fc5709bd7c7e3f22b2cabf3f67b5ca7639d3350fe9dd4d0245ddf7",
+    "types.go": "9e4ec4ca672fc598dae038e562d25591bd3b69fb0503312626c2ab500340f60b"
+  },
+  "schema": "railway-v2-targeted-recovery-execution/executable-build-manifest/1",
+  "scientific_contract_versions": {
+    "ocv": "erlking-ocv-sufficient-statistics/1",
+    "paper2_p": "PAPER2_P_V1",
+    "sparse_evidence": "S_REFERENCE_SPARSE_EVIDENCE_V1",
+    "support": "erlking-ocv-projected-support/2"
+  },
+  "stage_id": "RAILWAY_V2_TARGETED_RECOVERY_EXECUTION_V1",
+  "support_cache_correction": "acquisition/annotation-specific empty read-only support index + fresh support output",
+  "verdict": "PASS"
+}

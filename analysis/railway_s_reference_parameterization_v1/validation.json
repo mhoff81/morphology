@@ -1,0 +1,96 @@
+{
+  "canonical_result_sha256": "5fce1136eaa807a82a2b442295e0b3041e289bb6eea400eb82948ab3640fa8b7",
+  "checks": {
+    "bautzen_golden_parity": true,
+    "checkpoint_validation": true,
+    "explicit_s_reference_contract": true,
+    "git_diff_check": true,
+    "go_test": true,
+    "go_vet": true,
+    "historical_artifacts_unchanged": true,
+    "historical_tests": true,
+    "input_integrity": true,
+    "no_universal_bautzen_constants": true,
+    "other_dimensions_independent": true,
+    "p_golden_unchanged": true,
+    "race_detector": true,
+    "railway_fail_closed": true,
+    "scientific_acceptance": true,
+    "worker_regression": true
+  },
+  "counts": {
+    "bautzen_s_fixtures": 12,
+    "engine_tests": 23,
+    "go_files": 35,
+    "go_lines": 4751,
+    "go_tests": 89,
+    "p_fixtures": 15,
+    "parameterization_cases": 13
+  },
+  "created": "2026-12-08",
+  "final_status": "DONE_S_PARAMETERIZATION_VALIDATED",
+  "freeze_boundary": {
+    "corrected_engine_modified": false,
+    "golden_fixtures_modified": false,
+    "historical_go_modified": false,
+    "historical_paper3_modified": false,
+    "observability_platform_modified": false,
+    "paper2_modified": false,
+    "population_modified": false,
+    "published_code_modified": false,
+    "r1_r5_modified": false,
+    "s_audit_modified": false
+  },
+  "git_diff_check": {
+    "erlking_mvp": {
+      "output": "",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    "observability_platform": {
+      "output": "",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    "research_morphology": {
+      "output": "",
+      "returncode": 0,
+      "status": "PASS"
+    }
+  },
+  "historical_tests": {
+    "frozen_corrected_engine": {
+      "returncode": 0,
+      "status": "PASS",
+      "tail": [
+        "ok  \trailwayocv/internal/atomicio\t0.004s",
+        "?   \trailwayocv/internal/canon\t[no test files]",
+        "ok  \trailwayocv/internal/engine\t0.153s",
+        "ok  \trailwayocv/internal/paper2\t0.012s",
+        "ok  \trailwayocv/internal/support\t0.004s"
+      ]
+    },
+    "paper2_formula_reference": {
+      "passed": 46,
+      "returncode": 0,
+      "status": "PASS"
+    }
+  },
+  "railway_reprocessing_executed": false,
+  "railway_s_readiness_claimed": false,
+  "schema": "railway-s-reference-parameterization/validation/1",
+  "stage_id": "RAILWAY_S_REFERENCE_PARAMETERIZATION_V1",
+  "stage_registration": {
+    "additive_only": true,
+    "canonical": "5fce1136eaa807a82a2b442295e0b3041e289bb6eea400eb82948ab3640fa8b7",
+    "changed": false,
+    "historical_entries_modified": false,
+    "path": "/home/projects/erlking_mvp/paper3/scripts/_ocv_reproducibility.py"
+  },
+  "stage_registration_verification": {
+    "our_stage_pass": true,
+    "status": "PASS"
+  },
+  "status": "PASS",
+  "two_replay_status": "PASS"
+}

@@ -1,0 +1,151 @@
+{
+  "bonferroni_alpha": 0.008333333333333333,
+  "bonferroni_family_size": 6,
+  "exploratory": true,
+  "metrics": {
+    "assessability": {
+      "asset_level_values_used": true,
+      "exploratory": true,
+      "result": {
+        "H": 19.888438327684256,
+        "df": 5,
+        "epsilon_squared": 0.06417430313657006,
+        "groups": {
+          "ARCH": 50,
+          "BEAM": 16,
+          "BOX_GIRDER": 22,
+          "FRAME": 50,
+          "PLATE_GIRDER": 50,
+          "TRUSS": 50
+        },
+        "k": 6,
+        "n": 238,
+        "p": 0.0013114237220578197,
+        "p_bonferroni": 0.007868542332346918,
+        "significant_after_bonferroni": true
+      },
+      "test": "Kruskal-Wallis"
+    },
+    "echo_qualification": {
+      "asset_level_values_used": true,
+      "exploratory": true,
+      "result": {
+        "H": 53.069378150661954,
+        "df": 5,
+        "epsilon_squared": 0.22151787166203665,
+        "groups": {
+          "ARCH": 48,
+          "BEAM": 16,
+          "BOX_GIRDER": 20,
+          "FRAME": 47,
+          "PLATE_GIRDER": 44,
+          "TRUSS": 48
+        },
+        "k": 6,
+        "n": 223,
+        "p": 3.254822621208105e-10,
+        "p_bonferroni": 1.9528935727248626e-09,
+        "significant_after_bonferroni": true
+      },
+      "test": "Kruskal-Wallis"
+    },
+    "full_ocv_availability": {
+      "asset_level_values_used": true,
+      "exploratory": true,
+      "result": {
+        "H": 16.17761755445712,
+        "df": 5,
+        "epsilon_squared": 0.04817938601059104,
+        "groups": {
+          "ARCH": 50,
+          "BEAM": 16,
+          "BOX_GIRDER": 22,
+          "FRAME": 50,
+          "PLATE_GIRDER": 50,
+          "TRUSS": 50
+        },
+        "k": 6,
+        "n": 238,
+        "p": 0.006354845995139456,
+        "p_bonferroni": 0.038129075970836736,
+        "significant_after_bonferroni": true
+      },
+      "test": "Kruskal-Wallis"
+    },
+    "no_qualified_echo": {
+      "asset_level_values_used": true,
+      "exploratory": true,
+      "result": {
+        "H": 53.06937815066207,
+        "df": 5,
+        "epsilon_squared": 0.22151787166203718,
+        "groups": {
+          "ARCH": 48,
+          "BEAM": 16,
+          "BOX_GIRDER": 20,
+          "FRAME": 47,
+          "PLATE_GIRDER": 44,
+          "TRUSS": 48
+        },
+        "k": 6,
+        "n": 223,
+        "p": 3.254822621207936e-10,
+        "p_bonferroni": 1.9528935727247617e-09,
+        "significant_after_bonferroni": true
+      },
+      "test": "Kruskal-Wallis"
+    },
+    "not_assessable": {
+      "asset_level_values_used": true,
+      "exploratory": true,
+      "result": {
+        "H": 19.888438327684142,
+        "df": 5,
+        "epsilon_squared": 0.06417430313656958,
+        "groups": {
+          "ARCH": 50,
+          "BEAM": 16,
+          "BOX_GIRDER": 22,
+          "FRAME": 50,
+          "PLATE_GIRDER": 50,
+          "TRUSS": 50
+        },
+        "k": 6,
+        "n": 238,
+        "p": 0.0013114237220578852,
+        "p_bonferroni": 0.007868542332347312,
+        "significant_after_bonferroni": true
+      },
+      "test": "Kruskal-Wallis"
+    },
+    "partial_availability": {
+      "asset_level_values_used": true,
+      "exploratory": true,
+      "result": {
+        "H": 32.18036751808362,
+        "df": 5,
+        "epsilon_squared": 0.11715675654346389,
+        "groups": {
+          "ARCH": 50,
+          "BEAM": 16,
+          "BOX_GIRDER": 22,
+          "FRAME": 50,
+          "PLATE_GIRDER": 50,
+          "TRUSS": 50
+        },
+        "k": 6,
+        "n": 238,
+        "p": 5.472089645666488e-06,
+        "p_bonferroni": 3.283253787399893e-05,
+        "significant_after_bonferroni": true
+      },
+      "test": "Kruskal-Wallis"
+    }
+  },
+  "multiple_comparison_family": "six_primary_coverage_metrics",
+  "notes": [
+    "Asset is the independent unit; repeated observations are not treated as independent assets.",
+    "Between-class tests are exploratory and not causal.",
+    "Bootstrap intervals resample assets within class."
+  ]
+}

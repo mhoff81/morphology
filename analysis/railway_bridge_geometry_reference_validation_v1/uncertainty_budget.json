@@ -1,0 +1,100 @@
+{
+  "absolute_attribution_uncertainty": "UNQUANTIFIED",
+  "bridges": [
+    {
+      "absolute_claim_uncertainty_bounded": false,
+      "asset_id": "study-bridge:0622ea225424b863bd11261a",
+      "components": {
+        "bridge_identity": {
+          "classification": "DOCUMENTED",
+          "reason": "OSM ref/name and proximity match"
+        },
+        "deck_footprint": {
+          "classification": "UNQUANTIFIED",
+          "reason": "footprint unavailable"
+        },
+        "elevation": {
+          "classification": "UNQUANTIFIED",
+          "reason": "no deck height"
+        },
+        "external_geometry": {
+          "classification": "UNQUANTIFIED",
+          "reason": "independent mapping geometry has no documented positional accuracy"
+        },
+        "layover": {
+          "classification": "UNQUANTIFIED",
+          "reason": "deck height and local slope unavailable"
+        },
+        "relative_registration": {
+          "classification": "DOCUMENTED",
+          "reason": "same registration in each primary group"
+        },
+        "sar_geolocation": {
+          "classification": "DOCUMENTED",
+          "relative_half_pixel_diagonal_m": 7.062976177990479
+        },
+        "vertical_datum": {
+          "classification": "UNQUANTIFIED",
+          "reason": "OSM/SRTM/EU-DEM datums not comparable without transformation"
+        }
+      },
+      "height_induced_range_shift_m": null,
+      "independent_geolocation_distance_max_m": 7.3866794716022754,
+      "label": "A",
+      "relative_claim_uncertainty_bounded": true,
+      "zero_assigned_to_missing": false
+    },
+    {
+      "absolute_claim_uncertainty_bounded": false,
+      "asset_id": "study-bridge:61624f49c656f5c4fe99cec3",
+      "components": {
+        "bridge_identity": {
+          "classification": "DOCUMENTED",
+          "reason": "OSM ref/name and proximity match"
+        },
+        "deck_footprint": {
+          "classification": "UNQUANTIFIED",
+          "reason": "approximate mapping footprint"
+        },
+        "elevation": {
+          "classification": "UNQUANTIFIED",
+          "reason": "height tag without vertical datum"
+        },
+        "external_geometry": {
+          "classification": "UNQUANTIFIED",
+          "reason": "independent mapping geometry has no documented positional accuracy"
+        },
+        "layover": {
+          "classification": "UNQUANTIFIED",
+          "reason": "deck height and local slope unavailable"
+        },
+        "relative_registration": {
+          "classification": "DOCUMENTED",
+          "reason": "same registration in each primary group"
+        },
+        "sar_geolocation": {
+          "classification": "DOCUMENTED",
+          "relative_half_pixel_diagonal_m": 7.062976177990479
+        },
+        "vertical_datum": {
+          "classification": "UNQUANTIFIED",
+          "reason": "OSM/SRTM/EU-DEM datums not comparable without transformation"
+        }
+      },
+      "height_induced_range_shift_m": 80.89534497128163,
+      "independent_geolocation_distance_max_m": 24.128839632166304,
+      "label": "B",
+      "relative_claim_uncertainty_bounded": true,
+      "zero_assigned_to_missing": false
+    }
+  ],
+  "relative_support_uncertainty": {
+    "classification": "ESTIMATED",
+    "half_pixel_azimuth_m": 6.96627,
+    "half_pixel_diagonal_m": 7.062976177990479,
+    "half_pixel_range_m": 1.164781,
+    "registration_offset_m": 0.0
+  },
+  "schema": "railway-bridge-geometry-reference-validation/uncertainty-budget/1",
+  "small_enough_for_absolute_claim": false
+}

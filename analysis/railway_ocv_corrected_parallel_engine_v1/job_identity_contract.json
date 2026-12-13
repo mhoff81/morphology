@@ -1,0 +1,48 @@
+{
+  "acquisition_job": {
+    "digest": "SHA-256 over length-prefixed UTF-8 fields (internal/canon)",
+    "duplicate_policy": "REJECT_DUPLICATE_ACQUISITION_IDENTITY",
+    "excluded": [
+      "volatile timestamps",
+      "worker execution order"
+    ],
+    "fields": [
+      "asset_id",
+      "acquisition_id",
+      "channel_id",
+      "source_product_id",
+      "processing_contract_version"
+    ],
+    "prefix": "acq-"
+  },
+  "deterministic_across_workers_and_input_order": true,
+  "persistence_job": {
+    "digest": "SHA-256 over length-prefixed UTF-8 fields (internal/canon)",
+    "excluded": [
+      "volatile timestamps",
+      "worker execution order"
+    ],
+    "fields": [
+      "asset_id",
+      "channel_id",
+      "series_id",
+      "persistence_contract_version"
+    ],
+    "prefix": "pst-"
+  },
+  "sample_acquisition_job_ids": [
+    "acq-04be36e841d4fc4554019931a158dc0b8f5d4d8fbd7569365428e1dd74e43e1b",
+    "acq-0d0ead040d115f2a54e4543f0070851286b06cd27bd2d469d57c92b0174d9677",
+    "acq-0d878e99cdbb2ab629909f986ca59c68bd366a0597c876a3c9e22196697a9297",
+    "acq-21d5f8954233cc27f27e036e8e08d4bf33b694dd6b26a7cf47ade0a606dddf77",
+    "acq-291085247cf696324dd99334d3bad86ce5527a70161bbdb1b9513275447a0e23"
+  ],
+  "sample_persistence_job_ids": [
+    "pst-3dbea5d05ad9622a96783a26a2841cd0f7a63fb8b6cd6c33805a38a19684e1d7",
+    "pst-81ed56281652593f6fe76dc3c7b1502b6cfdf0496a6c48eb771d7da756a66450",
+    "pst-bd2cedcb117a01751f19381e81f2745ca3de13622ef0e323b7544d09f99dc6d4",
+    "pst-cb214e10be322883077dd4b59334a50de18a9a556c40ac5bc0e4d24285dcd0ff"
+  ],
+  "schema": "railway-ocv-corrected-parallel-engine/job-identity-contract/1",
+  "stage_id": "RAILWAY_OCV_CORRECTED_PARALLEL_ENGINE_V1"
+}

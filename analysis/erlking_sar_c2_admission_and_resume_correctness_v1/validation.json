@@ -1,0 +1,33 @@
+{
+  "final_status": "DONE_C2_ADMISSION_RESUME_CORRECTNESS_WITH_LIMITATIONS",
+  "gates": {
+    "G10_partial_output_reconciliation": "PASS",
+    "G11_verified_terminal_reuse": "PASS",
+    "G12_ownership_fencing": "PASS",
+    "G13_evidence_reconciliation": "PASS",
+    "G14_terminal_accounting": "PASS",
+    "G15_targeted_G2_parity": "PASS",
+    "G16_targeted_G3_parity": "PASS",
+    "G17_deterministic_replay": "PASS",
+    "G18_race": "PASS",
+    "G19_frozen_research": "PASS",
+    "G1_input_integrity": "PASS",
+    "G20_no_production_recovery": "PASS",
+    "G21_no_c3_c4": "PASS",
+    "G2_no_scientific_missingness_from_temporary_pressure": "PASS",
+    "G3_waiting_bounded_cancellation_safe": "PASS",
+    "G4_permanent_capacity_fail_closed": "PASS",
+    "G5_sequential_fallback_safe": "PASS",
+    "G6_no_reservation_leaks": "PASS",
+    "G7_no_deadlocks": "PASS",
+    "G8_window_completeness": "PASS",
+    "G9_partial_window_recovery": "PASS"
+  },
+  "limitations": [
+    "Targeted pairs used safe sequential fallback under current disk capacity, not concurrent C2.",
+    "Full 20-product endurance re-run not executed (requires separate authorization)."
+  ],
+  "production_authorized": false,
+  "schema": "erlking-c2-correctness/validation/1",
+  "stage": "ERLKING_SAR_C2_ADMISSION_AND_RESUME_CORRECTNESS_V1"
+}

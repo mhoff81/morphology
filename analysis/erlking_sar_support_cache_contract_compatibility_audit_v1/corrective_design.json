@@ -1,0 +1,13 @@
+{
+  "decision": "CORRECTION_REQUIRED",
+  "not_authorized_here": "do not implement in audit stage",
+  "schema": "erlking-support-cache-audit/correction/1",
+  "smallest_correction": [
+    "derive expected ScientificContractID/Version with projected.ContractForGeometry (linear=V2, area=V1); never hardcode '1'",
+    "add contract id/version to supportCacheIdentity and supportKey",
+    "verify artifact.ContractID/Version equals expected and artifact.Schema equals paper3-real-slc-support/1",
+    "fail closed on mismatch; otherwise safe recompute",
+    "optionally verify canonical support SHA"
+  ],
+  "stage": "ERLKING_SAR_SUPPORT_CACHE_CONTRACT_COMPATIBILITY_AUDIT_V1"
+}

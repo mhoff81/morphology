@@ -1,0 +1,192 @@
+{
+  "classes_used": [
+    "UNIVERSAL_DEFINITION",
+    "ASSET_SPECIFIC_PARAMETER",
+    "OBSERVATION_SPECIFIC_PARAMETER",
+    "IMPLEMENTATION_DEFAULT",
+    "UNJUSTIFIED_PARAMETER"
+  ],
+  "parameters": [
+    {
+      "applicable_asset": "all",
+      "applicable_observation_geometry": "native chip",
+      "classification": "UNIVERSAL_DEFINITION",
+      "contract_version": "paper2-p/1",
+      "justification": "published definition",
+      "parameter": "distance_metric",
+      "source": "Paper 2 Appendix A; paper2 measurement contract",
+      "unit": "pixel",
+      "value": "Euclidean hypot(dr,dc)"
+    },
+    {
+      "applicable_asset": "all",
+      "applicable_observation_geometry": "native chip",
+      "classification": "UNIVERSAL_DEFINITION",
+      "contract_version": "paper2-p/1",
+      "justification": "published definition",
+      "parameter": "centroid",
+      "source": "Paper 2 code archive date_mask",
+      "unit": "pixel",
+      "value": "mean row/column of qualified mask"
+    },
+    {
+      "applicable_asset": "all",
+      "applicable_observation_geometry": "native chip",
+      "classification": "UNIVERSAL_DEFINITION",
+      "contract_version": "paper2-p/1",
+      "justification": "published definition",
+      "parameter": "normalization",
+      "source": "Paper 2 Appendix A 'S [px]'",
+      "unit": "none",
+      "value": "none"
+    },
+    {
+      "applicable_asset": "all",
+      "applicable_observation_geometry": "observation-specific",
+      "classification": "OBSERVATION_SPECIFIC_PARAMETER",
+      "contract_version": "paper3-echo-mask-grid/1",
+      "justification": "SAR projection",
+      "parameter": "coordinate_system",
+      "source": "Paper 2 code archive; echo mask grid contract",
+      "unit": "pixel",
+      "value": "native chip row/column"
+    },
+    {
+      "applicable_asset": "Bautzen only",
+      "applicable_observation_geometry": "S1 IW2/IW3 80x80 chip",
+      "classification": "ASSET_SPECIFIC_PARAMETER",
+      "contract_version": "paper2-neighbour-guard/1",
+      "justification": "Bautzen deck span 28.90 m / 3.37 m per px; fused deck edges",
+      "parameter": "reference_search_domain",
+      "railway_engine_classification": "UNJUSTIFIED_PARAMETER",
+      "source": "Bautzen bautzen_ocv_masks.py",
+      "unit": "pixels",
+      "value": "3x9 band"
+    },
+    {
+      "applicable_asset": "Bautzen only",
+      "applicable_observation_geometry": "chip centered on asset anchor",
+      "classification": "IMPLEMENTATION_DEFAULT",
+      "contract_version": "paper2-neighbour-guard/1",
+      "justification": "chips cut around the deck center",
+      "parameter": "anchor",
+      "railway_engine_classification": "UNJUSTIFIED_PARAMETER",
+      "source": "Bautzen anchor_of; corrected Go s.go",
+      "unit": "pixel index",
+      "value": "rows//2, cols//2"
+    },
+    {
+      "applicable_asset": "Bautzen only",
+      "applicable_observation_geometry": "12.38 m azimuth spacing",
+      "classification": "ASSET_SPECIFIC_PARAMETER",
+      "contract_version": "paper2-neighbour-guard/1",
+      "justification": "two deck edges <1 px apart; fused dihedral line",
+      "parameter": "band_half_lines",
+      "source": "Bautzen bautzen_ocv_masks.py",
+      "unit": "rows",
+      "value": 1.0
+    },
+    {
+      "applicable_asset": "Bautzen only",
+      "applicable_observation_geometry": "3.37 m ground-range spacing",
+      "classification": "ASSET_SPECIFIC_PARAMETER",
+      "contract_version": "paper2-neighbour-guard/1",
+      "justification": "deck axis 28.90 m / 3.37 m per px = 8.6 px",
+      "parameter": "band_half_bins",
+      "source": "Bautzen bautzen_ocv_masks.py",
+      "unit": "columns",
+      "value": 4.0
+    },
+    {
+      "applicable_asset": "Bautzen only",
+      "applicable_observation_geometry": "80x80 chip",
+      "classification": "ASSET_SPECIFIC_PARAMETER",
+      "contract_version": "paper2-neighbour-guard/1",
+      "justification": "local neighbouring-azimuth reference area",
+      "parameter": "roi_half",
+      "source": "Bautzen bautzen_ocv_masks.py",
+      "unit": "rows",
+      "value": 4.0
+    },
+    {
+      "applicable_asset": "Bautzen only",
+      "applicable_observation_geometry": "S1 IW2/IW3",
+      "classification": "ASSET_SPECIFIC_PARAMETER",
+      "contract_version": "paper2-neighbour-guard/1",
+      "justification": "Bautzen deck visibility",
+      "parameter": "qualification_threshold",
+      "source": "Bautzen bautzen_ocv_masks.py",
+      "unit": "x local median",
+      "value": 1.5
+    },
+    {
+      "applicable_asset": "Bautzen only",
+      "applicable_observation_geometry": "S1 IW2/IW3",
+      "classification": "ASSET_SPECIFIC_PARAMETER",
+      "contract_version": "paper2-neighbour-guard/1",
+      "justification": "neighbouring azimuth rows",
+      "parameter": "background_reference",
+      "source": "Bautzen bautzen_ocv_masks.py",
+      "unit": "intensity",
+      "value": "median of 9x9 ROI minus 3x9 band"
+    },
+    {
+      "applicable_asset": "Bautzen only",
+      "applicable_observation_geometry": "all",
+      "classification": "IMPLEMENTATION_DEFAULT",
+      "contract_version": "paper2-neighbour-guard/1",
+      "justification": "avoids divide-by-zero; not scientifically derived",
+      "parameter": "reference_fallback",
+      "source": "Bautzen bautzen_ocv_masks.py",
+      "unit": "intensity",
+      "value": 1.0
+    },
+    {
+      "applicable_asset": "Bautzen only",
+      "applicable_observation_geometry": "S1 IW2/IW3",
+      "classification": "ASSET_SPECIFIC_PARAMETER",
+      "contract_version": "paper2-neighbour-guard/1",
+      "justification": "deck-edge presence gate",
+      "parameter": "contrast_detect",
+      "source": "Bautzen bautzen_ocv_masks.py",
+      "unit": "ratio",
+      "value": 1.5
+    },
+    {
+      "applicable_asset": "Bautzen only",
+      "applicable_observation_geometry": "S1 IW2/IW3",
+      "classification": "ASSET_SPECIFIC_PARAMETER",
+      "contract_version": "paper2-neighbour-guard/1",
+      "justification": "band-local peak; global maximum is clutter",
+      "parameter": "peak_selection",
+      "source": "Bautzen bautzen_ocv_masks.py",
+      "unit": "pixel",
+      "value": "argmax inside band, row-major first tie"
+    },
+    {
+      "applicable_asset": "all published sites",
+      "applicable_observation_geometry": "all",
+      "classification": "IMPLEMENTATION_DEFAULT",
+      "contract_version": "paper2-neighbour-guard/1",
+      "justification": "house gate shared with the project-wide rule",
+      "parameter": "min_n_masked",
+      "source": "Bautzen bautzen_ocv_masks.py",
+      "unit": "cells",
+      "value": 2.0
+    },
+    {
+      "applicable_asset": "railway population",
+      "applicable_observation_geometry": "per acquisition",
+      "classification": "ASSET_SPECIFIC_PARAMETER",
+      "contract_version": "erlking-ocv-projected-support/2",
+      "justification": "asset- and channel-specific support derived from projected geometry",
+      "parameter": "measurement_support",
+      "source": "09_build_measurement_support.py; ASSET_PROJECTED_OCV_SUPPORT_V2",
+      "unit": "cells",
+      "used_by_corrected_engine_s": false,
+      "value": "asset-projected geometry footprint"
+    }
+  ],
+  "schema": "s-reference-geometry-audit/parameter-provenance/1",
+  "statement": "Hard-coding a value does not make it universal. The 3x9 band and its thresholds are Bautzen-specific; the corrected engine promotes them to unconditional implementation defaults."
+}

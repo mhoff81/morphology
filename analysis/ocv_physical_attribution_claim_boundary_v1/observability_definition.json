@@ -1,0 +1,41 @@
+{
+  "conflict_record": {
+    "historical_implementation_defects": "recorded as implementation defects, not scientific semantics",
+    "published_vs_implementation_conflicts": "NONE_REDEFINING_OCV"
+  },
+  "definitions": {
+    "CLASSICAL_STATE_OBSERVABILITY": {
+      "claim": "OCV alone does not prove formal Kalman observability of a physical infrastructure system.",
+      "meaning": "Formal ability to infer internal system state from outputs.",
+      "relation": "INSPIRATION_ONLY"
+    },
+    "PHYSICAL_STATE_IDENTIFICATION": {
+      "meaning": "Inference that an OCV change has a specific physical/structural cause.",
+      "published_basis": "Paper 2 Section 5.4: OCV does not establish the physical origin of change; structural interpretation requires independent measurements or validated models.",
+      "relation": "NOT_ESTABLISHED"
+    },
+    "RADAR_OBSERVABLE_REPRESENTATION": {
+      "meaning": "OCV represents the asset's radar-observable state through six amplitude/echo-mask descriptors.",
+      "published_basis": "Paper 2 Section 2.1 and Table 1; OCV(t) = [gamma2, P, D, F, A, S].",
+      "relation": "SUPPORTED"
+    },
+    "TEMPORAL_STATE_DISCRIMINATION": {
+      "meaning": "OCV trajectories can distinguish documented radar-observable states descriptively.",
+      "published_basis": "Paper 2 Section 2.2 and Section 5; no universal life-cycle trajectory or failure signature.",
+      "relation": "SUPPORTED_WITH_LIMITATIONS"
+    }
+  },
+  "formal_kalman_observability_claimed": false,
+  "published_authority": [
+    "Paper 1: Observability in Infrastructure Monitoring: State Discrimination and Persistent Observation from the LUMO and Espoo Case Studies",
+    "Paper 2: Observability Core Vector Trajectories for Structural Health Monitoring: From Stable States to Structural Change, DOI 10.21203/rs.3.rs-11612080/v1",
+    "Published Paper-2 code archive DOI 10.5281/zenodo.23915367"
+  ],
+  "published_claim_mapping": {
+    "distinguishable_observation_states": "SUPPORTED_WITH_LIMITATIONS",
+    "measurement_availability": "SUPPORTED",
+    "persistent_radar_representation": "SUPPORTED",
+    "physical_structural_state_inference": "NOT_ESTABLISHED"
+  },
+  "schema": "ocv-physical-attribution-claim-boundary/observability-definition/1"
+}

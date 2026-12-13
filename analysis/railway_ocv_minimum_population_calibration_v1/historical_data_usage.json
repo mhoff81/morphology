@@ -1,0 +1,45 @@
+{
+  "allowed_uses": [
+    "asset inventory",
+    "morphology classes",
+    "bridge dimensions (frozen lengths)",
+    "acquisition inventory",
+    "SAR channels",
+    "source-product identities",
+    "historical source availability (for cost/feasibility reporting only)",
+    "historical processing cost measurements",
+    "sampling feasibility"
+  ],
+  "created": "2026-12-08",
+  "exploratory_sensitivity_label": "EXPLORATORY_HISTORICAL_DISPERSION_ONLY",
+  "historical_ocv_used_for_selection": false,
+  "prohibited_uses": [
+    "using historical OCV effects as corrected scientific truth",
+    "selecting assets because they reproduce historical morphology effect sizes",
+    "optimizing against historical P values",
+    "selecting only historically qualified observations"
+  ],
+  "restricted_uses": [
+    "historical OCV values only for explicitly labelled exploratory sensitivity"
+  ],
+  "schema": "railway-ocv-minimum-population-calibration-v1/historical-data-usage/1",
+  "selection_inputs": [
+    "asset_id",
+    "morphology_class",
+    "bridge_length_m",
+    "orbit direction",
+    "relative orbit",
+    "subswath",
+    "source_product dependency set"
+  ],
+  "selection_never_reads": [
+    "median_A",
+    "median_D",
+    "median_F",
+    "median_gamma2_band_floor_corrected",
+    "median_P",
+    "persistence_value",
+    "mask availability outcome"
+  ],
+  "stage_id": "RAILWAY_OCV_MINIMUM_POPULATION_CALIBRATION_V1"
+}

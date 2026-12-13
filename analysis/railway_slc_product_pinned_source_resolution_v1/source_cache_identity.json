@@ -1,0 +1,17 @@
+{
+  "burst_id_alone_is_key": false,
+  "cache_key_fields": [
+    "source_product_id",
+    "measurement_component_identity",
+    "annotation_identity",
+    "source_checksum",
+    "resolver_contract_version"
+  ],
+  "immutable_cache_entries_invalidated": 0,
+  "note": "The materializer stages and reads only from <staging-root>/<pinned product id>; the local SAFE store is rooted at the pinned product directory.",
+  "schema": "railway-slc-product-pinned-source/source-cache-identity/1",
+  "stage_id": "RAILWAY_SLC_PRODUCT_PINNED_SOURCE_RESOLUTION_V1",
+  "staging_path_template": "<staging-root>/<source_product_id>/<member>",
+  "staging_root": "/home/projects/railway_ocv_corrected_temp_v1/pinned_resolution/staging",
+  "wrong_product_cache_entry_rejected": true
+}

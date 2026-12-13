@@ -1,0 +1,86 @@
+{
+  "limitation": "paper3realslc failed: paper3realslc: SOURCE_IDENTITY_MISMATCH IW3|VV: catalogue burst source is ambiguous",
+  "results": {
+    "bursts": [
+      {
+        "burst_id": "6461750",
+        "observation_count": 2,
+        "requirement_id": "req:732e77bbc9165a707c2dc324",
+        "status": "SOURCE_RETRIEVAL_FAILED"
+      },
+      {
+        "burst_id": "6461751",
+        "observation_count": 0,
+        "requirement_id": "req:84ad40ff380ca01d9711c3c9",
+        "status": "SOURCE_RETRIEVAL_FAILED"
+      }
+    ],
+    "counts": {
+      "database_reads": 0,
+      "database_writes": 0,
+      "no_qualified_echo": 0,
+      "not_assessable": 2,
+      "observations_expected": 2,
+      "observations_reconciled": 2,
+      "ocv_available": 0,
+      "real_ocv_masks": 0,
+      "real_projected_supports": 0,
+      "source_requirements_expected": 2,
+      "source_requirements_reconciled": 2,
+      "support_available": 0
+    },
+    "database": {
+      "reads": 0,
+      "writes": 0
+    },
+    "observations": [
+      {
+        "OCV_status": "NOT_ASSESSABLE",
+        "acquisition_id": "acq:cfd4661060690ede48d16798",
+        "acquisition_time": "2026-05-30T05:25:51.980732Z",
+        "asset_id": "study-bridge:6d0b654d08bfb8e64c297e66",
+        "geometry_sha256": "7a8c935bc87a98fa452db6f19a711f4bb70c1e2d1ce5c152c9dc3d22660a9dbe",
+        "geometry_version_id": "temp:geometry/7a8c935bc87a98fa",
+        "mask_status": "NOT_ATTEMPTED",
+        "observation_geometry_id": "track:DESCENDING:168:IW3",
+        "orbit_direction": "DESCENDING",
+        "polarization": "VV",
+        "readiness_status": "BLOCKED_SOURCE_RETRIEVAL",
+        "relative_orbit": 168,
+        "subswath": "IW3",
+        "support_status": "NOT_ATTEMPTED",
+        "typed_limitation": "SOURCE_RETRIEVAL_FAILED: paper3realslc failed: paper3realslc: SOURCE_IDENTITY_MISMATCH IW3|VV: catalogue burst source is ambiguous"
+      },
+      {
+        "OCV_status": "NOT_ASSESSABLE",
+        "acquisition_id": "acq:cfd4661060690ede48d16798",
+        "acquisition_time": "2026-05-30T05:25:51.980732Z",
+        "asset_id": "study-bridge:81c807219df63921149f5596",
+        "geometry_sha256": "8a56a8abe4ea840f5c23457cb8e1c242386261f3cfea93e446844034e06cfbd3",
+        "geometry_version_id": "temp:geometry/8a56a8abe4ea840f",
+        "mask_status": "NOT_ATTEMPTED",
+        "observation_geometry_id": "track:DESCENDING:168:IW3",
+        "orbit_direction": "DESCENDING",
+        "polarization": "VV",
+        "readiness_status": "BLOCKED_SOURCE_RETRIEVAL",
+        "relative_orbit": 168,
+        "subswath": "IW3",
+        "support_status": "NOT_ATTEMPTED",
+        "typed_limitation": "SOURCE_RETRIEVAL_FAILED: paper3realslc failed: paper3realslc: SOURCE_IDENTITY_MISMATCH IW3|VV: catalogue burst source is ambiguous"
+      }
+    ],
+    "source": {
+      "retrieved_bytes": 0,
+      "retrieved_source_sha256": "",
+      "slc_bytes_after_eviction": 0,
+      "source_product_id": "eb0f9028-ea95-47fd-ad75-d4f16ca77737",
+      "source_product_name": ""
+    },
+    "status": "FAILED",
+    "temporary": {
+      "complex_window_bytes_after_eviction": 0
+    }
+  },
+  "source_product_id": "eb0f9028-ea95-47fd-ad75-d4f16ca77737",
+  "status": "SOURCE_RETRIEVAL_FAILED"
+}

@@ -1,0 +1,104 @@
+{
+  "final_P_population_statistics_reported": false,
+  "final_confidence_intervals_reported": false,
+  "final_effect_estimates_reported": false,
+  "final_p_values_reported": false,
+  "final_temporal_variability_reported": false,
+  "missingness_group_totals": {
+    "OPERATIONAL_MISSINGNESS": 20703,
+    "SCIENTIFIC_MISSINGNESS": 1003,
+    "STRUCTURAL_NOT_ASSESSABLE": 30188
+  },
+  "p_series_counts": {
+    "assessable_P_series": 0,
+    "candidate_series": 0,
+    "empty_mask_series_members": 1003
+  },
+  "paper3_conclusions_drawn": false,
+  "partial_bias_gaps": {
+    "class_gaps": {
+      "ARCH": 0.007011,
+      "BEAM": 0.006377,
+      "BOX_GIRDER": 0.006019,
+      "FRAME": 0.010498,
+      "PLATE_GIRDER": 0.00876,
+      "TRUSS": 0.024644
+    },
+    "class_proportion_max_abs_difference": 0.024644
+  },
+  "policy": "DIAGNOSTIC_ONLY",
+  "r1_counts": {
+    "COMPLETED_INCOMPLETE_SUPPORT": 1079,
+    "COMPLETED_NOT_ASSESSABLE": 3222,
+    "COMPLETED_NO_QUALIFIED_ECHO": 1003,
+    "COMPLETED_TERMINAL_FAILURE": 1110,
+    "COMPLETED_VALID": 947,
+    "PROCESSING_PENDING": 18483,
+    "SOURCE_UNRESOLVED": 43
+  },
+  "r1_denominators": {
+    "completed_terminal_failure_observations": 1110,
+    "frozen_eligible_observations": 25887,
+    "incomplete_support_observations": 1079,
+    "ocv_computed_observations": 947,
+    "processing_pending_observations": 18483,
+    "qualified_mask_available_observations": 947,
+    "snapshot_completed_observations": 7404,
+    "snapshot_scientific_observations": 6251,
+    "source_unresolved_observations": 43,
+    "support_accepted_observations": 4536
+  },
+  "r2_asset_level_grouping": {
+    "assets_with_snapshot_observations": 238,
+    "max_observations_per_asset": 49,
+    "observations": 6251,
+    "observations_treated_as_independent_bridges": false,
+    "repeated_acquisition_assets": 238,
+    "weighting": "asset-level aggregation required"
+  },
+  "r2_morphology_classes": {
+    "ARCH": 50,
+    "BEAM": 16,
+    "BOX_GIRDER": 22,
+    "FRAME": 50,
+    "PLATE_GIRDER": 50,
+    "TRUSS": 50
+  },
+  "r3_design_diagnostics": {
+    "columns": [
+      "intercept",
+      "z_log_length",
+      "orbit_DESCENDING",
+      "class:BEAM",
+      "class:BOX_GIRDER",
+      "class:FRAME",
+      "class:PLATE_GIRDER",
+      "class:TRUSS"
+    ],
+    "condition_number": 7.394512498096403,
+    "convergence": "NOT_RUN_DIAGNOSTIC_ONLY",
+    "empty_factor_levels": [],
+    "full_column_rank": true,
+    "missing_length_assets": 0,
+    "missing_orbit_assets": 0,
+    "model_fitted": false,
+    "n_assets_with_A": 194,
+    "n_columns": 8,
+    "rank": 8,
+    "repeated_measure_dependence_present": true
+  },
+  "r3_phase_a_eta": {
+    "eta_squared_log_length": 0.5404758753513957,
+    "expected_reported": 0.54,
+    "reported_rounded": 0.54,
+    "source": "/home/projects/research/morphology/analysis/railway_ocv_minimum_population_calibration_v1/morphology_strata.json",
+    "source_canonical_sha256": "69bc9e25d6731c608bf24d6f57bf7f2f2c92dfb65dcb8a2702c83f52645091a0",
+    "verified": true
+  },
+  "r4_series_counts": {
+    "INSUFFICIENT_OBSERVATIONS": 165,
+    "PARTIAL_SERIES": 154
+  },
+  "schema": "railway-ocv-r1-r4-pretest-v1/diagnostic-results/1",
+  "stage_id": "RAILWAY_OCV_R1_R4_PRETEST_V1"
+}

@@ -1,0 +1,400 @@
+{
+  "created": "2026-12-08",
+  "measured_reference": {
+    "historical_source_bytes": 3339381809816,
+    "historical_source_products": 2380
+  },
+  "method": {
+    "historical_cache_available": "product had at least one observation with retained historical source hash",
+    "plan_content_bytes": "sum of pinned plan product_content_length where available, mean plan size otherwise (full-product upper bound)",
+    "retrieval_bytes_estimate": "unique_products * historical mean retrieved bytes per product (3.34 TB / 2380)",
+    "unique_products": "exact union over selected assets' frozen product sets"
+  },
+  "product_sharing_insight": {
+    "implication": "Processing cost is dominated by shared source products, not by bridge count alone; report runtime from product dependencies, never from bridge count.",
+    "statement": "Source products are shared across many bridges. A 75-bridge morphology+length sample still requires roughly 79% of the full-population products, so bridge subsampling yields only sublinear SAR I/O savings."
+  },
+  "results": {
+    "A_SRS": {
+      "100": {
+        "historical_cache_available_fraction": 0.785645472061657,
+        "historical_cache_available_products": 1631,
+        "observation_consumers": 10993,
+        "plan_content_bytes": 4730437310897.242,
+        "retrieval_bytes_estimate": 2912838923184.0405,
+        "shared_source_products": 1343,
+        "simulation_mean_unique_source_products": 1897.024,
+        "size": 100,
+        "unique_source_products": 2076
+      },
+      "150": {
+        "historical_cache_available_fraction": 0.7558785805899957,
+        "historical_cache_available_products": 1768,
+        "observation_consumers": 16597,
+        "plan_content_bytes": 5126099991929.553,
+        "retrieval_bytes_estimate": 3281854644184.7163,
+        "shared_source_products": 1584,
+        "simulation_mean_unique_source_products": 2127.767,
+        "size": 150,
+        "unique_source_products": 2339
+      },
+      "20": {
+        "historical_cache_available_fraction": 0.7177974434611603,
+        "historical_cache_available_products": 730,
+        "observation_consumers": 2092,
+        "plan_content_bytes": 2652257647035.087,
+        "retrieval_bytes_estimate": 1426954327975.9968,
+        "shared_source_products": 366,
+        "simulation_mean_unique_source_products": 1073.292,
+        "size": 20,
+        "unique_source_products": 1017
+      },
+      "238": {
+        "historical_cache_available_fraction": 0.746218487394958,
+        "historical_cache_available_products": 1776,
+        "observation_consumers": 25887,
+        "plan_content_bytes": 5187599991929.553,
+        "retrieval_bytes_estimate": 3339381809816.0,
+        "shared_source_products": 1830,
+        "simulation_mean_unique_source_products": 2380.0,
+        "size": 238,
+        "unique_source_products": 2380
+      },
+      "30": {
+        "historical_cache_available_fraction": 0.7603464870067372,
+        "historical_cache_available_products": 790,
+        "observation_consumers": 3273,
+        "plan_content_bytes": 2784257647035.087,
+        "retrieval_bytes_estimate": 1457822563192.7832,
+        "shared_source_products": 650,
+        "simulation_mean_unique_source_products": 1276.363,
+        "size": 30,
+        "unique_source_products": 1039
+      },
+      "50": {
+        "historical_cache_available_fraction": 0.7625542467451953,
+        "historical_cache_available_products": 1230,
+        "observation_consumers": 5336,
+        "plan_content_bytes": 3861740664205.242,
+        "retrieval_bytes_estimate": 2263202882030.76,
+        "shared_source_products": 978,
+        "simulation_mean_unique_source_products": 1539.388,
+        "size": 50,
+        "unique_source_products": 1613
+      },
+      "75": {
+        "historical_cache_available_fraction": 0.7645089285714286,
+        "historical_cache_available_products": 1370,
+        "observation_consumers": 8003,
+        "plan_content_bytes": 4188740664205.242,
+        "retrieval_bytes_estimate": 2514358068567.3413,
+        "shared_source_products": 1287,
+        "simulation_mean_unique_source_products": 1755.739,
+        "size": 75,
+        "unique_source_products": 1792
+      }
+    },
+    "B_MORPH_STRATIFIED": {
+      "100": {
+        "historical_cache_available_fraction": 0.7286508337544214,
+        "historical_cache_available_products": 1442,
+        "observation_consumers": 10728,
+        "plan_content_bytes": 4584937310897.242,
+        "retrieval_bytes_estimate": 2776738067910.027,
+        "shared_source_products": 1363,
+        "simulation_mean_unique_source_products": 1912.535,
+        "size": 100,
+        "unique_source_products": 1979
+      },
+      "150": {
+        "historical_cache_available_fraction": 0.769455252918288,
+        "historical_cache_available_products": 1582,
+        "observation_consumers": 16227,
+        "plan_content_bytes": 4700920328067.397,
+        "retrieval_bytes_estimate": 2884776891168.78,
+        "shared_source_products": 1553,
+        "simulation_mean_unique_source_products": 2127.069,
+        "size": 150,
+        "unique_source_products": 2056
+      },
+      "20": {
+        "historical_cache_available_fraction": 0.7460595446584939,
+        "historical_cache_available_products": 852,
+        "observation_consumers": 2163,
+        "plan_content_bytes": 2757257647035.087,
+        "retrieval_bytes_estimate": 1602342028071.3748,
+        "shared_source_products": 469,
+        "simulation_mean_unique_source_products": 1126.791,
+        "size": 20,
+        "unique_source_products": 1142
+      },
+      "238": {
+        "historical_cache_available_fraction": 0.746218487394958,
+        "historical_cache_available_products": 1776,
+        "observation_consumers": 25887,
+        "plan_content_bytes": 5187599991929.553,
+        "retrieval_bytes_estimate": 3339381809816.0,
+        "shared_source_products": 1830,
+        "simulation_mean_unique_source_products": 2380.0,
+        "size": 238,
+        "unique_source_products": 2380
+      },
+      "30": {
+        "historical_cache_available_fraction": 0.7788461538461539,
+        "historical_cache_available_products": 891,
+        "observation_consumers": 3156,
+        "plan_content_bytes": 3115077983172.9316,
+        "retrieval_bytes_estimate": 1605148231272.901,
+        "shared_source_products": 875,
+        "simulation_mean_unique_source_products": 1344.856,
+        "size": 30,
+        "unique_source_products": 1144
+      },
+      "50": {
+        "historical_cache_available_fraction": 0.7135646687697161,
+        "historical_cache_available_products": 1131,
+        "observation_consumers": 5441,
+        "plan_content_bytes": 3819937310897.242,
+        "retrieval_bytes_estimate": 2223916037209.395,
+        "shared_source_products": 1206,
+        "simulation_mean_unique_source_products": 1585.067,
+        "size": 50,
+        "unique_source_products": 1585
+      },
+      "75": {
+        "historical_cache_available_fraction": 0.7553837658752071,
+        "historical_cache_available_products": 1368,
+        "observation_consumers": 7867,
+        "plan_content_bytes": 4160099991929.5527,
+        "retrieval_bytes_estimate": 2541016998981.839,
+        "shared_source_products": 921,
+        "simulation_mean_unique_source_products": 1766.4,
+        "size": 75,
+        "unique_source_products": 1811
+      }
+    },
+    "C_MORPH_LENGTH_STRATIFIED": {
+      "100": {
+        "historical_cache_available_fraction": 0.7333333333333333,
+        "historical_cache_available_products": 1342,
+        "observation_consumers": 10772,
+        "plan_content_bytes": 4361920328067.3975,
+        "retrieval_bytes_estimate": 2567675929396.3364,
+        "shared_source_products": 1329,
+        "simulation_mean_unique_source_products": 1986.642,
+        "size": 100,
+        "unique_source_products": 1830
+      },
+      "150": {
+        "historical_cache_available_fraction": 0.7534441805225653,
+        "historical_cache_available_products": 1586,
+        "observation_consumers": 16338,
+        "plan_content_bytes": 4774420328067.397,
+        "retrieval_bytes_estimate": 2953528869606.1685,
+        "shared_source_products": 1566,
+        "simulation_mean_unique_source_products": 2154.283,
+        "size": 150,
+        "unique_source_products": 2105
+      },
+      "20": {
+        "status": "DESIGN_INFEASIBLE"
+      },
+      "238": {
+        "historical_cache_available_fraction": 0.746218487394958,
+        "historical_cache_available_products": 1776,
+        "observation_consumers": 25887,
+        "plan_content_bytes": 5187599991929.553,
+        "retrieval_bytes_estimate": 3339381809816.0,
+        "shared_source_products": 1830,
+        "simulation_mean_unique_source_products": 2380.0,
+        "size": 238,
+        "unique_source_products": 2380
+      },
+      "30": {
+        "historical_cache_available_fraction": 0.7873163186388245,
+        "historical_cache_available_products": 1018,
+        "observation_consumers": 3226,
+        "plan_content_bytes": 3498257647035.087,
+        "retrieval_bytes_estimate": 1814210369786.5918,
+        "shared_source_products": 819,
+        "simulation_mean_unique_source_products": 1421.013,
+        "size": 30,
+        "unique_source_products": 1293
+      },
+      "50": {
+        "historical_cache_available_fraction": 0.7903703703703704,
+        "historical_cache_available_products": 1067,
+        "observation_consumers": 5265,
+        "plan_content_bytes": 3520757647035.087,
+        "retrieval_bytes_estimate": 1894187161030.0842,
+        "shared_source_products": 1025,
+        "simulation_mean_unique_source_products": 1671.696,
+        "size": 50,
+        "unique_source_products": 1350
+      },
+      "75": {
+        "historical_cache_available_fraction": 0.7714723926380368,
+        "historical_cache_available_products": 1509,
+        "observation_consumers": 8296,
+        "plan_content_bytes": 4550240664205.242,
+        "retrieval_bytes_estimate": 2744466731092.4775,
+        "shared_source_products": 1306,
+        "simulation_mean_unique_source_products": 1870.122,
+        "size": 75,
+        "unique_source_products": 1956
+      }
+    },
+    "D_BALANCED_MORPH_GEOMETRY": {
+      "100": {
+        "historical_cache_available_fraction": 0.7627718765806778,
+        "historical_cache_available_products": 1508,
+        "observation_consumers": 11004,
+        "plan_content_bytes": 4581740664205.242,
+        "retrieval_bytes_estimate": 2773931864708.501,
+        "shared_source_products": 1391,
+        "simulation_mean_unique_source_products": 1996.296,
+        "size": 100,
+        "unique_source_products": 1977
+      },
+      "150": {
+        "historical_cache_available_fraction": 0.7568171658471167,
+        "historical_cache_available_products": 1693,
+        "observation_consumers": 16567,
+        "plan_content_bytes": 4972420328067.397,
+        "retrieval_bytes_estimate": 3138738280906.8877,
+        "shared_source_products": 1629,
+        "simulation_mean_unique_source_products": 2152.294,
+        "size": 150,
+        "unique_source_products": 2237
+      },
+      "20": {
+        "historical_cache_available_fraction": 0.8180314309346567,
+        "historical_cache_available_products": 989,
+        "observation_consumers": 2162,
+        "plan_content_bytes": 3309257647035.087,
+        "retrieval_bytes_estimate": 1696349835322.4976,
+        "shared_source_products": 405,
+        "simulation_mean_unique_source_products": 1228.665,
+        "size": 20,
+        "unique_source_products": 1209
+      },
+      "238": {
+        "historical_cache_available_fraction": 0.746218487394958,
+        "historical_cache_available_products": 1776,
+        "observation_consumers": 25887,
+        "plan_content_bytes": 5187599991929.553,
+        "retrieval_bytes_estimate": 3339381809816.0,
+        "shared_source_products": 1830,
+        "simulation_mean_unique_source_products": 2380.0,
+        "size": 238,
+        "unique_source_products": 2380
+      },
+      "30": {
+        "historical_cache_available_fraction": 0.7808383233532934,
+        "historical_cache_available_products": 1304,
+        "observation_consumers": 3467,
+        "plan_content_bytes": 4112577983172.9316,
+        "retrieval_bytes_estimate": 2343179673274.2524,
+        "shared_source_products": 778,
+        "simulation_mean_unique_source_products": 1476.398,
+        "size": 30,
+        "unique_source_products": 1670
+      },
+      "50": {
+        "historical_cache_available_fraction": 0.7551274083281542,
+        "historical_cache_available_products": 1215,
+        "observation_consumers": 5344,
+        "plan_content_bytes": 3811561000343.087,
+        "retrieval_bytes_estimate": 2257590475627.7075,
+        "shared_source_products": 921,
+        "simulation_mean_unique_source_products": 1731.388,
+        "size": 50,
+        "unique_source_products": 1609
+      },
+      "75": {
+        "historical_cache_available_fraction": 0.7738663484486874,
+        "historical_cache_available_products": 1297,
+        "observation_consumers": 8207,
+        "plan_content_bytes": 4069757647035.087,
+        "retrieval_bytes_estimate": 2351598282878.8306,
+        "shared_source_products": 1266,
+        "simulation_mean_unique_source_products": 1882.798,
+        "size": 75,
+        "unique_source_products": 1676
+      }
+    },
+    "E_COST_AWARE": {
+      "100": {
+        "historical_cache_available_fraction": 0.7928452579034941,
+        "historical_cache_available_products": 953,
+        "observation_consumers": 10763,
+        "plan_content_bytes": 3205077983172.9316,
+        "retrieval_bytes_estimate": 1686528124117.1565,
+        "shared_source_products": 980,
+        "simulation_mean_unique_source_products": 1261.784,
+        "size": 100,
+        "unique_source_products": 1202
+      },
+      "150": {
+        "historical_cache_available_fraction": 0.785572468563865,
+        "historical_cache_available_products": 1187,
+        "observation_consumers": 15951,
+        "plan_content_bytes": 3822257647035.087,
+        "retrieval_bytes_estimate": 2120086518752.9312,
+        "shared_source_products": 1289,
+        "simulation_mean_unique_source_products": 1511.0,
+        "size": 150,
+        "unique_source_products": 1511
+      },
+      "20": {
+        "status": "DESIGN_INFEASIBLE"
+      },
+      "238": {
+        "historical_cache_available_fraction": 0.746218487394958,
+        "historical_cache_available_products": 1776,
+        "observation_consumers": 25887,
+        "plan_content_bytes": 5187599991929.553,
+        "retrieval_bytes_estimate": 3339381809816.0,
+        "shared_source_products": 1830,
+        "simulation_mean_unique_source_products": 2380.0,
+        "size": 238,
+        "unique_source_products": 2380
+      },
+      "30": {
+        "historical_cache_available_fraction": 0.7993630573248408,
+        "historical_cache_available_products": 753,
+        "observation_consumers": 3113,
+        "plan_content_bytes": 2417577983172.9316,
+        "retrieval_bytes_estimate": 1321721707918.7698,
+        "shared_source_products": 512,
+        "simulation_mean_unique_source_products": 944.058,
+        "size": 30,
+        "unique_source_products": 942
+      },
+      "50": {
+        "historical_cache_available_fraction": 0.765375854214123,
+        "historical_cache_available_products": 672,
+        "observation_consumers": 5145,
+        "plan_content_bytes": 2323077983172.9316,
+        "retrieval_bytes_estimate": 1231923205469.9363,
+        "shared_source_products": 552,
+        "simulation_mean_unique_source_products": 914.209,
+        "size": 50,
+        "unique_source_products": 878
+      },
+      "75": {
+        "historical_cache_available_fraction": 0.7801494130202775,
+        "historical_cache_available_products": 731,
+        "observation_consumers": 7822,
+        "plan_content_bytes": 2410077983172.9316,
+        "retrieval_bytes_estimate": 1314706199914.9546,
+        "shared_source_products": 714,
+        "simulation_mean_unique_source_products": 1086.864,
+        "size": 75,
+        "unique_source_products": 937
+      }
+    }
+  },
+  "schema": "railway-ocv-minimum-population-calibration-v1/source-product-cost/1",
+  "stage_id": "RAILWAY_OCV_MINIMUM_POPULATION_CALIBRATION_V1"
+}

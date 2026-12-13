@@ -1,0 +1,115 @@
+{
+  "levels": [
+    {
+      "current_evidence": "8 corrected real-SLC observations, independent decoder match 8/8, Paper-2 P/S golden parity, deterministic replay",
+      "current_status": "SATISFIED",
+      "definition": "A radar-derived quantity was computed from verified source observations.",
+      "does_not_establish": [
+        "asset association",
+        "physical attribution",
+        "scatterer identity",
+        "structural state"
+      ],
+      "level": 1,
+      "name": "RADAR_MEASUREMENT",
+      "requirements": [
+        "verified source identity",
+        "complex SLC or verified derived evidence",
+        "scientific formula parity",
+        "deterministic replay",
+        "provenance"
+      ]
+    },
+    {
+      "current_evidence": "Bridge A OSM line 4801 and Bridge B OSM line 4080/Glemstalbr\u00fccke identity matches; A centerline only, B approximate footprint",
+      "current_status": "SATISFIED_WITH_LIMITATIONS",
+      "definition": "The observation is geometrically associated with an intended asset.",
+      "does_not_establish": [
+        "absolute deck attribution",
+        "scatterer identity"
+      ],
+      "level": 2,
+      "name": "GEOMETRIC_ASSET_ASSOCIATION",
+      "requirements": [
+        "canonical asset identity",
+        "acquisition-specific projection",
+        "support coverage",
+        "geolocation context",
+        "nearby-infrastructure rejection"
+      ]
+    },
+    {
+      "current_evidence": "two 3-acquisition groups technically compatible; overlap 1.0 at one pixel diagonal; displacements 3.16-5.79 m; physical comparability NOT_ESTABLISHED",
+      "current_status": "SATISFIED_WITH_LIMITATIONS",
+      "definition": "Repeated observations represent sufficiently comparable measurement supports under stated assumptions.",
+      "does_not_establish": [
+        "absolute attribution",
+        "identical physical scatterers"
+      ],
+      "level": 3,
+      "name": "LONGITUDINAL_SUPPORT_COMPARABILITY",
+      "requirements": [
+        "same intended target",
+        "compatible channel",
+        "registration/grid compatibility",
+        "relative support overlap",
+        "temporal eligibility"
+      ]
+    },
+    {
+      "current_evidence": "Bridge A NOT_ESTABLISHED; Bridge B LIMITED (approximate footprint, height tag without vertical datum)",
+      "current_status": "PARTIAL",
+      "definition": "Independent evidence attributes the measurement region to the physical asset.",
+      "does_not_establish": [
+        "scatterer identity",
+        "structural state"
+      ],
+      "level": 4,
+      "name": "ABSOLUTE_PHYSICAL_ATTRIBUTION",
+      "requirements": [
+        "verified identity",
+        "verified/defensible footprint",
+        "deck elevation and vertical datum",
+        "bounded absolute geolocation",
+        "layover/shadow assessment"
+      ]
+    },
+    {
+      "current_evidence": "no independent scatterer or component evidence",
+      "current_status": "NOT_ESTABLISHED",
+      "definition": "Specific physical scattering objects or components are identified across observations.",
+      "does_not_establish": [
+        "structural state"
+      ],
+      "level": 5,
+      "name": "PHYSICAL_SCATTERER_IDENTITY",
+      "requirements": [
+        "independent scatterer/component evidence",
+        "cross-acquisition identity",
+        "layover-resolved physical mapping"
+      ]
+    },
+    {
+      "current_evidence": "no independent structural-state evidence",
+      "current_status": "NOT_ESTABLISHED",
+      "definition": "Radar evidence supports inference about an independently defined structural state.",
+      "does_not_establish": [],
+      "level": 6,
+      "name": "STRUCTURAL_STATE_INFERENCE",
+      "requirements": [
+        "absolute attribution",
+        "independent SHM/inspection/intervention evidence",
+        "validated physical model"
+      ]
+    }
+  ],
+  "levels_are_not_a_single_score": true,
+  "non_equivalence_rules": [
+    "Level 1 does not imply Level 2, 3, 4, 5 or 6.",
+    "Level 2 does not imply Level 3 or 4.",
+    "Level 3 does not imply Level 4 or 5.",
+    "Level 4 does not imply Level 5 or 6.",
+    "Level 5 is not a universal prerequisite for Levels 1-3."
+  ],
+  "schema": "ocv-physical-attribution-claim-boundary/claim-level-contract/1"
+}

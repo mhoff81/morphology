@@ -1,0 +1,40 @@
+{
+  "schema": "paper3-echo-pilot-selection-contract/1",
+  "contract_id": "paper3-echo-pilot-selection",
+  "contract_version": "1.0.0",
+  "status": "FROZEN",
+  "study_id": "paper3-morphology-study-v1",
+  "created_at": "2026-11-23T14:49:03Z",
+  "required_categories": [
+    "ONE_SINGLE_BURST_ASSET",
+    "ONE_MULTI_BURST_ASSET",
+    "BOX_GIRDER",
+    "ARCH",
+    "FRAME",
+    "TRUSS",
+    "PLATE_GIRDER",
+    "BEAM_WHERE_FEASIBLE"
+  ],
+  "same_asset_may_satisfy_multiple_categories": true,
+  "selection_source": "frozen morphology sample and frozen acquisition/track inventory only",
+  "selection_rule": {
+    "class_asset": "lowest lexicographic study_asset_id with at least one qualifying acquisition on its canonical track",
+    "single_burst_asset": "first class-selected asset whose selected plan contains a SINGLE_INTERSECTING_BURST acquisition",
+    "multi_burst_asset": "lowest lexicographic selected-sample asset whose canonical track contains at least one MULTI_INTERSECTING_BURST acquisition",
+    "acquisition_sample": "deterministic evenly spaced acquisitions across the canonical track, including the first and last; force-include the first multi-burst acquisition for the multi-burst asset",
+    "max_acquisitions_per_asset_default": 12
+  },
+  "prohibited_selection_inputs": [
+    "observed echo-mask result",
+    "OCV result",
+    "Persistence result",
+    "band contrast",
+    "processing outcome",
+    "download cost used to change the scientific sample"
+  ],
+  "pilot_may_change_sample": false,
+  "pilot_failure_does_not_trigger_replacement": true,
+  "pilot_scope_only": true,
+  "full_run_eligibility_does_not_depend_on_pilot_success": true,
+  "canonical_result_sha256": "ee8dd6218910cab107dee94deceee011ac84ab8abe787bf1e2b32e21a07ccb5f"
+}

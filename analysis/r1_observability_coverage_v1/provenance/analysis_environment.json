@@ -1,0 +1,17 @@
+{
+  "analysis_id": "r1_observability_coverage_v1",
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed_policy": "sha256(class|metric), first 16 hex digits",
+  "deterministic_serialization": {
+    "csv": "sorted rows, six-decimal floats",
+    "figures": "SVG, Date metadata suppressed, svg.hashsalt fixed",
+    "json_hash": "sort_keys=True, separators=(',', ':'), ensure_ascii=True",
+    "json_output": "indent=2, sort_keys=True"
+  },
+  "matplotlib": "3.11.1",
+  "numpy": "2.4.6",
+  "python": "3.13.5",
+  "schema": "paper3-r1-analysis-environment/1",
+  "scipy": "1.18.0",
+  "timestamps_in_canonical_outputs": false
+}

@@ -1,0 +1,33 @@
+{
+  "duplicate_sparse_library": false,
+  "entry_points": {
+    "capture": "captureSparse before os.Remove(windowPath)",
+    "eviction": "evictSource",
+    "mask": "BuildMask",
+    "ocv": "BuildOCVObservation",
+    "retrieval": "materializeBursts/retrieveSource",
+    "support": "reuseSupport/BuildSupport"
+  },
+  "frozen_decoder": "/home/projects/research/morphology/analysis/railway_s_sparse_intensity_evidence_v1/code/sparse_decoder.py",
+  "frozen_ledger": "/home/projects/research/morphology/analysis/railway_s_sparse_intensity_evidence_v1/code/budget_ledger.py",
+  "frozen_materializer_source_restored": true,
+  "frozen_writer": "/home/projects/research/morphology/analysis/railway_s_sparse_intensity_evidence_v1/code/sparse_format.py",
+  "go_package": "sparsecapture/sparse",
+  "materializer_binary_sha256": "892f82f918858ebb00ed457e14f45bdea74d23da16e81191023dad6978417210",
+  "materializer_integration_patch_files": [
+    "cmd/paper3realslc/main.go",
+    "cmd/paper3realslc/materialize.go",
+    "cmd/paper3realslc/types.go",
+    "cmd/paper3realslc/sparse_capture.go",
+    "go.mod"
+  ],
+  "new_worker_pool": false,
+  "patch_path": "provenance/materializer_integration_patch.diff",
+  "patch_sha256": "8e1e6897094c279ad837be38faeae0dc70d17f35585bcd78ea737bd3c925df24",
+  "schema": "railway-s-sparse-capture-materializer-integration/integration-inventory/1",
+  "sparse_api": [
+    "Extract",
+    "ExtractDense"
+  ],
+  "stage_id": "RAILWAY_S_SPARSE_CAPTURE_MATERIALIZER_INTEGRATION_V1"
+}

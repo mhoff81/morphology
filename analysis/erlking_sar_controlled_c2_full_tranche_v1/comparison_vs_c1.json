@@ -1,0 +1,20 @@
+{
+  "c1_3worker": {
+    "peak_process_tree_rss_bytes": 3237478400,
+    "wall_seconds": 870.682
+  },
+  "c2_full_campaign": {
+    "backpressure_events": 0,
+    "max_concurrent_overlap": 2,
+    "overlapping_products": 10,
+    "peak_disk_reserved_bytes": 6880893774,
+    "peak_process_tree_rss_bytes": 4172275712,
+    "wall_seconds": 620.13
+  },
+  "note": "C2 campaign time is the sum of per-pair/phase runs because each pairing required its own disk preflight.",
+  "peak_rss_delta_percent": 28.9,
+  "schema": "erlking-c2/comparison/1",
+  "speedup": 1.4,
+  "stage": "ERLKING_SAR_CONTROLLED_C2_FULL_TRANCHE_V1",
+  "wall_reduction_percent": 28.8
+}

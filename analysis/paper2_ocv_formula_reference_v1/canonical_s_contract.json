@@ -1,0 +1,39 @@
+{
+  "constants": {
+    "ANCHOR_HALF": 4,
+    "BAND_HALF": 1,
+    "COL_HALF": 4,
+    "CONTRAST_DETECT": 1.5,
+    "K_LOCAL": 1.5,
+    "MIN_N_MASKED": 2,
+    "REFERENCE_FALLBACK": 1.0
+  },
+  "historical_peak_convention": "GLOBAL_WINDOW_PEAK",
+  "missingness": {
+    "empty_mask": "S null; NO_QUALIFIED_ECHO",
+    "invalid_measurement_support": "S null; INVALID_MEASUREMENT_SUPPORT",
+    "missing_band_support": "S null; MISSING_BAND_SUPPORT",
+    "nonfinite_input": "S null; INVALID_INPUT"
+  },
+  "name": "Shift",
+  "operator": {
+    "band": "anchor_row = rows//2, anchor_col = cols//2; 9 x 9 ROI rows anchor-4..anchor+4 and cols anchor-4..anchor+4; band rows anchor-1..anchor+1 (3 rows) x all 9 ROI columns",
+    "centroid": "mean row/column of the qualified mask cells",
+    "empty_mask": "S = null",
+    "has_mask": "n_masked >= 2 and band_contrast = median(band)/reference >= 1.5; has_mask is the OCV observation-eligibility flag and is separate from whether a non-zero mask admits a defined S",
+    "local_reference": "median intensity over ROI minus band (54 cells); fallback 1.0 when the median is zero",
+    "measurement_domain": "one SLC chip; the echo mask is the qualified deck-edge mask inside the fixed 3 x 9 deck band",
+    "normalization": "Euclidean pixel distance; no division",
+    "peak": "band peak = argmax intensity over the band only (all 27 band cells, not only mask cells); ties resolved row-major first",
+    "qualified_mask": "m = band AND (intensity >= 1.5 * local_reference)",
+    "shift": "S = hypot(centroid_row - band_peak_row, centroid_col - band_peak_col)",
+    "valid_range": "S >= 0 pixels"
+  },
+  "paper2_equation_note": "The published Paper-2 PDF contains no numbered equation for S. The exact operator is fixed by the published Paper-2 code archive (Zenodo 10.5281/zenodo.23915367), function date_mask, which computes the band peak and centroid-to-peak distance and is byte-identical to the frozen Paper-2 measurement contract.",
+  "paper2_equation_number": null,
+  "paper2_text_definition": "Table 1: 'Displacement of the echo mask relative to a reference position'; interpretation 'Spatial displacement' (page 4). Appendix A axis label: 'centroid-to-peak shift S [px]' (page 17).",
+  "peak_convention": "BAND_PEAK",
+  "schema": "paper2-ocv-formula-reference-s-contract/1",
+  "stage_id": "PAPER2_OCV_FORMULA_REFERENCE_V1",
+  "symbol": "S"
+}

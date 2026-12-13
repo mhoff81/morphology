@@ -1,0 +1,11 @@
+{
+  "blanket_delete": false,
+  "completeness_evidence": "staging_complete.json marker (product id, manifest sha, file sizes)",
+  "evidence_reconciliation": "journal-based, reservations rolled back",
+  "incomplete_unverified_source": "quarantined to _staging_quarantine/<product>-<ts>",
+  "schema": "erlking-staging-resume/contract/1",
+  "scientific_checkpoint_verification": "deterministic regeneration + EvidenceStore.Reconcile",
+  "scope": "_staging/<ProductID> only",
+  "stage": "ERLKING_SAR_INTERRUPTED_STAGING_RESUME_HARDENING_V1",
+  "verified_complete_source": "retained"
+}

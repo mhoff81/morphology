@@ -1,0 +1,20 @@
+{
+  "c2_executed": false,
+  "calibrated_disk_envelope_bytes": 5637144576,
+  "calibrated_memory_envelope_bytes": 5905580032,
+  "classification": "C2_RESOURCE_LIMITED",
+  "disk_admissible": true,
+  "dual_product_durable_evidence_cap_bytes": 2000000000,
+  "live_disk_available_bytes": 12856913920,
+  "live_mem_available_bytes": 12527656960,
+  "measured_top2_product_rss_bytes": 10278051840,
+  "measured_top2_product_temp_bytes": 8632951412,
+  "memory_admissible": false,
+  "method": "calibrated envelopes from 12 measured products; no C2 execution",
+  "recommendation": "Keep C2 locked. With calibrated envelopes, two products need 12884901888 B RAM (available 12527656960 B) and 12348030976 B disk (available 12856913920 B).",
+  "required_two_product_disk_bytes": 12348030976,
+  "required_two_product_ram_bytes": 12884901888,
+  "safety_reserve_bytes": 1073741824,
+  "schema": "erlking-memory-admission/c2-plan/1",
+  "stage": "ERLKING_SAR_MEMORY_AWARE_ADMISSION_V1"
+}

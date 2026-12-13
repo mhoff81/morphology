@@ -1,0 +1,51 @@
+{
+  "cumulative_volume_used_as_peak": false,
+  "estimated_remaining_seconds": 52561.38330229908,
+  "eta_basis": "measured completed-product throughput; not synthetic",
+  "formula": {
+    "AVAILABLE_DISK_CAPACITY": 9647329280,
+    "CHECKPOINT_BYTES": 100000000,
+    "DURABLE_S_EVIDENCE_BYTES": 2000000000,
+    "PENDING_OUTPUT_BYTES": 1000000000,
+    "REQUIRED_BYTES": 9343973368,
+    "SAFETY_RESERVE_BYTES": 1073741824,
+    "TEMPORARY_SOURCE_BYTES": 5170231544,
+    "satisfied": true
+  },
+  "full_population_retrieval_started_uncontrolled": false,
+  "full_population_source_volume_bytes": 3718252267970,
+  "full_population_source_volume_note": "Cumulative retrieval volume is not a per-product peak and does not block controlled sequential retrieval.",
+  "historical_measurements": {
+    "max_product_source_payload_bytes": 4306916456,
+    "minimum_free_storage_bytes": 7376007168,
+    "peak_rss_hwm_kb": 6623864,
+    "peak_temporary_storage_bytes": 5170231544
+  },
+  "lifecycle_aware": true,
+  "mean_source_bytes_per_product": 904816735.999,
+  "measured": {
+    "checkpoint_bytes_present": 4057284,
+    "durable_scientific_bytes_present": 289734839,
+    "free_bytes": 9647329280,
+    "host_free_bytes": 9647329280,
+    "inodes_free": 8895664,
+    "inodes_total": 9771504,
+    "mem_available_bytes": 13623795712,
+    "mem_total_bytes": 16379617280,
+    "private_root": "/home/projects/railway_ocv_corrected_v2_continuation_private",
+    "sparse_evidence_bytes_present": 47247,
+    "swap_total_bytes": 0,
+    "temporary_bytes_present": 0
+  },
+  "measured_throughput_bytes_per_s": 21018876.697,
+  "schema": "railway-corrected-ocv-population-v2-continuation/resource-preflight/1",
+  "stage_id": "RAILWAY_CORRECTED_OCV_POPULATION_V2_CONTINUATION",
+  "verdict": "SUFFICIENT_WITH_THROTTLING",
+  "worker_configuration": {
+    "MAX_CONCURRENT_SOURCE_PRODUCTS": 1,
+    "OCV_COMPUTE_WORKERS": 8,
+    "PERSISTENCE_WORKERS": 4,
+    "QUEUE_CAPACITY": 32,
+    "SAR_IO_WORKERS": 1
+  }
+}

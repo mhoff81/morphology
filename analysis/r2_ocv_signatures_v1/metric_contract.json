@@ -1,0 +1,104 @@
+{
+  "analysis_id": "r2_ocv_signatures_v1",
+  "comparison_families": {
+    "geometry_adjusted_six_metrics": 6,
+    "truss_box_six_metrics": 6,
+    "univariate_six_metrics": 6
+  },
+  "contract_id": "erlking-ocv-observation/2",
+  "contract_version": "2",
+  "definitions": {
+    "A": {
+      "definition": "COUNT_OF_SELECTED_OCV_ECHO_CELLS",
+      "range": "integer >= 2",
+      "source": "contracts/evidence/ocv_v2.go OCVADefinitionV2",
+      "units": "cells"
+    },
+    "D": {
+      "definition": "A_DIVIDED_BY_SELECTED_MASK_BOUNDING_BOX_AREA",
+      "range": "[0,1]",
+      "source": "contracts/evidence/ocv_v2.go OCVDDefinitionV2",
+      "units": "dimensionless ratio"
+    },
+    "F": {
+      "definition": "COUNT_OF_8_CONNECTED_SELECTED_MASK_COMPONENTS",
+      "range": "integer >= 1",
+      "source": "contracts/evidence/ocv_v2.go OCVFDefinitionV2",
+      "units": "components"
+    },
+    "P": {
+      "definition": "MEAN_CELL_RECURRENCE_FREQUENCY_OVER_SELECTED_MASK_CELLS",
+      "eligibility": "exact compatible persistence series only",
+      "range": "[0,1]",
+      "source": "contracts/evidence/ocv_v2.go OCVPDefinitionV2; persistence.go",
+      "units": "dimensionless fraction"
+    },
+    "S": {
+      "definition": "EUCLIDEAN_CELL_DISTANCE_MASK_CENTROID_TO_REGISTERED_PEAK",
+      "range": ">= 0",
+      "source": "contracts/evidence/ocv_v2.go OCVSDefinitionV2",
+      "units": "common-grid cells"
+    },
+    "gamma2": {
+      "definition": "FLOOR_CORRECTED_GAMMA2",
+      "formula": "(N*raw_gamma2 - 1)/(N - 1), raw_gamma2 = |sum(z)|^2/(N*sum(|z|^2))",
+      "note": "NOT interferometric coherence; do not relabel.",
+      "range": "<= 1, unclamped lower",
+      "source": "contracts/evidence/ocv.go OCVGamma2FloorCorrectionDefinition; coherence.go",
+      "units": "dimensionless"
+    }
+  },
+  "diagnostic_transformations": {
+    "covariates": "log(length), log(support cells), centered incidence, orbit direction, subswath dummies, sin/cos(2*azimuth)",
+    "multivariate_standardization": "robust median/IQR (1.349) scaling; raw values preserved"
+  },
+  "eligibility": {
+    "missing_policy": "no imputation; missing values remain UNAVAILABLE",
+    "population_b": "qualified OCV mask; A,D,F,S,gamma2 present; P absent unless full",
+    "population_c": "OCV AVAILABLE; all six dimensions present"
+  },
+  "gamma2_convention": "GAMMA2_RAW_AND_FLOOR_CORRECTED_UNCLAMPED",
+  "implementation": "erlking-ocv-v2/1",
+  "persistence_convention": "MASK_CELL_FREQUENCY",
+  "persistence_domain": "EXACT_COMPATIBLE_SERIES_ONLY",
+  "profile": "PEAK_MEDIAN_NUMPY_V1/1",
+  "schema": "paper3-r2-metric-contract/1",
+  "source_files": {
+    "gamma2_computation": {
+      "path": "/home/projects/observability-platform/internal/evidence/ocv/coherence.go",
+      "sha256": "2c09cb80b5582d239eba220677d3dc6ed2f590dcad523933bbcb2b9a36494f77"
+    },
+    "mask_profile": {
+      "path": "/home/projects/observability-platform/internal/evidence/ocv/profile/peakmedian.go",
+      "sha256": "646b2c70ca7dd3fb89a16480b2cc90dacaa65192ec34aa5695bc307f09a04018"
+    },
+    "metric_computation": {
+      "path": "/home/projects/observability-platform/internal/evidence/ocv/profile/metrics.go",
+      "sha256": "9b28d3ac60ce974f5b4f9e8893220907dffc6e4eefdf6f6ce1de5c69c2fcb818"
+    },
+    "ocv_v1_contracts": {
+      "path": "/home/projects/observability-platform/contracts/evidence/ocv.go",
+      "sha256": "e569e4fd9f8208086833e5f37ceaa898dfcb19e92a36f136d95e50d35aac701d"
+    },
+    "ocv_v2_contracts": {
+      "path": "/home/projects/observability-platform/contracts/evidence/ocv_v2.go",
+      "sha256": "751ba8c5686912b1a0ec148b297c5dd67e4d671da293d70416ff3e9c7e6d049d"
+    },
+    "ocv_v2_freeze": {
+      "path": "/home/projects/observability-platform/contracts/evidence/OCV_V2_FREEZE.md",
+      "sha256": "406697d1637dc34ad3b78b9252698043fbe041a263da3c85b6b5b031c8e6586f"
+    },
+    "ocv_v2_product_freeze": {
+      "path": "/home/projects/observability-platform/contracts/evidence/OCV_V2_PRODUCT_FREEZE.md",
+      "sha256": "a2577ee76f3ed847c73310b819d0cdd675a03b89f3e04e3c4cff1e0f8493a5a1"
+    },
+    "ocv_v2_semantic_migration": {
+      "path": "/home/projects/observability-platform/contracts/evidence/OCV_V2_SEMANTIC_MIGRATION.md",
+      "sha256": "93c86ba362940193bb4e3a9f22c010b90461e61804b8cabb6f7236762a279f67"
+    },
+    "persistence_computation": {
+      "path": "/home/projects/observability-platform/internal/evidence/ocv/profile/persistence.go",
+      "sha256": "caaf3e40f3072d2089c266178327e620f6690f037099c1a33c568c3d712da526"
+    }
+  }
+}

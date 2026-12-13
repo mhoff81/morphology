@@ -1,0 +1,86 @@
+{
+  "bautzen_band_physical_extent": {
+    "azimuth_m": 37.14,
+    "deck_span_m": 28.9,
+    "deck_width_m": 5.9,
+    "range_m": 30.33
+  },
+  "bridge_orientation_relative_to_range_look_deg": {
+    "definition": "Angle between the dominant bridge axis and the derived ground-range look direction, modulo 180 degrees.",
+    "max": 89.86653492681648,
+    "median": 47.35851418864665,
+    "min": 0.27365870025812455
+  },
+  "classification": {
+    "bautzen": "SUPPORTED_BY_CONTRACT",
+    "cross_asset_transfer": "CONTRADICTED_BY_GEOMETRY",
+    "railway": "NOT_ESTABLISHED"
+  },
+  "numerical_test_success_is_not_transferability": true,
+  "questions": {
+    "different_bridge_dimensions": "CONTRADICTED_BY_GEOMETRY",
+    "different_sar_observation_geometries": "CONTRADICTED_BY_GEOMETRY",
+    "other_bridge_morphologies": "NOT_ESTABLISHED",
+    "railway_bridges": "NOT_ESTABLISHED"
+  },
+  "railway_pixel_spacing": {
+    "azimuth_m_median": 13.92678,
+    "fixed_band_extent_at_railway_spacing_m": {
+      "azimuth_m": 41.78,
+      "range_m": 20.97
+    },
+    "range_m_median": 2.329562
+  },
+  "railway_support_cells": {
+    "distinct": 51,
+    "max": 4347,
+    "mean": 99.832,
+    "median": 35.0,
+    "min": 25,
+    "top": [
+      {
+        "cells": 25,
+        "observations": 6254
+      },
+      {
+        "cells": 35,
+        "observations": 2303
+      },
+      {
+        "cells": 45,
+        "observations": 1064
+      },
+      {
+        "cells": 77,
+        "observations": 550
+      },
+      {
+        "cells": 49,
+        "observations": 491
+      },
+      {
+        "cells": 63,
+        "observations": 328
+      },
+      {
+        "cells": 55,
+        "observations": 324
+      },
+      {
+        "cells": 65,
+        "observations": 222
+      },
+      {
+        "cells": 81,
+        "observations": 220
+      },
+      {
+        "cells": 85,
+        "observations": 155
+      }
+    ]
+  },
+  "reason": "A fixed axis-aligned 3x9 pixel band spans different physical extents as pixel spacing changes and cannot follow bridge axes that vary from 0.27 to 89.87 degrees relative to the range look. Equal pixel dimensions do not imply equal physical regions.",
+  "same_pixel_band_means_same_physical_region": false,
+  "schema": "s-reference-geometry-audit/cross-asset-applicability/1"
+}

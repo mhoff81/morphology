@@ -1,0 +1,18 @@
+{
+  "git_diff_check": "PASS",
+  "go_build": "PASS",
+  "go_test_all": "PASS",
+  "go_test_race_all": "PASS",
+  "go_vet": "PASS",
+  "schema": "erlking-support-cache-fix/tests/1",
+  "stage": "ERLKING_SAR_SUPPORT_CACHE_CONTRACT_BINDING_FIX_V1",
+  "support_cache_tests": [
+    "TestSupportKeyBindsIdentity",
+    "TestSupportCacheResumeSameIdentity",
+    "TestSupportCacheContractMismatchRejected",
+    "TestSupportCacheSchemaUnsupported",
+    "TestSupportCacheArtifactCorrupt",
+    "TestSupportCacheIdentityMismatch",
+    "TestSupportCacheLegacyKeyReuse"
+  ]
+}

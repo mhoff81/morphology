@@ -1,0 +1,124 @@
+{
+  "P": {
+    "boundary_conditions": "P in [0,1]; P=null when undefined",
+    "equation_number": null,
+    "equation_status": "NOT_PUBLISHED_AS_NUMBERED_EQUATION",
+    "exact_operator_source": "bautzen_ocv_masks.py::add_persistence (published code archive)",
+    "formula_status": "ESTABLISHED_FROM_PUBLISHED_CODE_AND_TEXT",
+    "measurement_domain": "one asset x one channel series; full-chip deck mask",
+    "missingness_semantics": "ELIGIBLE_EMPTY_MASK stays in n_used with zero contribution and P=null; UNAVAILABLE and INELIGIBLE are excluded from n_used; non-majority shape gives P=null.",
+    "name": "Persistence",
+    "normalization": "per-cell frequency in [0,1], then mean over the own mask",
+    "observation_eligibility": [
+      "ELIGIBLE_NONEMPTY_MASK",
+      "ELIGIBLE_EMPTY_MASK"
+    ],
+    "published_notation": "P(t)",
+    "source_page": 4,
+    "source_section": "Table 1; Section 3.4 (P observation persistence)",
+    "symbol": "P",
+    "variables": {
+      "D_majority": "dates of the series with shape s*",
+      "freq[p]": "cell recurrence frequency over D_majority",
+      "m_d": "full-chip qualified deck-edge echo mask of date d",
+      "n_used": "|D_majority|, including empty own masks",
+      "s*": "majority chip shape of the series",
+      "s_d": "full-chip shape of date d"
+    }
+  },
+  "S": {
+    "boundary_conditions": "S >= 0 px; band boundary inclusive",
+    "equation_number": null,
+    "equation_status": "NOT_PUBLISHED_AS_NUMBERED_EQUATION",
+    "exact_operator_source": "bautzen_ocv_masks.py::date_mask (published code archive)",
+    "formula_status": "ESTABLISHED_FROM_PUBLISHED_CODE_AND_TEXT",
+    "measurement_domain": "chip deck band; qualified echo mask",
+    "missingness_semantics": "empty mask -> S=null; missing band support, invalid support or nonfinite input -> typed null",
+    "name": "Shift",
+    "normalization": "Euclidean pixel distance; no division",
+    "observation_eligibility": "n_masked >= 2 and band_contrast >= 1.5 for an OCV observation; S itself is defined for any non-empty mask",
+    "published_notation": "S(t)",
+    "source_page": 4,
+    "source_section": "Table 1; Appendix A axis label (page 17)",
+    "symbol": "S",
+    "variables": {
+      "I(r,c)": "native SLC intensity |z|^2",
+      "band": "fixed 3 x 9 deck band at the chip anchor",
+      "c": "mask centroid (row, col)",
+      "peak": "argmax I inside the band"
+    }
+  },
+  "ambiguities": [
+    {
+      "id": "FORMULA_AMBIGUITY:P_DENOMINATOR_TEXT",
+      "issue": "The Paper-2 article text does not state whether empty majority-shape dates remain in the denominator.",
+      "resolution": "The published code archive add_persistence increments n_used for every majority-shape date and adds its mask (all zeros when empty); empty own masks then receive P=null. This is the authoritative supplementary definition.",
+      "resolved_by": "PUBLISHED_CODE_ARCHIVE"
+    },
+    {
+      "id": "FORMULA_AMBIGUITY:S_PEAK_REGION_TEXT",
+      "issue": "The article says 'reference position' and 'centroid-to-peak' without naming the peak region.",
+      "resolution": "The published code archive date_mask takes the peak inside the 3 x 9 band, not the global chip window.",
+      "resolved_by": "PUBLISHED_CODE_ARCHIVE"
+    },
+    {
+      "id": "FORMULA_AMBIGUITY:MAJORITY_SHAPE_TIE",
+      "issue": "The article does not define majority-shape ties.",
+      "resolution": "Tie-break by first observation in deterministic (timestamp, acquisition_id, observation_id) order. The multiset majority is unchanged; only ties are ordered.",
+      "resolved_by": "DETERMINISTIC_CONVENTION"
+    },
+    {
+      "id": "FORMULA_AMBIGUITY:DUPLICATE_ACQUISITION_IDENTITY",
+      "issue": "The article does not define duplicate acquisitions.",
+      "resolution": "Fail closed: one acquisition contributes at most once. This is a data-integrity contract, not a formula change.",
+      "resolved_by": "FAIL_CLOSED_CONTRACT"
+    }
+  ],
+  "authority": {
+    "author": "Martin Hoffmann",
+    "authority_resolution": "Paper 2 Table 1 and Sections 3.3/3.4 define P and S descriptively. The exact operator is the published Paper-2 code archive cited in the Code availability statement; its bautzen_ocv_masks.py is byte-identical to the frozen Paper-2 measurement contract and to research/observability-core-vector.",
+    "companion_paper": {
+      "doi": "10.2139/ssrn.7552882",
+      "role": "Paper 2 builds on this framework and cites it as [1]."
+    },
+    "doi": "10.21203/rs.3.rs-11612080/v1",
+    "numbered_equations_for_P_or_S": false,
+    "pages": 24,
+    "primary_pdf": {
+      "bytes": 947005,
+      "path": "research/morphology/analysis/paper2_ocv_formula_reference_v1/provenance/paper2_rs-11612080_v1.pdf",
+      "present": true,
+      "sha256": "1d45973c006344f55dd0c31cb617608f2734a4342d13832c7db0736c59e3228e"
+    },
+    "published_code_archive": {
+      "byte_identical_to_frozen_contract": true,
+      "doi": "10.5281/zenodo.23915367",
+      "file": "research/morphology/analysis/paper2_ocv_formula_reference_v1/provenance/zenodo_observability-core-vector_v1.0.0.zip",
+      "functions": [
+        "date_mask",
+        "add_persistence"
+      ],
+      "member": "mhoff81-observability-core-vector-dbc4b6e/code/bautzen/bautzen_ocv_masks.py",
+      "member_sha256": "9c63b5e89e1f51255c66f8e950bdb506da05f8be90de8cce292028a34ab796a7",
+      "sha256": "4edcaa2cd554de212412dfb554da2eb5f6263ca1649a583ae261bb1299af82a1"
+    },
+    "published_text_is_descriptive": true,
+    "title": "Observability Core Vector Trajectories for Structural Health Monitoring: From Stable States to Structural Change"
+  },
+  "created": "2026-12-08",
+  "paper2_text_evidence": {
+    "appendix_a_in_text": true,
+    "appendix_a_page": 17,
+    "appendix_a_quote": "centroid-to-peak shift",
+    "equation_1": "∆Xphysical → ∆S → ∆z → ∆OCV (Eq. 1, page 4)",
+    "section_3_3_page": 5,
+    "section_3_4_in_text": true,
+    "section_3_4_page": 5,
+    "section_3_4_quote": "We derive A, D, F , and S from the echo mask; γ 2 characterizes cross-acquisition consistency and P observation persistence.",
+    "table1_in_text": true,
+    "table1_page": 4,
+    "table1_quote": "P Persistence Fraction of observations with a valid echo"
+  },
+  "schema": "paper2-ocv-formula-reference-formula-extraction/1",
+  "stage_id": "PAPER2_OCV_FORMULA_REFERENCE_V1"
+}

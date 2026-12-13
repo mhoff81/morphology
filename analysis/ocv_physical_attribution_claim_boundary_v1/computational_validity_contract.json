@@ -1,0 +1,28 @@
+{
+  "current": {
+    "A_D_F_gamma2_P": "COMPUTATION_VALIDATED",
+    "S": "NOT_ASSESSABLE_BY_DESIGN",
+    "deterministic_replay": true,
+    "independent_mask_ocv_matches": 8,
+    "observations": 8,
+    "paper2_golden_parity": true
+  },
+  "requirements": [
+    "source identity",
+    "complex SAR decoding",
+    "acquisition annotation",
+    "numerical calculation",
+    "mask qualification",
+    "scientific formula parity",
+    "deterministic replay",
+    "complete provenance"
+  ],
+  "schema": "ocv-physical-attribution-claim-boundary/computational-validity-contract/1",
+  "statuses": {
+    "COMPUTATION_INVALID": "positive evidence of incorrect computation",
+    "COMPUTATION_LIMITED": "some requirements met with documented limitations",
+    "COMPUTATION_NOT_ESTABLISHED": "insufficient evidence",
+    "COMPUTATION_VALIDATED": "all requirements met and independently checked"
+  },
+  "successful_units_tests_equal_physical_attribution": false
+}

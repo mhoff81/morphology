@@ -1,0 +1,29 @@
+{
+  "all_pass": true,
+  "bautzen_checkpoint_reused_for_railway": false,
+  "checkpoint_fields": [
+    "asset_identity",
+    "acquisition_identity",
+    "annotation_identity",
+    "measurement_support_identity",
+    "s_profile",
+    "s_contract_version",
+    "s_reference_geometry_id",
+    "s_reference_geometry_sha256",
+    "output_artifact_hash",
+    "completion_status"
+  ],
+  "legacy_checkpoint_reused_for_corrected": false,
+  "schema": "railway-s-reference-parameterization/checkpoint-validation/1",
+  "stale_or_mismatched_rejected": true,
+  "tests": {
+    "TestCheckpointRecovery": "pass",
+    "TestCheckpointTamperDetected": "pass",
+    "TestLegacyCheckpointNotReused": "pass",
+    "TestLegacyRequiresExplicitCompatibility": "pass",
+    "TestResumeCannotBypassSupportValidation": "pass",
+    "TestResumeRejectsStaleContract": "pass",
+    "TestS12CheckpointReferenceMismatch": "pass",
+    "TestStaleCheckpointRejected": "pass"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "bursts": [
+    {
+      "burst_id": "6302783",
+      "observation_count": 1,
+      "requirement_id": "req:e9d1fdd4b3d92e1cdd73afa4",
+      "status": "SOURCE_RETRIEVAL_FAILED"
+    }
+  ],
+  "counts": {
+    "database_reads": 0,
+    "database_writes": 0,
+    "no_qualified_echo": 0,
+    "not_assessable": 1,
+    "observations_expected": 1,
+    "observations_reconciled": 1,
+    "ocv_available": 0,
+    "real_ocv_masks": 0,
+    "real_projected_supports": 0,
+    "source_requirements_expected": 1,
+    "source_requirements_reconciled": 1,
+    "support_available": 0
+  },
+  "database": {
+    "reads": 0,
+    "writes": 0
+  },
+  "limitation": "paper3realslc failed: paper3realslc: SOURCE_IDENTITY_MISMATCH IW1|VV: catalogue burst source is ambiguous",
+  "observations": [
+    {
+      "OCV_status": "NOT_ASSESSABLE",
+      "acquisition_id": "acq:796e2956c3a04b493925ca46",
+      "acquisition_time": "2025-06-25T05:41:08.766375Z",
+      "asset_id": "study-bridge:b118642f8bed2527e0ca1646",
+      "geometry_sha256": "0eec89d4125f0ed9824d7e1eccef6f25cffb65b41f7a0c56f0e79dcd86fbf8fc",
+      "geometry_version_id": "temp:geometry/0eec89d4125f0ed9",
+      "mask_status": "NOT_ATTEMPTED",
+      "observation_geometry_id": "track:DESCENDING:139:IW1",
+      "orbit_direction": "DESCENDING",
+      "polarization": "VV",
+      "readiness_status": "BLOCKED_SOURCE_RETRIEVAL",
+      "relative_orbit": 139,
+      "subswath": "IW1",
+      "support_status": "NOT_ATTEMPTED",
+      "typed_limitation": "SOURCE_RETRIEVAL_FAILED: paper3realslc failed: paper3realslc: SOURCE_IDENTITY_MISMATCH IW1|VV: catalogue burst source is ambiguous"
+    }
+  ],
+  "reused": false,
+  "schema": "paper3-corrected-ocv-product-manifest/1",
+  "source": {
+    "retrieved_bytes": 0,
+    "retrieved_source_sha256": "",
+    "slc_bytes_after_eviction": 0,
+    "source_product_id": "9484cbcc-c1d0-48d8-0de6-010756005191",
+    "source_product_name": ""
+  },
+  "source_product_id": "9484cbcc-c1d0-48d8-0de6-010756005191",
+  "status": "SOURCE_RETRIEVAL_FAILED"
+}

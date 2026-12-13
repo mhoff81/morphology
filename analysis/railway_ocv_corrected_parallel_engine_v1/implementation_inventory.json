@@ -1,0 +1,180 @@
+{
+  "created": "2026-12-08",
+  "entrypoints": {
+    "benchmark_cli": "cmd/ocvbench",
+    "determinism_cli": "cmd/ocvdeterminism",
+    "engine": "engine.New(...).Run(ctx, specs)",
+    "golden_cli": "cmd/ocvgolden",
+    "p_operator": "paper2.ComputePersistence(observations)",
+    "s_operator": "paper2.Shift(intensity, valid)"
+  },
+  "files": [
+    {
+      "lines": 195,
+      "path": "cmd/ocvbench/main.go",
+      "sha256": "58e439c3c34a401d3ecdc278ad93fead722ba699635ec2987417040bd9840d22"
+    },
+    {
+      "lines": 154,
+      "path": "cmd/ocvbench/workload.go",
+      "sha256": "76891a5a890ddd9cafd1588ea24992ab30a1a19a683b67aaa8c08841b4a01adc"
+    },
+    {
+      "lines": 258,
+      "path": "cmd/ocvdeterminism/main.go",
+      "sha256": "3ba226f07461b8ffefb27f3bc74ca0679796bc089bf43ac397d2550838a90a34"
+    },
+    {
+      "lines": 291,
+      "path": "cmd/ocvgolden/main.go",
+      "sha256": "38110f63dca38dad0e4ac82edd4c4f40f062c14cacb2088766fbeeca5eaa7c68"
+    },
+    {
+      "lines": 89,
+      "path": "internal/atomicio/atomicio.go",
+      "sha256": "7cab6f485c89ada5e685a5d4b7e2f64f552f2be48d96c46470b98679c95570f8"
+    },
+    {
+      "lines": 68,
+      "path": "internal/atomicio/atomicio_test.go",
+      "sha256": "6ab4feadc4584da8e38208578800f7b8a4eaf819950e2d1b014f0e67a9826f78"
+    },
+    {
+      "lines": 37,
+      "path": "internal/canon/canon.go",
+      "sha256": "eb8c1c8b790766ee9105a0e65fe7d8771457658a39fd63778919fe1646f53759"
+    },
+    {
+      "lines": 99,
+      "path": "internal/engine/checkpoint.go",
+      "sha256": "e71859c76cac71d85af4bee59db6a005e0fd34a8930da7f70e8f413e72a0b364"
+    },
+    {
+      "lines": 74,
+      "path": "internal/engine/checkpoint_engine.go",
+      "sha256": "6eb33a2c3ad206d67fe95267def6c36dfca2e1457f370a050c75b838d7b6f8ae"
+    },
+    {
+      "lines": 291,
+      "path": "internal/engine/concurrency_test.go",
+      "sha256": "ccfb8d5025f2b76cdde8392a849eb00659c665e888aa010bbf0bd35474ba5736"
+    },
+    {
+      "lines": 73,
+      "path": "internal/engine/config.go",
+      "sha256": "d54484aee538bd448533bd1bc0f333f55b1a96d4510f7358b8fb1c2fb676d247"
+    },
+    {
+      "lines": 114,
+      "path": "internal/engine/engine.go",
+      "sha256": "53272d273312648c0241a6c3bebe096c4de8c41b53e5c863a10d467b4973f1cb"
+    },
+    {
+      "lines": 132,
+      "path": "internal/engine/engine_internal_test.go",
+      "sha256": "45462c5a78ba2563d143014329c92813bddab27413f9d86a11bb82ab892d61cb"
+    },
+    {
+      "lines": 220,
+      "path": "internal/engine/engine_test.go",
+      "sha256": "c6484849130a7befd3be6538d584b21ae583d1b714550ff21451a29407a29b74"
+    },
+    {
+      "lines": 34,
+      "path": "internal/engine/failure.go",
+      "sha256": "b5709914b4b720e05782a16f2d92e81ccab482cf78e96b75e669015a8fce5431"
+    },
+    {
+      "lines": 199,
+      "path": "internal/engine/helpers_test.go",
+      "sha256": "15449a064b79a85ddafdfb9b171496159e940720ea89d47796f94869d1522e1c"
+    },
+    {
+      "lines": 42,
+      "path": "internal/engine/identity.go",
+      "sha256": "027f3acdc318647c4d15c7437a590d328cc37868745972db40a4d297eea1eccd"
+    },
+    {
+      "lines": 244,
+      "path": "internal/engine/persist.go",
+      "sha256": "7a3b64b099424bd6c7bb66ae12298f14a5bb01e2894cfb43166000a2dfd9f93d"
+    },
+    {
+      "lines": 44,
+      "path": "internal/engine/state.go",
+      "sha256": "e7379b604f1dc5291af796b6dad7196c25974aaac188a8d6c7d02bfc1a7ca239"
+    },
+    {
+      "lines": 45,
+      "path": "internal/engine/stats.go",
+      "sha256": "7540ad0cb847387d2d9aacc49b0db6cb053eee1abccc61811ca4076b3cb4c490"
+    },
+    {
+      "lines": 76,
+      "path": "internal/engine/store.go",
+      "sha256": "97436f50c461b152bc0b94010c64b3d1434d2995ed40f7228e5122a6d03ae428"
+    },
+    {
+      "lines": 115,
+      "path": "internal/engine/types.go",
+      "sha256": "257c5b0015b100128a80514ac16968c6e00e5addc022668252a15604495a9717"
+    },
+    {
+      "lines": 280,
+      "path": "internal/engine/workers.go",
+      "sha256": "8b30651ae3535768b7b6441ae5a6b271b723d626e459a34187aec3c198bfe827"
+    },
+    {
+      "lines": 112,
+      "path": "internal/paper2/golden_helpers_test.go",
+      "sha256": "3d24458054b9819a54675f0a783f8a7993dec5fd28f1e09083c93456baf77846"
+    },
+    {
+      "lines": 196,
+      "path": "internal/paper2/golden_test.go",
+      "sha256": "b4e6701d966f1e3027986978a9bcc492f0960f57b2f3846b426b40531a547447"
+    },
+    {
+      "lines": 218,
+      "path": "internal/paper2/p.go",
+      "sha256": "489ac583780529f69e1be2d90990c2d1af033570714290ae33372142a240dbc2"
+    },
+    {
+      "lines": 148,
+      "path": "internal/paper2/p_compute.go",
+      "sha256": "a051c08b692508a374f93a8011baa5f3d54a31bfbb51d0d20e8bae5506542772"
+    },
+    {
+      "lines": 218,
+      "path": "internal/paper2/s.go",
+      "sha256": "941fa4e3c9f3f417e88de5b31fc61e40af1c8c33b41de4273915fb4548c2e61f"
+    },
+    {
+      "lines": 153,
+      "path": "internal/support/support.go",
+      "sha256": "4750452c3eb95e2666e8dfcc405eee72f6ef23fc2bd6dc653d98fab8e3d6ef30"
+    },
+    {
+      "lines": 170,
+      "path": "internal/support/support_test.go",
+      "sha256": "742480ab5641b356482d97194647bf5f5ca82434a0f4f32ed1f08131ee7556e3"
+    }
+  ],
+  "go_directive": "1.24.4",
+  "historical_go_modified": false,
+  "language": "go",
+  "max_file_lines": 291,
+  "module": "railwayocv",
+  "observability_platform_modified_by_stage": false,
+  "packages": [
+    "internal/paper2 (PAPER2_P_V1, PAPER2_S_V1)",
+    "internal/support (acquisition-specific support validation)",
+    "internal/engine (three bounded pools, barrier, checkpoint)",
+    "internal/atomicio (atomic/exclusive writes)",
+    "internal/canon (deterministic digests)"
+  ],
+  "schema": "railway-ocv-corrected-parallel-engine-implementation-inventory/1",
+  "stage_id": "RAILWAY_OCV_CORRECTED_PARALLEL_ENGINE_V1",
+  "total_files": 30,
+  "total_lines": 4389
+}

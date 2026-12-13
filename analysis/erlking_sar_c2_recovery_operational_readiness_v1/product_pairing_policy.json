@@ -1,0 +1,21 @@
+{
+  "applied": false,
+  "inputs": [
+    "calibrated memory envelope",
+    "calibrated disk envelope",
+    "live MemAvailable",
+    "live free disk",
+    "evidence budget",
+    "safety reserves",
+    "active reservations"
+  ],
+  "policy": [
+    "resource-aware pairing",
+    "small/medium may overlap",
+    "heavy exclusive when preflight denies",
+    "no permanent ProductID resource rules",
+    "sequential execution permitted on admission failure"
+  ],
+  "schema": "erlking-c2-operational/pairing/1",
+  "stage": "ERLKING_SAR_C2_RECOVERY_OPERATIONAL_READINESS_V1"
+}

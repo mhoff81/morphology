@@ -1,0 +1,144 @@
+{
+  "batch": {
+    "attempted": 4,
+    "failed": 0,
+    "recovered": 4,
+    "skipped": 0
+  },
+  "checks": {
+    "git_diff_check": true,
+    "input_integrity": true,
+    "p_final_not_calculated": true,
+    "paper2_golden": true,
+    "remaining_recoverable_reduced": true,
+    "remaining_support_mismatch_reduced": true,
+    "sparse_gate_not_passed": true,
+    "tests_pass": true,
+    "v1_unchanged": true,
+    "v2_unchanged": true
+  },
+  "external_replay": {
+    "canonical_result_sha256": [
+      "a2d612e189e38ffb1855745cfdac9c5463ff83e4a381a24dec95be4f00434df5",
+      "a2d612e189e38ffb1855745cfdac9c5463ff83e4a381a24dec95be4f00434df5"
+    ],
+    "identical": true,
+    "method": "two independent full completion builds from the same frozen V2/V1 inputs and bounded batch",
+    "runs": 2
+  },
+  "final_status": "DONE_PARTIAL_TARGETED_RECOVERY",
+  "git_diff_check": {
+    "erlking_mvp": {
+      "output": "",
+      "status": "PASS"
+    },
+    "research_morphology": {
+      "output": "",
+      "status": "PASS"
+    }
+  },
+  "limitations": [
+    "Only a bounded completion batch was executed; 1,190 recoverable products and most support-cache observations remain.",
+    "Sparse evidence sidecar is not integrated; sparse gate failed.",
+    "Final population P was not calculated; only the cohort was prepared.",
+    "No full source replay after SLC eviction; only V1 source-level probe/batch determinism is available.",
+    "S remains NOT_ASSESSABLE; physical attribution NOT_ESTABLISHED."
+  ],
+  "remaining": {
+    "recoverable_products": 1190,
+    "support_cache_observations": 5099
+  },
+  "schema": "railway-v2-targeted-recovery-completion/validation/1",
+  "stage_id": "RAILWAY_V2_TARGETED_RECOVERY_COMPLETION_V1",
+  "status": "PASS",
+  "suites": {
+    "completion": {
+      "failed": 0,
+      "passed": 25,
+      "status": "PASS",
+      "summary": "25 passed, 1 warning in 0.06s"
+    },
+    "go": {
+      "engine": {
+        "race": {
+          "status": "PASS"
+        },
+        "status": "PASS",
+        "test": {
+          "status": "PASS"
+        },
+        "vet": {
+          "status": "PASS"
+        }
+      },
+      "materializer": {
+        "race": {
+          "status": "PASS"
+        },
+        "status": "PASS",
+        "test": {
+          "status": "PASS"
+        },
+        "vet": {
+          "status": "PASS"
+        }
+      },
+      "s_param": {
+        "race": {
+          "status": "PASS"
+        },
+        "status": "PASS",
+        "test": {
+          "status": "PASS"
+        },
+        "vet": {
+          "status": "PASS"
+        }
+      },
+      "sparse": {
+        "race": {
+          "status": "PASS"
+        },
+        "status": "PASS",
+        "test": {
+          "status": "PASS"
+        },
+        "vet": {
+          "status": "PASS"
+        }
+      }
+    },
+    "lifecycle": {
+      "failed": 0,
+      "passed": 18,
+      "status": "PASS",
+      "summary": "18 passed, 1 warning in 0.08s"
+    },
+    "morphology": {
+      "failed": 0,
+      "passed": 14,
+      "status": "PASS",
+      "summary": "14 passed, 1 warning in 1.04s"
+    },
+    "paper2": {
+      "failed": 0,
+      "passed": 46,
+      "status": "PASS",
+      "summary": "46 passed, 1 warning in 0.15s"
+    },
+    "pinning": {
+      "failed": 0,
+      "passed": 7,
+      "status": "PASS",
+      "summary": "7 passed, 1 warning in 0.21s"
+    },
+    "sparse": {
+      "failed": 0,
+      "passed": 30,
+      "status": "PASS",
+      "summary": "30 passed, 1 warning in 0.17s"
+    },
+    "status": "PASS"
+  },
+  "validation_status": "PASS"
+}

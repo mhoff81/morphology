@@ -1,0 +1,46 @@
+{
+  "final_status": "AWAITING_OPERATIONAL_TEST_APPROVAL",
+  "gates": {
+    "G10_observation_completeness": "NOT_EXECUTED_PENDING_AUTHORIZATION",
+    "G11_planner_completeness": "PASS (static)",
+    "G12_scientific_parity": "NOT_EXECUTED_PENDING_AUTHORIZATION",
+    "G13_sparse_parity": "NOT_EXECUTED_PENDING_AUTHORIZATION",
+    "G14_evidence_reconciliation": "NOT_EXECUTED_PENDING_AUTHORIZATION",
+    "G15_abort_drill": "NOT_EXECUTED_PENDING_AUTHORIZATION",
+    "G16_rollback_drill": "NOT_EXECUTED_PENDING_AUTHORIZATION",
+    "G17_checkpoint_resume": "NOT_EXECUTED_PENDING_AUTHORIZATION",
+    "G18_temporary_eviction": "NOT_EXECUTED_PENDING_AUTHORIZATION",
+    "G19_sustained_operation": "NOT_EXECUTED_PENDING_AUTHORIZATION",
+    "G1_frozen_input_integrity": "PASS",
+    "G20_deterministic_replay": "NOT_EXECUTED_PENDING_AUTHORIZATION",
+    "G21_recovery_compatibility": "PASS (static)",
+    "G22_frozen_research_unchanged": "PASS",
+    "G23_no_production_recovery": "PASS",
+    "G24_no_c3_c4": "PASS",
+    "G2_operational_authorization": "FAIL (absent)",
+    "G3_bounded_workload_identity": "PASS (candidate frozen)",
+    "G4_global_worker_limits": "PASS (configured, not applied)",
+    "G5_product_ownership_isolation": "PASS (unit)",
+    "G6_source_identity_integrity": "PASS (static/unit)",
+    "G7_support_cache_isolation": "PASS_WITH_LIMITATION",
+    "G8_memory_admission_safety": "NOT_ESTABLISHED",
+    "G9_disk_headroom_safety": "NOT_ESTABLISHED"
+  },
+  "limitations": [
+    "No explicit operational authorization.",
+    "No recovery product executed; scientific/sparse parity for recovery not established.",
+    "Global calibrated envelope does not admit two unmeasured recovery products.",
+    "Support-cache key omits acquisition/product/annotation/contract in the key itself.",
+    "Abort/rollback/resume validated only at unit level, not operationally."
+  ],
+  "production_deployment_authorized": false,
+  "schema": "erlking-c2-operational/validation/1",
+  "stage": "ERLKING_SAR_C2_RECOVERY_OPERATIONAL_READINESS_V1",
+  "tests": {
+    "git_diff_check": "PASS",
+    "go_build": "PASS",
+    "go_test_all": "PASS",
+    "go_test_race": "PASS",
+    "go_vet": "PASS"
+  }
+}

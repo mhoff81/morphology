@@ -1,0 +1,78 @@
+{
+  "definitions": {
+    "A": {
+      "definition": "COUNT_OF_SELECTED_OCV_ECHO_CELLS",
+      "range": "integer >= 2",
+      "source": "contracts/evidence/ocv_v2.go OCVADefinitionV2",
+      "units": "cells"
+    },
+    "D": {
+      "definition": "A_DIVIDED_BY_SELECTED_MASK_BOUNDING_BOX_AREA",
+      "range": "[0,1]",
+      "source": "contracts/evidence/ocv_v2.go OCVDDefinitionV2",
+      "units": "dimensionless ratio"
+    },
+    "F": {
+      "definition": "COUNT_OF_8_CONNECTED_SELECTED_MASK_COMPONENTS",
+      "range": "integer >= 1",
+      "source": "contracts/evidence/ocv_v2.go OCVFDefinitionV2",
+      "units": "components"
+    },
+    "S": {
+      "definition": "EUCLIDEAN_CELL_DISTANCE_MASK_CENTROID_TO_REGISTERED_PEAK",
+      "range": ">= 0",
+      "source": "contracts/evidence/ocv_v2.go OCVSDefinitionV2",
+      "units": "common-grid cells"
+    }
+  },
+  "eligibility": {
+    "complete_vector": "A, F, S, D medians all present",
+    "missing_policy": "no imputation of OCV; asset marked unavailable",
+    "population": "qualified OCV observations (Population B)"
+  },
+  "excluded_predictors": [
+    "P",
+    "gamma2",
+    "R_G",
+    "R_B",
+    "R_E",
+    "PS_INSAR_V1",
+    "LOS",
+    "EGMS"
+  ],
+  "feature_materialization": "median over eligible qualified observations per asset",
+  "forbidden_predictors": [
+    "asset_id",
+    "OSM way id",
+    "coordinates",
+    "acquisition product id"
+  ],
+  "geometry_predictors": [
+    "log bridge length",
+    "incidence angle",
+    "orbit direction",
+    "subswath dummies",
+    "bridge orientation sin/cos(2*azimuth)",
+    "log support cells",
+    "relative-orbit one-hot (fold-local vocabulary)"
+  ],
+  "primary_feature_columns": [
+    "A_median",
+    "F_median",
+    "S_median",
+    "D_median"
+  ],
+  "primary_features": [
+    "A",
+    "F",
+    "S",
+    "D"
+  ],
+  "schema": "paper3-identifiability-feature-contract/1",
+  "secondary_features": [
+    "A_iqr",
+    "F_iqr",
+    "S_iqr",
+    "D_iqr"
+  ]
+}

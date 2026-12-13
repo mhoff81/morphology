@@ -1,0 +1,91 @@
+{
+  "claims": [
+    {
+      "claim": "Historical supports were reused across acquisitions.",
+      "claim_id": "HST1",
+      "evidence": "historical population contains repeated support identities across observation counts",
+      "physical_validity": "REQUIRES_CORRECTED_POPULATION",
+      "status": "CONFIRMED_DESCRIPTIVE"
+    },
+    {
+      "claim": "Annotation-mismatched supports existed in historical processing.",
+      "claim_id": "HST2",
+      "evidence": {
+        "accepted_support_rows": 165,
+        "annotation_matched": 97,
+        "annotation_mismatched": 68
+      },
+      "physical_validity": "REQUIRES_CORRECTED_POPULATION",
+      "status": "CONFIRMED_DESCRIPTIVE"
+    },
+    {
+      "claim": "Historical P used a denominator that differs from canonical Paper-2 P.",
+      "claim_id": "HST3",
+      "evidence": {
+        "changed_by_paper2_denominator": 3211,
+        "p_observations": 3558
+      },
+      "physical_validity": "REQUIRES_CORRECTED_POPULATION",
+      "status": "CONFIRMED_DESCRIPTIVE"
+    },
+    {
+      "claim": "Historical S used a global-window peak rather than the Bautzen band-peak reference.",
+      "claim_id": "HST4",
+      "evidence": "S audit: PEAK_MEDIAN_NUMPY_V1/1 uses GLOBAL_WINDOW_PEAK; Bautzen uses band peak",
+      "physical_validity": "REQUIRES_CORRECTED_POPULATION",
+      "status": "CONFIRMED_DESCRIPTIVE"
+    },
+    {
+      "claim": "Historical numerical reproducibility proves physical validity.",
+      "claim_id": "HST5",
+      "evidence": "reproducibility is computation, not physical attribution",
+      "physical_validity": "NOT_SUPPORTED",
+      "status": "NOT_SUPPORTED"
+    },
+    {
+      "claim": "Historical morphology claims remain descriptive until corrected population reprocessing.",
+      "claim_id": "HST6",
+      "evidence": "support/denominator/S defects affect physical interpretation",
+      "physical_validity": "NOT_ESTABLISHED",
+      "status": "REQUIRES_CORRECTED_POPULATION"
+    }
+  ],
+  "historical_summary": {
+    "assets": 238,
+    "assets_with_support_reuse": 208,
+    "distinct_support_assets": 223,
+    "observations": 16772
+  },
+  "population": {
+    "a_reproductions_pass": 6832,
+    "assets": 238,
+    "d_reproductions_pass": 6832,
+    "database_reads": 0,
+    "database_writes": 0,
+    "f_reproductions_pass": 6832,
+    "gamma2_reproductions_pass": 6832,
+    "incomplete_measurement_support": 2902,
+    "no_qualified_echo": 7038,
+    "not_assessable": 12017,
+    "observations": 25887,
+    "observations_reconciled": 25887,
+    "ocv_available": 3558,
+    "ocv_hash_reproductions_pass": 16772,
+    "ocv_masks": 16772,
+    "p_calculated": 3558,
+    "p_reproductions_pass": 3558,
+    "partially_available": 3274,
+    "persistence_series": 186,
+    "s_reproductions_pass": 6832,
+    "source_products": 2380,
+    "source_products_retrieved": 1768,
+    "source_products_reused": 8,
+    "source_products_unavailable": 604,
+    "source_requirements_expected": 9585,
+    "source_requirements_reconciled": 9585,
+    "source_requirements_successful": 8204,
+    "support_available": 13870,
+    "typed_failures": 604
+  },
+  "schema": "ocv-physical-attribution-claim-boundary/historical-population-claims/1"
+}

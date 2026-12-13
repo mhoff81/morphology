@@ -1,0 +1,75 @@
+{
+  "schema": "paper3-echo-mask-grid-contract/1",
+  "contract_id": "paper3-echo-mask-grid",
+  "contract_version": "1.0.0",
+  "status": "FROZEN",
+  "study_id": "paper3-morphology-study-v1",
+  "created_at": "2026-11-23T14:49:03Z",
+  "grid_types": {
+    "NATIVE_BURST_CHIP": "one georeferenced native burst chip; rows are azimuth lines, columns are ground-range samples; used for single-burst Paper-2 measurement",
+    "COMMON_ACQUISITION_GRID": "one north-up WGS84 / UTM grid for a multi-burst acquisition; used for aggregation"
+  },
+  "affine_convention": "x = a*col + b*row + c; y = d*col + e*row + f (rasterio Affine order a,b,c,d,e,f)",
+  "crs": "WGS84 / UTM zone implied by the asset anchor",
+  "nodata_value": 0,
+  "grid_id_rule": "grid:<first 24 hex chars of sha256(canonical grid payload)>",
+  "canonical_grid_payload": [
+    "grid_type",
+    "crs",
+    "transform_a",
+    "transform_b",
+    "transform_c",
+    "transform_d",
+    "transform_e",
+    "transform_f",
+    "width",
+    "height",
+    "pixel_size_x",
+    "pixel_size_y",
+    "origin_x",
+    "origin_y",
+    "nodata_value",
+    "grid_contract_id",
+    "grid_contract_version"
+  ],
+  "row_col_semantics": "row 0 is the first (northern-most for COMMON_ACQUISITION_GRID) raster row; col 0 is the western-most / first range sample",
+  "georeferencing": {
+    "NATIVE_BURST_CHIP": {
+      "method": "LOCAL_ANNOTATION_AFFINE",
+      "source": "burst annotation geolocationGrid bilinear interpolation and Newton anchor inversion",
+      "residual_recorded": true
+    },
+    "COMMON_ACQUISITION_GRID": {
+      "method": "LOCAL_ANNOTATION_AFFINE_NEAREST",
+      "source": "per-burst native annotation affine mapped to a north-up UTM grid",
+      "residual_recorded": false
+    }
+  },
+  "grid_registry_fields": [
+    "grid_id",
+    "crs",
+    "transform_a",
+    "transform_b",
+    "transform_c",
+    "transform_d",
+    "transform_e",
+    "transform_f",
+    "width",
+    "height",
+    "pixel_size_x",
+    "pixel_size_y",
+    "origin_x",
+    "origin_y",
+    "nodata_value",
+    "grid_contract_id",
+    "grid_contract_version",
+    "canonical_result_sha256"
+  ],
+  "observation_link": "echo_observations.grid_id -> echo_mask_grid_registry.grid_id",
+  "requirement": "Without the grid registry, row/column mask coordinates are not sufficient for independent spatial interpretation.",
+  "notes": [
+    "Grid rows and columns are never inferred from a filename, an acquisition date or an execution timestamp.",
+    "Mask pixel coordinates are interpreted only through the referenced grid."
+  ],
+  "canonical_result_sha256": "b41f00282e57f340ecbe467cc4e5616edbac2962ecd527a9f3e4bb8addf0e58d"
+}

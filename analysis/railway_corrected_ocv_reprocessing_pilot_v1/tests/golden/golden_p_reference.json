@@ -1,0 +1,1313 @@
+{
+  "created": "2026-12-08",
+  "fixtures": [
+    {
+      "derivation_method": "MANUAL_ANALYTICAL",
+      "eligibility_status": "ELIGIBLE_NONEMPTY_MASK",
+      "expected_result": {
+        "P": {
+          "p01-a": 1.0,
+          "p01-b": 1.0,
+          "p01-c": 1.0
+        },
+        "frequency": [
+          [
+            1.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "n_used": 3,
+        "status": "DEFINED"
+      },
+      "explanation": "n_used=3. counts=(3,0,3); freq=(1,0,1). Each own mask has cells 0 and 2, so P=mean(1,1)=1.0.",
+      "fixture_id": "P01",
+      "fixture_sha256": "fd49db8ccba2c156873f57ed33a5138d5506fb2d3899cadb959f180816c35086",
+      "input": {
+        "observations": [
+          {
+            "acquisition_id": "acq-p01-a",
+            "mask": [
+              [
+                1,
+                0,
+                1
+              ]
+            ],
+            "observation_id": "p01-a",
+            "shape": [
+              1,
+              3
+            ],
+            "status": "ELIGIBLE_NONEMPTY_MASK",
+            "timestamp": "2020-01-01"
+          },
+          {
+            "acquisition_id": "acq-p01-b",
+            "mask": [
+              [
+                1,
+                0,
+                1
+              ]
+            ],
+            "observation_id": "p01-b",
+            "shape": [
+              1,
+              3
+            ],
+            "status": "ELIGIBLE_NONEMPTY_MASK",
+            "timestamp": "2020-01-02"
+          },
+          {
+            "acquisition_id": "acq-p01-c",
+            "mask": [
+              [
+                1,
+                0,
+                1
+              ]
+            ],
+            "observation_id": "p01-c",
+            "shape": [
+              1,
+              3
+            ],
+            "status": "ELIGIBLE_NONEMPTY_MASK",
+            "timestamp": "2020-01-03"
+          }
+        ]
+      },
+      "kind": "SYNTHETIC_MATHEMATICAL_FIXTURE",
+      "missingness_status": "ALL_ELIGIBLE_NONEMPTY",
+      "numerical_tolerance": 1e-12,
+      "paper2_equation_ref": "P.operator.frequency + P.operator.aggregation",
+      "reference_result": {
+        "P": {
+          "p01-a": 1.0,
+          "p01-b": 1.0,
+          "p01-c": 1.0
+        },
+        "frequency": [
+          [
+            1.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "n_used": 3,
+        "status": "DEFINED"
+      },
+      "title": "All eligible masks identical"
+    },
+    {
+      "derivation_method": "MANUAL_ANALYTICAL",
+      "eligibility_status": "ELIGIBLE_NONEMPTY_MASK",
+      "expected_result": {
+        "P": {
+          "p02-a": 0.3333333333333333,
+          "p02-b": 0.3333333333333333,
+          "p02-c": 0.3333333333333333
+        },
+        "frequency": [
+          [
+            0.3333333333333333,
+            0.3333333333333333,
+            0.3333333333333333
+          ]
+        ],
+        "n_used": 3,
+        "status": "DEFINED"
+      },
+      "explanation": "No cell recurs: counts=(1,1,1); n_used=3 -> freq=(1/3,1/3,1/3). Each single-cell own mask has P=1/3.",
+      "fixture_id": "P02",
+      "fixture_sha256": "fb1114dcb44e729d314d49d340421491de0379fe1d838f245318806e27c1f7f0",
+      "input": {
+        "observations": [
+          {
+            "acquisition_id": "acq-p02-a",
+            "mask": [
+              [
+                1,
+                0,
+                0
+              ]
+            ],
+            "observation_id": "p02-a",
+            "shape": [
+              1,
+              3
+            ],
+            "status": "ELIGIBLE_NONEMPTY_MASK",
+            "timestamp": "2020-01-01"
+          },
+          {
+            "acquisition_id": "acq-p02-b",
+            "mask": [
+              [
+                0,
+                1,
+                0
+              ]
+            ],
+            "observation_id": "p02-b",
+            "shape": [
+              1,
+              3
+            ],
+            "status": "ELIGIBLE_NONEMPTY_MASK",
+            "timestamp": "2020-01-02"
+          },
+          {
+            "acquisition_id": "acq-p02-c",
+            "mask": [
+              [
+                0,
+                0,
+                1
+              ]
+            ],
+            "observation_id": "p02-c",
+            "shape": [
+              1,
+              3
+            ],
+            "status": "ELIGIBLE_NONEMPTY_MASK",
+            "timestamp": "2020-01-03"
+          }
+        ]
+      },
+      "kind": "SYNTHETIC_MATHEMATICAL_FIXTURE",
+      "missingness_status": "NONE",
+      "numerical_tolerance": 1e-12,
+      "paper2_equation_ref": "P.operator.frequency",
+      "reference_result": {
+        "P": {
+          "p02-a": 0.3333333333333333,
+          "p02-b": 0.3333333333333333,
+          "p02-c": 0.3333333333333333
+        },
+        "frequency": [
+          [
+            0.3333333333333333,
+            0.3333333333333333,
+            0.3333333333333333
+          ]
+        ],
+        "n_used": 3,
+        "status": "DEFINED"
+      },
+      "title": "No qualified recurrence (pairwise disjoint masks)"
+    },
+    {
+      "derivation_method": "MANUAL_ANALYTICAL",
+      "eligibility_status": "ELIGIBLE_NONEMPTY_MASK",
+      "expected_result": {
+        "P": {
+          "p03-a": 0.6666666666666666,
+          "p03-b": 0.6666666666666666,
+          "p03-c": 0.6666666666666666
+        },
+        "frequency": [
+          [
+            0.6666666666666666,
+            0.6666666666666666,
+            0.0
+          ]
+        ],
+        "n_used": 3,
+        "status": "DEFINED"
+      },
+      "explanation": "counts=(2,2,0); n_used=3 -> freq=(2/3,2/3,0). Every own mask has only cells with freq 2/3, so P=2/3 for all three dates.",
+      "fixture_id": "P03",
+      "fixture_sha256": "596c0a4f947669144b785e4599338bf8dc102fc6c5bea5e026fa6aae920a38bd",
+      "input": {
+        "observations": [
+          {
+            "acquisition_id": "acq-p03-a",
+            "mask": [
+              [
+                1,
+                1,
+                0
+              ]
+            ],
+            "observation_id": "p03-a",
+            "shape": [
+              1,
+              3
+            ],
+            "status": "ELIGIBLE_NONEMPTY_MASK",
+            "timestamp": "2020-01-01"
+          },
+          {
+            "acquisition_id": "acq-p03-b",
+            "mask": [
+              [
+                1,
+                0,
+                0
+              ]
+            ],
+            "observation_id": "p03-b",
+            "shape": [
+              1,
+              3
+            ],
+            "status": "ELIGIBLE_NONEMPTY_MASK",
+            "timestamp": "2020-01-02"
+          },
+          {
+            "acquisition_id": "acq-p03-c",
+            "mask": [
+              [
+                0,
+                1,
+                0
+              ]
+            ],
+            "observation_id": "p03-c",
+            "shape": [
+              1,
+              3
+            ],
+            "status": "ELIGIBLE_NONEMPTY_MASK",
+            "timestamp": "2020-01-03"
+          }
+        ]
+      },
+      "kind": "SYNTHETIC_MATHEMATICAL_FIXTURE",
+      "missingness_status": "NONE",
+      "numerical_tolerance": 1e-12,
+      "paper2_equation_ref": "P.operator.frequency",
+      "reference_result": {
+        "P": {
+          "p03-a": 0.6666666666666666,
+          "p03-b": 0.6666666666666666,
+          "p03-c": 0.6666666666666666
+        },
+        "frequency": [
+          [
+            0.6666666666666666,
+            0.6666666666666666,
+            0.0
+          ]
+        ],
+        "n_used": 3,
+        "status": "DEFINED"
+      },
+      "title": "Partial cell recurrence"
+    },
+    {
+      "derivation_method": "MANUAL_ANALYTICAL",
+      "eligibility_status": "ELIGIBLE_EMPTY_MASK",
+      "expected_result": {
+        "P": {
+          "p04-a": 0.5,
+          "p04-b": null
+        },
+        "frequency": [
+          [
+            0.5,
+            0.0
+          ]
+        ],
+        "n_used": 2,
+        "status": "DEFINED"
+      },
+      "explanation": "The empty date stays in n_used=2 and adds zero. counts=(1,0); freq=(1/2,0). The own mask of p04-a is [1,0], so P=freq[0]=0.5. Removing the empty date (n=1) would give P=1.0.",
+      "fixture_id": "P04",
+      "fixture_sha256": "5169acecd82b55b4fe4c1378f6c2285a82354514ce7b54575dfd3dbc1388f1ce",
+      "input": {
+        "observations": [
+          {
+            "acquisition_id": "acq-p04-a",
+            "mask": [
+              [
+                1,
+                0
+              ]
+            ],
+            "observation_id": "p04-a",
+            "shape": [
+              1,
+              2
+            ],
+            "status": "ELIGIBLE_NONEMPTY_MASK",
+            "timestamp": "2020-01-01"
+          },
+          {
+            "acquisition_id": "acq-p04-b",
+            "mask": [
+              [
+                0,
+                0
+              ]
+            ],
+            "observation_id": "p04-b",
+            "shape": [
+              1,
+              2
+            ],
+            "status": "ELIGIBLE_EMPTY_MASK",
+            "timestamp": "2020-01-02"
+          }
+        ]
+      },
+      "kind": "SYNTHETIC_MATHEMATICAL_FIXTURE",
+      "missingness_status": "ELIGIBLE_EMPTY_MASK_PRESENT",
+      "numerical_tolerance": 1e-12,
+      "paper2_equation_ref": "P.operator.denominator + P.operator.empty_own_mask",
+      "reference_result": {
+        "P": {
+          "p04-a": 0.5,
+          "p04-b": null
+        },
+        "frequency": [
+          [
+            0.5,
+            0.0
+          ]
+        ],
+        "n_used": 2,
+        "status": "DEFINED"
+      },
+      "title": "Eligible empty mask"
+    },
+    {
+      "derivation_method": "MANUAL_ANALYTICAL",
+      "eligibility_status": "ELIGIBLE_EMPTY_MASK",
+      "expected_result": {
+        "P": {
+          "p05-a": 0.3333333333333333,
+          "p05-b": null,
+          "p05-c": null
+        },
+        "frequency": [
+          [
+            0.3333333333333333,
+            0.3333333333333333
+          ]
+        ],
+        "n_used": 3,
+        "status": "DEFINED"
+      },
+      "explanation": "n_used=3; only p05-a has ones, so counts=(1,1) and freq=(1/3,1/3). P(p05-a)=1/3; empty own masks are null.",
+      "fixture_id": "P05",
+      "fixture_sha256": "b84700657e1a7e2a84e9c40da59dff852019437cfb04eaf7e87bbea6e1d7d0df",
+      "input": {
+        "observations": [
+          {
+            "acquisition_id": "acq-p05-a",
+            "mask": [
+              [
+                1,
+                1
+              ]
+            ],
+            "observation_id": "p05-a",
+            "shape": [
+              1,
+              2
+            ],
+            "status": "ELIGIBLE_NONEMPTY_MASK",
+            "timestamp": "2020-01-01"
+          },
+          {
+            "acquisition_id": "acq-p05-b",
+            "mask": [
+              [
+                0,
+                0
+              ]
+            ],
+            "observation_id": "p05-b",
+            "shape": [
+              1,
+              2
+            ],
+            "status": "ELIGIBLE_EMPTY_MASK",
+            "timestamp": "2020-01-02"
+          },
+          {
+            "acquisition_id": "acq-p05-c",
+            "mask": [
+              [
+                0,
+                0
+              ]
+            ],
+            "observation_id": "p05-c",
+            "shape": [
+              1,
+              2
+            ],
+            "status": "ELIGIBLE_EMPTY_MASK",
+            "timestamp": "2020-01-03"
+          }
+        ]
+      },
+      "kind": "SYNTHETIC_MATHEMATICAL_FIXTURE",
+      "missingness_status": "MULTIPLE_ELIGIBLE_EMPTY_MASKS",
+      "numerical_tolerance": 1e-12,
+      "paper2_equation_ref": "P.operator.denominator",
+      "reference_result": {
+        "P": {
+          "p05-a": 0.3333333333333333,
+          "p05-b": null,
+          "p05-c": null
+        },
+        "frequency": [
+          [
+            0.3333333333333333,
+            0.3333333333333333
+          ]
+        ],
+        "n_used": 3,
+        "status": "DEFINED"
+      },
+      "title": "Multiple eligible empty masks"
+    },
+    {
+      "derivation_method": "MANUAL_ANALYTICAL",
+      "eligibility_status": "UNAVAILABLE_OBSERVATION",
+      "expected_result": {
+        "P": {
+          "p06-a": 1.0,
+          "p06-b": null
+        },
+        "frequency": [
+          [
+            1.0,
+            0.0
+          ]
+        ],
+        "n_used": 1,
+        "status": "DEFINED"
+      },
+      "explanation": "Unavailable is excluded from D_series, so n_used=1 and freq=(1,0). P(p06-a)=1.0. Counting the unavailable date as zero would give 0.5, which Paper 2 does not permit.",
+      "fixture_id": "P06",
+      "fixture_sha256": "b3273d1adfc215c2787841a22a5445896bfa509c3e3908110e80ee3b257e0cd9",
+      "input": {
+        "observations": [
+          {
+            "acquisition_id": "acq-p06-a",
+            "mask": [
+              [
+                1,
+                0
+              ]
+            ],
+            "observation_id": "p06-a",
+            "shape": [
+              1,
+              2
+            ],
+            "status": "ELIGIBLE_NONEMPTY_MASK",
+            "timestamp": "2020-01-01"
+          },
+          {
+            "acquisition_id": "acq-p06-b",
+            "observation_id": "p06-b",
+            "shape": [
+              1,
+              2
+            ],
+            "status": "UNAVAILABLE_OBSERVATION",
+            "timestamp": "2020-01-02"
+          }
+        ]
+      },
+      "kind": "SYNTHETIC_MATHEMATICAL_FIXTURE",
+      "missingness_status": "UNAVAILABLE_OBSERVATION_PRESENT",
+      "numerical_tolerance": 1e-12,
+      "paper2_equation_ref": "P.operator.unavailable",
+      "reference_result": {
+        "P": {
+          "p06-a": 1.0,
+          "p06-b": null
+        },
+        "frequency": [
+          [
+            1.0,
+            0.0
+          ]
+        ],
+        "n_used": 1,
+        "status": "DEFINED"
+      },
+      "title": "Unavailable observation is not a zero"
+    },
+    {
+      "derivation_method": "MANUAL_ANALYTICAL",
+      "eligibility_status": "INELIGIBLE_OBSERVATION",
+      "expected_result": {
+        "P": {
+          "p07-a": 1.0,
+          "p07-b": null
+        },
+        "frequency": [
+          [
+            1.0,
+            0.0
+          ]
+        ],
+        "n_used": 1,
+        "status": "DEFINED"
+      },
+      "explanation": "Ineligible is excluded from D_series, so n_used=1 and freq=(1,0). P(p07-a)=1.0; including the ineligible mask would give 0.5.",
+      "fixture_id": "P07",
+      "fixture_sha256": "75a36284c8fe9d604132ff87e77f403b3d5735b49dcf0ddd68c90d39e4ac79c6",
+      "input": {
+        "observations": [
+          {
+            "acquisition_id": "acq-p07-a",
+            "mask": [
+              [
+                1,
+                0
+              ]
+            ],
+            "observation_id": "p07-a",
+            "shape": [
+              1,
+              2
+            ],
+            "status": "ELIGIBLE_NONEMPTY_MASK",
+            "timestamp": "2020-01-01"
+          },
+          {
+            "acquisition_id": "acq-p07-b",
+            "mask": [
+              [
+                1,
+                1
+              ]
+            ],
+            "observation_id": "p07-b",
+            "shape": [
+              1,
+              2
+            ],
+            "status": "INELIGIBLE_OBSERVATION",
+            "timestamp": "2020-01-02"
+          }
+        ]
+      },
+      "kind": "SYNTHETIC_MATHEMATICAL_FIXTURE",
+      "missingness_status": "INELIGIBLE_OBSERVATION_PRESENT",
+      "numerical_tolerance": 1e-12,
+      "paper2_equation_ref": "P.operator.temporal_set",
+      "reference_result": {
+        "P": {
+          "p07-a": 1.0,
+          "p07-b": null
+        },
+        "frequency": [
+          [
+            1.0,
+            0.0
+          ]
+        ],
+        "n_used": 1,
+        "status": "DEFINED"
+      },
+      "title": "Ineligible observation is excluded"
+    },
+    {
+      "derivation_method": "MANUAL_ANALYTICAL",
+      "eligibility_status": "ELIGIBLE_NONEMPTY_MASK",
+      "expected_result": {
+        "P": {
+          "p08-a": 1.0
+        },
+        "frequency": [
+          [
+            1.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "n_used": 1,
+        "status": "DEFINED"
+      },
+      "explanation": "n_used=1; freq equals the own mask (1,0,1); P=mean(1,1)=1.0.",
+      "fixture_id": "P08",
+      "fixture_sha256": "308227f0f5d6953464600bbc4bfd089a38ce0997b0987499defa05a9052f45af",
+      "input": {
+        "observations": [
+          {
+            "acquisition_id": "acq-p08-a",
+            "mask": [
+              [
+                1,
+                0,
+                1
+              ]
+            ],
+            "observation_id": "p08-a",
+            "shape": [
+              1,
+              3
+            ],
+            "status": "ELIGIBLE_NONEMPTY_MASK",
+            "timestamp": "2020-01-01"
+          }
+        ]
+      },
+      "kind": "SYNTHETIC_MATHEMATICAL_FIXTURE",
+      "missingness_status": "NONE",
+      "numerical_tolerance": 1e-12,
+      "paper2_equation_ref": "P.operator.aggregation",
+      "reference_result": {
+        "P": {
+          "p08-a": 1.0
+        },
+        "frequency": [
+          [
+            1.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "n_used": 1,
+        "status": "DEFINED"
+      },
+      "title": "Single eligible observation"
+    },
+    {
+      "derivation_method": "MANUAL_ANALYTICAL",
+      "eligibility_status": "ELIGIBLE_EMPTY_MASK",
+      "expected_result": {
+        "P": {
+          "p09-a": 0.5,
+          "p09-b": 0.5,
+          "p09-c": null,
+          "p09-d": null
+        },
+        "frequency": [
+          [
+            0.5,
+            0.0
+          ]
+        ],
+        "n_used": 4,
+        "status": "DEFINED"
+      },
+      "explanation": "n_used=4; two nonempty dates contribute cell 0, so freq=(2/4,0)=(0.5,0). P=0.5. Dropping the two empty dates (n=2) would give freq=(1,0) and P=1.0, which is the historical behaviour.",
+      "fixture_id": "P09",
+      "fixture_sha256": "b2ebb92f992b470cedf875fdd60e3fb6e64cbf2daf21dc3406ad22866472f34c",
+      "input": {
+        "observations": [
+          {
+            "acquisition_id": "acq-p09-a",
+            "mask": [
+              [
+                1,
+                0
+              ]
+            ],
+            "observation_id": "p09-a",
+            "shape": [
+              1,
+              2
+            ],
+            "status": "ELIGIBLE_NONEMPTY_MASK",
+            "timestamp": "2020-01-01"
+          },
+          {
+            "acquisition_id": "acq-p09-b",
+            "mask": [
+              [
+                1,
+                0
+              ]
+            ],
+            "observation_id": "p09-b",
+            "shape": [
+              1,
+              2
+            ],
+            "status": "ELIGIBLE_NONEMPTY_MASK",
+            "timestamp": "2020-01-02"
+          },
+          {
+            "acquisition_id": "acq-p09-c",
+            "mask": [
+              [
+                0,
+                0
+              ]
+            ],
+            "observation_id": "p09-c",
+            "shape": [
+              1,
+              2
+            ],
+            "status": "ELIGIBLE_EMPTY_MASK",
+            "timestamp": "2020-01-03"
+          },
+          {
+            "acquisition_id": "acq-p09-d",
+            "mask": [
+              [
+                0,
+                0
+              ]
+            ],
+            "observation_id": "p09-d",
+            "shape": [
+              1,
+              2
+            ],
+            "status": "ELIGIBLE_EMPTY_MASK",
+            "timestamp": "2020-01-04"
+          }
+        ]
+      },
+      "kind": "SYNTHETIC_MATHEMATICAL_FIXTURE",
+      "missingness_status": "ELIGIBLE_EMPTY_MASK_PRESENT",
+      "numerical_tolerance": 1e-12,
+      "paper2_equation_ref": "P.operator.denominator",
+      "reference_result": {
+        "P": {
+          "p09-a": 0.5,
+          "p09-b": 0.5,
+          "p09-c": null,
+          "p09-d": null
+        },
+        "frequency": [
+          [
+            0.5,
+            0.0
+          ]
+        ],
+        "n_used": 4,
+        "status": "DEFINED"
+      },
+      "title": "Different temporal observation counts"
+    },
+    {
+      "derivation_method": "MANUAL_ANALYTICAL",
+      "eligibility_status": "ELIGIBLE_NONEMPTY_MASK",
+      "expected_result": {
+        "P": {
+          "p10-a": 1.0,
+          "p10-b": 0.75,
+          "p10-c": null
+        },
+        "frequency": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.5
+          ]
+        ],
+        "n_used": 2,
+        "status": "DEFINED"
+      },
+      "explanation": "Majority shape 2x2 (2 of 3). n_used=2. counts=[[2,0],[0,1]] -> freq=[[1,0],[0,1/2]]. P(p10-a)=1; P(p10-b)=(1+0.5)/2=0.75; the 1x4 date is non-majority -> null.",
+      "fixture_id": "P10",
+      "fixture_sha256": "36f7ed3125f4f8b178bdd589b587baa1b74f8746d11c52532bfb7dfe92e84871",
+      "input": {
+        "observations": [
+          {
+            "acquisition_id": "acq-p10-a",
+            "mask": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "observation_id": "p10-a",
+            "shape": [
+              2,
+              2
+            ],
+            "status": "ELIGIBLE_NONEMPTY_MASK",
+            "timestamp": "2020-01-01"
+          },
+          {
+            "acquisition_id": "acq-p10-b",
+            "mask": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "observation_id": "p10-b",
+            "shape": [
+              2,
+              2
+            ],
+            "status": "ELIGIBLE_NONEMPTY_MASK",
+            "timestamp": "2020-01-02"
+          },
+          {
+            "acquisition_id": "acq-p10-c",
+            "mask": [
+              [
+                1,
+                1,
+                1,
+                1
+              ]
+            ],
+            "observation_id": "p10-c",
+            "shape": [
+              1,
+              4
+            ],
+            "status": "ELIGIBLE_NONEMPTY_MASK",
+            "timestamp": "2020-01-03"
+          }
+        ]
+      },
+      "kind": "SYNTHETIC_MATHEMATICAL_FIXTURE",
+      "missingness_status": "NON_MAJORITY_SHAPE_PRESENT",
+      "numerical_tolerance": 1e-12,
+      "paper2_equation_ref": "P.operator.majority_shape",
+      "reference_result": {
+        "P": {
+          "p10-a": 1.0,
+          "p10-b": 0.75,
+          "p10-c": null
+        },
+        "frequency": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.5
+          ]
+        ],
+        "n_used": 2,
+        "status": "DEFINED"
+      },
+      "title": "Different majority-shape dimensions"
+    },
+    {
+      "derivation_method": "MANUAL_ANALYTICAL",
+      "eligibility_status": "UNAVAILABLE_OBSERVATION",
+      "expected_result": {
+        "P": {
+          "p11-a": null,
+          "p11-b": null
+        },
+        "frequency": null,
+        "n_used": 0,
+        "status": "EMPTY_MAJORITY_SHAPE_POPULATION"
+      },
+      "explanation": "No eligible materialized observation exists, so no majority shape and no frequency map. P is undefined for every date.",
+      "fixture_id": "P11",
+      "fixture_sha256": "372a2b9f754f5c96cf6de8beb49081de2ee70fff1ae3de05ce2eb94272332b7f",
+      "input": {
+        "observations": [
+          {
+            "acquisition_id": "acq-p11-a",
+            "observation_id": "p11-a",
+            "shape": [
+              1,
+              2
+            ],
+            "status": "UNAVAILABLE_OBSERVATION",
+            "timestamp": "2020-01-01"
+          },
+          {
+            "acquisition_id": "acq-p11-b",
+            "mask": [
+              [
+                1,
+                0
+              ]
+            ],
+            "observation_id": "p11-b",
+            "shape": [
+              1,
+              2
+            ],
+            "status": "INELIGIBLE_OBSERVATION",
+            "timestamp": "2020-01-02"
+          }
+        ]
+      },
+      "kind": "SYNTHETIC_MATHEMATICAL_FIXTURE",
+      "missingness_status": "NO_MATERIALIZED_OBSERVATION",
+      "numerical_tolerance": 1e-12,
+      "paper2_equation_ref": "P.operator.temporal_set",
+      "reference_result": {
+        "P": {
+          "p11-a": null,
+          "p11-b": null
+        },
+        "frequency": null,
+        "n_used": 0,
+        "status": "EMPTY_MAJORITY_SHAPE_POPULATION"
+      },
+      "title": "Empty majority-shape population"
+    },
+    {
+      "derivation_method": "MANUAL_ANALYTICAL",
+      "eligibility_status": "ELIGIBLE_NONEMPTY_MASK",
+      "expected_result": {
+        "P": {
+          "p12-a": null,
+          "p12-b": null
+        },
+        "frequency": null,
+        "n_used": null,
+        "status": "REJECTED"
+      },
+      "explanation": "Two eligible observations share one acquisition identity. One acquisition may contribute at most once; the reference fails closed instead of double-counting. Paper 2 is silent, so this is recorded as a duplicate-identity ambiguity.",
+      "fixture_id": "P12",
+      "fixture_sha256": "fa1902af135197fe50b8c2b613d7115cd83ba82172f42bd0ab0d66094282bd71",
+      "input": {
+        "observations": [
+          {
+            "acquisition_id": "acq-dup",
+            "mask": [
+              [
+                1,
+                0
+              ]
+            ],
+            "observation_id": "p12-a",
+            "shape": [
+              1,
+              2
+            ],
+            "status": "ELIGIBLE_NONEMPTY_MASK",
+            "timestamp": "2020-01-01"
+          },
+          {
+            "acquisition_id": "acq-dup",
+            "mask": [
+              [
+                1,
+                1
+              ]
+            ],
+            "observation_id": "p12-b",
+            "shape": [
+              1,
+              2
+            ],
+            "status": "ELIGIBLE_NONEMPTY_MASK",
+            "timestamp": "2020-01-02"
+          }
+        ]
+      },
+      "kind": "SYNTHETIC_MATHEMATICAL_FIXTURE",
+      "missingness_status": "DUPLICATE_ACQUISITION",
+      "numerical_tolerance": 1e-12,
+      "paper2_equation_ref": "P.duplicate_acquisition_identity",
+      "reference_result": {
+        "P": null,
+        "frequency": null,
+        "n_used": null,
+        "status": "REJECTED"
+      },
+      "title": "Duplicate acquisition identity"
+    },
+    {
+      "derivation_method": "MANUAL_ANALYTICAL",
+      "eligibility_status": "ELIGIBLE_NONEMPTY_MASK",
+      "expected_result": {
+        "P": {
+          "p13-a": 0.6666666666666666,
+          "p13-b": 0.6666666666666666,
+          "p13-c": 0.6666666666666666
+        },
+        "frequency": [
+          [
+            0.6666666666666666,
+            0.6666666666666666,
+            0.0
+          ]
+        ],
+        "n_used": 3,
+        "status": "DEFINED"
+      },
+      "explanation": "Same multiset as P03, supplied out of order. The reference sorts on (timestamp, acquisition_id, observation_id); P is 2/3 for all.",
+      "fixture_id": "P13",
+      "fixture_sha256": "5c388b7e178ac2c43f5dee0c89843d3404c6d197c45bcfc179736283754cda1e",
+      "input": {
+        "observations": [
+          {
+            "acquisition_id": "acq-p13-c",
+            "mask": [
+              [
+                0,
+                1,
+                0
+              ]
+            ],
+            "observation_id": "p13-c",
+            "shape": [
+              1,
+              3
+            ],
+            "status": "ELIGIBLE_NONEMPTY_MASK",
+            "timestamp": "2020-01-03"
+          },
+          {
+            "acquisition_id": "acq-p13-a",
+            "mask": [
+              [
+                1,
+                1,
+                0
+              ]
+            ],
+            "observation_id": "p13-a",
+            "shape": [
+              1,
+              3
+            ],
+            "status": "ELIGIBLE_NONEMPTY_MASK",
+            "timestamp": "2020-01-01"
+          },
+          {
+            "acquisition_id": "acq-p13-b",
+            "mask": [
+              [
+                1,
+                0,
+                0
+              ]
+            ],
+            "observation_id": "p13-b",
+            "shape": [
+              1,
+              3
+            ],
+            "status": "ELIGIBLE_NONEMPTY_MASK",
+            "timestamp": "2020-01-02"
+          }
+        ]
+      },
+      "kind": "SYNTHETIC_MATHEMATICAL_FIXTURE",
+      "missingness_status": "NONE",
+      "numerical_tolerance": 1e-12,
+      "paper2_equation_ref": "P.operator.frequency (order-invariant)",
+      "reference_result": {
+        "P": {
+          "p13-a": 0.6666666666666666,
+          "p13-b": 0.6666666666666666,
+          "p13-c": 0.6666666666666666
+        },
+        "frequency": [
+          [
+            0.6666666666666666,
+            0.6666666666666666,
+            0.0
+          ]
+        ],
+        "n_used": 3,
+        "status": "DEFINED"
+      },
+      "title": "Nonchronological input ordering"
+    },
+    {
+      "derivation_method": "MANUAL_ANALYTICAL",
+      "eligibility_status": "UNAVAILABLE_OBSERVATION",
+      "expected_result": {
+        "P": {
+          "p14-a": null,
+          "p14-b": null,
+          "p14-c": null
+        },
+        "frequency": null,
+        "n_used": 0,
+        "status": "EMPTY_MAJORITY_SHAPE_POPULATION"
+      },
+      "explanation": "D_series is empty; no shape and no frequency. No unavailable date is converted to a valid zero observation.",
+      "fixture_id": "P14",
+      "fixture_sha256": "093665849292f5eb6a21171a86d21532f11b852387fa9f659d9cdd1cd9b9250c",
+      "input": {
+        "observations": [
+          {
+            "acquisition_id": "acq-p14-a",
+            "observation_id": "p14-a",
+            "shape": [
+              1,
+              2
+            ],
+            "status": "UNAVAILABLE_OBSERVATION",
+            "timestamp": "2020-01-01"
+          },
+          {
+            "acquisition_id": "acq-p14-b",
+            "observation_id": "p14-b",
+            "shape": [
+              1,
+              2
+            ],
+            "status": "UNAVAILABLE_OBSERVATION",
+            "timestamp": "2020-01-02"
+          },
+          {
+            "acquisition_id": "acq-p14-c",
+            "observation_id": "p14-c",
+            "shape": [
+              1,
+              2
+            ],
+            "status": "UNAVAILABLE_OBSERVATION",
+            "timestamp": "2020-01-03"
+          }
+        ]
+      },
+      "kind": "SYNTHETIC_MATHEMATICAL_FIXTURE",
+      "missingness_status": "ALL_UNAVAILABLE",
+      "numerical_tolerance": 1e-12,
+      "paper2_equation_ref": "P.operator.unavailable",
+      "reference_result": {
+        "P": {
+          "p14-a": null,
+          "p14-b": null,
+          "p14-c": null
+        },
+        "frequency": null,
+        "n_used": 0,
+        "status": "EMPTY_MAJORITY_SHAPE_POPULATION"
+      },
+      "title": "All observations unavailable"
+    },
+    {
+      "derivation_method": "MANUAL_ANALYTICAL",
+      "eligibility_status": "ELIGIBLE_EMPTY_MASK",
+      "expected_result": {
+        "P": {
+          "p15-a": 0.375,
+          "p15-b": null,
+          "p15-c": 0.5,
+          "p15-d": null
+        },
+        "frequency": [
+          [
+            0.25,
+            0.5,
+            0.0
+          ]
+        ],
+        "n_used": 4,
+        "status": "DEFINED"
+      },
+      "explanation": "n_used=4. Cell 0 appears once (p15-a), cell 1 twice (p15-a,p15-c): freq=(1/4,2/4,0)=(0.25,0.5,0). P(p15-a)=mean(0.25,0.5)=0.375; P(p15-c)=0.5; empty dates are null.",
+      "fixture_id": "P15",
+      "fixture_sha256": "b4d815e2dbdaba8fce9d898296040325325e3e85531d00fde309a744fbefcae1",
+      "input": {
+        "observations": [
+          {
+            "acquisition_id": "acq-p15-a",
+            "mask": [
+              [
+                1,
+                1,
+                0
+              ]
+            ],
+            "observation_id": "p15-a",
+            "shape": [
+              1,
+              3
+            ],
+            "status": "ELIGIBLE_NONEMPTY_MASK",
+            "timestamp": "2020-01-01"
+          },
+          {
+            "acquisition_id": "acq-p15-b",
+            "mask": [
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "observation_id": "p15-b",
+            "shape": [
+              1,
+              3
+            ],
+            "status": "ELIGIBLE_EMPTY_MASK",
+            "timestamp": "2020-01-02"
+          },
+          {
+            "acquisition_id": "acq-p15-c",
+            "mask": [
+              [
+                0,
+                1,
+                0
+              ]
+            ],
+            "observation_id": "p15-c",
+            "shape": [
+              1,
+              3
+            ],
+            "status": "ELIGIBLE_NONEMPTY_MASK",
+            "timestamp": "2020-01-03"
+          },
+          {
+            "acquisition_id": "acq-p15-d",
+            "mask": [
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "observation_id": "p15-d",
+            "shape": [
+              1,
+              3
+            ],
+            "status": "ELIGIBLE_EMPTY_MASK",
+            "timestamp": "2020-01-04"
+          }
+        ]
+      },
+      "kind": "SYNTHETIC_MATHEMATICAL_FIXTURE",
+      "missingness_status": "ELIGIBLE_EMPTY_MASK_PRESENT",
+      "numerical_tolerance": 1e-12,
+      "paper2_equation_ref": "P.operator.denominator + P.operator.aggregation",
+      "reference_result": {
+        "P": {
+          "p15-a": 0.375,
+          "p15-b": null,
+          "p15-c": 0.5,
+          "p15-d": null
+        },
+        "frequency": [
+          [
+            0.25,
+            0.5,
+            0.0
+          ]
+        ],
+        "n_used": 4,
+        "status": "DEFINED"
+      },
+      "title": "Mixed empty and nonempty masks"
+    }
+  ],
+  "historical_go_used_as_expected_truth": false,
+  "schema": "paper2-ocv-formula-reference-golden-p-reference/1",
+  "source_authority": "Paper-2 published code archive add_persistence",
+  "stage_id": "PAPER2_OCV_FORMULA_REFERENCE_V1"
+}

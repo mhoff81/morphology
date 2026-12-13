@@ -1,0 +1,95 @@
+{
+  "checks": {
+    "audit_artifacts": true,
+    "audit_canonical": true,
+    "audit_manifest": true,
+    "audit_registered": true,
+    "bautzen_source_sha": true,
+    "engine_artifacts": true,
+    "engine_canonical": true,
+    "engine_manifest": true,
+    "engine_registered": true,
+    "golden_p_sha": true,
+    "golden_s_sha": true,
+    "paper2_artifacts": true,
+    "paper2_canonical": true,
+    "paper2_manifest": true,
+    "population_canonical": true,
+    "population_result_files": true
+  },
+  "corrected_engine": {
+    "artifact_failures": [],
+    "canonical": "c75b8f7f0b9783b02f277c9aa384343b40f44512a1421d96ec0e873393d12814",
+    "canonical_expected": "c75b8f7f0b9783b02f277c9aa384343b40f44512a1421d96ec0e873393d12814",
+    "manifest": "bc123a5029bf7a8afe6775501215850cde6f56173be27143b2563a9fa8b2524a",
+    "manifest_expected": "bc123a5029bf7a8afe6775501215850cde6f56173be27143b2563a9fa8b2524a",
+    "path": "/home/projects/research/morphology/analysis/railway_ocv_corrected_parallel_engine_v1",
+    "registered_canonical": "c75b8f7f0b9783b02f277c9aa384343b40f44512a1421d96ec0e873393d12814"
+  },
+  "created": "2026-12-08",
+  "golden_fixtures": {
+    "p": {
+      "expected": "6b8017093d87d44223c40c8f306aad8405d31e211600c0011acc1936568fbe62",
+      "fixtures": 15,
+      "sha256": "6b8017093d87d44223c40c8f306aad8405d31e211600c0011acc1936568fbe62"
+    },
+    "s": {
+      "expected": "09f6f2dd264d3cf145cc537b71ffc0273516e17f38f64089516b4135c74ef5f8",
+      "fixtures": 12,
+      "sha256": "09f6f2dd264d3cf145cc537b71ffc0273516e17f38f64089516b4135c74ef5f8"
+    }
+  },
+  "historical_paper3": {
+    "canonical_sha256": "52137400a47d397d9182dc0c66df561d39ec84be19bbe31b1d74b57b7562377d",
+    "source": "frozen r5 manifest"
+  },
+  "input_integrity": "PASS",
+  "paper2_formula_reference": {
+    "artifact_failures": [],
+    "canonical_expected": "f712b05971390f5cbb99dc5eab20ce6b05413b848f4b2851adead358f178011d",
+    "canonical_match": true,
+    "canonical_recomputed": "f712b05971390f5cbb99dc5eab20ce6b05413b848f4b2851adead358f178011d",
+    "manifest_expected": "976582352ccc0e7807a1423f6d9be6eee61de19f07058c555a97ed9139bf6ee3",
+    "manifest_match": true,
+    "manifest_recomputed": "976582352ccc0e7807a1423f6d9be6eee61de19f07058c555a97ed9139bf6ee3",
+    "path": "/home/projects/research/morphology/analysis/paper2_ocv_formula_reference_v1"
+  },
+  "population": {
+    "canonical_declared": "55fe8e363477757a3e8747941805b39fc36c66e7742a6f20715df72cc32573c5",
+    "canonical_match": true,
+    "path": "/home/projects/research/morphology/data/21_corrected_ocv_population",
+    "result_file_failures": [],
+    "result_files_checked": 6
+  },
+  "published_code": {
+    "bautzen_module": "/home/projects/research/morphology/analysis/paper2_ocv_formula_reference_v1/provenance/zenodo_bautzen_ocv_masks.py",
+    "bautzen_sha256": "9c63b5e89e1f51255c66f8e950bdb506da05f8be90de8cce292028a34ab796a7",
+    "expected": "9c63b5e89e1f51255c66f8e950bdb506da05f8be90de8cce292028a34ab796a7"
+  },
+  "repository_revisions": {
+    "erlking_mvp": {
+      "revision": "32e53901164b598a75791eaba9a2e60469473a18",
+      "status_sha256": "5bab81561c22b1d47be656c05427dac9fe1b11299c91bb84cd872ef157413a7b"
+    },
+    "observability_platform": {
+      "revision": "548d4ccdb83791f67e32ce2aa03547163d1d5a16",
+      "working_tree_diff_sha256": "3d7c62137b2423258fc134116efa9ae540ff21136056c16097bcf77a6bf4e43d"
+    },
+    "research_morphology": {
+      "revision": "b4c296f2144891e5957c9f9fa29666d565ef60b4",
+      "status_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "s_asset_reference_audit": {
+    "artifact_failures": [],
+    "canonical": "bd4ede280b68d99a611bd635edf9958f0aa16052836000d482f9eccf8210bf88",
+    "canonical_expected": "bd4ede280b68d99a611bd635edf9958f0aa16052836000d482f9eccf8210bf88",
+    "final_status": "DONE_S_ASSET_CONFIGURATION_GAP_CONFIRMED",
+    "manifest": "cd853605f58624202e3d8b791376229cd79e78cf3ceff82eb19731c6b2a94e7b",
+    "manifest_expected": "cd853605f58624202e3d8b791376229cd79e78cf3ceff82eb19731c6b2a94e7b",
+    "path": "/home/projects/research/morphology/analysis/s_asset_reference_geometry_audit_v1",
+    "registered_canonical": "bd4ede280b68d99a611bd635edf9958f0aa16052836000d482f9eccf8210bf88"
+  },
+  "schema": "railway-s-reference-parameterization/input-inventory/1",
+  "stage_id": "RAILWAY_S_REFERENCE_PARAMETERIZATION_V1"
+}

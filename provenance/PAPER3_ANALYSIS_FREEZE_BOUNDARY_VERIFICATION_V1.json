@@ -1,0 +1,81 @@
+{
+  "canonical_verification_sha256": "3b06bc2d69178507a0ec7b34719e229f5eab861812000a254f3d1c3c5cd2b0dd",
+  "historical_freeze": {
+    "allowed_additive_dirs": [
+      "r1_observability_coverage_v1",
+      "r2_ocv_signatures_v1",
+      "morphology_identifiability_v1"
+    ],
+    "allowed_additive_dirs_present": [
+      "r1_observability_coverage_v1",
+      "r2_ocv_signatures_v1",
+      "morphology_identifiability_v1"
+    ],
+    "authoritative_freeze_manifest": "/home/projects/research/morphology/data/21_corrected_ocv_population/manifest.json",
+    "authoritative_inventory": "/home/projects/research/morphology/data/observations/echo_artifact_manifest_v1.json",
+    "frozen_record": {
+      "bytes": 155646,
+      "files": 2,
+      "sha256": "52137400a47d397d9182dc0c66df561d39ec84be19bbe31b1d74b57b7562377d"
+    },
+    "hashed_inventory": {
+      "bytes": 155646,
+      "files": 2,
+      "sha256": "52137400a47d397d9182dc0c66df561d39ec84be19bbe31b1d74b57b7562377d"
+    },
+    "historical_root": "/home/projects/research/morphology/data/analysis",
+    "invalid_additive_entries": [],
+    "record_match": true,
+    "required_file_checks": [
+      {
+        "actual_bytes": 152716,
+        "actual_sha256": "80fef66f1bfb4d2efee0dff9555133a741b7a9bd6fa69cbffabdb1150b8863a6",
+        "expected_bytes": 152716,
+        "expected_sha256": "80fef66f1bfb4d2efee0dff9555133a741b7a9bd6fa69cbffabdb1150b8863a6",
+        "path": "bridge_observability_summary.csv",
+        "status": "PASS"
+      },
+      {
+        "actual_bytes": 2930,
+        "actual_sha256": "bbcf07a3b79052e1331ba71e4483a56014c9e7b434e92d654ba93f61be902a28",
+        "expected_bytes": 2930,
+        "expected_sha256": "bbcf07a3b79052e1331ba71e4483a56014c9e7b434e92d654ba93f61be902a28",
+        "path": "morphology_class_summary.csv",
+        "status": "PASS"
+      }
+    ],
+    "required_files": {
+      "bridge_observability_summary.csv": {
+        "bytes": 152716,
+        "sha256": "80fef66f1bfb4d2efee0dff9555133a741b7a9bd6fa69cbffabdb1150b8863a6"
+      },
+      "morphology_class_summary.csv": {
+        "bytes": 2930,
+        "sha256": "bbcf07a3b79052e1331ba71e4483a56014c9e7b434e92d654ba93f61be902a28"
+      }
+    },
+    "schema": "paper3-historical-analysis-freeze-verification/1",
+    "status": "PASS"
+  },
+  "r1_integrity": {
+    "artifact_failures": [],
+    "artifacts_checked": 16,
+    "canonical_result_recomputed": "90cd0d0dcc035d579834c589b026c7ca87a09d7f7a1875e5b8b9643903c75ae2",
+    "canonical_result_sha256": "90cd0d0dcc035d579834c589b026c7ca87a09d7f7a1875e5b8b9643903c75ae2",
+    "checks": {
+      "canonical_result_match": true,
+      "manifest_hash_match": true,
+      "manifest_status_pass": true,
+      "validation_status_pass": true
+    },
+    "figure_failures": [],
+    "figures_checked": 10,
+    "manifest_recomputed": "4f8755a174d7e73954720d5cb1ee4066cf84cd96e56ff8a577124c9b65fde5e0",
+    "manifest_sha256": "4f8755a174d7e73954720d5cb1ee4066cf84cd96e56ff8a577124c9b65fde5e0",
+    "root": "/home/projects/research/morphology/data/analysis/r1_observability_coverage_v1",
+    "schema": "paper3-r1-integrity-verification/1",
+    "status": "PASS"
+  },
+  "schema": "paper3-analysis-freeze-boundary-verification/1",
+  "status": "PASS"
+}

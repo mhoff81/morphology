@@ -1,0 +1,26 @@
+{
+  "never_use_mtime_only": true,
+  "orphan_classes": [
+    "ORPHAN_VERIFIED",
+    "ORPHAN_UNVERIFIED"
+  ],
+  "reacquire_source_only_if_needed": true,
+  "requires_verified_ownership_and_dependencies": true,
+  "schema": "railway-ocv-temporary-slc-lifecycle-fix/crash-recovery-contract/1",
+  "stage_id": "RAILWAY_OCV_TEMPORARY_SLC_LIFECYCLE_FIX_V1",
+  "startup_scan_scope": "/home/projects/railway_ocv_corrected_temp_v1",
+  "states": [
+    "SAFE_TO_CLEAN",
+    "INTERRUPTED_RECOVERABLE",
+    "ALREADY_EVICTED",
+    "RETAINED_UNRESOLVED"
+  ],
+  "steps": [
+    "scan ownership records under authorized temp root only",
+    "verify sealed checkpoints and durable output hashes",
+    "classify completed vs interrupted products",
+    "classify staging directories without ownership records as orphans",
+    "delete only ORPHAN_VERIFIED (matching stage marker) when permitted",
+    "retain ORPHAN_UNVERIFIED and INTERRUPTED_RECOVERABLE"
+  ]
+}

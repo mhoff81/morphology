@@ -1,0 +1,250 @@
+{
+  "contract_id": "paper3-morphology-taxonomy",
+  "contract_ref": "paper3-morphology-taxonomy@1.0.0",
+  "contract_version": "1.0.0",
+  "created_at": "2026-11-23T14:34:07Z",
+  "crossing_type_policy": "Kreuzungsart is context, not structural morphology. The only structure mapping is the explicit suspension-bridge crossing class EÜ als Hängebrücke -> SUSPENSION.",
+  "do_not_infer_structure_from_material": true,
+  "evidence_status_values": [
+    "EXPLICIT",
+    "CORROBORATED",
+    "SINGLE_SOURCE",
+    "CONFLICTING",
+    "UNAVAILABLE"
+  ],
+  "hierarchy": {
+    "form_descriptor": [
+      "VIADUCT",
+      "VALLEY_BRIDGE",
+      "OTHER",
+      "UNAVAILABLE"
+    ],
+    "material_class": [
+      "STEEL",
+      "IRON",
+      "REINFORCED_CONCRETE",
+      "PRESTRESSED_CONCRETE",
+      "CONCRETE_UNSPECIFIED",
+      "MASONRY",
+      "LIMESTONE",
+      "TIMBER",
+      "OTHER",
+      "UNAVAILABLE"
+    ],
+    "structure_class": [
+      "BOX_GIRDER",
+      "PLATE_GIRDER",
+      "BEAM",
+      "ARCH",
+      "FRAME",
+      "TRUSS",
+      "SUSPENSION",
+      "OTHER",
+      "UNAVAILABLE"
+    ],
+    "structure_family": [
+      "GIRDER",
+      "ARCH",
+      "FRAME",
+      "TRUSS",
+      "SUSPENSION",
+      "OTHER",
+      "UNAVAILABLE"
+    ]
+  },
+  "keyword_rules": {
+    "crossing_type_explicit_structure": [
+      {
+        "match": "case_insensitive_substring",
+        "pattern": "EÜ als Hängebrücke",
+        "priority": 100,
+        "rule_id": "CROSS-STR-001",
+        "source_field": "Kreuzungsart",
+        "value": "SUSPENSION"
+      }
+    ],
+    "form_descriptor": [
+      {
+        "match": "case_insensitive_substring",
+        "pattern": "Talbrücke",
+        "priority": 100,
+        "rule_id": "FORM-001",
+        "value": "VALLEY_BRIDGE"
+      },
+      {
+        "match": "case_insensitive_substring",
+        "pattern": "Viadukt",
+        "priority": 90,
+        "rule_id": "FORM-002",
+        "value": "VIADUCT"
+      }
+    ],
+    "material_class": [
+      {
+        "match": "case_insensitive_substring",
+        "pattern": "Spannbeton",
+        "priority": 100,
+        "rule_id": "MAT-001",
+        "value": "PRESTRESSED_CONCRETE"
+      },
+      {
+        "match": "case_insensitive_substring",
+        "pattern": "Stahlbeton",
+        "priority": 95,
+        "rule_id": "MAT-002",
+        "value": "REINFORCED_CONCRETE"
+      },
+      {
+        "match": "case_insensitive_regex",
+        "pattern": "Stahbeton",
+        "priority": 93,
+        "regex": "Stahbeton",
+        "rule_id": "MAT-003",
+        "value": "REINFORCED_CONCRETE"
+      },
+      {
+        "match": "case_insensitive_substring",
+        "pattern": "Beton",
+        "priority": 80,
+        "rule_id": "MAT-004",
+        "value": "CONCRETE_UNSPECIFIED"
+      },
+      {
+        "match": "case_insensitive_regex",
+        "pattern": "Stahl",
+        "priority": 70,
+        "regex": "(?<![A-Za-zÄÖÜäöüß])Stahl(?![A-Za-zÄÖÜäöüß])|Stahl(?:brücke|konstruktion|fachwerk|träger|verbund)",
+        "rule_id": "MAT-005",
+        "value": "STEEL"
+      },
+      {
+        "match": "case_insensitive_regex",
+        "pattern": "stählern",
+        "priority": 68,
+        "regex": "stählern",
+        "rule_id": "MAT-010",
+        "value": "STEEL"
+      },
+      {
+        "match": "case_insensitive_regex",
+        "pattern": "Eisen",
+        "priority": 60,
+        "regex": "(?<![A-Za-zÄÖÜäöüß])Eisen(?![A-Za-zÄÖÜäöüß])|Eisen(?:brücke|konstruktion|fachwerk|träger)",
+        "rule_id": "MAT-006",
+        "value": "IRON"
+      },
+      {
+        "match": "case_insensitive_substring",
+        "pattern": "Mauerwerk",
+        "priority": 50,
+        "rule_id": "MAT-007",
+        "value": "MASONRY"
+      },
+      {
+        "match": "case_insensitive_substring",
+        "pattern": "Kalkstein",
+        "priority": 40,
+        "rule_id": "MAT-008",
+        "value": "LIMESTONE"
+      },
+      {
+        "match": "case_insensitive_regex",
+        "pattern": "Holz",
+        "priority": 30,
+        "regex": "(?<![A-Za-zÄÖÜäöüß])Holz(?![A-Za-zÄÖÜäöüß])|Holz(?:brücke|konstruktion|fachwerk|träger)",
+        "rule_id": "MAT-009",
+        "value": "TIMBER"
+      }
+    ],
+    "structure_class": [
+      {
+        "match": "case_insensitive_substring",
+        "pattern": "Hohlkasten",
+        "priority": 100,
+        "rule_id": "STR-001",
+        "value": "BOX_GIRDER"
+      },
+      {
+        "match": "case_insensitive_substring",
+        "pattern": "Gewölbe",
+        "priority": 90,
+        "rule_id": "STR-002",
+        "value": "ARCH"
+      },
+      {
+        "match": "case_insensitive_substring",
+        "pattern": "Bogen",
+        "priority": 80,
+        "rule_id": "STR-003",
+        "value": "ARCH"
+      },
+      {
+        "match": "case_insensitive_substring",
+        "pattern": "Rahmen",
+        "priority": 70,
+        "rule_id": "STR-004",
+        "value": "FRAME"
+      },
+      {
+        "match": "case_insensitive_substring",
+        "pattern": "Balken",
+        "priority": 60,
+        "rule_id": "STR-005",
+        "value": "BEAM"
+      },
+      {
+        "match": "case_insensitive_substring",
+        "pattern": "Fachwerk",
+        "priority": 50,
+        "rule_id": "STR-006",
+        "value": "TRUSS"
+      },
+      {
+        "match": "case_insensitive_substring",
+        "pattern": "Vollwand",
+        "priority": 40,
+        "rule_id": "STR-007",
+        "value": "PLATE_GIRDER"
+      },
+      {
+        "match": "case_insensitive_substring",
+        "pattern": "Walzträger",
+        "priority": 30,
+        "rule_id": "STR-008",
+        "value": "PLATE_GIRDER"
+      }
+    ]
+  },
+  "non_structural_descriptors": {
+    "TALBRUECKE": "form_descriptor only",
+    "VALLEY_BRIDGE": "form_descriptor only; Talbrücke is not a structure class",
+    "VIADUCT": "form_descriptor only"
+  },
+  "notes": [
+    "The taxonomy is frozen before sampling and must not be changed to hit sample sizes.",
+    "BEAM is exploratory; SUSPENSION is descriptive/exploratory."
+  ],
+  "schema": "paper3-morphology-taxonomy-contract/1",
+  "structure_family_by_class": {
+    "ARCH": "ARCH",
+    "BEAM": "GIRDER",
+    "BOX_GIRDER": "GIRDER",
+    "FRAME": "FRAME",
+    "OTHER": "OTHER",
+    "PLATE_GIRDER": "GIRDER",
+    "SUSPENSION": "SUSPENSION",
+    "TRUSS": "TRUSS",
+    "UNAVAILABLE": "UNAVAILABLE"
+  },
+  "substring_safety": {
+    "conflict_policy": "MULTIPLE_DISTINCT_VALUES_ARE_CONFLICTING_NOT_RESOLVED",
+    "policy": "PRIORITY_ORDER_WITH_OVERLAP_SUPPRESSION",
+    "rules": [
+      "Spannbeton is evaluated before Beton and suppresses generic Beton.",
+      "Stahlbeton is evaluated before Beton and Stahl and suppresses both.",
+      "Eisen is matched with a negative lookahead for Eisenbahn and Eisenbeton.",
+      "stählern is treated as an inflected form of Stahl and maps to STEEL."
+    ]
+  },
+  "unavailable_policy": "UNAVAILABLE remains explicit and is never inferred."
+}

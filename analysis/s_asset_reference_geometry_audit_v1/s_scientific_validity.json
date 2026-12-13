@@ -1,0 +1,20 @@
+{
+  "A_general_s_operator": {
+    "reason": "Centroid, Euclidean distance and peak-in-domain arithmetic are correct and golden-validated. The reference domain is not a parameter, so only the Bautzen specialization is executable; the general operator with a configurable reference region is not implemented.",
+    "status": "PARTIALLY_VALIDATED",
+    "sub_status": {
+      "bautzen_specialization": "VALIDATED"
+    }
+  },
+  "B_reference_geometry_justified": {
+    "reason": "The Bautzen 3x9 deck band is explicitly documented and metric-derived for Bautzen. A railway-specific S reference geometry is not established; the historical support is asset-projected but is not a separate reference-peak region, and the corrected engine substitutes a fixed Bautzen default.",
+    "status": "PARTIALLY_VALIDATED"
+  },
+  "C_configuration_applicable_to_railway": {
+    "reason": "No cross-asset test or railway reference-region contract supports applying an axis-aligned 3x9 pixel band to 238 bridges with varying dimensions, orientations and projected supports.",
+    "status": "NOT_ESTABLISHED"
+  },
+  "bautzen_golden_tests_do_not_establish_full_validity": true,
+  "collapsed_single_boolean": false,
+  "schema": "s-reference-geometry-audit/scientific-validity/1"
+}

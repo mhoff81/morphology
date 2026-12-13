@@ -1,0 +1,30 @@
+{
+  "adapter_id": "RAILWAY_OCV_V2_ANALYSIS_ADAPTER_V1",
+  "inputs": [
+    "frozen_asset_inventory",
+    "corrected_observation_identity",
+    "corrected_acquisition_identity",
+    "source_product_identity",
+    "measurement_support_identity",
+    "qualified_mask_status",
+    "ocv_dimension_values",
+    "ocv_missingness",
+    "scientific_validity_classifications",
+    "processing_terminal_status",
+    "longitudinal_compatibility",
+    "scientific_contract_version"
+  ],
+  "null_to_zero_conversion": false,
+  "outputs": {
+    "R1": "R1-compatible observation and coverage records",
+    "R2": "asset/dimension records with eligibility and missingness",
+    "R3": "asset-level model-design records",
+    "R4": "temporal-series records with completeness classification",
+    "exclusions": "explicit typed exclusion reasons",
+    "provenance": "source/checkpoint/snapshot identities and hashes"
+  },
+  "schema": "railway-ocv-v2-analysis-adapter/1/contract/1",
+  "scientific_formula_change": false,
+  "silent_incompatible_field_mapping": false,
+  "version": "1.0.0"
+}

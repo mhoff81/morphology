@@ -1,0 +1,60 @@
+{
+  "artifact_tree_sha256": "2d88dffdbcf25e037d235a67fe3e1cffbf3c1dafac6bd0e3686c5f2ea8a187bc",
+  "canonical_result_sha256": "f712b05971390f5cbb99dc5eab20ce6b05413b848f4b2851adead358f178011d",
+  "checks": {
+    "boundary_conditions_tested": true,
+    "critical_S02_distinguished": true,
+    "deterministic_reference_output": true,
+    "empty_mask_behaviour_tested": true,
+    "frozen_inputs_unmodified": true,
+    "golden_fixtures_complete": true,
+    "historical_go_comparison_executed": true,
+    "independent_expected_values": true,
+    "input_integrity": true,
+    "p_denominator_verified": true,
+    "p_formula_extracted": true,
+    "p_normalization_tested": true,
+    "paper2_source_verified": true,
+    "reprocessing_acceptance_defined": true,
+    "s_band_restriction_tested": true,
+    "s_formula_extracted": true,
+    "s_peak_selection_tested": true,
+    "unavailable_behaviour_tested": true
+  },
+  "created": "2026-12-08",
+  "final_status": "DONE_PAPER2_FORMULA_REFERENCE_VALIDATED",
+  "freeze_boundary": {
+    "canonical_contracts_modified": false,
+    "go_code_modified": false,
+    "historical_paper3_modified": false,
+    "masks_modified": false,
+    "observability_platform_modified": false,
+    "paper2_modified": false,
+    "persistence_series_modified": false,
+    "population_modified": false,
+    "r1_r5_modified": false,
+    "supports_modified": false
+  },
+  "replay_instruction": "Run build.py twice into isolated output roots and require identical artifact_tree_sha256, canonical_result_sha256 and manifest_sha256.",
+  "schema": "paper2-ocv-formula-reference-validation/1",
+  "stage_id": "PAPER2_OCV_FORMULA_REFERENCE_V1",
+  "stage_registration": {
+    "file": "erlking_mvp/paper3/scripts/_ocv_reproducibility.py",
+    "performed": true,
+    "scientific_code_modified": false,
+    "working_tree_hash_excluded_from_canonical": true
+  },
+  "status": "PASS",
+  "tests": {
+    "isolation": "tmp_path fixtures; no writes to frozen roots",
+    "path": "tests/test_reference.py"
+  },
+  "two_replay_evidence": {
+    "artifact_tree_sha256": "2d88dffdbcf25e037d235a67fe3e1cffbf3c1dafac6bd0e3686c5f2ea8a187bc",
+    "canonical_result_sha256": "f712b05971390f5cbb99dc5eab20ce6b05413b848f4b2851adead358f178011d",
+    "identical": true,
+    "method": "two independent build.py invocations in isolated temporary output roots; recursive directory comparison",
+    "replays": 2
+  },
+  "two_replay_status": "PASS"
+}

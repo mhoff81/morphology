@@ -1,0 +1,8 @@
+{
+  "compute_cause": "observations were measured one at a time; each ComputeTask submission waited for completion before the next observation",
+  "fix": "submit independent observations concurrently for each burst; pool workers enforce the global bounds; results are appended under a mutex and sorted deterministically",
+  "persistence_cause": "artifact writes were nested inside the single active observation measurement",
+  "schema": "erlking-worker-evidence/audit/1",
+  "shared_grid": true,
+  "sparse_serialization": "the Python sidecar call holds the shared evidence-index lock"
+}

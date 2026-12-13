@@ -1,0 +1,35 @@
+{
+  "approved_concurrency_limit": null,
+  "authorization_present": false,
+  "authorization_state": "AWAITING_C2_APPROVAL",
+  "authorization_timestamp": null,
+  "authorized_max_concurrent_products": null,
+  "authorized_scope": null,
+  "authorizing_identity": null,
+  "c3_authorized": false,
+  "c4_authorized": false,
+  "evidence": [
+    {
+      "approvals": [],
+      "approved_concurrency": 1,
+      "approved_level": "C1",
+      "artifact": "erlking_sar_adaptive_product_concurrency_validation_v1/approval_authorization.json",
+      "note": "No C2/C3/C4 approval exists."
+    },
+    {
+      "C2_authorized": false,
+      "artifact": "erlking_sar_full_c1_benchmark_v1/c2_approval_boundary.json",
+      "explicit_approval_required": true
+    },
+    {
+      "C2_authorized": false,
+      "artifact": "erlking_sar_global_worker_and_evidence_integration_v1/c2_readiness.json",
+      "status": "READY_WITH_LIMITATIONS"
+    }
+  ],
+  "frozen_workload_sha256": "f9903afec25339b4a5778c00503101d7d6c765275213d1796694ed8283b3abbf",
+  "note": "No explicit stage-specific C2 authorization was supplied. Authorization is not inferred from the task prompt. No two-product execution was started.",
+  "production_deployment": false,
+  "schema": "erlking-c2/authorization/1",
+  "stage": "ERLKING_SAR_CONTROLLED_C2_VALIDATION_V1"
+}

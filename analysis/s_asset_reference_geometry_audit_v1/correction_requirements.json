@@ -1,0 +1,22 @@
+{
+  "areas": {
+    "asset_specific_configuration": "ASSET_REFERENCE_CONTRACT",
+    "general_s_formula": "NO_CHANGE",
+    "measurement_support": "PARAMETERIZATION_ONLY (must be consumed by S or explicitly declared as the reference domain)",
+    "qualification_domain": "SCIENTIFIC_DEFINITION_CLARIFICATION (Bautzen band is not universal)",
+    "reference_peak_domain": "ASSET_REFERENCE_CONTRACT"
+  },
+  "changes_made": false,
+  "implementation": "A versioned S implementation should accept an explicit reference region/peak domain (anchor, extent, qualification rule) derived from canonical asset geometry and measurement support. This audit does not implement it.",
+  "not_required": [
+    "NO_CHANGE"
+  ],
+  "primary": "ASSET_REFERENCE_CONTRACT",
+  "schema": "s-reference-geometry-audit/correction-requirements/1",
+  "secondary": [
+    "PARAMETERIZATION_ONLY",
+    "SCIENTIFIC_DEFINITION_CLARIFICATION",
+    "NEW_VERSIONED_S_IMPLEMENTATION"
+  ],
+  "universal_reference_geometry_recommended": false
+}

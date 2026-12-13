@@ -1,0 +1,23 @@
+{
+  "forbidden_cross_product_actions": [
+    "delete other product source",
+    "overwrite other product artifacts",
+    "release other product lease",
+    "modify other product checkpoints"
+  ],
+  "reason": "No authorized C2 execution was started.",
+  "reference_validation": "erlking_sar_native_materializer_extraction_v1/product_ownership_validation.json",
+  "required_invariants": [
+    "pinned ProductID",
+    "independent workspace",
+    "ownership token",
+    "lease identity",
+    "fencing token",
+    "scientific checkpoints",
+    "evidence checkpoints",
+    "cleanup state"
+  ],
+  "schema": "erlking-c2/product-isolation/1",
+  "stage": "ERLKING_SAR_CONTROLLED_C2_VALIDATION_V1",
+  "status": "NOT_EXECUTED"
+}

@@ -1,0 +1,86 @@
+{
+  "P_requires_longitudinal_evidence": true,
+  "S_requires_explicit_reference_geometry": true,
+  "dimensions": {
+    "A": {
+      "asset_geometry_dependency": "support defines the candidate region",
+      "claim_ceiling": "LEVEL_3",
+      "contract": "paper2-observability-core-vector-measurement-metrics/1.0.1",
+      "definition": "Spatial extent of the qualified echo mask.",
+      "inputs": "qualified echo mask cells",
+      "missingness": "no qualified echo -> NOT_ASSESSABLE",
+      "name": "Area",
+      "physical_attribution_assumption": "geometric association only",
+      "required_support": "per-acquisition mask",
+      "supported_interpretation": "observable echo extent",
+      "temporal_dependency": "NONE"
+    },
+    "D": {
+      "asset_geometry_dependency": "support/region",
+      "claim_ceiling": "LEVEL_3",
+      "contract": "paper2-observability-core-vector-measurement-metrics/1.0.1",
+      "definition": "Fraction of the observation region occupied by echo-mask pixels.",
+      "inputs": "qualified echo mask cells and region bounding shape",
+      "missingness": "empty mask -> NOT_ASSESSABLE",
+      "name": "Density",
+      "physical_attribution_assumption": "geometric association only",
+      "required_support": "per-acquisition mask",
+      "supported_interpretation": "spatial concentration",
+      "temporal_dependency": "NONE"
+    },
+    "F": {
+      "asset_geometry_dependency": "support/region",
+      "claim_ceiling": "LEVEL_3",
+      "contract": "paper2-observability-core-vector-measurement-metrics/1.0.1",
+      "definition": "Number of connected components in the qualified echo mask.",
+      "inputs": "qualified echo mask cells",
+      "missingness": "empty mask -> NOT_ASSESSABLE",
+      "name": "Fragmentation",
+      "physical_attribution_assumption": "geometric association only",
+      "required_support": "per-acquisition mask",
+      "supported_interpretation": "spatial organization",
+      "temporal_dependency": "NONE"
+    },
+    "P": {
+      "asset_geometry_dependency": "series support/registration compatibility",
+      "claim_ceiling": "LEVEL_3",
+      "contract": "paper2-ocv-formula-reference-p-contract/1",
+      "definition": "Mean per-cell recurrence frequency of qualified echo-mask cells over an eligible majority-shape temporal series.",
+      "inputs": "longitudinal eligible masks and majority shape",
+      "missingness": "unavailable excluded; eligible empty contributes zero; non-majority shape P=null",
+      "name": "Persistence",
+      "physical_attribution_assumption": "relative support comparability",
+      "required_support": "compatible asset/channel series with eligible empty masks in denominator",
+      "supported_interpretation": "temporal recurrence of qualified radar cells; not structural displacement",
+      "temporal_dependency": "REQUIRED"
+    },
+    "S": {
+      "asset_geometry_dependency": "reference region and anchor are asset-specific",
+      "claim_ceiling": "LEVEL_1_ONLY_WHEN_ASSESSABLE",
+      "contract": "bautzen_ocv_masks.py::date_mask (published code archive)",
+      "definition": "Euclidean pixel distance between the qualified echo-mask centroid and a reference peak inside an explicit reference region.",
+      "inputs": "qualified echo mask, intensity, measurement support, reference geometry",
+      "missingness": "missing reference geometry -> S=null, NOT_ASSESSABLE",
+      "name": "Shift",
+      "physical_attribution_assumption": "reference region must be scientifically justified",
+      "required_support": "per-acquisition mask plus approved asset-specific reference geometry",
+      "supported_interpretation": "spatial shift only where reference geometry is approved",
+      "temporal_dependency": "NONE for computation; longitudinal interpretation requires series"
+    },
+    "gamma2": {
+      "asset_geometry_dependency": "mask/support",
+      "claim_ceiling": "LEVEL_3",
+      "contract": "paper2-observability-core-vector-measurement-metrics/1.0.1",
+      "definition": "Cross-acquisition consistency of the complex/echo response.",
+      "inputs": "cross-acquisition complex samples within the mask support",
+      "missingness": "insufficient valid cells -> NOT_ASSESSABLE",
+      "name": "Coherence",
+      "physical_attribution_assumption": "relative support consistency",
+      "required_support": "compatible series; amplitude-based coherence",
+      "supported_interpretation": "echo consistency; not phase-based LOS displacement",
+      "temporal_dependency": "REQUIRED"
+    }
+  },
+  "dimensions_have_identical_requirements": false,
+  "schema": "ocv-physical-attribution-claim-boundary/ocv-measurement-semantics/1"
+}

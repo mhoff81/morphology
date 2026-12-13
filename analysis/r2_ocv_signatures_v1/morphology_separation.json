@@ -1,0 +1,227 @@
+{
+  "class_centroid_separation": {
+    "ARCH": {
+      "A": 0.394829268292683,
+      "D": -0.9771951868495421,
+      "F": 0.23854581239120776,
+      "P": 0.6039282627777489,
+      "S": 1.9317335202456225,
+      "gamma2": -0.15090660741030487
+    },
+    "BEAM": {
+      "A": -0.14754687500000002,
+      "D": -0.5761354166666667,
+      "F": 0.05557033129567908,
+      "P": 0.20171337508730766,
+      "S": 0.6037618062502075,
+      "gamma2": 0.31511775204652914
+    },
+    "BOX_GIRDER": {
+      "A": 3.5973333333333333,
+      "D": -2.142752882765383,
+      "F": 1.4818755012181088,
+      "P": -0.48256537800054805,
+      "S": 6.812039764692622,
+      "gamma2": -0.4291370136600681
+    },
+    "FRAME": {
+      "A": -0.23075000000000004,
+      "D": -0.48250091575091575,
+      "F": 0.07019410268927884,
+      "P": 0.4868208045962677,
+      "S": 0.370081467942832,
+      "gamma2": 0.06184499542121676
+    },
+    "PLATE_GIRDER": {
+      "A": -0.41660294117647056,
+      "D": -0.2049950980392157,
+      "F": 0.03922611620871465,
+      "P": 0.64553379307138,
+      "S": 0.38519246219878217,
+      "gamma2": -0.24578160218900202
+    },
+    "TRUSS": {
+      "A": 1.0890364583333334,
+      "D": -1.9026492656788363,
+      "F": 0.36120715342191406,
+      "P": -0.06498702009872846,
+      "S": 3.8613784740408583,
+      "gamma2": -0.16605670504708064
+    }
+  },
+  "classes": {
+    "ARCH": 41,
+    "BEAM": 16,
+    "BOX_GIRDER": 9,
+    "FRAME": 38,
+    "PLATE_GIRDER": 34,
+    "TRUSS": 48
+  },
+  "individual_level_overlap": {
+    "interpretation": "A negative mean silhouette indicates substantial individual-level overlap even when class centroids differ; this is not a classifier.",
+    "mean_silhouette": -0.21730016495231388
+  },
+  "n_assets": 186,
+  "pairwise_distances": {
+    "ARCH|BEAM": {
+      "bhattacharyya_distance": 1.1269241657355558,
+      "bhattacharyya_overlap_coefficient": 0.32402838281829077,
+      "centroid_distance_raw": 0.9423651614353685,
+      "energy_distance_standardized": 0.7618167400961833,
+      "mahalanobis": 0.7564581375127619
+    },
+    "ARCH|BOX_GIRDER": {
+      "bhattacharyya_distance": 1.7316522268547554,
+      "bhattacharyya_overlap_coefficient": 0.17699173775382296,
+      "centroid_distance_raw": 5.162259682763629,
+      "energy_distance_standardized": 1.4316314689256602,
+      "mahalanobis": 1.506456959358851
+    },
+    "ARCH|FRAME": {
+      "bhattacharyya_distance": 0.5661734839222161,
+      "bhattacharyya_overlap_coefficient": 0.5676935764445573,
+      "centroid_distance_raw": 1.0611702179209632,
+      "energy_distance_standardized": 0.7073826170144971,
+      "mahalanobis": 0.5067535906894899
+    },
+    "ARCH|PLATE_GIRDER": {
+      "bhattacharyya_distance": 0.9551657341260913,
+      "bhattacharyya_overlap_coefficient": 0.3847483733331714,
+      "centroid_distance_raw": 1.314915204714972,
+      "energy_distance_standardized": 0.8167309329974639,
+      "mahalanobis": 0.7369120376747604
+    },
+    "ARCH|TRUSS": {
+      "bhattacharyya_distance": 0.734741520633886,
+      "bhattacharyya_overlap_coefficient": 0.4796294172616177,
+      "centroid_distance_raw": 1.1981195916758223,
+      "energy_distance_standardized": 0.9424077610727378,
+      "mahalanobis": 0.8953973643911338
+    },
+    "BEAM|BOX_GIRDER": {
+      "bhattacharyya_distance": 3.075003767957215,
+      "bhattacharyya_overlap_coefficient": 0.046189454341464486,
+      "centroid_distance_raw": 6.079321037851977,
+      "energy_distance_standardized": 1.8085315830162705,
+      "mahalanobis": 1.7591441044766685
+    },
+    "BEAM|FRAME": {
+      "bhattacharyya_distance": 0.4267870013159716,
+      "bhattacharyya_overlap_coefficient": 0.652602540907579,
+      "centroid_distance_raw": 0.1796189704269155,
+      "energy_distance_standardized": 0.43581752638347676,
+      "mahalanobis": 0.4654246495431888
+    },
+    "BEAM|PLATE_GIRDER": {
+      "bhattacharyya_distance": 0.6957206315821569,
+      "bhattacharyya_overlap_coefficient": 0.4987149287320929,
+      "centroid_distance_raw": 0.47430157638442494,
+      "energy_distance_standardized": 0.641618227290562,
+      "mahalanobis": 1.0377050167484179
+    },
+    "BEAM|TRUSS": {
+      "bhattacharyya_distance": 1.9860350787514065,
+      "bhattacharyya_overlap_coefficient": 0.1372384879310135,
+      "centroid_distance_raw": 2.123738403634643,
+      "energy_distance_standardized": 1.3870346019998896,
+      "mahalanobis": 1.1878537856921347
+    },
+    "BOX_GIRDER|FRAME": {
+      "bhattacharyya_distance": 2.6387995995503912,
+      "bhattacharyya_overlap_coefficient": 0.07144698309143671,
+      "centroid_distance_raw": 6.205325828872272,
+      "energy_distance_standardized": 1.8388497531024637,
+      "mahalanobis": 1.7490467673181023
+    },
+    "BOX_GIRDER|PLATE_GIRDER": {
+      "bhattacharyya_distance": 3.3169644308339845,
+      "bhattacharyya_overlap_coefficient": 0.036262742912445196,
+      "centroid_distance_raw": 6.465534591996175,
+      "energy_distance_standardized": 1.9364711923257465,
+      "mahalanobis": 1.9492338323647487
+    },
+    "BOX_GIRDER|TRUSS": {
+      "bhattacharyya_distance": 0.7749646673960415,
+      "bhattacharyya_overlap_coefficient": 0.4607200591507751,
+      "centroid_distance_raw": 4.024301447369823,
+      "energy_distance_standardized": 1.102720890227041,
+      "mahalanobis": 1.3896141358001368
+    },
+    "FRAME|PLATE_GIRDER": {
+      "bhattacharyya_distance": 0.38876149738976373,
+      "bhattacharyya_overlap_coefficient": 0.6778959306838956,
+      "centroid_distance_raw": 0.31095942037710733,
+      "energy_distance_standardized": 0.3780590369803207,
+      "mahalanobis": 0.6119219446297502
+    },
+    "FRAME|TRUSS": {
+      "bhattacharyya_distance": 1.5619892675751172,
+      "bhattacharyya_overlap_coefficient": 0.20971846982610998,
+      "centroid_distance_raw": 2.2544768049691175,
+      "energy_distance_standardized": 1.451788727272721,
+      "mahalanobis": 1.255133462831853
+    },
+    "PLATE_GIRDER|TRUSS": {
+      "bhattacharyya_distance": 2.1935188200936335,
+      "bhattacharyya_overlap_coefficient": 0.11152362578338403,
+      "centroid_distance_raw": 2.504807192249246,
+      "energy_distance_standardized": 1.5534743668300273,
+      "mahalanobis": 1.5702346498504205
+    }
+  },
+  "permanova": {
+    "R2": 0.13017525907070032,
+    "estimable": true,
+    "k": 6,
+    "n": 186,
+    "p": 0.0004997501249375312,
+    "permutations": 2000,
+    "pseudo_F": 5.387647770904369,
+    "seed_material": "r2|multivariate|raw"
+  },
+  "schema": "paper3-r2-morphology-separation/1",
+  "separation_strength": {
+    "R2": 0.13017525907070032,
+    "label": "MODERATE_DESCRIPTIVE_SEPARATION",
+    "note": "Descriptive only; not a classifier and not causal.",
+    "p": 0.0004997501249375312,
+    "scale": "proportion_of_multivariate_variance"
+  },
+  "silhouette": {
+    "by_class": {
+      "ARCH": {
+        "mean": -0.4092616297470804,
+        "n": 41
+      },
+      "BEAM": {
+        "mean": 0.008718931165865952,
+        "n": 16
+      },
+      "BOX_GIRDER": {
+        "mean": -0.5958004552085742,
+        "n": 9
+      },
+      "FRAME": {
+        "mean": -0.13157708203177715,
+        "n": 38
+      },
+      "PLATE_GIRDER": {
+        "mean": 0.04870385765533386,
+        "n": 34
+      },
+      "TRUSS": {
+        "mean": -0.31398759804897064,
+        "n": 48
+      }
+    },
+    "mean": -0.21730016495231388
+  },
+  "within_class_dispersion": {
+    "ARCH": 4.0146678358578365,
+    "BEAM": 1.6228315292068793,
+    "BOX_GIRDER": 11.254274282548192,
+    "FRAME": 1.8257746540634672,
+    "PLATE_GIRDER": 1.5913104049811573,
+    "TRUSS": 4.806381263675992
+  }
+}

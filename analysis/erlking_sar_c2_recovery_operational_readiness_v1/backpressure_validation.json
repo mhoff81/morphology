@@ -1,0 +1,14 @@
+{
+  "bypass_allowed": false,
+  "operational_result": "NOT_EXECUTED_PENDING_AUTHORIZATION",
+  "schema": "erlking-c2-operational/backpressure/1",
+  "stage": "ERLKING_SAR_C2_RECOVERY_OPERATIONAL_READINESS_V1",
+  "unit_result": "PASS",
+  "unit_tests": [
+    "TestMemoryBackpressure",
+    "TestMemoryReservationCancellationReleases",
+    "TestDiskBackpressureAndCancellation",
+    "TestRunFailsClosedOnMemoryAdmission",
+    "TestRunFailsClosedOnDiskAdmission"
+  ]
+}

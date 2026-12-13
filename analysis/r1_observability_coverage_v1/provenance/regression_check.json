@@ -1,0 +1,42 @@
+{
+  "analysis_id": "r1_observability_coverage_v1",
+  "conclusion": "R1 tests pass; validation PASS; deterministic replay PASS; frozen population unchanged. The single Paper 3 regression failure is the legacy preserved-root scope including the newly mandated R1 output directory, with an exact exclusion match proving no prior analysis file changed.",
+  "final_hashes": {
+    "canonical_result_sha256": "90cd0d0dcc035d579834c589b026c7ca87a09d7f7a1875e5b8b9643903c75ae2",
+    "manifest_file_sha256": "085f561ad81d92d3a021ff8c5b17fefedea91d94c61dce969e017254b04030fe",
+    "manifest_sha256": "4f8755a174d7e73954720d5cb1ee4066cf84cd96e56ff8a577124c9b65fde5e0"
+  },
+  "frozen_source_checks": {
+    "frozen_replay_report_sha256": "02f2f0071f44fda955bf7cb69fbedde18c2bb27ac341b4456c10d203f3bc5b41",
+    "matches_pre_analysis_inventory": true,
+    "population_content_inventory_sha256": "742be6ff1358bbeb2860bcd5799dfd1fc2f056ebd2f249ed1d59bafab9e0bc7e",
+    "status": "PASS"
+  },
+  "git_diff_check": {
+    "erlking_mvp": "clean",
+    "research_morphology": "clean"
+  },
+  "paper3_relevant_tests": {
+    "command": "python3 -m pytest -q tests/test_paper3_corrected_ocv_population.py tests/test_paper3_multichannel_validation.py tests/test_paper3_ocv_reproducibility.py tests/test_paper3_repository_boundary.py",
+    "errors": 0,
+    "failed": 1,
+    "failure": {
+      "actual_excluding_r1_directory_sha256": "52137400a47d397d9182dc0c66df561d39ec84be19bbe31b1d74b57b7562377d",
+      "actual_with_r1_directory_sha256": "33f896c477683dd5e115c48224521a5a2765ba569d3c1bfbd7d95298d45b0832",
+      "exclusion_matches_frozen": true,
+      "explanation": "The R1 deliverable is required at research/morphology/data/analysis/r1_observability_coverage_v1, which is inside the legacy preserved-root 'research/data/analysis'. Excluding only that new directory reproduces the frozen hash exactly, proving no pre-existing analysis file was modified. The failure is an additive-directory scope conflict, not a data, metric, or frozen-artifact modification.",
+      "frozen_expected_sha256": "52137400a47d397d9182dc0c66df561d39ec84be19bbe31b1d74b57b7562377d",
+      "preserved_root": "historical_analysis (research/morphology/data/analysis)",
+      "test": "tests/test_paper3_ocv_reproducibility.py::test_preserved_roots_unchanged"
+    },
+    "passed": 26
+  },
+  "r1_unit_tests": {
+    "command": "python3 -m pytest -q tests/",
+    "failed": 0,
+    "passed": 15,
+    "skipped": 0,
+    "status": "PASS"
+  },
+  "schema": "paper3-r1-regression-check/1"
+}

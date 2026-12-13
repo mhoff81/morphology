@@ -1,0 +1,29 @@
+{
+  "compression": "optional lossless zlib, not canonical",
+  "file_sha256_recorded_in_manifest": true,
+  "header_bytes": 72,
+  "header_fields": [
+    "magic",
+    "schema_version",
+    "header_length",
+    "metadata_length",
+    "width",
+    "height",
+    "origin_line",
+    "origin_bin",
+    "intensity_dtype",
+    "validity_dtype",
+    "reserved",
+    "payload_sha256"
+  ],
+  "magic": "SREFV1\\0\\0",
+  "payload_order": [
+    "canonical_metadata_json",
+    "intensity_uint32_le",
+    "validity_uint8"
+  ],
+  "schema": "railway-s-future-reference-evidence/artifact-format-contract/1",
+  "schema_version": 1,
+  "stage_id": "RAILWAY_S_FUTURE_REFERENCE_EVIDENCE_V1",
+  "volatile_timestamps_in_identity": false
+}

@@ -1,0 +1,462 @@
+{
+  "clustering_note": "Within-asset repeated observations are not independent; power uses bridge-level n, not 25,887 observations.",
+  "created": "2026-12-08",
+  "detectability_note": "At per-class bridge counts of roughly 8-15, only large standardized morphology contrasts (~1.0-1.2 SMD) are detectable at 80% power; moderate contrasts (~0.5 SMD) require substantially more bridges per class.",
+  "exploratory_between_asset_sd_median_D": 0.14631881002552496,
+  "exploratory_dispersion_label": "EXPLORATORY_HISTORICAL_DISPERSION_ONLY",
+  "exploratory_dispersion_note": "Used only to illustrate scale; not treated as corrected outcome variance and not used for selection.",
+  "hypothetical_standardized_effects": [
+    0.2,
+    0.5,
+    0.8
+  ],
+  "power_alpha": 0.05,
+  "scenarios": {
+    "100": {
+      "allocation": {
+        "ARCH": 20,
+        "BEAM": 10,
+        "BOX_GIRDER": 12,
+        "FRAME": 20,
+        "PLATE_GIRDER": 19,
+        "TRUSS": 19
+      },
+      "note": "Hypothetical standardized effects; no corrected OCV is simulated.",
+      "per_class": {
+        "ARCH": {
+          "illustrative_mdd_median_D_units_EXPLORATORY": 0.10349902065111176,
+          "mdd_standardized_80pct_power": 0.7073528046944655,
+          "n_class": 20,
+          "power_corrected_standardized_effect": {
+            "0.2": 0.12440765882627036,
+            "0.5": 0.5081857353148223,
+            "0.8": 0.8865771085892219
+          }
+        },
+        "BEAM": {
+          "illustrative_mdd_median_D_units_EXPLORATORY": 0.13799869420148236,
+          "mdd_standardized_80pct_power": 0.9431370729259541,
+          "n_class": 10,
+          "power_corrected_standardized_effect": {
+            "0.2": 0.09132008246916212,
+            "0.5": 0.3178022049194619,
+            "0.8": 0.6614718012633719
+          }
+        },
+        "BOX_GIRDER": {
+          "illustrative_mdd_median_D_units_EXPLORATORY": 0.12739848766846096,
+          "mdd_standardized_80pct_power": 0.870691113782545,
+          "n_class": 12,
+          "power_corrected_standardized_effect": {
+            "0.2": 0.09863494715968443,
+            "0.5": 0.3629454939587138,
+            "0.8": 0.7304539199491668
+          }
+        },
+        "FRAME": {
+          "illustrative_mdd_median_D_units_EXPLORATORY": 0.10349902065111176,
+          "mdd_standardized_80pct_power": 0.7073528046944655,
+          "n_class": 20,
+          "power_corrected_standardized_effect": {
+            "0.2": 0.12440765882627036,
+            "0.5": 0.5081857353148223,
+            "0.8": 0.8865771085892219
+          }
+        },
+        "PLATE_GIRDER": {
+          "illustrative_mdd_median_D_units_EXPLORATORY": 0.10553023901137437,
+          "mdd_standardized_80pct_power": 0.7212349457528042,
+          "n_class": 19,
+          "power_corrected_standardized_effect": {
+            "0.2": 0.12149981519293293,
+            "0.5": 0.49298777997058424,
+            "0.8": 0.8744216167149809
+          }
+        },
+        "TRUSS": {
+          "illustrative_mdd_median_D_units_EXPLORATORY": 0.10553023901137437,
+          "mdd_standardized_80pct_power": 0.7212349457528042,
+          "n_class": 19,
+          "power_corrected_standardized_effect": {
+            "0.2": 0.12149981519293293,
+            "0.5": 0.49298777997058424,
+            "0.8": 0.8744216167149809
+          }
+        }
+      }
+    },
+    "150": {
+      "allocation": {
+        "ARCH": 31,
+        "BEAM": 12,
+        "BOX_GIRDER": 15,
+        "FRAME": 31,
+        "PLATE_GIRDER": 31,
+        "TRUSS": 30
+      },
+      "note": "Hypothetical standardized effects; no corrected OCV is simulated.",
+      "per_class": {
+        "ARCH": {
+          "illustrative_mdd_median_D_units_EXPLORATORY": 0.08320108969947085,
+          "mdd_standardized_80pct_power": 0.5686288023047523,
+          "n_class": 31,
+          "power_corrected_standardized_effect": {
+            "0.2": 0.16650282006519806,
+            "0.5": 0.6926991737070264,
+            "0.8": 0.9762322544083581
+          }
+        },
+        "BEAM": {
+          "illustrative_mdd_median_D_units_EXPLORATORY": 0.1241804346903413,
+          "mdd_standardized_80pct_power": 0.8486976805557558,
+          "n_class": 12,
+          "power_corrected_standardized_effect": {
+            "0.2": 0.10123952967228068,
+            "0.5": 0.37865436037271605,
+            "0.8": 0.7520255803952008
+          }
+        },
+        "BOX_GIRDER": {
+          "illustrative_mdd_median_D_units_EXPLORATORY": 0.11229769140237746,
+          "mdd_standardized_80pct_power": 0.7674863633922897,
+          "n_class": 15,
+          "power_corrected_standardized_effect": {
+            "0.2": 0.11294377161955545,
+            "0.5": 0.44647318734131525,
+            "0.8": 0.8315480146360577
+          }
+        },
+        "FRAME": {
+          "illustrative_mdd_median_D_units_EXPLORATORY": 0.08320108969947085,
+          "mdd_standardized_80pct_power": 0.5686288023047523,
+          "n_class": 31,
+          "power_corrected_standardized_effect": {
+            "0.2": 0.16650282006519806,
+            "0.5": 0.6926991737070264,
+            "0.8": 0.9762322544083581
+          }
+        },
+        "PLATE_GIRDER": {
+          "illustrative_mdd_median_D_units_EXPLORATORY": 0.08320108969947085,
+          "mdd_standardized_80pct_power": 0.5686288023047523,
+          "n_class": 31,
+          "power_corrected_standardized_effect": {
+            "0.2": 0.16650282006519806,
+            "0.5": 0.6926991737070264,
+            "0.8": 0.9762322544083581
+          }
+        },
+        "TRUSS": {
+          "illustrative_mdd_median_D_units_EXPLORATORY": 0.0842232685517831,
+          "mdd_standardized_80pct_power": 0.5756147725442173,
+          "n_class": 30,
+          "power_corrected_standardized_effect": {
+            "0.2": 0.16361616653786917,
+            "0.5": 0.6821148111006144,
+            "0.8": 0.9734228141149311
+          }
+        }
+      }
+    },
+    "20": {
+      "reason": "fewer than 5 bridges per class",
+      "status": "DESIGN_INFEASIBLE"
+    },
+    "238": {
+      "allocation": {
+        "ARCH": 50,
+        "BEAM": 16,
+        "BOX_GIRDER": 22,
+        "FRAME": 50,
+        "PLATE_GIRDER": 50,
+        "TRUSS": 50
+      },
+      "note": "Hypothetical standardized effects; no corrected OCV is simulated.",
+      "per_class": {
+        "ARCH": {
+          "illustrative_mdd_median_D_units_EXPLORATORY": 0.06549402007179797,
+          "mdd_standardized_80pct_power": 0.44761175996697,
+          "n_class": 50,
+          "power_corrected_standardized_effect": {
+            "0.2": 0.24008188521567392,
+            "0.5": 0.8789005945830228,
+            "0.8": 0.998844839683466
+          }
+        },
+        "BEAM": {
+          "illustrative_mdd_median_D_units_EXPLORATORY": 0.1065440243521678,
+          "mdd_standardized_80pct_power": 0.7281635514502984,
+          "n_class": 16,
+          "power_corrected_standardized_effect": {
+            "0.2": 0.12010408570294236,
+            "0.5": 0.48560358381708635,
+            "0.8": 0.8682169557202976
+          }
+        },
+        "BOX_GIRDER": {
+          "illustrative_mdd_median_D_units_EXPLORATORY": 0.09211436431823465,
+          "mdd_standardized_80pct_power": 0.629545608675778,
+          "n_class": 22,
+          "power_corrected_standardized_effect": {
+            "0.2": 0.14451320492256542,
+            "0.5": 0.6045579501574202,
+            "0.8": 0.9452176589086697
+          }
+        },
+        "FRAME": {
+          "illustrative_mdd_median_D_units_EXPLORATORY": 0.06549402007179797,
+          "mdd_standardized_80pct_power": 0.44761175996697,
+          "n_class": 50,
+          "power_corrected_standardized_effect": {
+            "0.2": 0.24008188521567392,
+            "0.5": 0.8789005945830228,
+            "0.8": 0.998844839683466
+          }
+        },
+        "PLATE_GIRDER": {
+          "illustrative_mdd_median_D_units_EXPLORATORY": 0.06549402007179797,
+          "mdd_standardized_80pct_power": 0.44761175996697,
+          "n_class": 50,
+          "power_corrected_standardized_effect": {
+            "0.2": 0.24008188521567392,
+            "0.5": 0.8789005945830228,
+            "0.8": 0.998844839683466
+          }
+        },
+        "TRUSS": {
+          "illustrative_mdd_median_D_units_EXPLORATORY": 0.06549402007179797,
+          "mdd_standardized_80pct_power": 0.44761175996697,
+          "n_class": 50,
+          "power_corrected_standardized_effect": {
+            "0.2": 0.24008188521567392,
+            "0.5": 0.8789005945830228,
+            "0.8": 0.998844839683466
+          }
+        }
+      }
+    },
+    "30": {
+      "allocation": {
+        "ARCH": 5,
+        "BEAM": 5,
+        "BOX_GIRDER": 5,
+        "FRAME": 5,
+        "PLATE_GIRDER": 5,
+        "TRUSS": 5
+      },
+      "note": "Hypothetical standardized effects; no corrected OCV is simulated.",
+      "per_class": {
+        "ARCH": {
+          "illustrative_mdd_median_D_units_EXPLORATORY": 0.20804637722543262,
+          "mdd_standardized_80pct_power": 1.4218703472857621,
+          "n_class": 5,
+          "power_corrected_standardized_effect": {
+            "0.2": 0.06800519407450267,
+            "0.5": 0.1666224735074033,
+            "0.8": 0.35110359777693784
+          }
+        },
+        "BEAM": {
+          "illustrative_mdd_median_D_units_EXPLORATORY": 0.20804637722543262,
+          "mdd_standardized_80pct_power": 1.4218703472857621,
+          "n_class": 5,
+          "power_corrected_standardized_effect": {
+            "0.2": 0.06800519407450267,
+            "0.5": 0.1666224735074033,
+            "0.8": 0.35110359777693784
+          }
+        },
+        "BOX_GIRDER": {
+          "illustrative_mdd_median_D_units_EXPLORATORY": 0.20804637722543262,
+          "mdd_standardized_80pct_power": 1.4218703472857621,
+          "n_class": 5,
+          "power_corrected_standardized_effect": {
+            "0.2": 0.06800519407450267,
+            "0.5": 0.1666224735074033,
+            "0.8": 0.35110359777693784
+          }
+        },
+        "FRAME": {
+          "illustrative_mdd_median_D_units_EXPLORATORY": 0.20804637722543262,
+          "mdd_standardized_80pct_power": 1.4218703472857621,
+          "n_class": 5,
+          "power_corrected_standardized_effect": {
+            "0.2": 0.06800519407450267,
+            "0.5": 0.1666224735074033,
+            "0.8": 0.35110359777693784
+          }
+        },
+        "PLATE_GIRDER": {
+          "illustrative_mdd_median_D_units_EXPLORATORY": 0.20804637722543262,
+          "mdd_standardized_80pct_power": 1.4218703472857621,
+          "n_class": 5,
+          "power_corrected_standardized_effect": {
+            "0.2": 0.06800519407450267,
+            "0.5": 0.1666224735074033,
+            "0.8": 0.35110359777693784
+          }
+        },
+        "TRUSS": {
+          "illustrative_mdd_median_D_units_EXPLORATORY": 0.20804637722543262,
+          "mdd_standardized_80pct_power": 1.4218703472857621,
+          "n_class": 5,
+          "power_corrected_standardized_effect": {
+            "0.2": 0.06800519407450267,
+            "0.5": 0.1666224735074033,
+            "0.8": 0.35110359777693784
+          }
+        }
+      }
+    },
+    "50": {
+      "allocation": {
+        "ARCH": 9,
+        "BEAM": 8,
+        "BOX_GIRDER": 8,
+        "FRAME": 9,
+        "PLATE_GIRDER": 8,
+        "TRUSS": 8
+      },
+      "note": "Hypothetical standardized effects; no corrected OCV is simulated.",
+      "per_class": {
+        "ARCH": {
+          "illustrative_mdd_median_D_units_EXPLORATORY": 0.1539992503171111,
+          "mdd_standardized_80pct_power": 1.0524911341901038,
+          "n_class": 9,
+          "power_corrected_standardized_effect": {
+            "0.2": 0.0830696863734537,
+            "0.5": 0.2652501070328874,
+            "0.8": 0.567406781983856
+          }
+        },
+        "BEAM": {
+          "illustrative_mdd_median_D_units_EXPLORATORY": 0.16138462262675485,
+          "mdd_standardized_80pct_power": 1.1029656583360792,
+          "n_class": 8,
+          "power_corrected_standardized_effect": {
+            "0.2": 0.08006916390918295,
+            "0.5": 0.24581785363734798,
+            "0.8": 0.528846567281309
+          }
+        },
+        "BOX_GIRDER": {
+          "illustrative_mdd_median_D_units_EXPLORATORY": 0.16138462262675485,
+          "mdd_standardized_80pct_power": 1.1029656583360792,
+          "n_class": 8,
+          "power_corrected_standardized_effect": {
+            "0.2": 0.08006916390918295,
+            "0.5": 0.24581785363734798,
+            "0.8": 0.528846567281309
+          }
+        },
+        "FRAME": {
+          "illustrative_mdd_median_D_units_EXPLORATORY": 0.1539992503171111,
+          "mdd_standardized_80pct_power": 1.0524911341901038,
+          "n_class": 9,
+          "power_corrected_standardized_effect": {
+            "0.2": 0.0830696863734537,
+            "0.5": 0.2652501070328874,
+            "0.8": 0.567406781983856
+          }
+        },
+        "PLATE_GIRDER": {
+          "illustrative_mdd_median_D_units_EXPLORATORY": 0.16138462262675485,
+          "mdd_standardized_80pct_power": 1.1029656583360792,
+          "n_class": 8,
+          "power_corrected_standardized_effect": {
+            "0.2": 0.08006916390918295,
+            "0.5": 0.24581785363734798,
+            "0.8": 0.528846567281309
+          }
+        },
+        "TRUSS": {
+          "illustrative_mdd_median_D_units_EXPLORATORY": 0.16138462262675485,
+          "mdd_standardized_80pct_power": 1.1029656583360792,
+          "n_class": 8,
+          "power_corrected_standardized_effect": {
+            "0.2": 0.08006916390918295,
+            "0.5": 0.24581785363734798,
+            "0.8": 0.528846567281309
+          }
+        }
+      }
+    },
+    "75": {
+      "allocation": {
+        "ARCH": 14,
+        "BEAM": 9,
+        "BOX_GIRDER": 10,
+        "FRAME": 14,
+        "PLATE_GIRDER": 14,
+        "TRUSS": 14
+      },
+      "note": "Hypothetical standardized effects; no corrected OCV is simulated.",
+      "per_class": {
+        "ARCH": {
+          "illustrative_mdd_median_D_units_EXPLORATORY": 0.12310765878114957,
+          "mdd_standardized_80pct_power": 0.8413659102317312,
+          "n_class": 14,
+          "power_corrected_standardized_effect": {
+            "0.2": 0.10216569881498852,
+            "0.5": 0.3841603035459212,
+            "0.8": 0.7592541706053851
+          }
+        },
+        "BEAM": {
+          "illustrative_mdd_median_D_units_EXPLORATORY": 0.14761170104537175,
+          "mdd_standardized_80pct_power": 1.0088361231178768,
+          "n_class": 9,
+          "power_corrected_standardized_effect": {
+            "0.2": 0.08603131191231568,
+            "0.5": 0.2842953919194712,
+            "0.8": 0.6032564478075988
+          }
+        },
+        "BOX_GIRDER": {
+          "illustrative_mdd_median_D_units_EXPLORATORY": 0.14110984965671722,
+          "mdd_standardized_80pct_power": 0.9643999266540026,
+          "n_class": 10,
+          "power_corrected_standardized_effect": {
+            "0.2": 0.08949031167099097,
+            "0.5": 0.30627712425543374,
+            "0.8": 0.6421183226116809
+          }
+        },
+        "FRAME": {
+          "illustrative_mdd_median_D_units_EXPLORATORY": 0.12310765878114957,
+          "mdd_standardized_80pct_power": 0.8413659102317312,
+          "n_class": 14,
+          "power_corrected_standardized_effect": {
+            "0.2": 0.10216569881498852,
+            "0.5": 0.3841603035459212,
+            "0.8": 0.7592541706053851
+          }
+        },
+        "PLATE_GIRDER": {
+          "illustrative_mdd_median_D_units_EXPLORATORY": 0.12310765878114957,
+          "mdd_standardized_80pct_power": 0.8413659102317312,
+          "n_class": 14,
+          "power_corrected_standardized_effect": {
+            "0.2": 0.10216569881498852,
+            "0.5": 0.3841603035459212,
+            "0.8": 0.7592541706053851
+          }
+        },
+        "TRUSS": {
+          "illustrative_mdd_median_D_units_EXPLORATORY": 0.12310765878114957,
+          "mdd_standardized_80pct_power": 0.8413659102317312,
+          "n_class": 14,
+          "power_corrected_standardized_effect": {
+            "0.2": 0.10216569881498852,
+            "0.5": 0.3841603035459212,
+            "0.8": 0.7592541706053851
+          }
+        }
+      }
+    }
+  },
+  "schema": "railway-ocv-minimum-population-calibration-v1/effect-sensitivity/1",
+  "stage_id": "RAILWAY_OCV_MINIMUM_POPULATION_CALIBRATION_V1",
+  "target_power": 0.8,
+  "unit_of_inference": "bridge (asset-level), not observation"
+}

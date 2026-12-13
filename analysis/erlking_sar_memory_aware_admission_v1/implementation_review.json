@@ -1,0 +1,27 @@
+{
+  "findings": [
+    "MemoryAuthority bounded reservations but callers silently bypassed admission on ErrMemoryAdmissionTimeout.",
+    "Product admission swallowed memory-admission failure and continued unbounded.",
+    "No disk reservation authority or disk backpressure existed.",
+    "Run released the ownership token twice on an IO submit failure."
+  ],
+  "pre_existing_state": {
+    "backpressure_present": true,
+    "disk_authority": false,
+    "double_ownership_release_bug": true,
+    "observation_level": true,
+    "reserve_release_present": true,
+    "shared_grid_level": true,
+    "unsafe_bypass_on_timeout": true
+  },
+  "resolution": [
+    "Removed all ErrMemoryAdmissionTimeout bypasses; admission now fails closed.",
+    "Added DiskAuthority with reserve/release/backpressure and statfs monitor.",
+    "Reserved product temp (envelope) and per-window disk before writing.",
+    "Fail-closed product admission records a typed failure instead of continuing.",
+    "Fixed the duplicate ownership release."
+  ],
+  "reviewed": "internal/sar/productexecutor/memory.go",
+  "schema": "erlking-memory-admission/review/1",
+  "stage": "ERLKING_SAR_MEMORY_AWARE_ADMISSION_V1"
+}

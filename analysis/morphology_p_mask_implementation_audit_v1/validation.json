@@ -1,0 +1,44 @@
+{
+  "artifact_tree_sha256": "7e00b31fc52dd82e86ed1dd9804a56783749baf42e4521f23119accb14a55a6a",
+  "audit_id": "MORPHOLOGY_P_MASK_IMPLEMENTATION_AUDIT_V1",
+  "checks": {
+    "deterministic_serialization": true,
+    "duplicate_records_identified": true,
+    "input_integrity": true,
+    "no_frozen_artifact_modified": true,
+    "other_dimensions_evaluated": true,
+    "paper2_parity_evaluated": true,
+    "persistence_counts_match": true,
+    "physical_validity_evaluated": true,
+    "population_canonical_verified": true,
+    "required_artifacts_present": true,
+    "result_file_hashes_verified": true,
+    "support_identity_reproduced": true,
+    "two_replays_required": true
+  },
+  "created": "2026-12-07",
+  "freeze_boundary": {
+    "go_code_modified": false,
+    "masks_modified": false,
+    "paper3_results_modified": false,
+    "population_modified": false,
+    "r5_r51_modified": false,
+    "supports_modified": false
+  },
+  "replay_instruction": "Run build.py twice into isolated temporary roots and require identical artifact_tree_sha256 and canonical_result_sha256.",
+  "schema": "morphology-p-mask-implementation-audit-validation/1",
+  "stage_registration": {
+    "change": "Additive registration of this audit stage in RELOCATED_ANALYSIS_STAGES and RELOCATED_ANALYSIS_CANONICAL; no scientific code changed.",
+    "file": "erlking_mvp/paper3/scripts/_ocv_reproducibility.py",
+    "performed": true,
+    "scientific_code_modified": false,
+    "unknown_directories_still_fail_closed": true,
+    "working_tree_hash_excluded_from_canonical": true
+  },
+  "status": "PASS",
+  "tests": {
+    "isolation": "tmp_path fixtures; no writes to frozen roots",
+    "path": "tests/test_audit.py"
+  },
+  "two_replay_status": "PASS"
+}

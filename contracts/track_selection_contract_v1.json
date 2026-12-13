@@ -1,0 +1,87 @@
+{
+  "schema": "paper3-track-selection-contract/1",
+  "contract_id": "paper3-track-selection",
+  "contract_version": "1.0.0",
+  "status": "FROZEN_FOR_PILOT",
+  "study_id": "paper3-morphology-study-v1",
+  "created_at": "2026-11-23T14:49:03Z",
+  "selection_unit": "study_asset",
+  "exactly_one_canonical_track_per_asset": true,
+  "candidate_source": "data/observations/track_inventory.csv",
+  "candidate_source_contract_ref": "paper3-sentinel1-acquisition-inventory@1.0.0",
+  "eligible_candidate_requirements": {
+    "source_coverage_status": "CATALOGUE_RESULT_COMPLETE",
+    "inventory_status": "INVENTORIED",
+    "available_acquisition_count_min": 1,
+    "consistent_relative_orbit": true,
+    "consistent_orbit_direction": true,
+    "consistent_subswath": true,
+    "unambiguous_burst_mapping": true
+  },
+  "ranking": [
+    {
+      "rank": 1,
+      "criterion": "complete_intersection_with_asset_domain",
+      "direction": "prefer_true",
+      "kind": "SCIENTIFIC"
+    },
+    {
+      "rank": 2,
+      "criterion": "qualifying_acquisition_count",
+      "field": "available_acquisition_count",
+      "direction": "descending",
+      "kind": "SCIENTIFIC"
+    },
+    {
+      "rank": 3,
+      "criterion": "temporal_coverage_span_days",
+      "field": "temporal_span_days",
+      "direction": "descending",
+      "kind": "SCIENTIFIC"
+    },
+    {
+      "rank": 4,
+      "criterion": "median_revisit_days",
+      "field": "median_revisit_days",
+      "direction": "ascending",
+      "kind": "SCIENTIFIC"
+    },
+    {
+      "rank": 5,
+      "criterion": "single_burst_fraction",
+      "field": "single_burst_acquisition_count",
+      "direction": "descending",
+      "kind": "COST_TIE_BREAKER"
+    },
+    {
+      "rank": 6,
+      "criterion": "estimated_storage_bytes",
+      "field": "estimated_storage_bytes",
+      "direction": "ascending",
+      "kind": "COST_TIE_BREAKER"
+    },
+    {
+      "rank": 7,
+      "criterion": "track_id",
+      "field": "track_id",
+      "direction": "ascending",
+      "kind": "DETERMINISTIC_FINAL"
+    }
+  ],
+  "cost_use_rule": "DOWNLOAD_OR_PROCESSING_COST_ONLY_AFTER_ALL_SCIENTIFIC_CRITERIA_ARE_EQUAL",
+  "prohibited_selection_inputs": [
+    "echo-mask success",
+    "OCV value",
+    "Persistence",
+    "band contrast",
+    "NO_ECHO frequency",
+    "SAR payload availability at processing time",
+    "processing failure"
+  ],
+  "no_fallback_on_processing_failure": true,
+  "notes": [
+    "Candidate tracks are pre-outcome metadata. No echo, OCV, persistence or processing outcome enters the ranking.",
+    "A processing failure never triggers selection of the next ranked track or bridge."
+  ],
+  "canonical_result_sha256": "49afc738e206a7e579a76bff8af15e4bdea7e840c36112e64b104d1704d072b2"
+}

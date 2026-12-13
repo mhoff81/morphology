@@ -1,0 +1,29 @@
+{
+  "schema": "paper3-working-set-contract/1",
+  "contract_id": "paper3-working-set",
+  "contract_version": "1.0.0",
+  "status": "FROZEN",
+  "study_id": "paper3-morphology-study-v1",
+  "created_at": "2026-11-23T14:49:03Z",
+  "bounded_transient_working_set": true,
+  "limits": {
+    "max_active_products": 2,
+    "max_active_assets": 8,
+    "max_transient_bytes": 8589934592
+  },
+  "storage_safety_margin": {
+    "free_after_projected_peak_fraction_of_worker_capacity": 0.2,
+    "worker_capacity_bytes": 8589934592,
+    "minimum_free_after_peak_factor_of_largest_active_product_batch": 2.0
+  },
+  "pre_download_check": true,
+  "blocked_status": "BLOCKED_INSUFFICIENT_WORKING_STORAGE",
+  "no_download_when_blocked": true,
+  "measured_values_may_update_limits_after_pilot": true,
+  "scientific_sample_never_changes_because_of_benchmark_cost": true,
+  "notes": [
+    "Before each download the pipeline estimates the projected peak and compares it with free space.",
+    "Insufficient working storage blocks the download instead of starting it."
+  ],
+  "canonical_result_sha256": "4721edfa55efc808c0a2ceab9dce7f2d6ba81bc8228cb2afb582705881cfedb7"
+}

@@ -1,0 +1,87 @@
+{
+  "acceptance_gates": {
+    "G10_p_interpretation_separated": true,
+    "G11_independent_validation_attempted": true,
+    "G12_no_frozen_scientific_modification": true,
+    "G13_deterministic_replay": true,
+    "G1_frozen_input_integrity": true,
+    "G2_correct_two_bridge_population": true,
+    "G3_acquisition_specific_geometry_verified": true,
+    "G4_intended_target_identity_established": true,
+    "G5_physical_support_reconstruction_completed": true,
+    "G6_all_pairs_longitudinal_comparison": true,
+    "G7_relative_geolocation_assessed": true,
+    "G8_height_layover_limitations_documented": true,
+    "G9_uncertainty_budget_complete": true
+  },
+  "canonical_result_sha256": "ee068be3f117714bc24eb9aa252cbe52f6b12fee8d177a5c38605d063f51d7cb",
+  "checks": {
+    "crs": true,
+    "elevation_classified": true,
+    "footprint_classified": true,
+    "git_diff_check": true,
+    "height_sensitivity": true,
+    "identity": true,
+    "input_integrity": true,
+    "no_ocv_recomputation": true,
+    "no_p_recomputation": true,
+    "replay": true,
+    "source_independence": true,
+    "source_provenance": true,
+    "tests": true,
+    "uncertainty": true,
+    "vertical": true
+  },
+  "created": "2026-12-08",
+  "final_status": "DONE_PARTIAL_GEOMETRY_REFERENCE",
+  "git_diff_check": {
+    "erlking_mvp": {
+      "output": "",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    "observability_platform": {
+      "output": "",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    "research_morphology": {
+      "output": "",
+      "returncode": 0,
+      "status": "PASS"
+    }
+  },
+  "input_integrity": "PASS",
+  "ocv_recomputed": false,
+  "p_recomputed": false,
+  "replay_status": "PASS",
+  "sar_downloaded": false,
+  "schema": "railway-bridge-geometry-reference-validation/validation/1",
+  "stage_id": "RAILWAY_BRIDGE_GEOMETRY_REFERENCE_VALIDATION_V1",
+  "stage_registration": {
+    "additive_only": true,
+    "canonical": "ee068be3f117714bc24eb9aa252cbe52f6b12fee8d177a5c38605d063f51d7cb",
+    "changed": false,
+    "historical_entries_modified": false,
+    "path": "/home/projects/erlking_mvp/paper3/scripts/_ocv_reproducibility.py"
+  },
+  "stage_registration_verification": {
+    "our_stage_pass": true,
+    "status": "PASS"
+  },
+  "status": "PASS",
+  "tests": {
+    "e2e": {
+      "pass": true,
+      "returncode": 0
+    },
+    "geometry_reference": {
+      "pass": true,
+      "returncode": 0
+    },
+    "longitudinal": {
+      "pass": true,
+      "returncode": 0
+    }
+  }
+}

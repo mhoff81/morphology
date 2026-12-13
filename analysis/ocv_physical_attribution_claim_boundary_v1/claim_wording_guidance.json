@@ -1,0 +1,41 @@
+{
+  "categories": [
+    {
+      "category": "RADAR_OBSERVABLE_REPRESENTATION",
+      "evidence_prerequisites": "COMPUTATION_VALID",
+      "permitted_wording": "The corrected observation provides a radar-observable representation of the specified support.",
+      "prohibited_overstatement": "does not establish physical state, damage or safety",
+      "required_qualification": "state the acquisition, support and measurement layer"
+    },
+    {
+      "category": "TEMPORAL_RADAR_EVIDENCE",
+      "evidence_prerequisites": "LONGITUDINALLY_COMPARABLE",
+      "permitted_wording": "The series shows temporal recurrence of qualified radar cells.",
+      "prohibited_overstatement": "does not imply structural displacement",
+      "required_qualification": "state technical compatibility and canonical denominator"
+    },
+    {
+      "category": "RELATIVE_LONGITUDINAL_CONSISTENCY",
+      "evidence_prerequisites": "LONGITUDINALLY_COMPARABLE",
+      "permitted_wording": "The observations are relatively consistent within stated support and geolocation uncertainty.",
+      "prohibited_overstatement": "does not establish identical physical scatterers",
+      "required_qualification": "state relative-only scope and missing absolute attribution"
+    },
+    {
+      "category": "PHYSICAL_ASSET_ATTRIBUTION",
+      "evidence_prerequisites": "ABSOLUTELY_ATTRIBUTED",
+      "permitted_wording": "Independent evidence supports limited/validated attribution to the specified bridge region.",
+      "prohibited_overstatement": "does not identify individual scatterers or structural state",
+      "required_qualification": "state footprint, elevation, vertical datum and uncertainty status"
+    },
+    {
+      "category": "STRUCTURAL_STATE_DISCRIMINATION",
+      "evidence_prerequisites": "ABSOLUTELY_ATTRIBUTED + INDEPENDENT_SHm_INSPECTION",
+      "permitted_wording": "With independent SHM/inspection evidence, the radar observation is consistent with a defined structural state.",
+      "prohibited_overstatement": "OCV alone does not establish damage, safety or structural transition",
+      "required_qualification": "state the independent structural evidence and model"
+    }
+  ],
+  "schema": "ocv-physical-attribution-claim-boundary/claim-wording-guidance/1",
+  "wording_templates_are_new_findings": false
+}

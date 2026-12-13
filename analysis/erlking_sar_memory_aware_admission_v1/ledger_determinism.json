@@ -1,0 +1,61 @@
+{
+  "artifact_hash_set_all_equal": true,
+  "deterministic": true,
+  "digests": {
+    "index": {
+      "calibrated": "de264e40b501cca73d7093810091431d0084430308cbae7faaff64af0e1d34bf",
+      "replay": "de264e40b501cca73d7093810091431d0084430308cbae7faaff64af0e1d34bf",
+      "run1": "de264e40b501cca73d7093810091431d0084430308cbae7faaff64af0e1d34bf"
+    },
+    "ledger": {
+      "calibrated": "cbb9081eb03d12e0b8020bc5c3bbc24a2da5d51697a5050338cb986cb85db527",
+      "replay": "cbb9081eb03d12e0b8020bc5c3bbc24a2da5d51697a5050338cb986cb85db527",
+      "run1": "cbb9081eb03d12e0b8020bc5c3bbc24a2da5d51697a5050338cb986cb85db527"
+    }
+  },
+  "index_digest_all_equal": true,
+  "ledger_digest_all_equal": true,
+  "per_run": {
+    "calibrated": {
+      "allowance_bytes": 1305600,
+      "artifact_bytes": 685512,
+      "checkpoint_bytes": 321045,
+      "entries": 255,
+      "index_digest": "de264e40b501cca73d7093810091431d0084430308cbae7faaff64af0e1d34bf",
+      "ledger_digest": "cbb9081eb03d12e0b8020bc5c3bbc24a2da5d51697a5050338cb986cb85db527",
+      "ledger_total_bytes": 3529466,
+      "reconcile_mismatch": 0,
+      "support_bytes": 1217309
+    },
+    "replay": {
+      "allowance_bytes": 1305600,
+      "artifact_bytes": 685512,
+      "checkpoint_bytes": 321045,
+      "entries": 255,
+      "index_digest": "de264e40b501cca73d7093810091431d0084430308cbae7faaff64af0e1d34bf",
+      "ledger_digest": "cbb9081eb03d12e0b8020bc5c3bbc24a2da5d51697a5050338cb986cb85db527",
+      "ledger_total_bytes": 3529466,
+      "reconcile_mismatch": 0,
+      "support_bytes": 1217309
+    },
+    "run1": {
+      "allowance_bytes": 1305600,
+      "artifact_bytes": 685512,
+      "checkpoint_bytes": 321045,
+      "entries": 255,
+      "index_digest": "de264e40b501cca73d7093810091431d0084430308cbae7faaff64af0e1d34bf",
+      "ledger_digest": "cbb9081eb03d12e0b8020bc5c3bbc24a2da5d51697a5050338cb986cb85db527",
+      "ledger_total_bytes": 3529466,
+      "reconcile_mismatch": 0,
+      "support_bytes": 1217309
+    }
+  },
+  "reconcile_mismatch_all_zero": true,
+  "runs": [
+    "run1",
+    "replay",
+    "calibrated"
+  ],
+  "schema": "erlking-memory-admission/ledger-determinism/1",
+  "stage": "ERLKING_SAR_MEMORY_AWARE_ADMISSION_V1"
+}

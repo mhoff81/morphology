@@ -1,0 +1,51 @@
+{
+  "automatic_commits": false,
+  "frozen_hashes_unchanged": {
+    "claim_boundary": true,
+    "engine": true,
+    "historical_paper3": true,
+    "min_calibration": true,
+    "morphology_audit": true,
+    "paper2": true,
+    "population": true,
+    "r1_r4_frozen": true,
+    "s_param": true
+  },
+  "historical_paper3_sha256": "52137400a47d397d9182dc0c66df561d39ec84be19bbe31b1d74b57b7562377d",
+  "r1_r4_code_modified": false,
+  "registration": {
+    "canonical": "cb06198ad05299a6bf80e369f5e1f4ab78871229de8221e84e4ac6b02e86e055",
+    "canonical_match": true,
+    "frozen_stage_failures": {},
+    "our_stage_status": "PASS",
+    "overall_registry_status": "FAIL",
+    "overall_registry_status_note": "FAIL is expected while the V2 continuation is mutable; all frozen stages and this pretest are verified independently.",
+    "registered": true,
+    "registered_canonical": "cb06198ad05299a6bf80e369f5e1f4ab78871229de8221e84e4ac6b02e86e055",
+    "registry_path": "/home/projects/erlking_mvp/paper3/scripts/_ocv_reproducibility.py",
+    "registry_sha256_after": "8fcd402ee4fb60cc3cb57c0fa5852691be9353690672a466adb8616b846ad976",
+    "registry_sha256_before": "8fcd402ee4fb60cc3cb57c0fa5852691be9353690672a466adb8616b846ad976",
+    "schema": "railway-ocv-r1-r4-pretest-v1/registration/1",
+    "status": "PASS",
+    "v2_failures_are_expected_mutable_artifacts": true,
+    "v2_mutable_failures": [
+      {
+        "path": "execution_progress.json",
+        "reason": "size"
+      },
+      {
+        "path": "input_inventory.json",
+        "reason": "sha256"
+      },
+      {
+        "path": "validation.json",
+        "reason": "validation_status",
+        "status": null
+      }
+    ],
+    "v2_mutable_status": "FAIL"
+  },
+  "running_v2_modified": false,
+  "schema": "railway-ocv-r1-r4-pretest-v1/freeze-boundary/1",
+  "stage_id": "RAILWAY_OCV_R1_R4_PRETEST_V1"
+}

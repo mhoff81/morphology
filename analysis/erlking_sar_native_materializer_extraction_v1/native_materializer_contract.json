@@ -1,0 +1,82 @@
+{
+  "entrypoint": "Materialize(ctx, Options) (Results, error)",
+  "executor_binary": "/home/projects/_erlking_native_c1/sar-executor",
+  "executor_binary_sha256": "9df9fce4c621ee4a4968d32ddf3f831e374e709826abca3bd52a891acf16c112",
+  "package": "erlking/sar/materializer",
+  "result": "PASS",
+  "runner": "TaskRunner routes compute and persistence to global pools",
+  "schema": "erlking-native-extraction/materializer/1",
+  "source_files": {
+    "cmd/sar-executor/main.go": {
+      "bytes": 2781,
+      "sha256": "8ce4d45ff8b7ba6b50d5db97750b116a5a23f29d4e2c7efff46122f363baede4"
+    },
+    "internal/sar/materializer/native.go": {
+      "bytes": 2784,
+      "sha256": "f194aa7b524f3d4025bc5ea41f2a6172287b4ab370571e5cf5edcfcc8ad05197"
+    },
+    "internal/sar/productexecutor/executor.go": {
+      "bytes": 8828,
+      "sha256": "7963884824fd832b37ff56aa549c9d352b58e117084f6f32c58e34f2ca835f2d"
+    },
+    "internal/sar/productexecutor/pool.go": {
+      "bytes": 2551,
+      "sha256": "1134459efc76194734efe32504836c969d298b28cc8840d3491a558b1b748cdb"
+    },
+    "sar/materializer/api.go": {
+      "bytes": 3793,
+      "sha256": "007c7b73534fce62f1c27220143d8df688f732809b0493b048b60e20878a3a52"
+    },
+    "sar/materializer/batch.go": {
+      "bytes": 19776,
+      "sha256": "38fc9c85094eb7f403620b0adc7da742f75aac05523aa1ce6389cfab28ca6bad"
+    },
+    "sar/materializer/evidence_lock.go": {
+      "bytes": 855,
+      "sha256": "acafd805b612e9973d1253369ed56dada455724626565af254919da590981ed4"
+    },
+    "sar/materializer/legacy_names.go": {
+      "bytes": 605,
+      "sha256": "76d217a2b538117e812e3ab8ffa8b085ec9bc936ac68f48263453bec9bfeac68"
+    },
+    "sar/materializer/legacy_names.json": {
+      "bytes": 601,
+      "sha256": "7203aa2fd0a5dd5dd1a37ef242d678e6ef84b4844bb61cef95d0cf284bad4208"
+    },
+    "sar/materializer/materialize.go": {
+      "bytes": 59069,
+      "sha256": "ae1f3b04e0f8caead88c48752900a2fe7808b42249c3f05147f24f64074e65ea"
+    },
+    "sar/materializer/multichannel_test.go": {
+      "bytes": 4477,
+      "sha256": "df5c9fc3a1a828ad4cffa90245e6278bd69bf410f3f8f01b22e9a6d939cf2557"
+    },
+    "sar/materializer/replay.go": {
+      "bytes": 6738,
+      "sha256": "50a267dd05359263ec8e208e87f37ed8ab9ab4d28fbf1caa5cb6aaa7148e6e43"
+    },
+    "sar/materializer/results.go": {
+      "bytes": 588,
+      "sha256": "67dceec554a77bee68bce41ce60d10d06bdb0e6ac954e9b1e16748ca688e3116"
+    },
+    "sar/materializer/sparse_capture.go": {
+      "bytes": 11056,
+      "sha256": "e864b5e14b67ec2cf6ec5826566d39b0206a42ca009d12c00c9123e236e8e9bf"
+    },
+    "sar/materializer/types.go": {
+      "bytes": 14540,
+      "sha256": "f14687662a2c5413740ffa538e4d9ada3f490bca2981022966f5f3554fff9e0a"
+    }
+  },
+  "supports": [
+    "product-pinned source",
+    "native complex SLC",
+    "acquisition-specific support",
+    "qualified masks",
+    "A/D/F/gamma2",
+    "sparse evidence",
+    "persistence",
+    "checkpoint/resume",
+    "temporary eviction"
+  ]
+}

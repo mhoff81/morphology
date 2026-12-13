@@ -1,0 +1,42 @@
+{
+  "P_series": {
+    "reason": "corrected longitudinal P series are not finalized",
+    "status": "NOT_ESTABLISHED"
+  },
+  "R1": {
+    "conditions": [
+      "NOT_ATTEMPTED classified as MASK_NOT_ATTEMPTED_TERMINAL",
+      "processing pending separated from scientific missingness",
+      "distinct coverage denominators preserved"
+    ],
+    "status": "READY_FOR_FINAL_V2"
+  },
+  "R2": {
+    "conditions": [
+      "S excluded from numerical analyses",
+      "P pending until finalized; historical P not substituted",
+      "asset-level aggregation retained"
+    ],
+    "status": "READY_FOR_FINAL_V2"
+  },
+  "R3": {
+    "conditions": [
+      "S excluded as an outcome",
+      "A/D/F asset-level model inputs",
+      "Phase-A eta 0.540 verified",
+      "frozen model specification preserved"
+    ],
+    "status": "READY_FOR_FINAL_V2"
+  },
+  "R4": {
+    "conditions": [
+      "S excluded; P pending",
+      "partial V2 processing classified as PARTIAL_SERIES",
+      "frozen variability formula preserved"
+    ],
+    "status": "READY_FOR_FINAL_V2"
+  },
+  "adapter_id": "RAILWAY_OCV_V2_ANALYSIS_ADAPTER_V1",
+  "authorizes_final_r1_r4_analysis_before_v2_finalization": false,
+  "schema": "railway-ocv-v2-analysis-adapter/1/r1-r4-readiness/1"
+}

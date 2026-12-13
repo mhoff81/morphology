@@ -1,0 +1,34 @@
+{
+  "final_status": "DONE_RECOVERY_PILOT_TWO_SMALL_PRODUCTS_VALIDATED",
+  "gates": {
+    "G10_no_backpressure": "PASS",
+    "G11_c2_bounded_two": "PASS",
+    "G12_no_production": "PASS",
+    "G13_no_c3_c4": "PASS",
+    "G1_limited_authorization": "PASS",
+    "G2_two_small_products": "PASS",
+    "G3_calibration_measured": "PASS",
+    "G4_source_identity_isolation": "PASS (fix applied)",
+    "G5_memory_preflight": "PASS",
+    "G6_disk_preflight": "PASS",
+    "G7_actual_overlap": "PASS",
+    "G8_scientific_parity": "PASS",
+    "G9_sparse_parity": "PASS"
+  },
+  "pair_speedup_for_this_pair": 1.96,
+  "remaining": {
+    "larger_pairs": "NOT_EXECUTED",
+    "production": "NOT_AUTHORIZED",
+    "remaining_workload": "NOT_EXECUTED"
+  },
+  "schema": "erlking-c2-pilot/validation/1",
+  "speedup_generalized": false,
+  "stage": "ERLKING_SAR_C2_RECOVERY_PILOT_V1",
+  "tests": {
+    "git_diff_check": "PASS",
+    "go_build": "PASS",
+    "go_test_all": "PASS",
+    "go_test_race": "PASS",
+    "go_vet": "PASS"
+  }
+}

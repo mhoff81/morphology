@@ -1,0 +1,13 @@
+{
+  "bit_ordering": "cell order (row-major sorted), LSB-first within each byte",
+  "created": "2026-12-08",
+  "deterministic_serialization": true,
+  "invalid_status": "2 bits per invalid cell; 0=INVALID_SAMPLE, 1=MISSING_SAMPLE; 2,3 reserved and rejected",
+  "invalid_status_ordering": "invalid cells in cell order, LSB-first",
+  "padding_rule": "unused high bits in final byte are zero",
+  "schema": "railway-s-sparse-intensity-evidence-v1/validity-encoding-contract/1",
+  "stage_id": "RAILWAY_S_SPARSE_INTENSITY_EVIDENCE_V1",
+  "valid_nonzero_semantics": "validity=1 and intensity>0 => VALID_NONZERO_INTENSITY",
+  "valid_zero_semantics": "validity=1 and intensity=0 => VALID_ZERO_INTENSITY",
+  "validity_bitmap": "one bit per support cell, 1=valid intensity present"
+}

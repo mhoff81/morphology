@@ -1,0 +1,27 @@
+{
+  "additional_retrieval_volume_bytes": 14949529284380,
+  "estimated_acquisition_count": 84227,
+  "estimated_total_source_bytes": 14949529284380,
+  "expected_bottlenecks": [
+    "Sentinel-1 source retrieval",
+    "annotation/geolocation parsing",
+    "complex-window memory",
+    "persistent P aggregation"
+  ],
+  "full_reprocessing_executed": false,
+  "linear_scaling_assumed": false,
+  "processing_time_estimate_seconds": {
+    "analysis_only": 153.48220855825,
+    "range_high": 2052985.4286788984,
+    "range_low": 513207.986617585,
+    "retrieval_at_measured_sample_throughput": 1026415.97323517
+  },
+  "remaining_population_assets": 238,
+  "reusable_source_artifacts": 10,
+  "schema": "railway-corrected-ocv-reprocessing-pilot/full-population-estimate/1",
+  "storage_estimate_bytes": {
+    "permanent_artifacts": 1761313744.4306931,
+    "transient_peak": 2145524256
+  },
+  "uncertainty": "Source availability, per-product fan-out and I/O contention dominate; the measured bounded sample is not a full-population benchmark."
+}

@@ -1,0 +1,156 @@
+{
+  "analysis_id": "RAILWAY_V2_FAILURE_RECOVERY_V1",
+  "artifacts": {
+    "defect_confirmation.json": {
+      "bytes": 2164,
+      "sha256": "ea9aa5c2990828329f00bdf4299ebb3e3b64eace52327c5dca3b02f9aaec6677"
+    },
+    "determinism_report.json": {
+      "bytes": 646,
+      "sha256": "617baf57562b23e679d5cf4f0c2b50b3881b406076d43bb3ce2d88c8582b3275"
+    },
+    "failure_inventory.json": {
+      "bytes": 2068265,
+      "sha256": "a48da68651580ae5287de92b14ba0be5d686f85e536a2e749a443939da920e03"
+    },
+    "failure_root_causes.json": {
+      "bytes": 3207,
+      "sha256": "1438f3454b0142dbe5579a19e47a3667f425f698560ca29ea438076bae078656"
+    },
+    "failure_taxonomy.json": {
+      "bytes": 970,
+      "sha256": "f32134f8977ac69b899de3365dd398172a7cd7ceba51b0cb39694aa5d4a67468"
+    },
+    "final_population_reconciliation.json": {
+      "bytes": 933,
+      "sha256": "aad3ac07ff64e37beac9868f1df2fc67b0e695888f0b9960e3ed6db4d3516495"
+    },
+    "freeze_boundary.json": {
+      "bytes": 540,
+      "sha256": "dbfb4a8edde5167131b5e5545b9d82eb5a941709a14ecb24d492c9e871626337"
+    },
+    "implementation_changes.json": {
+      "bytes": 1090,
+      "sha256": "a3adfc5e83662fde2b11179d7f757cf776d31572c1f9021ab43bbf2c99f2df26"
+    },
+    "ocv_availability_analysis.json": {
+      "bytes": 622,
+      "sha256": "be949d4bbf11e1c077743209e31418a336cd63d5abc65159e7963478ae4eed8d"
+    },
+    "p_regression.json": {
+      "bytes": 4569,
+      "sha256": "6e87318d000bc105c9960b4b8263a0eab6b7b40317ee9c5d6699a0ac3b4e4d19"
+    },
+    "p_zero_root_cause.json": {
+      "bytes": 929,
+      "sha256": "3b289f15127bb9acea6f5e5093b7dac4660beb393e86bd94300258ca9b16a933"
+    },
+    "recoverability.json": {
+      "bytes": 216014,
+      "sha256": "6759b17e270d822d0ab50dbf313565bf14c719e39eff988eeb5344599b70c267"
+    },
+    "recovered_population.json": {
+      "bytes": 1464878,
+      "sha256": "df4d50c701481c6d998502d60600bd7f4be9f3dedc59632c008f2b6618530674"
+    },
+    "recovered_population_coverage.json": {
+      "bytes": 948,
+      "sha256": "82639317b0ea16cc9b20f5921f54c17dd3c54b421e7f5c6f06ffb72e67be7e06"
+    },
+    "recovery_comparison.json": {
+      "bytes": 785,
+      "sha256": "f32ace124b6f70e57557b9d289d106b172764a62af6f57178440c9bcbf064685"
+    },
+    "report.md": {
+      "bytes": 5587,
+      "sha256": "04018618a017ad0477043aa175a196464141ca57162a6fcd90e095ba09f7e516"
+    },
+    "results/recovered_p_observations.json": {
+      "bytes": 1817626,
+      "sha256": "f1fbb8d8b9a03cc1f07380df62d3682754a43cf0542c47fa5e538070482be407"
+    },
+    "results/recovered_p_series.json": {
+      "bytes": 4506157,
+      "sha256": "0ebafdb84f2000f221615c14b32e96675d6b00c7b451aa8833f4f364d685fc55"
+    },
+    "s_evidence_root_cause.json": {
+      "bytes": 595,
+      "sha256": "e3b1f3bc6cc472023e473f6841c7182b317689e7cee20f638ac241feffaef25f"
+    },
+    "scientific_regression.json": {
+      "bytes": 1063,
+      "sha256": "1b9237b4f9a52845444cc5e28efa1d756a93e1a13fb0940a397564f6837b989b"
+    },
+    "scientific_validity.json": {
+      "bytes": 671,
+      "sha256": "0f613e1b52a1c882f7612fefd7070753f04d9190ebe1a59f6f1cd24049596aae"
+    },
+    "source_access_validation.json": {
+      "bytes": 1818,
+      "sha256": "9b232a084caba1516c06cf9ea1a4684f93fe22ac39971f44b9c0eda7106820a5"
+    },
+    "support_failure_analysis.json": {
+      "bytes": 1118,
+      "sha256": "80fc907c46248aa8efeb0923ddf086fdc0a71b1cf45a235a1bdf064817168d2a"
+    },
+    "targeted_recovery_plan.json": {
+      "bytes": 259781,
+      "sha256": "9e0069c351330678bfe96fe3a96f396cfa79baacc5d284377f5f1249a1e50755"
+    }
+  },
+  "canonical_result_sha256": "5223ac8e7635485abd66be817d30bc02b614860c85bf0851efe738f13591ae5c",
+  "classification": {
+    "full_recoverable_population_processed": false,
+    "p_formula_changed": false,
+    "physical_attribution": "NOT_ESTABLISHED",
+    "recovery_scope": "bounded selective product recovery + full P recovery over existing corrected mask cohort",
+    "s": "NOT_ASSESSABLE / REFERENCE_GEOMETRY_NOT_ESTABLISHED",
+    "v2_modified": false
+  },
+  "counts": {
+    "bounded_batch_recovered": 5,
+    "corrected_observations": 12330,
+    "corrected_ocv": 1827,
+    "recoverable_products": 1196,
+    "recovered_observations": 65,
+    "recovered_p_series": 20,
+    "sparse_evidence": 0,
+    "v2_materialized": 1159,
+    "v2_products_attempted": 2380,
+    "v2_terminal_failures": 1221
+  },
+  "created": "2026-12-10",
+  "figures": {},
+  "final_status": "DONE_V2_FAILURE_RECOVERY_PARTIAL",
+  "input_hashes": {
+    "compat": "2321a5e0623c0d2bd8005191cd24af02c5d344d9d647505279a8cf36fd05b897",
+    "engine": "c75b8f7f0b9783b02f277c9aa384343b40f44512a1421d96ec0e873393d12814",
+    "paper2": "f712b05971390f5cbb99dc5eab20ce6b05413b848f4b2851adead358f178011d",
+    "population": "55fe8e363477757a3e8747941805b39fc36c66e7742a6f20715df72cc32573c5",
+    "v2": "4eee89e7d4db5e2d9247593c4586d6ca8f9ee185e0fef70b961f383aa2fd4d16"
+  },
+  "manifest_sha256": "5223ac8e7635485abd66be817d30bc02b614860c85bf0851efe738f13591ae5c",
+  "schema": "railway-v2-failure-recovery/manifest/1",
+  "validation_status": "PASS",
+  "volatile_artifacts_excluded_from_canonical": {
+    "input_inventory.json": {
+      "bytes": 4621,
+      "reason": "live registry/progress provenance",
+      "sha256": "5053ee7d4636a02d1e257aafb2ca13a3034344e9db7b71e13caba85e982aa221"
+    },
+    "recovery_execution.json": {
+      "bytes": 11014,
+      "reason": "execution timing/operational metrics; excluded from canonical",
+      "sha256": "3acfa1262fcf355389df01e807389f3197896b41973596cc2948f6049fc5e96a"
+    },
+    "resource_preflight.json": {
+      "bytes": 565,
+      "reason": "live disk/RAM measurement; excluded from canonical",
+      "sha256": "30c7a0753d2a741271fd101ebce1dc1e466556e27231d54d18604f367f36de2d"
+    },
+    "validation.json": {
+      "bytes": 10478,
+      "sha256": "c6600439bf316941a78704fc11b26ed2dc88dc4d4365040dcb7ca17b359d8220"
+    }
+  }
+}

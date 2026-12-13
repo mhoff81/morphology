@@ -1,0 +1,23 @@
+{
+  "C2_authorized": false,
+  "limitations": [
+    "Concurrent observations raise C1 peak RSS to ~4.0 GB; two products would approach the 8 GB available-memory envelope.",
+    "External Python writers can still bypass the shared index lock."
+  ],
+  "requirements": {
+    "checkpoint_resume": true,
+    "compute_pool_active": true,
+    "determinism": true,
+    "evidence_index_consistency": true,
+    "native_go_execution": true,
+    "ownership_isolation": true,
+    "persistence_pool_active": true,
+    "resource_safety": true,
+    "scientific_parity": true,
+    "shared_ledger": true,
+    "sparse_parity": true,
+    "worker_overlap": true
+  },
+  "schema": "erlking-worker-evidence/c2-readiness/1",
+  "status": "READY_WITH_LIMITATIONS"
+}

@@ -1,0 +1,41 @@
+{
+  "blocking_conditions": [
+    "Explicit stage-specific C2 authorization is absent (c2_authorization.json).",
+    "Memory-aware admission stage erlking_sar_memory_aware_admission_v1 is absent; C2_RESOURCE_READINESS=NOT_ESTABLISHED.",
+    "sar-executor enforces MAX_CONCURRENT_SOURCE_PRODUCTS == 1 and rejects 2."
+  ],
+  "c2_executed": false,
+  "final_status": "AWAITING_C2_APPROVAL",
+  "gates": {
+    "G10_scientific_parity": "NOT_EXECUTED",
+    "G11_sparse_artifact_parity": "NOT_EXECUTED",
+    "G12_checkpoint_resume": "NOT_EXECUTED",
+    "G13_failure_isolation": "NOT_EXECUTED",
+    "G14_resource_safety": "NOT_EXECUTED",
+    "G15_deterministic_replay": "NOT_EXECUTED",
+    "G16_measured_throughput": "NOT_EXECUTED",
+    "G17_frozen_research_unchanged": "PASS",
+    "G18_no_c3_c4_execution": "PASS",
+    "G1_frozen_input_integrity": "PASS",
+    "G2_explicit_c2_authorization": "FAIL",
+    "G3_validated_memory_admission": "FAIL",
+    "G4_validated_disk_admission": "FAIL",
+    "G5_global_worker_limits": "NOT_EXECUTED",
+    "G6_product_ownership_isolation": "NOT_EXECUTED",
+    "G7_source_identity_integrity": "NOT_EXECUTED",
+    "G8_support_cache_isolation": "NOT_EXECUTED",
+    "G9_shared_sparse_budget_integrity": "NOT_EXECUTED"
+  },
+  "inherited_c1_limitations": [
+    "Phase-level timing was not separately instrumented; product wall time is measured end-to-end.",
+    "Per-product peak RSS and peak temporary disk were not sampled individually; the benchmark reports the whole-run peak.",
+    "44d8fb33 scientific fields match the reference, but materialization_results.json differs in sparse selection metadata (169/170 files byte-identical).",
+    "Full interruption/resume was not exercised inside this benchmark; crash-recovery tests cover the evidence transaction.",
+    "Two-product RAM headroom is limited."
+  ],
+  "production_deployment_authorized": false,
+  "schema": "erlking-c2/validation/1",
+  "stage": "ERLKING_SAR_CONTROLLED_C2_VALIDATION_V1",
+  "tranche_a_executed": false,
+  "tranche_b_executed": false
+}

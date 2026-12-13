@@ -1,0 +1,161 @@
+{
+  "analysis_id": "RAILWAY_CORRECTED_OCV_POPULATION_V2_CONTINUATION",
+  "artifacts": {
+    "corrected_ocv_observations.csv": {
+      "bytes": 14456339,
+      "sha256": "420a3fdf754c83c1c5d3b27710036e83e5cea1be99f0322fb61773e32fe09819"
+    },
+    "corrected_p_observations.json": {
+      "bytes": 7609884,
+      "sha256": "4f79f311810d475ae7d53f1912423147c4ad88a4276539dcb405e7737a5a14a5"
+    },
+    "corrected_series_inventory.json": {
+      "bytes": 3897535,
+      "sha256": "264a040ee5701eb427b2a4eef3fe09475687cd57d4f23f7807c01c98bb1255a4"
+    },
+    "determinism_report.json": {
+      "bytes": 1301,
+      "sha256": "888e9ba50b3008328045c6fc116460f9ca70082db2cf020ac70b48c5ecdbbe58"
+    },
+    "execution_partitions.json": {
+      "bytes": 776037,
+      "sha256": "07c8bf250a68d2940c5a11db4f8adf8d7db53dd1747ca9f43f92b1465674d421"
+    },
+    "execution_progress.json": {
+      "bytes": 1089,
+      "sha256": "b16fa3608bad6b7fa080e6f43e341c3c48d9a07ae05e5116d13634fff5a04566"
+    },
+    "historical_comparison.json": {
+      "bytes": 9432688,
+      "sha256": "9e776d83de9fe2bc7793e71af7b0de017f941c30ce3729c5fb3520671acdb85a"
+    },
+    "input_inventory.json": {
+      "bytes": 9297,
+      "sha256": "231a83f959e7d32d844c115a69d87ac222c4f59e4e03d94b2653956ae7364689"
+    },
+    "population_contract.json": {
+      "bytes": 172420,
+      "sha256": "f0f1ac572a8864726979378d0ef979023e5356245c362f4b9a1e1cd6dd320322"
+    },
+    "population_coverage.json": {
+      "bytes": 13100072,
+      "sha256": "533ce858d2e085aa17296e82d2ddfaac641cdd8f7ce60004edee9f5260e656d2"
+    },
+    "product_execution_plan.json": {
+      "bytes": 1517100,
+      "sha256": "919f3767b3a7c55ece2b5e09a45f686ab4bc851507bf15bde298dcbd1e351f55"
+    },
+    "report.md": {
+      "bytes": 5798,
+      "sha256": "70e258115796ed05a63250ee4a77b831369c924dde388f337f40ea84af300b09"
+    },
+    "scientific_validity.json": {
+      "bytes": 1587,
+      "sha256": "86e9f6aa9cd449e1954ddfe4595415f50aeed654911901f2a48b66458e0520ba"
+    },
+    "source_product_inventory.json": {
+      "bytes": 25526561,
+      "sha256": "6baff3062289dee6a6e80fd3b4b3e9a77a53a3ae55a43bfdc3cec70190030db5"
+    },
+    "sparse_evidence_budget.json": {
+      "bytes": 949,
+      "sha256": "c31232f20d76b89ffbf94b7800928d74b4b89f4a3b8f533cb24158950b2d3918"
+    },
+    "sparse_evidence_coverage.json": {
+      "bytes": 1199,
+      "sha256": "62c040fb016f70f60c4ff4d4ca6e6021066ef3bffc27f89305c76256715d0525"
+    }
+  },
+  "canonical_result_sha256": "4eee89e7d4db5e2d9247593c4586d6ca8f9ee185e0fef70b961f383aa2fd4d16",
+  "classification": {
+    "full_population": "EXECUTED_WITH_LIMITATIONS",
+    "physical_attribution": "NOT_ESTABLISHED",
+    "population_scope": "full frozen 238-bridge population",
+    "railway_s_scientifically_ready": false,
+    "s": "NOT_ASSESSABLE / REFERENCE_GEOMETRY_NOT_ESTABLISHED",
+    "source": "original complex Sentinel-1 SLC, product-pinned",
+    "sparse_evidence": "BEST_EFFORT / no fresh artifacts retained"
+  },
+  "counts": {
+    "assets": 238,
+    "attempted_products": 2380,
+    "corrected_observations": 12330,
+    "corrected_ocv": 1827,
+    "failed_products": 1221,
+    "frozen_observations": 25887,
+    "full_population_accounted": true,
+    "materialized_products": 1159,
+    "not_attempted_by_materializer_observations": 0,
+    "p_assessable_observations": 0,
+    "p_series": 0,
+    "source_products": 2380,
+    "sparse_evidence_artifacts": 0,
+    "sparse_evidence_committed_bytes": 0,
+    "tranche_products": 2380,
+    "unavailable_observations": 13514,
+    "unresolved_inventory_records": 43
+  },
+  "created": "2026-12-08",
+  "deterministic_artifact_hashes": {
+    "corrected_ocv_observations.csv": "420a3fdf754c83c1c5d3b27710036e83e5cea1be99f0322fb61773e32fe09819",
+    "corrected_p_observations.json": "4f79f311810d475ae7d53f1912423147c4ad88a4276539dcb405e7737a5a14a5"
+  },
+  "figures": {},
+  "final_status": "DONE_CORRECTED_POPULATION_WITH_LIMITATIONS",
+  "input_hashes": {
+    "blocked_v2": {
+      "canonical_result_sha256": "f1929b1a2dab76076d1225d309773a9b705a60778e9b77110a704761925c50f6"
+    },
+    "claims": {
+      "canonical_result_sha256": "196db3bb58a179426ecc3382c5e10db0faf0d7c1d493c0bd09699c8d71d69d5b"
+    },
+    "engine": {
+      "canonical_result_sha256": "c75b8f7f0b9783b02f277c9aa384343b40f44512a1421d96ec0e873393d12814"
+    },
+    "lifecycle": {
+      "canonical_result_sha256": "f62aa3a6bd4244f13d27f95e82d228a5354e0bf9dc301a45a79114ac3d9965e9"
+    },
+    "morphology_audit": {
+      "canonical_result_sha256": "d5d958fcc6242c684774fd765242736c523c06a1ac6c50c1e632d50056e60290"
+    },
+    "paper2": {
+      "canonical_result_sha256": "f712b05971390f5cbb99dc5eab20ce6b05413b848f4b2851adead358f178011d"
+    },
+    "pinned": {
+      "canonical_result_sha256": "729a38f7d46f7f65b9daaae54c6cd27a61c192081fb1dd6b0204b363e3ee0740"
+    },
+    "population": {
+      "canonical_result_sha256": "55fe8e363477757a3e8747941805b39fc36c66e7742a6f20715df72cc32573c5"
+    },
+    "real_slc_batch": {
+      "canonical_result_sha256": "40cef0682f0684db4f8ef185ef39836638fb6d75afbefa7e333215cce4bbbffa"
+    },
+    "s_param": {
+      "canonical_result_sha256": "5fce1136eaa807a82a2b442295e0b3041e289bb6eea400eb82948ab3640fa8b7"
+    },
+    "sparse": {
+      "canonical_result_sha256": "3edcd02ffcd2e29a7abe2c29834ad5041c3bd9f2d0fb953a1a466377826ab2db"
+    }
+  },
+  "manifest_sha256": "4eee89e7d4db5e2d9247593c4586d6ca8f9ee185e0fef70b961f383aa2fd4d16",
+  "schema": "railway-corrected-ocv-population-v2-continuation/manifest/1",
+  "validation_status": "PASS",
+  "volatile_artifacts_excluded_from_canonical": {
+    "performance_report.json": {
+      "bytes": 741343,
+      "sha256": "6240fda38dd49f61c88b63f20b019bd89924e7fd971c2be3f93df36ea00ee566"
+    },
+    "private_artifact_manifest.json": {
+      "bytes": 1089,
+      "sha256": "0752aec87e53981cdb4136499af497f5d3e32784a3312be61559028ef010715b"
+    },
+    "resource_preflight.json": {
+      "bytes": 1971,
+      "sha256": "388a43f9f1adfd3f3a38f4a3302b84568c0c790a560cc1bd80e305aaf66f6923"
+    },
+    "validation.json": {
+      "bytes": 11069,
+      "sha256": "85c963f131f06c5c2ae0eedcb9019dac594baa5c673de44e11706feccfd4fc05"
+    }
+  }
+}

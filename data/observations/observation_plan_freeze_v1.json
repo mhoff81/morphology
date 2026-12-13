@@ -1,0 +1,58 @@
+{
+  "canonical_plan_sha256": "b15fdfdcc9f2d3a34f2506787b2bc0b29069cebc269d4aafa9540f698ab19f41",
+  "canonical_result_sha256": "d1ae3c1db6677a9f074931adbf49fb76f7768ad7a02cbed6bf01c064f8d03d46",
+  "contract_refs": {
+    "multi_burst": "paper3-burst-selection-multi-burst@1.0.0",
+    "paper2_processing": "paper3-paper2-echo-mask-processing@1.0.0",
+    "temporal_window": "paper3-temporal-window@1.0.0",
+    "track_selection": "paper3-track-selection@1.0.0"
+  },
+  "counts": {
+    "acquisitions": 25887,
+    "ambiguous_acquisitions": 0,
+    "assets": 238,
+    "bursts": 29682,
+    "multi_burst_acquisitions": 3838,
+    "no_intersecting_acquisitions": 43,
+    "single_burst_acquisitions": 22006
+  },
+  "created_at": "2026-11-23T16:05:12Z",
+  "max_acquisitions_per_asset": 0,
+  "measurement_metric_contract": {
+    "contract_canonical_sha256": "00de4e5a7a5dc67666617f1efac5a1e6506fc2ecf47b4d2d9bdf1b4de7f78983",
+    "contract_id": "paper2-observability-core-vector-measurement-metrics",
+    "contract_version": "1.0.1",
+    "reference_mode": "neighbour",
+    "source_revision": "e2cd93d5fe4922c175f4215933125b8bc8d9c8f8",
+    "source_revision_date": "2026-11-08T06:33:37Z",
+    "status": "VERIFIED"
+  },
+  "n_rows": 25887,
+  "observation_inventory_sha256": "d930279c64e86493309142f7d96db888c0f25ee14518bf8547997f3aecdf1749",
+  "pilot_selection": null,
+  "plan_artifact": "observation_plan_v1.csv",
+  "plan_sha256": "b11b76a6e91e7227f4d184c9dd6d0973de0bb67fd04790abd3fc9cb1871dc1fa",
+  "plan_type": "FULL",
+  "sample_asset_count": 238,
+  "sample_class_counts": {
+    "ARCH": 50,
+    "BEAM": 16,
+    "BOX_GIRDER": 22,
+    "FRAME": 50,
+    "PLATE_GIRDER": 50,
+    "TRUSS": 50
+  },
+  "sample_freeze_sha256": "3c13b539f47c0e2cd03c07351247b927e8f47d2e8534ff32b5a17cd363926be7",
+  "schema": "paper3-echo-observation-plan-freeze/1",
+  "status": "FROZEN",
+  "study_id": "paper3-morphology-study-v1",
+  "temporal_window": {
+    "contract": "paper3-temporal-window@1.0.0",
+    "duration_months": 24,
+    "end": "2026-06-30T23:59:59Z",
+    "start": "2024-07-01T00:00:00Z",
+    "status": "FROZEN_FOR_PILOT",
+    "window_id": "TW24-2024-07-01_2026-06-30"
+  },
+  "track_inventory_sha256": "20281ecf32ea1bb7b5f95b7af15b1ab441e4f3aa483879c49a08b715c59b8c44"
+}

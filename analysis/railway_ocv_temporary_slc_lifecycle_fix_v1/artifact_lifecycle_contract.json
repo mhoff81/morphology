@@ -1,0 +1,170 @@
+{
+  "authorized_temp_root": "/home/projects/railway_ocv_corrected_temp_v1",
+  "classifications": [
+    {
+      "class": "DURABLE_SCIENTIFIC_ARTIFACT",
+      "cleanup_eligible": false,
+      "consumers": [
+        "all"
+      ],
+      "integrity": "sha256 identity required",
+      "lifetime": "permanent",
+      "location": "frozen evidence metadata",
+      "owner": "frozen stage",
+      "retention_policy": "never delete",
+      "type": "SOURCE_REFERENCE"
+    },
+    {
+      "class": "REUSABLE_CACHE",
+      "cleanup_eligible": false,
+      "consumers": [
+        "bounded real-SLC jobs"
+      ],
+      "integrity": "sha256 verified on reuse",
+      "lifetime": "permanent immutable",
+      "location": "/home/projects/railway_ocv_end_to_end_private_v1/independent_cache",
+      "owner": "end-to-end SLC validation stage",
+      "retention_policy": "never delete; read-only reuse",
+      "type": "VERIFIED_SOURCE_CACHE"
+    },
+    {
+      "class": "TEMPORARY",
+      "cleanup_eligible": true,
+      "consumers": [
+        "all asset/acquisition consumers of the product"
+      ],
+      "integrity": "source identity + staged sha256",
+      "lifetime": "from acquisition to durable commit + release",
+      "location": "/home/projects/railway_ocv_corrected_temp_v1/staging/<source_product_id>",
+      "owner": "this stage, per-product ownership record",
+      "retention_policy": "delete only after durable commit, verification and zero consumers",
+      "type": "TEMPORARY_SLC_PRODUCT"
+    },
+    {
+      "class": "TEMPORARY",
+      "cleanup_eligible": true,
+      "consumers": [
+        "one consumer"
+      ],
+      "integrity": "staged sha256 recorded",
+      "lifetime": "until durable consumer output verified",
+      "location": "/home/projects/railway_ocv_corrected_temp_v1/staging/<product>/consumers",
+      "owner": "this stage, per-product ownership record",
+      "retention_policy": "released with product staging",
+      "type": "TEMPORARY_SLC_WINDOW"
+    },
+    {
+      "class": "TEMPORARY",
+      "cleanup_eligible": true,
+      "consumers": [
+        "support construction"
+      ],
+      "integrity": "annotation sha256",
+      "lifetime": "until durable consumer output verified",
+      "location": "staged with product evidence",
+      "owner": "frozen source identity",
+      "retention_policy": "released with product staging",
+      "type": "ACQUISITION_ANNOTATION"
+    },
+    {
+      "class": "DURABLE_SCIENTIFIC_ARTIFACT",
+      "cleanup_eligible": false,
+      "consumers": [
+        "mask and OCV computation"
+      ],
+      "integrity": "support sha256",
+      "lifetime": "permanent",
+      "location": "frozen evidence / durable output",
+      "owner": "frozen stage",
+      "retention_policy": "never delete",
+      "type": "PROJECTED_SUPPORT"
+    },
+    {
+      "class": "DURABLE_SCIENTIFIC_ARTIFACT",
+      "cleanup_eligible": false,
+      "consumers": [
+        "OCV and P"
+      ],
+      "integrity": "mask sha256",
+      "lifetime": "permanent",
+      "location": "frozen evidence / durable output",
+      "owner": "frozen stage",
+      "retention_policy": "never delete",
+      "type": "QUALIFIED_ECHO_MASK"
+    },
+    {
+      "class": "DURABLE_SCIENTIFIC_ARTIFACT",
+      "cleanup_eligible": false,
+      "consumers": [
+        "scientific regression",
+        "P"
+      ],
+      "integrity": "output sha256 + checkpoint",
+      "lifetime": "permanent",
+      "location": "durable per-job output",
+      "owner": "this stage (copy of frozen validated values)",
+      "retention_policy": "never delete",
+      "type": "OCV_OBSERVATION"
+    },
+    {
+      "class": "DURABLE_SCIENTIFIC_ARTIFACT",
+      "cleanup_eligible": false,
+      "consumers": [
+        "P computation"
+      ],
+      "integrity": "series identity",
+      "lifetime": "permanent",
+      "location": "durable compatible mask set",
+      "owner": "frozen stage",
+      "retention_policy": "never delete; P needs masks not raw SLC",
+      "type": "PERSISTENCE_INPUT"
+    },
+    {
+      "class": "DURABLE_SCIENTIFIC_ARTIFACT",
+      "cleanup_eligible": false,
+      "consumers": [
+        "analysis"
+      ],
+      "integrity": "series sha256",
+      "lifetime": "permanent",
+      "location": "durable output",
+      "owner": "frozen Go engine",
+      "retention_policy": "never delete",
+      "type": "PERSISTENCE_RESULT"
+    },
+    {
+      "class": "DURABLE_SCIENTIFIC_ARTIFACT",
+      "cleanup_eligible": false,
+      "consumers": [
+        "resume"
+      ],
+      "integrity": "sealed sha256",
+      "lifetime": "until product cleanup sealed and recorded",
+      "location": "/home/projects/railway_ocv_corrected_temp_v1/checkpoints",
+      "owner": "this stage",
+      "retention_policy": "retain sealed records; small",
+      "type": "CHECKPOINT"
+    },
+    {
+      "class": "DURABLE_SCIENTIFIC_ARTIFACT",
+      "cleanup_eligible": false,
+      "consumers": [
+        "audit"
+      ],
+      "integrity": "sha256",
+      "lifetime": "permanent",
+      "location": "stage provenance/ and private manifest",
+      "owner": "this stage",
+      "retention_policy": "never delete",
+      "type": "PROVENANCE_RECORD"
+    }
+  ],
+  "never_delete": [
+    "VERIFIED_SOURCE_CACHE",
+    "FROZEN_HISTORICAL_ARTIFACT",
+    "DURABLE_SCIENTIFIC_ARTIFACT"
+  ],
+  "schema": "railway-ocv-temporary-slc-lifecycle-fix/artifact-lifecycle-contract/1",
+  "stage_id": "RAILWAY_OCV_TEMPORARY_SLC_LIFECYCLE_FIX_V1",
+  "temp_root_isolated": true
+}

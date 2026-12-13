@@ -1,0 +1,32 @@
+{
+  "observations_per_hour_3": 1298.3,
+  "observations_per_hour_8": 1398.8,
+  "peak_rss_delta_bytes": -1801285632,
+  "peak_rss_delta_percent": -35.7,
+  "products_per_hour_3": 49.62,
+  "products_per_hour_8": 53.46,
+  "result": "MEASURED",
+  "scaling_model": {
+    "compute_equivalent_seconds": 300.2,
+    "compute_share_at_3workers_percent": 11.5,
+    "compute_share_at_8workers_percent": 4.6,
+    "formula": "T = S + C/k",
+    "interpretation": "Small 8->3 slowdown indicates observation compute is not the dominant serial cost; retrieval/IO and per-burst work dominate.",
+    "serial_equivalent_seconds": 770.6
+  },
+  "schema": "erlking-compute-scaling/comparison/1",
+  "stage": "ERLKING_SAR_COMPUTE_WORKER_SCALING_V1",
+  "throughput_regression_percent": 7.7,
+  "wall_delta_percent": 7.7,
+  "wall_delta_seconds": 62.5,
+  "workers_3": {
+    "compute_peak_active": 3,
+    "peak_process_tree_rss_bytes": 3237478400,
+    "wall_seconds": 870.682
+  },
+  "workers_8": {
+    "compute_peak_active": 8,
+    "peak_process_tree_rss_bytes": 5038764032,
+    "wall_seconds": 808.146
+  }
+}

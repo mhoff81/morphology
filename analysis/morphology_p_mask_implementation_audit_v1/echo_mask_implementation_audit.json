@@ -1,0 +1,55 @@
+{
+  "audit_id": "MORPHOLOGY_P_MASK_IMPLEMENTATION_AUDIT_V1",
+  "classification": {
+    "mask_generation_identity": "NOT_INDEPENDENTLY_REPRODUCED",
+    "mask_serialization_check": "FILENAME_REFERENCE_ONLY",
+    "physical_support_attribution": "INVALIDATED_FOR_REUSED_SUPPORTS",
+    "reused_supports": "INVALIDATED",
+    "single_acquisition_supports": "VALIDATED"
+  },
+  "code_path": {
+    "builder": "observability-platform/internal/evidence/ocv/profile/peakmedian.go:BuildMask",
+    "candidate_selection": "profile/builder.go:candidateGrid",
+    "component_retention": "profile/components.go:labelComponents",
+    "mask_hash": "profile/canonical.go:ComputeCanonicalSHA256",
+    "support_gate": "observability-platform/internal/evidence/ocv/application/mask.go:BuildMask",
+    "support_scan": "profile/builder.go:scanSupport"
+  },
+  "counts": {
+    "available_ocv_observations": 6832,
+    "available_on_multi_annotation_supports": 3562,
+    "available_with_annotation_mismatch": 3476,
+    "mask_bearing_observations": 16772,
+    "mask_hash_check_note": "The mask file name is the observed SHA-256; the canonical mask hash was not recomputed in this audit.",
+    "mask_hash_checked": 16772,
+    "mask_hash_matches": 16772,
+    "mask_status": {
+      "AVAILABLE": 6832,
+      "INCOMPLETE_MEASUREMENT_SUPPORT": 2902,
+      "NO_QUALIFIED_ECHO": 7038
+    },
+    "p_observations": 3558,
+    "p_with_annotation_mismatch": 3473
+  },
+  "created": "2026-12-07",
+  "note": "Mask correctness is not inferred from A. The physical invalidity comes from support reuse, not from the mask serialization.",
+  "schema": "morphology-p-mask-implementation-audit-echo-mask-implementation-audit/1",
+  "support_dependency": {
+    "reason": "The support scan supplies the reference median, peak and candidate cells; the qualified mask is a subset of the support.",
+    "support_affects_A_D_F_S_gamma2": true,
+    "support_affects_P": true,
+    "support_defines_candidate_domain": true,
+    "support_defines_reference_cells": true
+  },
+  "verified_properties": {
+    "complex_sar_input": "per-acquisition complex window",
+    "echo_cell_selection": "8-connected retained components with minimum size",
+    "mask_coordinate_reference": "window-local radar line/sample",
+    "mask_dimensions": "equal to complex window dimensions",
+    "mask_serialization": "OCVEchoMaskV2 canonical JSON + SHA-256",
+    "measurement_support": "required; rejected when incomplete",
+    "missingness": "NO_QUALIFIED_ECHO / INCOMPLETE_MEASUREMENT_SUPPORT typed statuses",
+    "qualification_thresholds": "max(OCVPeakFraction * peak, OCVMedianMultiplier * median)",
+    "reference_population": "support cells (not a separate background ring)"
+  }
+}

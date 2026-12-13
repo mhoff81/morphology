@@ -1,0 +1,127 @@
+{
+  "analysis_id": "RAILWAY_SLC_MAX_PRODUCT_CAPACITY_VALIDATION_V1",
+  "artifacts": {
+    "backpressure_validation.json": {
+      "bytes": 522,
+      "sha256": "c5586ee4412fdacb1732b4e7378cdda93e410206fd44e9fe442480aeb02b6b4b"
+    },
+    "capacity_decision.json": {
+      "bytes": 1122,
+      "sha256": "ee71cf39e3eaa2498985d5b7cae3325efd09626d930e010a0a6e331e15bfda90"
+    },
+    "cleanup_validation.json": {
+      "bytes": 591,
+      "sha256": "dcaa6d8e0e6d544d11f1dcc30302c941d278a0f8a51810d4daa40e16bb92367d"
+    },
+    "determinism_report.json": {
+      "bytes": 542,
+      "sha256": "bca0bd4836f9fd6361f0203f209d077bd2f4636ba80a035f7b3fc51c28b84f8d"
+    },
+    "input_inventory.json": {
+      "bytes": 4145,
+      "sha256": "15cdfd17b3b9a91a61ced1fc55e8481d5629916892e7e24f4a2fe11a0bd68791"
+    },
+    "ownership_validation.json": {
+      "bytes": 886,
+      "sha256": "778fbf115ec32b1aa226e4bf1b758caacb43eebfcad23b64070f8613a8193db7"
+    },
+    "peak_memory_measurements.json": {
+      "bytes": 574,
+      "sha256": "78dd72022ead328bf70707b358ca6fda6c86cc34b0853629f203ef0c248fbd11"
+    },
+    "peak_storage_measurements.json": {
+      "bytes": 505,
+      "sha256": "aad6c07a25b2859fd4ed561716d0107d68792d25e4aa1240318036bf74452b21"
+    },
+    "product_consumer_inventory.json": {
+      "bytes": 22806,
+      "sha256": "d2c55fbd155ba8e154c72516c35acb139e7bdfa7a42dda2e5f149083a3c432d8"
+    },
+    "product_selection.json": {
+      "bytes": 3626,
+      "sha256": "b5d02e248731c3fb4c537355ce9a600e4d8cf3397b98a29b46937f3805c66cb3"
+    },
+    "report.md": {
+      "bytes": 5068,
+      "sha256": "3fa5db46c7e1e9bfc464d75485bd4dd73eb81fe034ac2ce2b4f4118678223627"
+    },
+    "resume_validation.json": {
+      "bytes": 491,
+      "sha256": "16b38998ca664fafb25e37d94723ea76d66ac795927cf6e2f73f8f278c82cc5d"
+    },
+    "scientific_regression.json": {
+      "bytes": 10062,
+      "sha256": "b77aa26f6b06ad371ef5609f42c33a936f88210b9004f92da7bc1b47fb9b575f"
+    },
+    "v2_continuation_readiness.json": {
+      "bytes": 901,
+      "sha256": "b3bfe39dce5bcb2e649901428f49117ead7ef61b77df4df5f9404f6f51f8b0ef"
+    }
+  },
+  "canonical_result_sha256": "86f537de6f40a21fbc7351a7e187298073a2fdfcf2e1a5bb6fe26993f72ff0a8",
+  "classification": {
+    "capacity": "MAX_PRODUCT_VALIDATED_WITH_LIMITS",
+    "readiness": "NOT_READY",
+    "s": "NOT_ASSESSABLE / REFERENCE_GEOMETRY_NOT_ESTABLISHED",
+    "scientific": "fresh materialization blocked by source-identity ambiguity; corrected S contract not established",
+    "source": "original Sentinel-1 SLC measurement components"
+  },
+  "counts": {
+    "consumers": 27,
+    "payload_verified_bytes": 4306916456,
+    "peak_local_storage_bytes": 4374025320,
+    "selected_product_bytes": 4306916456
+  },
+  "created": "2026-12-08",
+  "figures": {
+    "fig01_payload_capacity": {
+      "bytes": 17803,
+      "name": "fig01_payload_capacity.png",
+      "sha256": "455fb0eb4bc9aaab0e5ed547e1f6825f97927669dbe976a2379b9bd3973739bb"
+    },
+    "fig02_measurement_sizes": {
+      "bytes": 21263,
+      "name": "fig02_measurement_sizes.png",
+      "sha256": "725efb8bb90c77b66ff177728695aa3b65390bc848c562262ef5fadd3cdf4176"
+    },
+    "fig03_consumer_status": {
+      "bytes": 27428,
+      "name": "fig03_consumer_status.png",
+      "sha256": "14ac9a8accfea857d26c7732b9a1d530c259913ac682b4994c38a05915a17f78"
+    },
+    "fig04_preflight": {
+      "bytes": 12612,
+      "name": "fig04_preflight.png",
+      "sha256": "84ea711ff3f39383450b7fd120d6fba9f968d31713a5a475c414b8f341a39cf0"
+    }
+  },
+  "final_status": "BLOCKED_SOURCE_ACCESS",
+  "input_hashes": {
+    "blocked_v2": "f1929b1a2dab76076d1225d309773a9b705a60778e9b77110a704761925c50f6",
+    "claim_boundary": "196db3bb58a179426ecc3382c5e10db0faf0d7c1d493c0bd09699c8d71d69d5b",
+    "end_to_end": "5b70941387ec03a25ecc358820cb4170a93b256d7eb0a404cace3426ad7d58c9",
+    "engine": "c75b8f7f0b9783b02f277c9aa384343b40f44512a1421d96ec0e873393d12814",
+    "lifecycle": "f62aa3a6bd4244f13d27f95e82d228a5354e0bf9dc301a45a79114ac3d9965e9",
+    "morphology_audit": "d5d958fcc6242c684774fd765242736c523c06a1ac6c50c1e632d50056e60290",
+    "paper2": "f712b05971390f5cbb99dc5eab20ce6b05413b848f4b2851adead358f178011d",
+    "population": "55fe8e363477757a3e8747941805b39fc36c66e7742a6f20715df72cc32573c5",
+    "s_param": "5fce1136eaa807a82a2b442295e0b3041e289bb6eea400eb82948ab3640fa8b7"
+  },
+  "manifest_sha256": "86f537de6f40a21fbc7351a7e187298073a2fdfcf2e1a5bb6fe26993f72ff0a8",
+  "schema": "railway-slc-max-product-capacity/manifest/1",
+  "validation_status": "PASS",
+  "volatile_artifacts_excluded_from_canonical": {
+    "performance_report.json": {
+      "bytes": 3767,
+      "sha256": "7ac84fcc00924b99c12805f0529132fe5a902b22ea461fbbb826f3f7e2c2a6b3"
+    },
+    "resource_preflight.json": {
+      "bytes": 1340,
+      "sha256": "0391e846e8fae33f14ce1fa2f1afab89324b4d4f92d5b0fc9065977836a26376"
+    },
+    "validation.json": {
+      "bytes": 6478,
+      "sha256": "cfbb71f8a972e90981bbc563e1b058667a5387119052acb55b365afff0e2cf26"
+    }
+  }
+}

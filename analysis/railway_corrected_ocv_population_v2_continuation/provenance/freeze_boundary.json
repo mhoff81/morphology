@@ -1,0 +1,122 @@
+{
+  "automatic_commits": false,
+  "frozen_hashes_after": {
+    "blocked_v2": "f1929b1a2dab76076d1225d309773a9b705a60778e9b77110a704761925c50f6",
+    "claims": "196db3bb58a179426ecc3382c5e10db0faf0d7c1d493c0bd09699c8d71d69d5b",
+    "engine": "c75b8f7f0b9783b02f277c9aa384343b40f44512a1421d96ec0e873393d12814",
+    "lifecycle": "f62aa3a6bd4244f13d27f95e82d228a5354e0bf9dc301a45a79114ac3d9965e9",
+    "morphology_audit": "d5d958fcc6242c684774fd765242736c523c06a1ac6c50c1e632d50056e60290",
+    "paper2": "f712b05971390f5cbb99dc5eab20ce6b05413b848f4b2851adead358f178011d",
+    "pinned": "729a38f7d46f7f65b9daaae54c6cd27a61c192081fb1dd6b0204b363e3ee0740",
+    "population": "55fe8e363477757a3e8747941805b39fc36c66e7742a6f20715df72cc32573c5",
+    "s_param": "5fce1136eaa807a82a2b442295e0b3041e289bb6eea400eb82948ab3640fa8b7",
+    "sparse": "3edcd02ffcd2e29a7abe2c29834ad5041c3bd9f2d0fb953a1a466377826ab2db"
+  },
+  "frozen_hashes_before": {
+    "blocked_v2": "f1929b1a2dab76076d1225d309773a9b705a60778e9b77110a704761925c50f6",
+    "claims": "196db3bb58a179426ecc3382c5e10db0faf0d7c1d493c0bd09699c8d71d69d5b",
+    "engine": "c75b8f7f0b9783b02f277c9aa384343b40f44512a1421d96ec0e873393d12814",
+    "lifecycle": "f62aa3a6bd4244f13d27f95e82d228a5354e0bf9dc301a45a79114ac3d9965e9",
+    "morphology_audit": "d5d958fcc6242c684774fd765242736c523c06a1ac6c50c1e632d50056e60290",
+    "paper2": "f712b05971390f5cbb99dc5eab20ce6b05413b848f4b2851adead358f178011d",
+    "pinned": "729a38f7d46f7f65b9daaae54c6cd27a61c192081fb1dd6b0204b363e3ee0740",
+    "population": "55fe8e363477757a3e8747941805b39fc36c66e7742a6f20715df72cc32573c5",
+    "s_param": "5fce1136eaa807a82a2b442295e0b3041e289bb6eea400eb82948ab3640fa8b7",
+    "sparse": "3edcd02ffcd2e29a7abe2c29834ad5041c3bd9f2d0fb953a1a466377826ab2db"
+  },
+  "git_diff_check": {
+    "erlking_mvp": {
+      "output": "",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    "observability_platform": {
+      "output": "",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    "research_morphology": {
+      "output": "",
+      "returncode": 0,
+      "status": "PASS"
+    }
+  },
+  "input_integrity": "PASS",
+  "not_modified": [
+    "data/21_corrected_ocv_population",
+    "historical Paper 3",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R5.1",
+    "paper2_ocv_formula_reference_v1",
+    "morphology_p_mask_implementation_audit_v1",
+    "railway_ocv_corrected_parallel_engine_v1",
+    "railway_s_reference_parameterization_v1",
+    "railway_ocv_temporary_slc_lifecycle_fix_v1",
+    "railway_slc_product_pinned_source_resolution_v1",
+    "railway_s_sparse_intensity_evidence_v1",
+    "railway_corrected_ocv_population_v2",
+    "ocv_physical_attribution_claim_boundary_v1"
+  ],
+  "registration": {
+    "additive_only": true,
+    "mechanism": "/home/projects/erlking_mvp/paper3/scripts/_ocv_reproducibility.py",
+    "unknown_directories_fail_closed": true
+  },
+  "repo_revisions": {
+    "erlking_mvp": {
+      "head": "32e53901164b598a75791eaba9a2e60469473a18",
+      "modified_paths": [
+        "paper3/scripts/24_corrected_ocv_population.py",
+        "paper3/scripts/26_full_population_driver.py",
+        "paper3/scripts/_corrected_ocv_population.py",
+        "paper3/scripts/_ocv_reproducibility.py",
+        "paper3/scripts/_research_paths.py",
+        "paper3/tools/go/cmd/paper3realslc/main.go",
+        "tests/test_paper3_multichannel_validation.py",
+        "tests/test_paper3_analysis_freeze_boundary.py",
+        "tests/test_paper3_corrected_ocv_population.py"
+      ],
+      "working_tree_clean": false,
+      "working_tree_diff_sha256": "14529ea41b32796d44d292a4e8ee98e6b26d5beaa1eb3a9d2b7a5bebc059db2c"
+    },
+    "observability_platform": {
+      "head": "548d4ccdb83791f67e32ce2aa03547163d1d5a16",
+      "modified_paths": [
+        "adapters/sentinel/cdse_catalogue.go",
+        "internal/api/service/errors_map.go",
+        "internal/evidence/ocv/application/descriptor.go",
+        "internal/evidence/ocv/application/descriptor_artifact.go",
+        "internal/evidence/ocv/application/identity.go",
+        "internal/evidence/ocv/application/mask.go",
+        "internal/evidence/ocv/application/pipeline_test.go",
+        "internal/evidence/ocv/application/support.go",
+        "internal/evidence/ocv/profile/canonical.go",
+        "internal/evidence/ocv/projected/project.go",
+        "internal/execution/errors.go",
+        "internal/execution/retry.go",
+        "internal/registeredcell/select.go",
+        "internal/worker/executors/ocvv2_common.go",
+        "internal/worker/executors/ocvv2_mask.go",
+        "adapters/sentinel/pinned_catalogue_test.go",
+        "internal/evidence/ocv/application/support_context_test.go",
+        "internal/evidence/ocv/application/support_provenance.go",
+        "internal/registeredcell/hardening_test.go",
+        "internal/worker/executors/ocvv2_hardening_test.go"
+      ],
+      "working_tree_clean": false,
+      "working_tree_diff_sha256": "dbb68ccc3c40a43f2943476e41f54e1e0b398ade766430256e9b73cf3984886e"
+    },
+    "research_morphology": {
+      "head": "b4c296f2144891e5957c9f9fa29666d565ef60b4",
+      "modified_paths": [],
+      "working_tree_clean": true,
+      "working_tree_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "schema": "railway-corrected-ocv-population-v2-continuation/freeze-boundary/1",
+  "stage_id": "RAILWAY_CORRECTED_OCV_POPULATION_V2_CONTINUATION"
+}

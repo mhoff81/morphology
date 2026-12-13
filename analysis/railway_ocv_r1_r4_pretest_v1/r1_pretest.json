@@ -1,0 +1,87 @@
+{
+  "checks": {
+    "assessability_implies_mask_or_no_echo": false,
+    "assets_238": true,
+    "coverage_dimensions_not_collapsed": true,
+    "eligible_denominator_25887": true,
+    "no_qualified_echo_not_technical_failure": true,
+    "processing_pending_not_missing": true
+  },
+  "compatibility_findings": [
+    {
+      "count": 2586,
+      "finding": "SUPPORT_ACCEPTED_WITH_MASK_NOT_ATTEMPTED",
+      "mask_statuses": {
+        "NOT_ATTEMPTED": 2586
+      },
+      "required_change": "R1 must treat mask_status NOT_ATTEMPTED as not assessable/eligibility, not as a qualified or scientifically missing echo."
+    }
+  ],
+  "counts": {
+    "COMPLETED_INCOMPLETE_SUPPORT": 1079,
+    "COMPLETED_NOT_ASSESSABLE": 3222,
+    "COMPLETED_NO_QUALIFIED_ECHO": 1003,
+    "COMPLETED_TERMINAL_FAILURE": 1110,
+    "COMPLETED_VALID": 947,
+    "PROCESSING_PENDING": 18483,
+    "SOURCE_UNRESOLVED": 43
+  },
+  "coverage_dimensions": {
+    "OCV_OBSERVABILITY": {
+      "definition": "computed corrected OCV observations / completed observations",
+      "denominator": 7404,
+      "numerator": 947
+    },
+    "PROCESSING_COMPLETENESS": {
+      "definition": "snapshot terminal observations / frozen observations",
+      "denominator": 25887,
+      "numerator": 7404
+    },
+    "SAR_COVERAGE": {
+      "definition": "frozen observation records with a bound source product and channel",
+      "denominator": 25887,
+      "numerator": 25844
+    },
+    "SOURCE_AVAILABILITY": {
+      "definition": "sealed materialized or terminal-failure source products",
+      "denominator": 25887,
+      "numerator": 7404
+    }
+  },
+  "denominators": {
+    "completed_terminal_failure_observations": 1110,
+    "frozen_eligible_observations": 25887,
+    "incomplete_support_observations": 1079,
+    "ocv_computed_observations": 947,
+    "processing_pending_observations": 18483,
+    "qualified_mask_available_observations": 947,
+    "snapshot_completed_observations": 7404,
+    "snapshot_scientific_observations": 6251,
+    "source_unresolved_observations": 43,
+    "support_accepted_observations": 4536
+  },
+  "diagnostic_only": true,
+  "r1_contract": "/home/projects/research/morphology/analysis/r1_observability_coverage_v1/metric_contract.json",
+  "r1_functional_test_status": "PASS",
+  "schema": "railway-ocv-r1-r4-pretest-v1/r1-pretest/1",
+  "stage_id": "RAILWAY_OCV_R1_R4_PRETEST_V1",
+  "status": "READY_WITH_COMPATIBILITY_CHANGES",
+  "test_case_note": "No fully processed asset exists in the partial snapshot; T01 is the synthetic fully processed fixture.",
+  "test_cases": {
+    "fully_processed_asset": null,
+    "incomplete_support_asset": "study-bridge:099c65f6cdb347ae5ea96882",
+    "no_qualified_echo_asset": "study-bridge:0034b0309f6eecf58b7067f2",
+    "partially_processed_asset": "study-bridge:0034b0309f6eecf58b7067f2",
+    "processing_pending_asset": "study-bridge:0034b0309f6eecf58b7067f2",
+    "terminal_source_failure_asset": "study-bridge:0034b0309f6eecf58b7067f2",
+    "unresolved_source_identity_asset": "study-bridge:6f221005f3ac9cddfea49ddf"
+  },
+  "test_cases_synthetic": {
+    "T01": "completed valid observation",
+    "T03": "no qualified echo",
+    "T04": "incomplete support",
+    "T05": "terminal source failure",
+    "T06": "missing railway S",
+    "T07_T08": "P technically compatible / physically limited"
+  }
+}

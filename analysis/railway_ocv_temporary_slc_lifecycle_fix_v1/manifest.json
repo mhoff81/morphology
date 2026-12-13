@@ -1,0 +1,128 @@
+{
+  "analysis_id": "RAILWAY_OCV_TEMPORARY_SLC_LIFECYCLE_FIX_V1",
+  "artifacts": {
+    "artifact_lifecycle_contract.json": {
+      "bytes": 5431,
+      "sha256": "9c91086e31f1a8ba91cf741fb0c9dab4865702067a21431abdba786a1325ab4f"
+    },
+    "capacity_decision.json": {
+      "bytes": 910,
+      "sha256": "cdc857ce6aa3e8737b4c64a78de2c71f404ae2301add6a6cde91c5164bdd2c11"
+    },
+    "crash_recovery_contract.json": {
+      "bytes": 936,
+      "sha256": "5e56dd7195f8f01d921c1abcb00a55050e60ab2f4ebebd4f0b9d108fae844279"
+    },
+    "determinism_report.json": {
+      "bytes": 615,
+      "sha256": "5fdb6ac7c2977dc0e403b2ff6d91d8ab0c9856ae49fbee9fc69073be7b9d0044"
+    },
+    "failure_cleanup_contract.json": {
+      "bytes": 1687,
+      "sha256": "6dc303fc6ddfc0b9f4a9888d3afa15ff2bd87b8b4def95d110fa4e3a1eb15c50"
+    },
+    "historical_lifecycle_audit.json": {
+      "bytes": 5655,
+      "sha256": "cc1804510c1fd43bea0b1447a8cc1b244e3d2368c973dd74da8534f8e925a0be"
+    },
+    "input_inventory.json": {
+      "bytes": 4103,
+      "sha256": "5b0ce0717637dc2bb1f73b040070cfb70bb0265f19f65ab6251df43f728733d1"
+    },
+    "real_slc_validation.json": {
+      "bytes": 25325,
+      "sha256": "24e2afcdccb8f8b4efa8cf34521bf9aabc1ebe983394e1d3eadb367b310dbfbc"
+    },
+    "report.md": {
+      "bytes": 5449,
+      "sha256": "53479ec7f21c79f8bafcc33164c373fcd0693acc8d866cec58e7adfc3cc19e37"
+    },
+    "resource_model.json": {
+      "bytes": 1209,
+      "sha256": "e0ff540ac2cc7675c58e41f95f3117732b64e3d4e93b1f91bfbadae353f93990"
+    },
+    "scientific_regression.json": {
+      "bytes": 1169,
+      "sha256": "76729c5b5da090ecbf24ce78227969e0f79ff8831693b8249d54c7d0663acbd5"
+    },
+    "source_ownership_contract.json": {
+      "bytes": 1198,
+      "sha256": "abc17b4be8b87b693e37634a13a56f0abd7e59c4abda42c3b249d37777178c44"
+    },
+    "v2_continuation_readiness.json": {
+      "bytes": 1058,
+      "sha256": "2eb58f5b0eda5c65673c1fec49d61855bff191152c952c8285932583789e2c9d"
+    }
+  },
+  "canonical_result_sha256": "f62aa3a6bd4244f13d27f95e82d228a5354e0bf9dc301a45a79114ac3d9965e9",
+  "classification": {
+    "capacity": "SUFFICIENT_WITH_THROTTLING",
+    "lifecycle": "DURABLE_COMMIT_GATED_EVICTION",
+    "readiness": "READY_WITH_RESOURCE_LIMITS",
+    "s": "NOT_ASSESSABLE / REFERENCE_GEOMETRY_NOT_ESTABLISHED",
+    "scientific": "UNCHANGED"
+  },
+  "counts": {
+    "cleanup_tests": 18,
+    "peak_staged_bytes": 60053,
+    "products": 4,
+    "real_slc_jobs": 41
+  },
+  "created": "2026-12-08",
+  "figures": {
+    "fig01_workload_classes": {
+      "bytes": 25850,
+      "name": "fig01_workload_classes.png",
+      "sha256": "1c53b86c7a2d8ef57a2e296529ed917648ed9084273f7930d46fe3254fd89c4a"
+    },
+    "fig02_staged_bytes": {
+      "bytes": 19199,
+      "name": "fig02_staged_bytes.png",
+      "sha256": "f161c387693287677c4c2c5fe919004abff5f1724b23d45c2765e0c646704b30"
+    },
+    "fig03_peak_vs_documented": {
+      "bytes": 22690,
+      "name": "fig03_peak_vs_documented.png",
+      "sha256": "4a371b79c189a2563b3ad4121c5c1989aa08b28c420dd22d76cbe827faecb08d"
+    },
+    "fig04_cleanup": {
+      "bytes": 15573,
+      "name": "fig04_cleanup.png",
+      "sha256": "3feef86dc84dac5690a555f423e77375748367c46716d9eafd1b8e237c47be61"
+    },
+    "fig05_scientific_regression": {
+      "bytes": 13308,
+      "name": "fig05_scientific_regression.png",
+      "sha256": "16137ab85ffc835b1fc1c86a9b07f1135bb32c6bb2478bf12d10dbf24f0c4a69"
+    }
+  },
+  "final_status": "DONE_SLC_LIFECYCLE_VALIDATED",
+  "input_hashes": {
+    "blocked_v2": "f1929b1a2dab76076d1225d309773a9b705a60778e9b77110a704761925c50f6",
+    "claim_boundary": "196db3bb58a179426ecc3382c5e10db0faf0d7c1d493c0bd09699c8d71d69d5b",
+    "end_to_end": "5b70941387ec03a25ecc358820cb4170a93b256d7eb0a404cace3426ad7d58c9",
+    "engine": "c75b8f7f0b9783b02f277c9aa384343b40f44512a1421d96ec0e873393d12814",
+    "morphology_audit": "d5d958fcc6242c684774fd765242736c523c06a1ac6c50c1e632d50056e60290",
+    "paper2": "f712b05971390f5cbb99dc5eab20ce6b05413b848f4b2851adead358f178011d",
+    "population": "55fe8e363477757a3e8747941805b39fc36c66e7742a6f20715df72cc32573c5",
+    "real_slc_batch": "40cef0682f0684db4f8ef185ef39836638fb6d75afbefa7e333215cce4bbbffa",
+    "s_param": "5fce1136eaa807a82a2b442295e0b3041e289bb6eea400eb82948ab3640fa8b7"
+  },
+  "manifest_sha256": "f62aa3a6bd4244f13d27f95e82d228a5354e0bf9dc301a45a79114ac3d9965e9",
+  "schema": "railway-ocv-temporary-slc-lifecycle-fix/manifest/1",
+  "validation_status": "PASS",
+  "volatile_artifacts_excluded_from_canonical": {
+    "resource_measurements.json": {
+      "bytes": 749,
+      "sha256": "d6aed0d2ee76a6e73f784eb711861a2dcba9943c93728548a0290acffb72adf5"
+    },
+    "resource_preflight_v2.json": {
+      "bytes": 1028,
+      "sha256": "f506cb1a03467cf1b0f468735f671011f128a42a287d06823db54703c4620b84"
+    },
+    "validation.json": {
+      "bytes": 5601,
+      "sha256": "fbfb3281efcf6628312a52b90c3948741b6ef38092014453ca88148f67dfdd69"
+    }
+  }
+}

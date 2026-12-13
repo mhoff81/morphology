@@ -1,0 +1,69 @@
+{
+  "cancellation": {
+    "bounded_channels": true,
+    "context_cancellation": true,
+    "explicit_shutdown": true,
+    "goroutine_leak_test": true
+  },
+  "config_validation": "reject zero, negative, and unbounded values",
+  "p_calculated_outside_acquisition_workers": true,
+  "persistence_barrier": "PERSISTENCE executes only after every required acquisition job is terminal",
+  "pools": [
+    {
+      "name": "SAR_IO",
+      "parallelism_unit": "acquisition",
+      "responsibilities": [
+        "source identity verification",
+        "bounded complex SAR retrieval",
+        "acquisition annotation loading",
+        "native window materialization",
+        "private cache management"
+      ],
+      "workers_default": 4,
+      "workers_max": 256,
+      "workers_min": 1
+    },
+    {
+      "frozen_not_recomputed": [
+        "A",
+        "D",
+        "F",
+        "gamma2"
+      ],
+      "name": "OCV_COMPUTE",
+      "parallelism_unit": "acquisition",
+      "responsibilities": [
+        "acquisition-specific projection (via the SAR_IO/Source adapter)",
+        "measurement-support validation",
+        "qualified echo-mask generation",
+        "PAPER2_S_V1 calculation",
+        "observation provenance"
+      ],
+      "workers_default": 8,
+      "workers_max": 256,
+      "workers_min": 1
+    },
+    {
+      "name": "PERSISTENCE",
+      "parallelism_unit": "asset_and_compatible_sar_channel",
+      "responsibilities": [
+        "collect eligible masks",
+        "validate series completeness",
+        "validate mask compatibility",
+        "apply Paper-2 P",
+        "persist corrected P observations"
+      ],
+      "workers_default": 4,
+      "workers_max": 256,
+      "workers_min": 1
+    }
+  ],
+  "queue": {
+    "bounded": true,
+    "capacity_default": 32,
+    "max": 16384,
+    "min": 1
+  },
+  "schema": "railway-ocv-corrected-parallel-engine/worker-contract/1",
+  "stage_id": "RAILWAY_OCV_CORRECTED_PARALLEL_ENGINE_V1"
+}

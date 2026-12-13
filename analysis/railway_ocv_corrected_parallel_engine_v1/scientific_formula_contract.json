@@ -1,0 +1,64 @@
+{
+  "P": {
+    "definition": "mean over qualified cells of the eligible-date temporal recurrence frequency",
+    "denominator": "all eligible materialized majority-shape dates, including eligible empty masks",
+    "duplicate_acquisition": "FAIL_CLOSED",
+    "empty_eligible": "P null; stays in n_used; contributes zero",
+    "frequency": "freq[p] = (1/n_used) * sum_{d in D_majority} m_d[p]",
+    "ineligible": "P null; excluded from the temporal set",
+    "non_majority_shape": "P null; excluded from n_used",
+    "operator": "PAPER2_P_V1",
+    "statuses": [
+      "ELIGIBLE_NONEMPTY_MASK",
+      "ELIGIBLE_EMPTY_MASK",
+      "UNAVAILABLE_OBSERVATION",
+      "INELIGIBLE_OBSERVATION"
+    ],
+    "unavailable": "P null; excluded from D_series and n_used; never converted to zero"
+  },
+  "S": {
+    "anchor": "(rows//2, cols//2)",
+    "band": "fixed 3 x 9 deck band: rows anchor-1..anchor+1, cols anchor-4..anchor+4",
+    "centroid": "mean row/column of qualified mask cells",
+    "constants": {
+      "ANCHOR_HALF": 4,
+      "BAND_HALF": 1,
+      "COL_HALF": 4,
+      "CONTRAST_DETECT": 1.5,
+      "K_LOCAL": 1.5,
+      "MIN_N_MASKED": 2,
+      "REFERENCE_FALLBACK": 1.0
+    },
+    "local_reference": "median over ROI minus band (54 cells), 1.0 fallback",
+    "missingness": [
+      "NO_QUALIFIED_ECHO",
+      "MISSING_BAND_SUPPORT",
+      "INVALID_MEASUREMENT_SUPPORT",
+      "INVALID_INPUT"
+    ],
+    "operator": "PAPER2_S_V1",
+    "peak": "brightest pixel inside the band only, row-major first tie; never the global window peak",
+    "qualified_mask": "band AND intensity >= 1.5 * local_reference",
+    "shift": "hypot(centroid_row - band_peak_row, centroid_col - band_peak_col)"
+  },
+  "authority": {
+    "golden_p_sha256": "6b8017093d87d44223c40c8f306aad8405d31e211600c0011acc1936568fbe62",
+    "golden_s_sha256": "09f6f2dd264d3cf145cc537b71ffc0273516e17f38f64089516b4135c74ef5f8",
+    "historical_go_is_scientific_authority": false,
+    "implementation_audit": "d5d958fcc6242c684774fd765242736c523c06a1ac6c50c1e632d50056e60290",
+    "paper2_formula_reference": "f712b05971390f5cbb99dc5eab20ce6b05413b848f4b2851adead358f178011d"
+  },
+  "forbidden_operators_introduced": [
+    "P_REGISTERED",
+    "NEW_PERSISTENCE",
+    "NEW_SPATIAL_SHIFT"
+  ],
+  "schema": "railway-ocv-corrected-parallel-engine/scientific-formula-contract/1",
+  "stage_id": "RAILWAY_OCV_CORRECTED_PARALLEL_ENGINE_V1",
+  "unmodified_definitions": [
+    "A",
+    "D",
+    "F",
+    "gamma2"
+  ]
+}

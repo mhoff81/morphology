@@ -1,0 +1,79 @@
+{
+  "P": [
+    {
+      "basis": "mean of per-cell frequencies in [0,1]",
+      "id": "P-I1",
+      "invariant": "0 <= P <= 1 when defined"
+    },
+    {
+      "basis": "frequency uses counts and a deterministic sort",
+      "id": "P-I2",
+      "invariant": "P is invariant to observation order"
+    },
+    {
+      "basis": "published add_persistence increments n_used regardless of mask emptiness",
+      "id": "P-I3",
+      "invariant": "every elapsed majority-shape date remains in n_used"
+    },
+    {
+      "basis": "published add_persistence empties own-mask mean guard",
+      "id": "P-I4",
+      "invariant": "an empty own mask contributes zero and has P=null"
+    },
+    {
+      "basis": "Paper 2 retains below-minimum observations as missing",
+      "id": "P-I5",
+      "invariant": "an unavailable date is never a zero observation"
+    },
+    {
+      "basis": "duplicate identity fails closed",
+      "id": "P-I6",
+      "invariant": "one acquisition contributes at most once"
+    },
+    {
+      "basis": "frequency definition",
+      "id": "P-I7",
+      "invariant": "P=1 iff every own-mask cell recurs in every majority-shape date"
+    }
+  ],
+  "S": [
+    {
+      "basis": "Euclidean distance",
+      "id": "S-I1",
+      "invariant": "S >= 0"
+    },
+    {
+      "basis": "published date_mask band peak",
+      "id": "S-I2",
+      "invariant": "the peak search is restricted to the 3 x 9 band"
+    },
+    {
+      "basis": "band-restricted argmax",
+      "id": "S-I3",
+      "invariant": "a larger intensity outside the band cannot change S"
+    },
+    {
+      "basis": "inclusive anchor-1..anchor+1 rows",
+      "id": "S-I4",
+      "invariant": "band boundary cells are admissible"
+    },
+    {
+      "basis": "no centroid",
+      "id": "S-I5",
+      "invariant": "S is null for an empty mask"
+    },
+    {
+      "basis": "published `or 1.0`",
+      "id": "S-I6",
+      "invariant": "reference median zero uses fallback 1.0"
+    },
+    {
+      "basis": "no area or contrast division",
+      "id": "S-I7",
+      "invariant": "S normalisation is translation by centroid and band peak only"
+    }
+  ],
+  "created": "2026-12-08",
+  "schema": "paper2-ocv-formula-reference-mathematical-invariants/1",
+  "stage_id": "PAPER2_OCV_FORMULA_REFERENCE_V1"
+}

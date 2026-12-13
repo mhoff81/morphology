@@ -1,0 +1,20 @@
+{
+  "RAILWAY_S_PILOT_READINESS": "NOT_READY",
+  "conditions_to_become_ready": [
+    "Freeze an explicit asset-reference contract defining the per-asset reference region and peak convention.",
+    "Parameterize the S implementation to consume that contract and the measurement support.",
+    "Add independent cross-asset and orientation tests with authoritative expectations.",
+    "Reconcile the historical GLOBAL_WINDOW_PEAK convention with any new reference region, without recomputing historical S in place."
+  ],
+  "full_population_authorized": false,
+  "reasons": [
+    "No explicit, scientifically justified per-asset S reference region is established for railway bridges.",
+    "The corrected engine hard-codes the Bautzen 3x9 band and chip-center anchor and accepts no reference geometry input.",
+    "The corrected engine does not consume the asset-projected measurement support for S.",
+    "The historical railway S used a different peak convention (GLOBAL_WINDOW_PEAK over the projected support), so the corrected engine is not a drop-in replacement.",
+    "The 12 S golden fixtures test the Bautzen configuration only.",
+    "Bridge orientations (0.27-89.87 deg relative to range look) and variable supports contradict an axis-aligned fixed pixel band across assets."
+  ],
+  "schema": "s-reference-geometry-audit/pilot-readiness/1",
+  "silent_bautzen_default_allowed": false
+}

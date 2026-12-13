@@ -1,0 +1,84 @@
+{
+  "schema": "paper3-transient-burst-retention-contract/1",
+  "contract_id": "paper3-transient-burst-retention",
+  "contract_version": "1.0.0",
+  "status": "FROZEN",
+  "study_id": "paper3-morphology-study-v1",
+  "created_at": "2026-11-23T14:49:03Z",
+  "principle": "The raw Sentinel-1 payload is transient. The scientific observation result and its provenance are permanent.",
+  "persistent_artifacts": [
+    "source product identity",
+    "source product SHA-256",
+    "burst identity",
+    "burst footprint and intersection hashes",
+    "orbit and acquisition metadata",
+    "track and burst-selection decision",
+    "geocoding and grid metadata",
+    "Support / Guard / Background results and hashes",
+    "discrete echo-mask representation",
+    "Paper-2 metrics",
+    "assessability and quality status",
+    "problem and reason codes",
+    "OCV result where computed",
+    "Persistence result where computed",
+    "manifests",
+    "QA summaries",
+    "failure reports"
+  ],
+  "transient_artifacts": [
+    "downloaded Sentinel-1 product payload",
+    "extracted SAFE package",
+    "prepared burst payload",
+    "calibrated raster",
+    "temporary geocoded raster",
+    "scratch files",
+    "temporary mosaics",
+    "ranged HTTP payload cache"
+  ],
+  "download_mode": "RANGED_BURST_READ",
+  "download_mode_note": "Only the manifest, burst annotation and the byte ranges covering the required burst rows are transferred. The source product is never fully materialised. This is a strict subset of the downloaded product payload and is classified as transient.",
+  "safe_delete_gate": {
+    "source_identity_recorded": true,
+    "source_sha256_recorded": true,
+    "burst_identity_recorded": true,
+    "burst_intersection_provenance_complete": true,
+    "processing_contracts_recorded": true,
+    "grid_registry_committed": true,
+    "support_guard_background_committed": true,
+    "echo_mask_status_committed": true,
+    "mask_representation_committed_where_applicable": true,
+    "paper2_metrics_committed_where_applicable": true,
+    "canonical_result_hash_verified": true,
+    "manifest_committed": true,
+    "failure_outcome_committed_where_applicable": true
+  },
+  "retention_status_values": [
+    "TRANSIENT_SOURCE_PRESENT",
+    "TRANSIENT_SOURCE_DELETED",
+    "DELETE_BLOCKED",
+    "RETAINED_FOR_ACTIVE_DEPENDENT_ASSET"
+  ],
+  "deletion_verification": {
+    "required_fields": [
+      "deleted_path_count",
+      "deleted_bytes",
+      "remaining_transient_bytes",
+      "deletion_completed_at"
+    ],
+    "verify_locations": [
+      "download cache",
+      "SAFE extraction directory",
+      "burst preparation directory",
+      "geocoding scratch directory",
+      "temporary mosaic directory"
+    ],
+    "absolute_private_paths_in_publication_artifacts": false
+  },
+  "shared_product_rule": "DO_NOT_DELETE_A_SHARED_PRODUCT_WHILE_ANOTHER_ACTIVE_ASSET_STILL_DEPENDS_ON_IT",
+  "gate_failure_rule": "RETAIN_SOURCE_WHERE_POSSIBLE_SET_DELETE_BLOCKED_AND_REPORT_THE_BLOCKING_REASON",
+  "notes": [
+    "Deletion happens only after persistent artifacts are committed and verified.",
+    "A failed observation is itself a persistent result; its raw payload is still subject to the gate."
+  ],
+  "canonical_result_sha256": "88e08d9dc12e49e4b8864db9e135b20109dea84afda930e24ea520c1c167d4e0"
+}

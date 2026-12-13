@@ -1,0 +1,79 @@
+{
+  "models": {
+    "M2_vs_M0": {
+      "balanced_accuracy": {
+        "definition": "M2 minus M0",
+        "difference": 0.11583836101189604,
+        "high": 0.1607425034216747,
+        "low": 0.07056391675956891,
+        "replicates": 2000
+      },
+      "log_loss": {
+        "definition": "M0 minus M2 (positive = improvement)",
+        "difference": 0.02287763981577555,
+        "high": 0.10262873338401501,
+        "low": -0.06115235471639413,
+        "replicates": 2000
+      },
+      "macro_f1": {
+        "definition": "M2 minus M0",
+        "difference": 0.11433937390138657,
+        "high": 0.16642293954060755,
+        "low": 0.06442491847573846,
+        "replicates": 2000
+      },
+      "multiclass_brier": {
+        "definition": "M2 minus M0",
+        "difference": -0.0103549449819897,
+        "high": 0.01719105285052991,
+        "low": -0.03774390126828708,
+        "replicates": 2000
+      },
+      "top2_accuracy": {
+        "definition": "M2 minus M0",
+        "difference": 0.06130681818181817,
+        "high": 0.15909090909090912,
+        "low": -0.040909090909090895,
+        "replicates": 2000
+      }
+    },
+    "M3_vs_M1": {
+      "balanced_accuracy": {
+        "definition": "M3 minus M1",
+        "difference": 0.01409137229375883,
+        "high": 0.044596289694328994,
+        "low": -0.014335253829934724,
+        "replicates": 2000
+      },
+      "log_loss": {
+        "definition": "M1 minus M3 (positive = improvement)",
+        "difference": 0.011214465462432693,
+        "high": 0.027165160004108513,
+        "low": -0.005571156437377933,
+        "replicates": 2000
+      },
+      "macro_f1": {
+        "definition": "M3 minus M1",
+        "difference": 0.01744768970909972,
+        "high": 0.05130016914968544,
+        "low": -0.016141526875304957,
+        "replicates": 2000
+      },
+      "multiclass_brier": {
+        "definition": "M3 minus M1",
+        "difference": -0.007639248795901297,
+        "high": 0.0003534859863891793,
+        "low": -0.01568870650992893,
+        "replicates": 2000
+      },
+      "top2_accuracy": {
+        "definition": "M3 minus M1",
+        "difference": -0.0007477272727272739,
+        "high": 0.036363636363636376,
+        "low": -0.036363636363636376,
+        "replicates": 2000
+      }
+    }
+  },
+  "schema": "paper3-identifiability-incremental-information/1"
+}

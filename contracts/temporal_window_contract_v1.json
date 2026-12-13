@@ -1,0 +1,65 @@
+{
+  "schema": "paper3-temporal-window-contract/1",
+  "contract_id": "paper3-temporal-window",
+  "contract_version": "1.0.0",
+  "status": "FROZEN_FOR_PILOT",
+  "approval": {
+    "scope": "PILOT_ONLY",
+    "human_approved": false,
+    "full_run_requires": "APPROVED",
+    "approval_artifact": null
+  },
+  "study_id": "paper3-morphology-study-v1",
+  "created_at": "2026-11-23T14:49:03Z",
+  "window_id": "TW24-2024-07-01_2026-06-30",
+  "primary_analysis_window": true,
+  "same_window_for_all_assets": true,
+  "observation_start": "2024-07-01T00:00:00Z",
+  "observation_end": "2026-06-30T23:59:59Z",
+  "observation_end_exclusive": "2026-07-01T00:00:00Z",
+  "duration_months": 24,
+  "target_duration_days": 730,
+  "year1_sensitivity_window": {
+    "start": "2024-07-01T00:00:00Z",
+    "end": "2025-06-30T23:59:59Z",
+    "end_exclusive": "2025-07-01T00:00:00Z"
+  },
+  "year2_sensitivity_window": {
+    "start": "2025-07-01T00:00:00Z",
+    "end": "2026-06-30T23:59:59Z",
+    "end_exclusive": "2026-07-01T00:00:00Z"
+  },
+  "platform_scope": [
+    "S1A",
+    "S1C",
+    "S1D"
+  ],
+  "product_type": "SLC",
+  "beam_mode": "IW",
+  "polarization": "VV",
+  "preserve_fields": [
+    "platform",
+    "acquisition_time",
+    "relative_orbit",
+    "orbit_direction",
+    "track_id",
+    "subswath",
+    "burst_id"
+  ],
+  "derived_windows": "YEAR1_AND_YEAR2_ARE_DETERMINISTIC_PROJECTIONS_OF_THE_PRIMARY_WINDOW",
+  "preserve_missing_acquisitions": true,
+  "preserve_no_echo": true,
+  "preserve_not_assessable": true,
+  "upstream_inventory_contract_ref": "paper3-sentinel1-acquisition-inventory@1.0.0",
+  "upstream_temporal_recommendation": "TW24-2024-07-01_2026-06-30",
+  "criteria_not_used": [
+    "OCV",
+    "Persistence",
+    "morphology-specific observability"
+  ],
+  "notes": [
+    "The window is frozen for the pilot only until a human approves the full-run contract.",
+    "Year-1 and Year-2 windows are deterministic projections of the same 24-month window."
+  ],
+  "canonical_result_sha256": "b4b9d3641e1afad525b89ef34a01929685b9c303fb33cb532cfe43e19dc8313b"
+}

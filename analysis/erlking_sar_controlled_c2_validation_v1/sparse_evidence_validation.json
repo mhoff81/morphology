@@ -1,0 +1,28 @@
+{
+  "EVIDENCE_MODE": "BEST_EFFORT",
+  "MAX_DURABLE_EVIDENCE_BYTES": 2000000000,
+  "c1_reference": {
+    "budget_bytes": 2000000000,
+    "committed_bytes": 21451005,
+    "committed_entries": 255,
+    "index_entries": 255,
+    "reservations": 0,
+    "result": "PASS",
+    "schema": "erlking-full-c1/budget/1",
+    "shared_across_products": true
+  },
+  "contract": "S_REFERENCE_SPARSE_EVIDENCE_V1",
+  "go_owns": [
+    "budget reservation",
+    "artifact publication",
+    "evidence index",
+    "evidence checkpoint",
+    "crash reconciliation"
+  ],
+  "python_produces_staged_only": true,
+  "reason": "No authorized C2 execution was started.",
+  "schema": "erlking-c2/sparse/1",
+  "shared_transactional_budget": true,
+  "stage": "ERLKING_SAR_CONTROLLED_C2_VALIDATION_V1",
+  "status": "NOT_EXECUTED"
+}

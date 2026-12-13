@@ -1,0 +1,33 @@
+{
+  "artifact": "exact uint32 |z|^2 intensity + uint8 validity + canonical metadata",
+  "computes_railway_s": false,
+  "contract": "S_REFERENCE_EVIDENCE_V1",
+  "defines_railway_s_geometry": false,
+  "nature": "INTENSITY_EVIDENCE_PERSISTENCE",
+  "railway_s_status": "NOT_ASSESSABLE",
+  "required_identity_fields": [
+    "asset_id",
+    "asset_geometry_sha256",
+    "acquisition_id",
+    "source_product_id",
+    "source_product_manifest_sha256",
+    "measurement_component_id",
+    "annotation_sha256",
+    "annotation_geometry_sha256",
+    "channel_id",
+    "polarization",
+    "subswath",
+    "burst_identity",
+    "native_window_origin",
+    "native_window_dimensions",
+    "measurement_support_id",
+    "support_cells_sha256",
+    "qualified_mask_identity",
+    "intensity_domain_identity",
+    "intensity_encoding",
+    "scientific_contract_version",
+    "evidence_contract_version"
+  ],
+  "schema": "railway-s-future-reference-evidence/evidence-contract/1",
+  "stage_id": "RAILWAY_S_FUTURE_REFERENCE_EVIDENCE_V1"
+}

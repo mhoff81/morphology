@@ -1,0 +1,190 @@
+{
+  "analysis_id": "morphology_identifiability_v1",
+  "model_specifications": {
+    "bootstrap": {
+      "replicates": 2000,
+      "unit": "asset"
+    },
+    "classifiers": {
+      "lda": {
+        "covariance": "diagonal shrinkage",
+        "priors": "uniform across classes present in training fold",
+        "shrinkage_grid": [
+          0.0,
+          0.3,
+          0.7,
+          1.0
+        ],
+        "type": "shrinkage linear discriminant analysis"
+      },
+      "logistic": {
+        "class_weighting": "balanced within training fold",
+        "lambda_grid": [
+          0.03,
+          0.1,
+          0.3,
+          1.0
+        ],
+        "optimizer": "L-BFGS-B, deterministic",
+        "regularization": "L2 on coefficients, intercept unpenalized",
+        "type": "regularized multinomial logistic regression"
+      }
+    },
+    "inner_cv": {
+      "folds": 3,
+      "group": "asset",
+      "selection_metric": "log_loss",
+      "stratified": true
+    },
+    "metrics": [
+      "balanced_accuracy",
+      "macro_f1",
+      "top2_accuracy",
+      "multiclass_log_loss",
+      "multiclass_brier",
+      "ece_10bin",
+      "confusion_matrix",
+      "per_class_recall"
+    ],
+    "metrics_note": "No raw accuracy is used as a primary metric.",
+    "models": {
+      "M0": {
+        "description": "empirical class-prior baseline",
+        "hyperparameters": []
+      },
+      "M1": {
+        "description": "geometry + bridge length",
+        "features": "geometry_only"
+      },
+      "M2": {
+        "description": "A/F/S/D medians only",
+        "features": "A,F,S,D"
+      },
+      "M3": {
+        "description": "A/F/S/D + geometry + length",
+        "features": "A,F,S,D,geometry"
+      },
+      "M4": {
+        "description": "A/F/S/D medians and IQRs",
+        "features": "A,F,S,D,A_iqr,F_iqr,S_iqr,D_iqr"
+      },
+      "M5": {
+        "description": "M4 + geometry + length",
+        "features": "M4,geometry"
+      }
+    },
+    "outer_cv": {
+      "folds": 5,
+      "group": "asset",
+      "seed": "identifiability|outer",
+      "stratified": true
+    },
+    "permutation": {
+      "null": "labels exchangeable across assets; complete nested procedure rerun",
+      "permutations": 100,
+      "seed": "identifiability|permutation",
+      "unit": "asset labels"
+    },
+    "preprocessing": {
+      "categorical_encoding": "training-fold one-hot for relative orbit",
+      "imputation": "training-fold median (defensive; no OCV imputation)",
+      "leakage_rule": "all preprocessing fitted inside training folds only",
+      "scaling": "training-fold standardization for continuous features"
+    },
+    "primary_unit": "asset",
+    "schema": "paper3-identifiability-model-specifications/1",
+    "software": {
+      "matplotlib": "3.11.1",
+      "numpy": "2.4.6",
+      "python": "3.13.5",
+      "scipy": "1.18.0"
+    }
+  },
+  "population": {
+    "canonical_full_run_sha256": "55fe8e363477757a3e8747941805b39fc36c66e7742a6f20715df72cc32573c5",
+    "counts": {
+      "a_reproductions_pass": 6832,
+      "assets": 238,
+      "d_reproductions_pass": 6832,
+      "database_reads": 0,
+      "database_writes": 0,
+      "f_reproductions_pass": 6832,
+      "gamma2_reproductions_pass": 6832,
+      "incomplete_measurement_support": 2902,
+      "no_qualified_echo": 7038,
+      "not_assessable": 12017,
+      "observations": 25887,
+      "observations_reconciled": 25887,
+      "ocv_available": 3558,
+      "ocv_hash_reproductions_pass": 16772,
+      "ocv_masks": 16772,
+      "p_calculated": 3558,
+      "p_reproductions_pass": 3558,
+      "partially_available": 3274,
+      "persistence_series": 186,
+      "s_reproductions_pass": 6832,
+      "source_products": 2380,
+      "source_products_retrieved": 1768,
+      "source_products_reused": 8,
+      "source_products_unavailable": 604,
+      "source_requirements_expected": 9585,
+      "source_requirements_reconciled": 9585,
+      "source_requirements_successful": 8204,
+      "support_available": 13870,
+      "typed_failures": 604
+    },
+    "manifest_sha256": "25cf0af6392def23cf236154ff5171c3f2f88557c642f30c1a664fb7772b02a3",
+    "source_hashes_after": {
+      "/home/projects/research/morphology/data/21_corrected_ocv_population/manifest.json": "25cf0af6392def23cf236154ff5171c3f2f88557c642f30c1a664fb7772b02a3",
+      "/home/projects/research/morphology/data/21_corrected_ocv_population/results/corrected_ocv_acquisitions.csv": "c30afe8152854329a5d37287bc4bf9a3afe2eb14c51749f40675edd4e44cba47",
+      "/home/projects/research/morphology/data/analysis/r1_observability_coverage_v1/manifest.json": "085f561ad81d92d3a021ff8c5b17fefedea91d94c61dce969e017254b04030fe",
+      "/home/projects/research/morphology/data/analysis/r1_observability_coverage_v1/observation_coverage.csv": "4dc312ddd66f3f75f0ff22d87d040b4141a59f909b73f32b30a95b383eec2467",
+      "/home/projects/research/morphology/data/analysis/r2_ocv_signatures_v1/asset_signatures.csv": "8e5a4ac70bbd6d8015aef80a42557caa932158b93c6fe5d9908bfc3d97589aeb",
+      "/home/projects/research/morphology/data/analysis/r2_ocv_signatures_v1/manifest.json": "9913ccc557e0cfc40f34fb129b917117f82bc969827fc369748031b670456ad1",
+      "/home/projects/research/morphology/data/analysis/r2_ocv_signatures_v1/metric_contract.json": "476970a203ad40e8da6902596d94f74846076b042bfca16776ec3d1298f8b584"
+    },
+    "source_hashes_before": {
+      "/home/projects/research/morphology/data/21_corrected_ocv_population/manifest.json": "25cf0af6392def23cf236154ff5171c3f2f88557c642f30c1a664fb7772b02a3",
+      "/home/projects/research/morphology/data/21_corrected_ocv_population/results/corrected_ocv_acquisitions.csv": "c30afe8152854329a5d37287bc4bf9a3afe2eb14c51749f40675edd4e44cba47",
+      "/home/projects/research/morphology/data/analysis/r1_observability_coverage_v1/manifest.json": "085f561ad81d92d3a021ff8c5b17fefedea91d94c61dce969e017254b04030fe",
+      "/home/projects/research/morphology/data/analysis/r1_observability_coverage_v1/observation_coverage.csv": "4dc312ddd66f3f75f0ff22d87d040b4141a59f909b73f32b30a95b383eec2467",
+      "/home/projects/research/morphology/data/analysis/r2_ocv_signatures_v1/asset_signatures.csv": "8e5a4ac70bbd6d8015aef80a42557caa932158b93c6fe5d9908bfc3d97589aeb",
+      "/home/projects/research/morphology/data/analysis/r2_ocv_signatures_v1/manifest.json": "9913ccc557e0cfc40f34fb129b917117f82bc969827fc369748031b670456ad1",
+      "/home/projects/research/morphology/data/analysis/r2_ocv_signatures_v1/metric_contract.json": "476970a203ad40e8da6902596d94f74846076b042bfca16776ec3d1298f8b584"
+    },
+    "source_hashes_unchanged": true
+  },
+  "r1": {
+    "artifacts_checked": 16,
+    "canonical_result_sha256": "90cd0d0dcc035d579834c589b026c7ca87a09d7f7a1875e5b8b9643903c75ae2",
+    "figures_checked": 10,
+    "manifest_sha256": "085f561ad81d92d3a021ff8c5b17fefedea91d94c61dce969e017254b04030fe",
+    "status": "PASS",
+    "validation_status": "PASS"
+  },
+  "r2": {
+    "artifacts_checked": 15,
+    "canonical_result_sha256": "e0f9c5a8d053a2d727abfd2ade710bb877283c4523f5089f76116f14c75ee2a8",
+    "figures_checked": 12,
+    "manifest_sha256": "9913ccc557e0cfc40f34fb129b917117f82bc969827fc369748031b670456ad1",
+    "status": "PASS",
+    "validation_status": "PASS"
+  },
+  "r2_counts": {
+    "assets": 238,
+    "classes": 6,
+    "complete_case_assets": 186,
+    "population_a": 25887,
+    "population_b": 6832,
+    "population_c": 3558
+  },
+  "roots": {
+    "morphology_root": "/home/projects/research/morphology/data/morphology",
+    "platform_root": "/home/projects/observability-platform",
+    "population_root": "/home/projects/research/morphology/data/21_corrected_ocv_population",
+    "r1_root": "/home/projects/research/morphology/data/analysis/r1_observability_coverage_v1",
+    "r2_root": "/home/projects/research/morphology/data/analysis/r2_ocv_signatures_v1",
+    "research_root": "/home/projects/research/morphology"
+  },
+  "schema": "paper3-identifiability-input-inventory/1"
+}

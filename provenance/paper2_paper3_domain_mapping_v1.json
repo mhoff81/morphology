@@ -1,0 +1,130 @@
+{
+  "schema": "paper2-paper3-domain-mapping/1",
+  "contract_id": "paper2-paper3-domain-mapping",
+  "contract_version": "1.0.0",
+  "created_at": "2026-11-23T15:25:11Z",
+  "source_contract_id": "paper2-observability-core-vector-measurement-metrics",
+  "source_contract_version": "1.0.1",
+  "source_contract_canonical_sha256": "00de4e5a7a5dc67666617f1efac5a1e6506fc2ecf47b4d2d9bdf1b4de7f78983",
+  "mappings": [
+    {
+      "paper2_domain": "band (3x9 anchored deck band)",
+      "paper2_implementation": "bautzen_ocv_masks.date_mask / anchor_of",
+      "paper3_domain": "measurement_support_*",
+      "paper3_field_prefix": "measurement_support_",
+      "classification": "ADAPTER_REQUIRED",
+      "evidence": "Paper-3 Measurement Support is the canonical bridge-geometry domain; the Paper-2 3 x 9 band is a chip-level candidate domain produced by the Paper-3-to-Paper-2 chip/anchor adapter. The adapter defines the band, local reference and qualified mask but does not alter Paper-2 formulas.",
+      "notes": "ADAPTER_REQUIRED, not IDENTICAL. The adapter contract is PAPER3_SUPPORT_TO_PAPER2_BAND_ADAPTER. The band is not the full Measurement Support and is not the canonical asset footprint."
+    },
+    {
+      "paper2_domain": "local reference (9x9 ROI minus 3x9 band)",
+      "paper2_implementation": "bautzen_ocv_masks.date_mask ref_mask=None",
+      "paper3_domain": "guard_* (30 m)",
+      "paper3_field_prefix": "guard_",
+      "classification": "DIFFERENT",
+      "evidence": "The committed Paper-2 reference is 54 neighbour cells inside the 9x9 ROI; the Paper-3 guard is a 30 m contextual band outside the support.",
+      "notes": "The Paper-3 echo mask still uses the Paper-2 neighbour reference internally; the 30 m guard is recorded but not substituted into the Paper-2 threshold."
+    },
+    {
+      "paper2_domain": "ring reference (30-200 m annulus, v2)",
+      "paper2_implementation": "bautzen_ocv_masks.reference_mask",
+      "paper3_domain": "background_* (30-200 m annulus)",
+      "paper3_field_prefix": "background_",
+      "classification": "DIFFERENT",
+      "evidence": "The ring exists in the authoritative module but the committed Paper-2 CSV uses reference=neighbour. Paper-3 records a 200 m background annulus but does not use it in the frozen mask.",
+      "notes": "Recorded contextual domain only. Not a committed Paper-2 input."
+    },
+    {
+      "paper2_domain": "house mask (global signal-based peak mask)",
+      "paper2_implementation": "bautzen_ocv_masks.house_mask",
+      "paper3_domain": "canonical asset geometry / measurement support",
+      "paper3_field_prefix": "measurement_support_",
+      "classification": "DIFFERENT",
+      "evidence": "The house mask is intensity>=0.30*chip_peak and intensity>=5.0*chip_median with at least 2 pixels; it can select chip edges/buildings and is not structurally attributed.",
+      "notes": "It is an internal Paper-2 diagnostic. Paper-3 does not map it to the bridge footprint or support."
+    },
+    {
+      "paper2_domain": "S (scalar centroid-to-band-peak shift)",
+      "paper2_implementation": "bautzen_ocv_masks.date_mask",
+      "paper3_domain": "measurement_support_* (spatial domain)",
+      "paper3_field_prefix": "S (scalar) vs measurement_support_",
+      "classification": "DIFFERENT",
+      "evidence": "S is a scalar pixel distance; the Paper-3 Measurement Support is a spatial cell set.",
+      "notes": "S remains the Paper-2 scalar; the spatial domain is always named measurement_support_*."
+    },
+    {
+      "paper2_domain": "echo mask (full-chip deck band mask)",
+      "paper2_implementation": "bautzen_ocv_masks.date_mask",
+      "paper3_domain": "Echo Mask E_t",
+      "paper3_field_prefix": "echo_mask_",
+      "classification": "IDENTICAL",
+      "evidence": "Same function, same K_LOCAL threshold, same neighbour reference, same anchor and band; Paper-3 imports the function directly and validates E_t subset support.",
+      "notes": "No Paper-3 mask-domain algorithm."
+    },
+    {
+      "paper2_domain": "native chip grid (80x80 rect)",
+      "paper2_implementation": "committed Bautzen rect files; anchor rows//2, cols//2",
+      "paper3_domain": "native burst chip grid",
+      "paper3_field_prefix": "grid_id (NATIVE_BURST_CHIP)",
+      "classification": "ADAPTER_REQUIRED",
+      "evidence": "Same native row/column semantics and anchor rule, but Paper-3 cuts a variable odd chip from the burst annotation and records a local affine grid.",
+      "notes": "Adapter translates the extraction window and grid metadata only; it does not change the mask formula."
+    },
+    {
+      "paper2_domain": "series (bridge/control x ASC/DESC)",
+      "paper2_implementation": "bautzen_ocv_core.SERIES / add_persistence",
+      "paper3_domain": "study asset x canonical track",
+      "paper3_field_prefix": "track_id / persistence_scope",
+      "classification": "SEMANTICALLY_EQUIVALENT",
+      "evidence": "P is pooled by series in Paper-2 and by study asset x track in Paper-3; both use the canonical add_persistence majority-shape/frequency rule.",
+      "notes": "Pilot P is a deterministic subsample of the same rule; full-window P uses all planned acquisitions."
+    },
+    {
+      "paper2_domain": "gamma2 band domain (deck mask)",
+      "paper2_implementation": "bautzen_ocv_masks.gamma2(z[full])",
+      "paper3_domain": "measurement_support_*",
+      "paper3_field_prefix": "gamma2_band_* / n_band",
+      "classification": "ADAPTER_REQUIRED",
+      "evidence": "gamma2_band operates on z[m_t], where m_t is the qualified echo mask inside the adapted 3 x 9 band. It is not a gamma2 over the full Paper-3 Measurement Support.",
+      "notes": "The sample population is the acquisition-specific qualified mask m_t; n_band = n_masked. The chip/anchor adapter is required."
+    },
+    {
+      "paper2_domain": "gamma2 house domain (global signal mask)",
+      "paper2_implementation": "bautzen_ocv_masks.gamma2(z[house_mask(inten)])",
+      "paper3_domain": "no Paper-3 spatial domain mapping",
+      "paper3_field_prefix": "gamma2_house_* / n_house",
+      "classification": "DIFFERENT",
+      "evidence": "The house mask is a global signal-based diagnostic and is not the bridge footprint, support, guard or background.",
+      "notes": "Paper-3 preserves the Paper-2 house gamma2 exactly but does not interpret it as a bridge domain."
+    },
+    {
+      "paper2_domain": "band_contrast / has_mask threshold domain",
+      "paper2_implementation": "bautzen_ocv_masks.date_mask (neighbour reference)",
+      "paper3_domain": "guard/background (recorded context)",
+      "paper3_field_prefix": "guard_* / background_*",
+      "classification": "DIFFERENT",
+      "evidence": "The Paper-2 threshold uses the 9x9 neighbour rows; the Paper-3 30 m guard and 200 m background are different recorded domains and are not substituted.",
+      "notes": "Paper-3 preserves the Paper-2 numerical meaning by using ref_mask=None."
+    },
+    {
+      "paper2_domain": "state (RS/DS1/DS2 intervention state)",
+      "paper2_implementation": "bautzen_ocv_core.state_of",
+      "paper3_domain": "paper2_state (not used)",
+      "paper3_field_prefix": "paper2_state (deprecated)",
+      "classification": "DIFFERENT",
+      "evidence": "Paper-2 state is an intervention metadata label; Paper-3 echo_state is a categorical ECHO/NO_ECHO/NOT_ASSESSABLE state.",
+      "notes": "The Paper-2 state column is not reused as echo_state."
+    },
+    {
+      "paper2_domain": "Paper-3 Measurement Support -> Paper-2 3 x 9 band adapter",
+      "paper2_implementation": "none in Paper-2; Paper-3 adapter layer",
+      "paper3_domain": "measurement_support_* -> geometric_band -> qualified_echo_mask",
+      "paper3_field_prefix": "measurement_support_* / echo_mask_*",
+      "classification": "ADAPTER_REQUIRED",
+      "evidence": "The layered chain is canonical bridge geometry -> Measurement Support/Guard/Background -> Paper-2-compatible chip and anchor adapter -> 3 x 9 geometric band -> qualified echo mask. The adapter maps the asset anchor into the burst chip and places the band at the chip centre.",
+      "notes": "Adapter contract PAPER3_SUPPORT_TO_PAPER2_BAND_ADAPTER is frozen in the measurement contract. It does not change thresholds, formulas, normalization, floor correction, null behaviour, ADSFP or gamma2 semantics."
+    }
+  ],
+  "canonical_result_sha256": "a959267fa4900b7885898cb52328dde7ad7a0910a109390871de3771fb948642",
+  "paper3_measurement_support_mapping": "ADAPTER_REQUIRED"
+}

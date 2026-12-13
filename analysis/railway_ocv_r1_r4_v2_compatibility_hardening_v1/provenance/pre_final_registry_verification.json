@@ -1,0 +1,68 @@
+{
+  "active_stage_status": "PASS",
+  "authorizing_stage_status": "PASS",
+  "overall_status": "PASS",
+  "stages": {
+    "active_assessment": {
+      "active_exception_applied": false,
+      "execution_state": "FROZEN"
+    },
+    "active_exception_applied": false,
+    "artifact_failures": [],
+    "canonical_match": true,
+    "canonical_result_sha256": "2321a5e0623c0d2bd8005191cd24af02c5d344d9d647505279a8cf36fd05b897",
+    "execution_state": "FROZEN",
+    "expected_canonical_result_sha256": "2321a5e0623c0d2bd8005191cd24af02c5d344d9d647505279a8cf36fd05b897",
+    "old_path_present": false,
+    "stage_root": "/home/projects/research/morphology/analysis/railway_ocv_r1_r4_v2_compatibility_hardening_v1",
+    "status": "PASS",
+    "validation_status": "PASS"
+  },
+  "v2_stage": {
+    "active_assessment": {
+      "active_exception_applied": true,
+      "allowed_artifact_failures": [
+        {
+          "path": "execution_progress.json",
+          "reason": "size"
+        },
+        {
+          "path": "input_inventory.json",
+          "reason": "sha256"
+        }
+      ],
+      "allowed_mutable_paths": [
+        "execution_progress.json",
+        "input_inventory.json",
+        "validation.json"
+      ],
+      "execution_state": "ACTIVE_EXECUTION",
+      "marker": {
+        "milestone": "FULL_POPULATION",
+        "non_null_field": "current_product_id",
+        "non_null_value_present": true,
+        "path": "/home/projects/research/morphology/analysis/railway_corrected_ocv_population_v2_continuation/execution_progress.json",
+        "satisfied": true
+      }
+    },
+    "active_exception_applied": true,
+    "artifact_failures": [
+      {
+        "path": "execution_progress.json",
+        "reason": "size"
+      },
+      {
+        "path": "input_inventory.json",
+        "reason": "sha256"
+      }
+    ],
+    "canonical_match": true,
+    "canonical_result_sha256": "f2c91bc31348021b27b89d59cf468835ffede784fd75a758f9008f09b28b0516",
+    "execution_state": "ACTIVE_EXECUTION",
+    "expected_canonical_result_sha256": "f2c91bc31348021b27b89d59cf468835ffede784fd75a758f9008f09b28b0516",
+    "old_path_present": false,
+    "stage_root": "/home/projects/research/morphology/analysis/railway_corrected_ocv_population_v2_continuation",
+    "status": "PASS",
+    "validation_status": "PASS"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "acceptance": {
+    "all_pass": true,
+    "claim_boundary_established": true,
+    "full_population_physical_validity_claimed": false,
+    "gates": {
+      "G10_deterministic_replay": true,
+      "G1_published_definitions_preserved": true,
+      "G2_computational_and_physical_validity_separated": true,
+      "G3_longitudinal_support_consistency_evaluated_independently": true,
+      "G4_scatterer_identity_not_universally_required": true,
+      "G5_structural_inference_requires_evidence": true,
+      "G6_historical_and_corrected_distinguished": true,
+      "G7_p_and_s_limitations_explicit": true,
+      "G8_claim_wording_follows_evidence": true,
+      "G9_no_frozen_scientific_modification": true
+    },
+    "schema": "ocv-physical-attribution-claim-boundary/scientific-acceptance/1"
+  },
+  "canonical_result_sha256": "196db3bb58a179426ecc3382c5e10db0faf0d7c1d493c0bd09699c8d71d69d5b",
+  "checks": {
+    "computational_physical_separation": true,
+    "historical_corrected_distinguished": true,
+    "input_integrity": true,
+    "longitudinal_independent": true,
+    "no_frozen_modification": true,
+    "p_s_limitations": true,
+    "published_definitions": true,
+    "replay": true,
+    "scatterer_not_universal": true,
+    "structural_evidence_required": true,
+    "tests": true,
+    "wording": true
+  },
+  "created": "2026-12-08",
+  "final_status": "DONE_CLAIM_BOUNDARY_VALIDATED",
+  "git_diff_check": {
+    "erlking_mvp": {
+      "output": "",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    "observability_platform": {
+      "output": "",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    "research_morphology": {
+      "output": "",
+      "returncode": 0,
+      "status": "PASS"
+    }
+  },
+  "input_integrity": "PASS",
+  "ocv_recomputed": false,
+  "p_recomputed": false,
+  "replay_status": "PASS",
+  "sar_downloaded": false,
+  "schema": "ocv-physical-attribution-claim-boundary/validation/1",
+  "stage_id": "OCV_PHYSICAL_ATTRIBUTION_CLAIM_BOUNDARY_V1",
+  "stage_registration": {
+    "additive_only": true,
+    "canonical": "196db3bb58a179426ecc3382c5e10db0faf0d7c1d493c0bd09699c8d71d69d5b",
+    "changed": false,
+    "historical_entries_modified": false,
+    "path": "/home/projects/erlking_mvp/paper3/scripts/_ocv_reproducibility.py"
+  },
+  "stage_registration_verification": {
+    "our_stage_pass": true,
+    "status": "PASS"
+  },
+  "status": "PASS",
+  "tests": {
+    "claim_boundary": {
+      "pass": true,
+      "returncode": 0
+    },
+    "e2e_scientific": {
+      "pass": true,
+      "returncode": 0
+    },
+    "geometry_reference": {
+      "pass": true,
+      "returncode": 0
+    },
+    "longitudinal_scientific": {
+      "pass": true,
+      "returncode": 0
+    },
+    "morphology_audit": {
+      "pass": true,
+      "returncode": 0
+    },
+    "paper2_contract": {
+      "pass": true,
+      "returncode": 0
+    }
+  }
+}

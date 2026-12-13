@@ -1,0 +1,78 @@
+{
+  "corrected_ocv_precision_reason": "No corrected OCV observations exist in Phase A; empirical precision cannot be claimed.",
+  "corrected_ocv_precision_status": "NOT_ESTABLISHED",
+  "created": "2026-12-08",
+  "design_based_inventory_precision": {
+    "100": {
+      "class_proportion_worst_case_ci95_half_width": 0.0746237621830536,
+      "fpc": 0.7614669610515673,
+      "mean_length_ci95_half_width_m": 34.17351273508558
+    },
+    "150": {
+      "class_proportion_worst_case_ci95_half_width": 0.04865565279615112,
+      "fpc": 0.6080689921050603,
+      "mean_length_ci95_half_width_m": 22.281569862216962
+    },
+    "20": {
+      "class_proportion_worst_case_ci95_half_width": 0.2097253105429884,
+      "fpc": 0.9570613285232152,
+      "mean_length_ci95_half_width_m": 96.04247174150339
+    },
+    "238": {
+      "class_proportion_worst_case_ci95_half_width": 0.0,
+      "fpc": 0.0,
+      "mean_length_ci95_half_width_m": 0.0
+    },
+    "30": {
+      "class_proportion_worst_case_ci95_half_width": 0.1672663720407849,
+      "fpc": 0.9348527048856053,
+      "mean_length_ci95_half_width_m": 76.5986507228846
+    },
+    "50": {
+      "class_proportion_worst_case_ci95_half_width": 0.1231775380593107,
+      "fpc": 0.8887721678734964,
+      "mean_length_ci95_half_width_m": 56.40842866137703
+    },
+    "75": {
+      "class_proportion_worst_case_ci95_half_width": 0.09364848752481951,
+      "fpc": 0.8275711145151405,
+      "mean_length_ci95_half_width_m": 42.88577374590854
+    }
+  },
+  "prohibition": "Thresholds are not chosen to make a small sample pass.",
+  "prospective_targets_proposed_for_later_approval": [
+    {
+      "criterion": "<= 0.25 x between-asset SD(D)",
+      "id": "T1",
+      "status": "PROVISIONAL",
+      "target": "per-class mean OCV (D) CI95 half-width"
+    },
+    {
+      "criterion": "standardized mean difference 0.5 detectable at 80% power, alpha=0.05, bridge-level units",
+      "id": "T2",
+      "status": "PROVISIONAL",
+      "target": "morphology contrast (two classes)"
+    },
+    {
+      "criterion": "slope CI95 half-width <= 0.5 x between-asset SD per log-length unit",
+      "id": "T3",
+      "status": "PROVISIONAL",
+      "target": "bridge-length effect precision"
+    },
+    {
+      "criterion": "within-bridge ICC estimated with CI95 half-width <= 0.15",
+      "id": "T4",
+      "status": "PROVISIONAL",
+      "target": "temporal variability"
+    }
+  ],
+  "required_phase_b_pilot_information": [
+    "between-asset variance of corrected A/D/F/gamma2 per morphology class",
+    "within-bridge temporal variance / ICC",
+    "corrected missingness and qualification rate per stratum",
+    "source-availability selection bias estimate",
+    "per-observation processing cost"
+  ],
+  "schema": "railway-ocv-minimum-population-calibration-v1/precision-plan/1",
+  "stage_id": "RAILWAY_OCV_MINIMUM_POPULATION_CALIBRATION_V1"
+}

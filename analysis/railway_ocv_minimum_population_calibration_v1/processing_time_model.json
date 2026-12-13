@@ -1,0 +1,490 @@
+{
+  "assumptions": [
+    "Historical 60 h for 238 bridges is a measured historical baseline, not a guaranteed corrected runtime.",
+    "Retrieval throughput is the measured max-product transfer aggregate.",
+    "Runtime is driven by unique source products and observation consumers, not bridge count alone; no linear scaling is assumed.",
+    "Peak temporary storage is bounded per product and independent of sample size because source-product concurrency is one."
+  ],
+  "candidate_estimates": {
+    "A_SRS": {
+      "100": {
+        "process_upper_hours": 25.479198053076836,
+        "retrieval_bytes_estimate": 2912838923184.0405,
+        "total_hours_range": [
+          6.4017628509258815,
+          25.479198053076836
+        ],
+        "transfer_hours_median": 6.4017628509258815,
+        "transfer_hours_range": [
+          3.2008814254629407,
+          12.803525701851763
+        ]
+      },
+      "150": {
+        "process_upper_hours": 38.467956889558465,
+        "retrieval_bytes_estimate": 3281854644184.7163,
+        "total_hours_range": [
+          7.21277616007497,
+          38.467956889558465
+        ],
+        "transfer_hours_median": 7.21277616007497,
+        "transfer_hours_range": [
+          3.606388080037485,
+          14.42555232014994
+        ]
+      },
+      "20": {
+        "process_upper_hours": 4.848765789778654,
+        "retrieval_bytes_estimate": 1426954327975.9968,
+        "total_hours_range": [
+          3.1361237087628235,
+          4.848765789778654
+        ],
+        "transfer_hours_median": 3.1361237087628235,
+        "transfer_hours_range": [
+          1.5680618543814118,
+          6.272247417525647
+        ]
+      },
+      "238": {
+        "process_upper_hours": 60.0,
+        "retrieval_bytes_estimate": 3339381809816.0,
+        "total_hours_range": [
+          7.339207892679959,
+          60.0
+        ],
+        "transfer_hours_median": 7.339207892679959,
+        "transfer_hours_range": [
+          3.6696039463399797,
+          14.678415785359919
+        ]
+      },
+      "30": {
+        "process_upper_hours": 7.58604705064318,
+        "retrieval_bytes_estimate": 1457822563192.7832,
+        "total_hours_range": [
+          3.203965126258184,
+          7.58604705064318
+        ],
+        "transfer_hours_median": 3.203965126258184,
+        "transfer_hours_range": [
+          1.601982563129092,
+          6.407930252516368
+        ]
+      },
+      "50": {
+        "process_upper_hours": 12.367597635879012,
+        "retrieval_bytes_estimate": 2263202882030.76,
+        "total_hours_range": [
+          4.974009382728056,
+          12.367597635879012
+        ],
+        "transfer_hours_median": 4.974009382728056,
+        "transfer_hours_range": [
+          2.487004691364028,
+          9.948018765456112
+        ]
+      },
+      "75": {
+        "process_upper_hours": 18.54907868814463,
+        "retrieval_bytes_estimate": 2514358068567.3413,
+        "total_hours_range": [
+          5.525991825076676,
+          18.54907868814463
+        ],
+        "transfer_hours_median": 5.525991825076676,
+        "transfer_hours_range": [
+          2.762995912538338,
+          11.051983650153351
+        ]
+      }
+    },
+    "B_MORPH_STRATIFIED": {
+      "100": {
+        "process_upper_hours": 24.864990149495885,
+        "retrieval_bytes_estimate": 2776738067910.027,
+        "total_hours_range": [
+          6.102643873787244,
+          24.864990149495885
+        ],
+        "transfer_hours_median": 6.102643873787244,
+        "transfer_hours_range": [
+          3.051321936893622,
+          12.205287747574488
+        ]
+      },
+      "150": {
+        "process_upper_hours": 37.61038359021903,
+        "retrieval_bytes_estimate": 2884776891168.78,
+        "total_hours_range": [
+          6.340088835021007,
+          37.61038359021903
+        ],
+        "transfer_hours_median": 6.340088835021007,
+        "transfer_hours_range": [
+          3.1700444175105034,
+          12.680177670042013
+        ]
+      },
+      "20": {
+        "process_upper_hours": 5.01332715262487,
+        "retrieval_bytes_estimate": 1602342028071.3748,
+        "total_hours_range": [
+          3.521586308168283,
+          5.01332715262487
+        ],
+        "transfer_hours_median": 3.521586308168283,
+        "transfer_hours_range": [
+          1.7607931540841415,
+          7.043172616336566
+        ]
+      },
+      "238": {
+        "process_upper_hours": 60.0,
+        "retrieval_bytes_estimate": 3339381809816.0,
+        "total_hours_range": [
+          7.339207892679959,
+          60.0
+        ],
+        "transfer_hours_median": 7.339207892679959,
+        "transfer_hours_range": [
+          3.6696039463399797,
+          14.678415785359919
+        ]
+      },
+      "30": {
+        "process_upper_hours": 7.314868466798007,
+        "retrieval_bytes_estimate": 1605148231272.901,
+        "total_hours_range": [
+          3.5277537097587706,
+          7.314868466798007
+        ],
+        "transfer_hours_median": 3.5277537097587706,
+        "transfer_hours_range": [
+          1.7638768548793853,
+          7.055507419517541
+        ]
+      },
+      "50": {
+        "process_upper_hours": 12.610963031637501,
+        "retrieval_bytes_estimate": 2223916037209.395,
+        "total_hours_range": [
+          4.887665760461234,
+          12.610963031637501
+        ],
+        "transfer_hours_median": 4.887665760461234,
+        "transfer_hours_range": [
+          2.443832880230617,
+          9.775331520922467
+        ]
+      },
+      "75": {
+        "process_upper_hours": 18.233862556495538,
+        "retrieval_bytes_estimate": 2541016998981.839,
+        "total_hours_range": [
+          5.584582140186306,
+          18.233862556495538
+        ],
+        "transfer_hours_median": 5.584582140186306,
+        "transfer_hours_range": [
+          2.792291070093153,
+          11.169164280372613
+        ]
+      }
+    },
+    "C_MORPH_LENGTH_STRATIFIED": {
+      "100": {
+        "process_upper_hours": 24.96697183914706,
+        "retrieval_bytes_estimate": 2567675929396.3364,
+        "total_hours_range": [
+          5.643172455295936,
+          24.96697183914706
+        ],
+        "transfer_hours_median": 5.643172455295936,
+        "transfer_hours_range": [
+          2.821586227647968,
+          11.286344910591872
+        ]
+      },
+      "150": {
+        "process_upper_hours": 37.86765558002086,
+        "retrieval_bytes_estimate": 2953528869606.1685,
+        "total_hours_range": [
+          6.491190173987948,
+          37.86765558002086
+        ],
+        "transfer_hours_median": 6.491190173987948,
+        "transfer_hours_range": [
+          3.245595086993974,
+          12.982380347975896
+        ]
+      },
+      "20": {
+        "status": "DESIGN_INFEASIBLE"
+      },
+      "238": {
+        "process_upper_hours": 60.0,
+        "retrieval_bytes_estimate": 3339381809816.0,
+        "total_hours_range": [
+          7.339207892679959,
+          60.0
+        ],
+        "transfer_hours_median": 7.339207892679959,
+        "transfer_hours_range": [
+          3.6696039463399797,
+          14.678415785359919
+        ]
+      },
+      "30": {
+        "process_upper_hours": 7.477112063970333,
+        "retrieval_bytes_estimate": 1814210369786.5918,
+        "total_hours_range": [
+          3.9872251282500795,
+          7.477112063970333
+        ],
+        "transfer_hours_median": 3.9872251282500795,
+        "transfer_hours_range": [
+          1.9936125641250397,
+          7.974450256500159
+        ]
+      },
+      "50": {
+        "process_upper_hours": 12.203036273032795,
+        "retrieval_bytes_estimate": 1894187161030.0842,
+        "total_hours_range": [
+          4.162996073578969,
+          12.203036273032795
+        ],
+        "transfer_hours_median": 4.162996073578969,
+        "transfer_hours_range": [
+          2.0814980367894846,
+          8.325992147157939
+        ]
+      },
+      "75": {
+        "process_upper_hours": 19.228184030594505,
+        "retrieval_bytes_estimate": 2744466731092.4775,
+        "total_hours_range": [
+          6.031718755496639,
+          19.228184030594505
+        ],
+        "transfer_hours_median": 6.031718755496639,
+        "transfer_hours_range": [
+          3.0158593777483196,
+          12.063437510993278
+        ]
+      }
+    },
+    "D_BALANCED_MORPH_GEOMETRY": {
+      "100": {
+        "process_upper_hours": 25.504693475489628,
+        "retrieval_bytes_estimate": 2773931864708.501,
+        "total_hours_range": [
+          6.096476472196757,
+          25.504693475489628
+        ],
+        "transfer_hours_median": 6.096476472196757,
+        "transfer_hours_range": [
+          3.0482382360983786,
+          12.192952944393515
+        ]
+      },
+      "150": {
+        "process_upper_hours": 38.39842391934175,
+        "retrieval_bytes_estimate": 3138738280906.8877,
+        "total_hours_range": [
+          6.898238678960114,
+          38.39842391934175
+        ],
+        "transfer_hours_median": 6.898238678960114,
+        "transfer_hours_range": [
+          3.449119339480057,
+          13.796477357920228
+        ]
+      },
+      "20": {
+        "process_upper_hours": 5.011009386950979,
+        "retrieval_bytes_estimate": 1696349835322.4976,
+        "total_hours_range": [
+          3.7281942614496097,
+          5.011009386950979
+        ],
+        "transfer_hours_median": 3.7281942614496097,
+        "transfer_hours_range": [
+          1.8640971307248049,
+          7.4563885228992195
+        ]
+      },
+      "238": {
+        "process_upper_hours": 60.0,
+        "retrieval_bytes_estimate": 3339381809816.0,
+        "total_hours_range": [
+          7.339207892679959,
+          60.0
+        ],
+        "transfer_hours_median": 7.339207892679959,
+        "transfer_hours_range": [
+          3.6696039463399797,
+          14.678415785359919
+        ]
+      },
+      "30": {
+        "process_upper_hours": 8.035693591377912,
+        "retrieval_bytes_estimate": 2343179673274.2524,
+        "total_hours_range": [
+          5.149780328056948,
+          8.035693591377912
+        ],
+        "transfer_hours_median": 5.149780328056948,
+        "transfer_hours_range": [
+          2.574890164028474,
+          10.299560656113895
+        ]
+      },
+      "50": {
+        "process_upper_hours": 12.386139761270135,
+        "retrieval_bytes_estimate": 2257590475627.7075,
+        "total_hours_range": [
+          4.961674579547082,
+          12.386139761270135
+        ],
+        "transfer_hours_median": 4.961674579547082,
+        "transfer_hours_range": [
+          2.480837289773541,
+          9.923349159094164
+        ]
+      },
+      "75": {
+        "process_upper_hours": 19.021902885618264,
+        "retrieval_bytes_estimate": 2351598282878.8306,
+        "total_hours_range": [
+          5.168282532828409,
+          19.021902885618264
+        ],
+        "transfer_hours_median": 5.168282532828409,
+        "transfer_hours_range": [
+          2.5841412664142047,
+          10.336565065656819
+        ]
+      }
+    },
+    "E_COST_AWARE": {
+      "100": {
+        "process_upper_hours": 24.946111948082052,
+        "retrieval_bytes_estimate": 1686528124117.1565,
+        "total_hours_range": [
+          3.7066083558829046,
+          24.946111948082052
+        ],
+        "transfer_hours_median": 3.7066083558829046,
+        "transfer_hours_range": [
+          1.8533041779414523,
+          7.413216711765809
+        ]
+      },
+      "150": {
+        "process_upper_hours": 36.97068026422529,
+        "retrieval_bytes_estimate": 2120086518752.9312,
+        "total_hours_range": [
+          4.659471901613202,
+          36.97068026422529
+        ],
+        "transfer_hours_median": 4.659471901613202,
+        "transfer_hours_range": [
+          2.329735950806601,
+          9.318943803226404
+        ]
+      },
+      "20": {
+        "status": "DESIGN_INFEASIBLE"
+      },
+      "238": {
+        "process_upper_hours": 60.0,
+        "retrieval_bytes_estimate": 3339381809816.0,
+        "total_hours_range": [
+          7.339207892679959,
+          60.0
+        ],
+        "transfer_hours_median": 7.339207892679959,
+        "transfer_hours_range": [
+          3.6696039463399797,
+          14.678415785359919
+        ]
+      },
+      "30": {
+        "process_upper_hours": 7.215204542820722,
+        "retrieval_bytes_estimate": 1321721707918.7698,
+        "total_hours_range": [
+          2.904846149119547,
+          7.215204542820722
+        ],
+        "transfer_hours_median": 2.904846149119547,
+        "transfer_hours_range": [
+          1.4524230745597735,
+          5.809692298239094
+        ]
+      },
+      "50": {
+        "process_upper_hours": 11.924904392165953,
+        "retrieval_bytes_estimate": 1231923205469.9363,
+        "total_hours_range": [
+          2.707489298223952,
+          11.924904392165953
+        ],
+        "transfer_hours_median": 2.707489298223952,
+        "transfer_hours_range": [
+          1.353744649111976,
+          5.414978596447904
+        ]
+      },
+      "75": {
+        "process_upper_hours": 18.129563101170472,
+        "retrieval_bytes_estimate": 1314706199914.9546,
+        "total_hours_range": [
+          2.8894276451433285,
+          18.129563101170472
+        ],
+        "transfer_hours_median": 2.8894276451433285,
+        "transfer_hours_range": [
+          1.4447138225716643,
+          5.778855290286657
+        ]
+      }
+    }
+  },
+  "created": "2026-12-08",
+  "full_population_reference": {
+    "historical_runtime_hours": 60.0,
+    "source_bytes": 3339381809816,
+    "transfer_hours_at_measured_throughput": 7.339207892679959
+  },
+  "measured_inputs": {
+    "aggregate_transfer_throughput_bytes_per_s": 126390486.8,
+    "historical_full_observations": 25887,
+    "historical_full_runtime_hours": 60.0,
+    "historical_source_bytes": 3339381809816,
+    "historical_source_products": 2380,
+    "max_product_bytes": 4306916456,
+    "max_product_elapsed_seconds": 34.076,
+    "max_product_min_free_bytes": 7376007168,
+    "max_product_peak_rss_kb": 6623864,
+    "max_product_peak_temp_bytes": 5170231544
+  },
+  "model": {
+    "concurrency": {
+      "MAX_CONCURRENT_SOURCE_PRODUCTS": 1,
+      "OCV_COMPUTE_WORKERS": 8,
+      "PERSISTENCE_WORKERS": 4,
+      "SAR_IO_WORKERS": 1
+    },
+    "historical_per_observation_seconds": 8.343956426005331,
+    "peak_storage_per_product_bytes": 5170231544,
+    "process_upper_seconds": "observation_count * historical_per_observation_seconds",
+    "total_range": "[transfer_median, max(process_upper, transfer_median)]",
+    "transfer_seconds": "retrieval_bytes / measured_aggregate_throughput",
+    "transfer_throughput_bytes_per_s": 126390486.8,
+    "transfer_uncertainty_range": "0.5x to 2.0x of median transfer time"
+  },
+  "schema": "railway-ocv-minimum-population-calibration-v1/processing-time-model/1",
+  "stage_id": "RAILWAY_OCV_MINIMUM_POPULATION_CALIBRATION_V1"
+}

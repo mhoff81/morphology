@@ -1,0 +1,54 @@
+{
+  "analysis_id": "r2_ocv_signatures_v1",
+  "comparisons": [
+    {
+      "artifacts_equal": true,
+      "canonical_result_equal": true,
+      "figures_equal": true,
+      "file_differences": [],
+      "manifest_file_equal": true,
+      "manifest_hash_equal": true,
+      "run": "replay_a",
+      "status": "PASS",
+      "validation_equal": true
+    },
+    {
+      "artifacts_equal": true,
+      "canonical_result_equal": true,
+      "figures_equal": true,
+      "file_differences": [],
+      "manifest_file_equal": true,
+      "manifest_hash_equal": true,
+      "run": "replay_b",
+      "status": "PASS",
+      "validation_equal": true
+    }
+  ],
+  "notes": [
+    "Two independent replays were executed into separate output directories.",
+    "Compared canonical result, manifest hash, manifest file, all artifact hashes, and all figure hashes.",
+    "No frozen population or R1 artifact was modified."
+  ],
+  "runs": {
+    "canonical": {
+      "canonical_result_sha256": "e0f9c5a8d053a2d727abfd2ade710bb877283c4523f5089f76116f14c75ee2a8",
+      "manifest_file_sha256": "9913ccc557e0cfc40f34fb129b917117f82bc969827fc369748031b670456ad1",
+      "manifest_sha256": "d8e73b1aee6392037be7afd25321872159c4a5b17d69ba4b5add6304d421702c",
+      "validation_status": "PASS"
+    },
+    "replay_a": {
+      "canonical_result_sha256": "e0f9c5a8d053a2d727abfd2ade710bb877283c4523f5089f76116f14c75ee2a8",
+      "manifest_file_sha256": "9913ccc557e0cfc40f34fb129b917117f82bc969827fc369748031b670456ad1",
+      "manifest_sha256": "d8e73b1aee6392037be7afd25321872159c4a5b17d69ba4b5add6304d421702c",
+      "validation_status": "PASS"
+    },
+    "replay_b": {
+      "canonical_result_sha256": "e0f9c5a8d053a2d727abfd2ade710bb877283c4523f5089f76116f14c75ee2a8",
+      "manifest_file_sha256": "9913ccc557e0cfc40f34fb129b917117f82bc969827fc369748031b670456ad1",
+      "manifest_sha256": "d8e73b1aee6392037be7afd25321872159c4a5b17d69ba4b5add6304d421702c",
+      "validation_status": "PASS"
+    }
+  },
+  "schema": "paper3-r2-replay-check/1",
+  "status": "PASS"
+}

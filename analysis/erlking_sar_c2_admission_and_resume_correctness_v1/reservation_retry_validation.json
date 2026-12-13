@@ -1,0 +1,10 @@
+{
+  "no_leak": true,
+  "partial_release_on_timeout": true,
+  "schema": "erlking-c2-correctness/reservation-retry/1",
+  "stage": "ERLKING_SAR_C2_ADMISSION_AND_RESUME_CORRECTNESS_V1",
+  "tests": [
+    "TestReserveTemporaryTimeoutIsRetryable",
+    "TestReservePermanentCapacityBlocked"
+  ]
+}

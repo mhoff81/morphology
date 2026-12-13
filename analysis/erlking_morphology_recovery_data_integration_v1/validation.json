@@ -1,0 +1,35 @@
+{
+  "final_status": "DONE_MORPHOLOGY_RECOVERY_DATA_INTEGRATION_WITH_LIMITATIONS",
+  "gates": {
+    "G10_contracts": "PASS",
+    "G11_canonical_population": "PASS",
+    "G12_repository_local": "PASS",
+    "G13_mask_analysis": "PASS",
+    "G14_ocv_trajectory": "PASS",
+    "G15_r4_linkage": "PASS",
+    "G16_morphology": "PASS",
+    "G17_missingness": "PASS",
+    "G18_offline_replay": "PASS",
+    "G19_determinism": "PASS",
+    "G1_frozen_integrity": "PASS",
+    "G20_git_policy": "PASS",
+    "G21_production_unchanged": "PASS",
+    "G22_frozen_unchanged": "PASS",
+    "G2_238_bridges": "PASS",
+    "G3_frozen_observations": "PASS",
+    "G4_frozen_masks": "PASS",
+    "G5_frozen_supports": "PASS",
+    "G6_snapshot_stable": "PASS",
+    "G7_hashes": "PASS",
+    "G8_no_overwrite": "PASS",
+    "G9_identity_reconciled": "PASS"
+  },
+  "limitations": [
+    "4727 scientific conflicts preserved but excluded from canonical",
+    "11 recovery products unresolved",
+    "recovered-new observations come from alternate source windows",
+    "clean-checkout replay not tested"
+  ],
+  "production_commit": false,
+  "schema": "paper3-recovery-integration/validation/1"
+}

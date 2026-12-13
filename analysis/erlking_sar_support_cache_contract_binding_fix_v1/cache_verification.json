@@ -1,0 +1,15 @@
+{
+  "checks": [
+    "identity (product/asset/acquisition/annotation/geometry/observationGeometry/profile/window)",
+    "ContractID/Version equality",
+    "Schema equality",
+    "canonical support hash recompute"
+  ],
+  "on_contract_mismatch": "SUPPORT_CACHE_CONTRACT_MISMATCH -> reject hit, safe recompute",
+  "on_corrupt": "SUPPORT_CACHE_ARTIFACT_CORRUPT -> reject hit, safe recompute",
+  "on_identity_conflict": "SUPPORT_CACHE_IDENTITY_CONFLICT -> operational fail-closed",
+  "on_schema_mismatch": "SUPPORT_CACHE_SCHEMA_UNSUPPORTED -> reject hit, safe recompute",
+  "schema": "erlking-support-cache-fix/verify/1",
+  "scientific_NOT_ASSESSABLE_from_cache": false,
+  "stage": "ERLKING_SAR_SUPPORT_CACHE_CONTRACT_BINDING_FIX_V1"
+}

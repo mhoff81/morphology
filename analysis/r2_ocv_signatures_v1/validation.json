@@ -1,0 +1,141 @@
+{
+  "checks": [
+    {
+      "check": "assets_reconciled",
+      "detail": {
+        "assets": 238
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "class_counts_reconciled",
+      "detail": {
+        "ARCH": 50,
+        "BEAM": 16,
+        "BOX_GIRDER": 22,
+        "FRAME": 50,
+        "PLATE_GIRDER": 50,
+        "TRUSS": 50
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "population_a_observations",
+      "detail": {
+        "observations": 25887
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "population_b_count",
+      "detail": {
+        "population_b": 6832
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "population_c_count",
+      "detail": {
+        "population_c": 3558
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "metric_presence_b",
+      "detail": {
+        "spatial_metrics": [
+          "A",
+          "D",
+          "F",
+          "S",
+          "gamma2"
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "metric_presence_c",
+      "detail": {
+        "complete_metrics": [
+          "A",
+          "D",
+          "F",
+          "S",
+          "P",
+          "gamma2"
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "no_duplicate_observations",
+      "detail": {
+        "unique": 6832
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "complete_case_assets",
+      "detail": {
+        "complete_case_assets": 186
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "multivariate_sample_membership",
+      "detail": {
+        "multivariate_assets": 186
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "variance_decomposition_present",
+      "detail": {
+        "classes": 6
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "covariance_estimable",
+      "detail": {
+        "condition_number": 159.20291092382922,
+        "estimator": "diagonal_shrinkage",
+        "lambda": 0.05,
+        "rank": 6
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "population_integrity",
+      "detail": {
+        "canonical": "55fe8e363477757a3e8747941805b39fc36c66e7742a6f20715df72cc32573c5"
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "r1_integrity",
+      "detail": {
+        "canonical": "90cd0d0dcc035d579834c589b026c7ca87a09d7f7a1875e5b8b9643903c75ae2",
+        "status": "PASS"
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "historical_freeze_unchanged",
+      "detail": {
+        "historical_analysis_sha256": "52137400a47d397d9182dc0c66df561d39ec84be19bbe31b1d74b57b7562377d"
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "no_source_modifications",
+      "detail": {
+        "result_files": 6
+      },
+      "status": "PASS"
+    }
+  ],
+  "failed_checks": [],
+  "schema": "paper3-r2-validation/1",
+  "status": "PASS"
+}

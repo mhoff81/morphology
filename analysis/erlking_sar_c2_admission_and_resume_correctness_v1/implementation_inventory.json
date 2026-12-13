@@ -1,0 +1,53 @@
+{
+  "files": {
+    "internal/sar/productexecutor/admission_error.go": {
+      "lines": 31,
+      "sha256": "003d6445207d03d19a369c41668b90b1cc2ab984e2f67038ee8f24f12ab1d89d"
+    },
+    "internal/sar/productexecutor/disk.go": {
+      "lines": 70,
+      "sha256": "35ed1408ed21660fe6d76343d683470a3ea028e2a76c48ec8b25377cee5d23d7"
+    },
+    "internal/sar/productexecutor/memory.go": {
+      "lines": 223,
+      "sha256": "90c276bfa357892131f26df11a68b8a465722aa16fded15b556c9f28ecb014eb"
+    },
+    "sar/materializer/burst_exec.go": {
+      "lines": 282,
+      "sha256": "116c2d7acfab314668f5cee7e9a3b931e9d34bd2de98e3dbfce913567eef0a65"
+    },
+    "sar/materializer/evidence_commit.go": {
+      "lines": 230,
+      "sha256": "18019c432d72b04351c80b76c481d587b96112b586c0d71720755bb7d646c9c8"
+    },
+    "sar/materializer/geometry_support.go": {
+      "lines": 267,
+      "sha256": "c28edd812f2ea5b77cfd8958453a0367b5deae0860fb581f8d589f7309fec9a6"
+    },
+    "sar/materializer/materialize.go": {
+      "lines": 197,
+      "sha256": "a12bca8b2f931ee985ccd939d3c3cbf24bfb281793f6e8b4665ace260f195c53"
+    },
+    "sar/materializer/measure.go": {
+      "lines": 276,
+      "sha256": "d27ff577f8c23363f2fc852d46bc2e8e26a332343c4e74dcc1073fb0cb91ae12"
+    },
+    "sar/materializer/output_recovery.go": {
+      "lines": 103,
+      "sha256": "e3112aa07e8d65133e8ac3c82619841f46ed5c798c2e762922b6a133276b1e6c"
+    },
+    "sar/materializer/support_cache.go": {
+      "lines": 59,
+      "sha256": "26afe520c0c44a442cd2d73c06b32f909dedcff31842da5b04ed6745f4c6aa8f"
+    }
+  },
+  "git_revision": "1c4d3c841c870f27de4c672017f15bef34b43d7e",
+  "root_causes": [
+    "2s terminal admission timeout degraded windows to scientific failure",
+    "partial output/window state reused on resume",
+    "support cache identity contract-version mismatch caused false SUPPORT_CACHE_IDENTITY_CONFLICT on re-runs",
+    "evidence dedup returned ledger bytes instead of artifact bytes"
+  ],
+  "schema": "erlking-c2-correctness/implementation/1",
+  "stage": "ERLKING_SAR_C2_ADMISSION_AND_RESUME_CORRECTNESS_V1"
+}

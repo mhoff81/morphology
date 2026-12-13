@@ -1,0 +1,30 @@
+{
+  "bautzen": {
+    "basis": "metric deck geometry and SAR pixel spacing; anchor deliberately not searched",
+    "classification": "EXPLICIT_ASSET_REFERENCE",
+    "independent_of_echoes": true,
+    "peak_selection_inside_region": "argmax inside the band",
+    "reference_region": "3x9 deck band at the chip/deck center"
+  },
+  "conclusion": "Geometric reference domains exist for Bautzen (deck band) and for the historical railway support (projected geometry). A railway-specific S reference-peak region beyond the whole measurement support is not explicitly established, and the corrected engine supplies only a fixed Bautzen implementation default.",
+  "corrected_engine": {
+    "basis": "implementation constants only; no asset geometry or support input",
+    "classification": "IMPLICIT_IMPLEMENTATION_DEFAULT",
+    "independent_of_echoes": true,
+    "reference_region": "3x9 band at chip center",
+    "separate_s_reference_region": false
+  },
+  "historical_railway": {
+    "basis": "canonical asset geometry projected to native grid; support hash recorded",
+    "classification": "DERIVABLE_FROM_FROZEN_CONTRACT",
+    "independent_of_echoes": true,
+    "peak_selection_inside_region": "global maximum over the support",
+    "reference_domain": "measurement support = projected asset geometry footprint",
+    "separate_s_reference_region": false
+  },
+  "optimized_using_observed_s": false,
+  "question": "Can an S reference region be identified independently of the qualified echo observations?",
+  "railway_asset_specific_s_reference": "REFERENCE_NOT_ESTABLISHED",
+  "schema": "s-reference-geometry-audit/reference-geometry-identity/1",
+  "selected_using_known_events": false
+}

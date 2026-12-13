@@ -1,0 +1,101 @@
+{
+  "TenantID": "tenant:paper3-morphology",
+  "AssetID": "study-bridge:6f9737d32a81eefe10debd21",
+  "GeometryVersionID": "temp:geometry/aa782d03f461a0af",
+  "ObservationGeometryID": "track:ASCENDING:146:IW2",
+  "AcquisitionID": "acq:1ab96221bf0bb0285247ac5f",
+  "Timestamp": "2025-04-14T16:51:28.3865Z",
+  "ProfileID": "PEAK_MEDIAN_NUMPY_V1",
+  "ProfileVersion": "1",
+  "Mask": {
+    "MaskSHA256": "266092c4c147c5dd1482758d5113033f1f4aafc932f5d9e2785177eadec92da6",
+    "WindowSHA256": "4b82c4f5d9d4c03d1b6b40f4f7722ff7fe70eb923e2c6911e379195269c04ff8",
+    "WindowRegistrationSHA256": "",
+    "SupportSHA256": "c0a3ee39410b8975ef670c052296bc7c6a750a118f228f3579eb021129676b30"
+  },
+  "Gamma2": {
+    "Value": 0.1685132760328466,
+    "Present": true
+  },
+  "P": {
+    "Value": 0.15999999999999998,
+    "Present": true
+  },
+  "sufficient_statistics": {
+    "schema": "erlking-ocv-sufficient-statistics/1",
+    "contract_id": "erlking-ocv-sufficient-statistics",
+    "contract_version": "1",
+    "tenant_id": "tenant:paper3-morphology",
+    "asset_id": "study-bridge:6f9737d32a81eefe10debd21",
+    "geometry_version_id": "temp:geometry/aa782d03f461a0af",
+    "observation_geometry_id": "track:ASCENDING:146:IW2",
+    "acquisition_id": "acq:1ab96221bf0bb0285247ac5f",
+    "profile_id": "PEAK_MEDIAN_NUMPY_V1",
+    "profile_version": "1",
+    "mask_sha256": "266092c4c147c5dd1482758d5113033f1f4aafc932f5d9e2785177eadec92da6",
+    "window_sha256": "4b82c4f5d9d4c03d1b6b40f4f7722ff7fe70eb923e2c6911e379195269c04ff8",
+    "support_sha256": "c0a3ee39410b8975ef670c052296bc7c6a750a118f228f3579eb021129676b30",
+    "n_masked": 5,
+    "sum_real": 245,
+    "sum_imag": 268,
+    "sum_abs_squared": 156485,
+    "numeric_precision": "FLOAT64_IEEE754_BINARY64",
+    "summation_convention": "SEQUENTIAL_MASK_CELL_ROW_MAJOR_ASCENDING_NO_COMPENSATION",
+    "canonical_sha256": "c978c3f55b1bbcfabc841c259eca7739794bdbdb3b469f7993047790e8cdd529"
+  },
+  "D": {
+    "Value": 0.8333333333333334,
+    "Present": true
+  },
+  "F": {
+    "Value": 1,
+    "Present": true
+  },
+  "A": {
+    "Value": 5,
+    "Present": true
+  },
+  "S": {
+    "Value": 1.1661903789690717,
+    "Present": true
+  },
+  "Status": "AVAILABLE",
+  "Limitations": [],
+  "ContractID": "erlking-ocv-observation",
+  "ContractVersion": "2",
+  "Implementation": "erlking-ocv-v2/1",
+  "CanonicalSHA256": "1926e0be14f87c2fe86b41b8b13dd1b126fa4f580860dd6b1be9b1c4dc2d9e4d",
+  "Provenance": {
+    "Gamma2Convention": "GAMMA2_RAW_AND_FLOOR_CORRECTED_UNCLAMPED",
+    "PeakConvention": "GLOBAL_WINDOW_PEAK",
+    "PersistenceConvention": "MASK_CELL_FREQUENCY",
+    "Pattern": {
+      "OrbitDirection": "ASCENDING",
+      "RelativeOrbit": 146,
+      "Polarization": "VV"
+    },
+    "PixelSpacing": {
+      "RangeGroundM": 3.7042701852506332,
+      "AzimuthSampleM": 13.89247,
+      "Present": true
+    },
+    "PersistenceContributing": [
+      "acq:0fe021fad6a307b9b6a2ffb8|1fc47ec3a270a619007d29cb24a62a06e760e27d6685cfa7e76e25039fc96b5b",
+      "acq:1050a8c53bb6408c14591c99|6cd885e242b70c2991758af2ae81cf01dae6249dfe4049571c7c02d6434122ae",
+      "acq:1ab96221bf0bb0285247ac5f|266092c4c147c5dd1482758d5113033f1f4aafc932f5d9e2785177eadec92da6",
+      "acq:2724f85ad22e564721e22bc3|a9de59e89bb26ef46d2dcf4c6a5bd5d46a7f7b2c55bf451dd80f3748eaa6b972",
+      "acq:41fbd580d984bf01dc012b87|858731221b9e727ccb53bf9a0d76a121ff32a4e2a7a89e7c24a4cdfeffed6d60",
+      "acq:515150ae6db4598bba2273b8|7b8ee7370b637fe3a2054a36c892ec6d34cd708c74d17fede9164d6637cc96ca",
+      "acq:5b7b6331f7fe34ec17e87218|6f7927514973cb625fc72cb68ffd73837d088485206f874c862742904974dd8e",
+      "acq:632fb9c17c706d8007723d15|c8c6e4c7eb9e2602642cba1b588a29de24dbe265bc0725f1bc29359056a69989",
+      "acq:9621ea8adf110d0c8ae0898b|82d058f12b45671066fedb327e689acbf0db063b1a71b609a32734ff19559702",
+      "acq:9ff8d4408e9f14c1f0261b15|54a76df010c1d6a01c10a5c29705b13455f70e56acf057c705bd05f62656dd20",
+      "acq:ae72805133e3c64afa41b5a5|32d3c1577e8e0489aadae2a17664e15cacab6e6b28c21ee317fe04abf1fe78e9",
+      "acq:cd5d7d6949a8357b44f0e7a2|a5b756f8984e719f43d0abec7c91c327071d279e45e817f8aefe1a1008ec961b",
+      "acq:cd808f90b83c1ab34184f541|db98d7f6b38b94c04ecec3f08b6487316bec81611ef1ca5ba08704fbb743ea8b",
+      "acq:d7f53718a575a879b2bb3fcc|9baadea03d79031d85b89f531c10eff789dc14fb3f21631847e11aa62b0c86b8",
+      "acq:fc48a92c02062c3d3101d19c|2463d51b01217d1927f9f91a42f725e73e8ca3a7583aa21425fb94b90c948fcf"
+    ],
+    "PersistenceContributingSHA": "52e224de77475f8039961356ee055c0eaad7fbcf42de5af35b99a9c8d3075376"
+  }
+}

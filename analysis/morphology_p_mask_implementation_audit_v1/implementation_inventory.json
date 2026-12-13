@@ -1,0 +1,273 @@
+{
+  "actual_executable_path": {
+    "conclusion": "Python orchestrates; the frozen Go runner and platform packages compute support, masks, OCV and P.",
+    "go": [
+      "paper3/tools/go/cmd/paper3realslc",
+      "internal/evidence/ocv/projected",
+      "internal/evidence/ocv/profile",
+      "internal/evidence/ocv/application"
+    ],
+    "imported_reference": [
+      "observability-core-vector/code/bautzen/bautzen_ocv_masks.py (Paper 2 authority; not executed)"
+    ],
+    "python": [
+      "24_corrected_ocv_population.py",
+      "26_full_population_driver.py",
+      "_corrected_ocv_population.py",
+      "_real_slc_batch.py",
+      "_real_slc_smoke.py",
+      "_g06c_p1.py"
+    ]
+  },
+  "audit_id": "MORPHOLOGY_P_MASK_IMPLEMENTATION_AUDIT_V1",
+  "created": "2026-12-07",
+  "implementations": [
+    {
+      "functions": [
+        "main",
+        "load_execution_state"
+      ],
+      "kind": "PYTHON_ORCHESTRATION",
+      "path": "paper3/scripts/24_corrected_ocv_population.py",
+      "present": true,
+      "repository": "erlking_mvp",
+      "role": "corrected population CLI",
+      "scientific_semantics": false,
+      "sha256": "0cb7bbf0587ef3061776aea94d28a61852b4c7aa63e67a23edbec3006e6485b8"
+    },
+    {
+      "functions": [
+        "main"
+      ],
+      "kind": "PYTHON_ORCHESTRATION",
+      "path": "paper3/scripts/26_full_population_driver.py",
+      "present": true,
+      "repository": "erlking_mvp",
+      "role": "resumable full-population driver",
+      "scientific_semantics": false,
+      "sha256": "c9224419112ad89c1a658b6c51842859b0eb009028ba461d200de76abc712d9e"
+    },
+    {
+      "functions": [
+        "verify_gates",
+        "build_full_plan",
+        "execute_products",
+        "finalize",
+        "_build_acquisition_rows",
+        "_counts"
+      ],
+      "kind": "PYTHON_ORCHESTRATION",
+      "note": "Invokes the frozen Go runner for support, mask, OCV and P.",
+      "path": "paper3/scripts/_corrected_ocv_population.py",
+      "present": true,
+      "repository": "erlking_mvp",
+      "role": "plan, retrieval loop, aggregation, freeze, replay",
+      "scientific_semantics": false,
+      "sha256": "788f44e9b99b3378e42dcf06810957ba2ee7143a056697fbd22de292be21906e"
+    },
+    {
+      "functions": [
+        "_go_binary",
+        "_run_go",
+        "_go_product_key",
+        "_seed_support_index",
+        "_aggregate"
+      ],
+      "kind": "PYTHON_ORCHESTRATION",
+      "note": "Python reproduces the acquisition-agnostic Go support key when seeding the support index.",
+      "path": "paper3/scripts/_real_slc_batch.py",
+      "present": true,
+      "repository": "erlking_mvp",
+      "role": "Go binary build/exec and support-index seeding",
+      "scientific_semantics": false,
+      "sha256": "f1201cd6e99f68be34923bc38c995564d4330bfe1ed154863a91bbcff0c3eca9"
+    },
+    {
+      "functions": [
+        "_build_go",
+        "materialization_plan"
+      ],
+      "kind": "PYTHON_ORCHESTRATION",
+      "path": "paper3/scripts/_real_slc_smoke.py",
+      "present": true,
+      "repository": "erlking_mvp",
+      "role": "materialization plan construction and Go environment",
+      "scientific_semantics": false,
+      "sha256": "a581a3da10719c064977901af88d335e59fbb12fdb3c50ce528d66ffeb04cd62"
+    },
+    {
+      "functions": [
+        "verify_relocated_analysis_stages",
+        "canonical_json",
+        "sha256_json"
+      ],
+      "hash_excluded_reason": "Non-scientific stage registry, registered additively after the population run; excluded from the audit canonical hash to keep stage registration out of the scientific evidence.",
+      "kind": "PYTHON_VERIFICATION",
+      "path": "paper3/scripts/_ocv_reproducibility.py",
+      "present": true,
+      "repository": "erlking_mvp",
+      "role": "artifact-only replay, stage registry, manifest helpers",
+      "scientific_semantics": false,
+      "sha256": null
+    },
+    {
+      "functions": [
+        "load_plan",
+        "build_observations"
+      ],
+      "kind": "PYTHON_ORCHESTRATION",
+      "note": "ObservationGeometryID is the canonical track token, not an acquisition identity.",
+      "path": "paper3/scripts/_g06c_p1.py",
+      "present": true,
+      "repository": "erlking_mvp",
+      "role": "frozen observation/plan inventory construction",
+      "scientific_semantics": false,
+      "sha256": "f50ff86bd7fe781733e6b66e735194e59ae482a1aa4ba64dd55b29c6335b61a0"
+    },
+    {
+      "functions": [
+        "measureObservation",
+        "supportKey",
+        "reuseSupport",
+        "rememberSupport",
+        "envelopeFromSupportArtifact"
+      ],
+      "kind": "GO_SCIENTIFIC_RUNNER",
+      "path": "paper3/tools/go/cmd/paper3realslc/materialize.go",
+      "present": true,
+      "repository": "erlking_mvp",
+      "role": "real-SLC materializer; support reuse and mask/OCV calls",
+      "scientific_semantics": true,
+      "sha256": "d3582c593dc473ba72ee0947b9c17e7d71ed700726275914f5f03e6a10318b6f"
+    },
+    {
+      "functions": [
+        "Build"
+      ],
+      "kind": "GO_SCIENTIFIC_LIBRARY",
+      "path": "internal/evidence/ocv/projected/project.go",
+      "present": true,
+      "repository": "observability-platform",
+      "role": "asset-projected support construction",
+      "scientific_semantics": true,
+      "sha256": "487db6230c276084a37992559b9e569ccb700cd8a7a52de942001f5bc74ff567"
+    },
+    {
+      "functions": [
+        "supportCanonicalSHA256V2"
+      ],
+      "kind": "GO_SCIENTIFIC_LIBRARY",
+      "path": "internal/evidence/ocv/projected/hash_linear.go",
+      "present": true,
+      "repository": "observability-platform",
+      "role": "V2 projected-support canonical identity",
+      "scientific_semantics": true,
+      "sha256": "36e60ea1d9bd86f227f484b265ca04bb97f31612509628330a92d42a7d412be6"
+    },
+    {
+      "functions": [
+        "BuildMask",
+        "median"
+      ],
+      "kind": "GO_SCIENTIFIC_LIBRARY",
+      "path": "internal/evidence/ocv/profile/peakmedian.go",
+      "present": true,
+      "repository": "observability-platform",
+      "role": "echo qualification and support-based mask selection",
+      "scientific_semantics": true,
+      "sha256": "646b2c70ca7dd3fb89a16480b2cc90dacaa65192ec34aa5695bc307f09a04018"
+    },
+    {
+      "functions": [
+        "ComputeMetrics",
+        "gamma2"
+      ],
+      "kind": "GO_SCIENTIFIC_LIBRARY",
+      "path": "internal/evidence/ocv/profile/metrics.go",
+      "present": true,
+      "repository": "observability-platform",
+      "role": "A/D/F/S and gamma2 computation",
+      "scientific_semantics": true,
+      "sha256": "9b28d3ac60ce974f5b4f9e8893220907dffc6e4eefdf6f6ce1de5c69c2fcb818"
+    },
+    {
+      "functions": [
+        "BuildPersistenceField",
+        "ApplyPersistence",
+        "compatible",
+        "compatibleField"
+      ],
+      "kind": "GO_SCIENTIFIC_LIBRARY",
+      "path": "internal/evidence/ocv/profile/persistence.go",
+      "present": true,
+      "repository": "observability-platform",
+      "role": "P frequency field and P application",
+      "scientific_semantics": true,
+      "sha256": "caaf3e40f3072d2089c266178327e620f6690f037099c1a33c568c3d712da526"
+    },
+    {
+      "functions": [
+        "BuildSupport"
+      ],
+      "kind": "GO_SCIENTIFIC_LIBRARY",
+      "path": "internal/evidence/ocv/application/support.go",
+      "present": true,
+      "repository": "observability-platform",
+      "role": "support envelope construction from acquisition annotation",
+      "scientific_semantics": true,
+      "sha256": "8119bbdc05588b273f7b3c5d01040b5ad096abdd51dc918a99ee284f06cd8a8f"
+    },
+    {
+      "functions": [
+        "BuildMask"
+      ],
+      "kind": "GO_SCIENTIFIC_LIBRARY",
+      "path": "internal/evidence/ocv/application/mask.go",
+      "present": true,
+      "repository": "observability-platform",
+      "role": "mask application and support identity gate",
+      "scientific_semantics": true,
+      "sha256": "3c9812a6291db31cdb9f988f388b7b96e93fdc05bc97d8a6555dbc412d000707"
+    },
+    {
+      "functions": [
+        "SupportReference.computeSHA",
+        "boolGridSHA",
+        "ComputeCanonicalSHA256"
+      ],
+      "kind": "GO_SCIENTIFIC_LIBRARY",
+      "path": "internal/evidence/ocv/profile/canonical.go",
+      "present": true,
+      "repository": "observability-platform",
+      "role": "support-reference, cells and mask canonical hashes",
+      "scientific_semantics": true,
+      "sha256": "69c4ee6ecaf087ea354e4c371ba8b4b39bd74de113ac215c54d51543335e9c7c"
+    },
+    {
+      "functions": [
+        "date_mask",
+        "gamma2",
+        "add_persistence"
+      ],
+      "kind": "PYTHON_SCIENTIFIC_REFERENCE",
+      "note": "Not imported by the corrected-population path.",
+      "path": "code/bautzen/bautzen_ocv_masks.py",
+      "present": false,
+      "repository": "observability-core-vector",
+      "role": "authoritative Paper-2 formula source",
+      "scientific_semantics": true,
+      "sha256": null
+    }
+  ],
+  "not_used_by_corrected_population": [
+    "12_collect_echo_observations.py",
+    "13_supportring_echo_mask.py",
+    "_echo_pipeline.py",
+    "_echo_paper2.py",
+    "bautzen_ocv_masks.add_persistence",
+    "QualifiedEchoMask",
+    "R_E",
+    "EAS"
+  ],
+  "schema": "morphology-p-mask-implementation-audit-implementation-inventory/1"
+}

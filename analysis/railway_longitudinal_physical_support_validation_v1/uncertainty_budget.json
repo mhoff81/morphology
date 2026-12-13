@@ -1,0 +1,59 @@
+{
+  "absolute_attribution_uncertainty": {
+    "classification": "UNQUANTIFIED",
+    "dominant_components": [
+      "bridge_geometry_footprint",
+      "height_layover",
+      "absolute_geolocation_bias"
+    ]
+  },
+  "components": {
+    "bridge_geometry": {
+      "classification": "UNQUANTIFIED",
+      "reason": "centerline DB geometry has no documented footprint or coordinate uncertainty"
+    },
+    "height": {
+      "classification": "UNQUANTIFIED",
+      "reason": "bridge deck height is not available"
+    },
+    "layover": {
+      "classification": "UNQUANTIFIED",
+      "reason": "height and local slope are unavailable"
+    },
+    "pixel_sampling": {
+      "azimuth_pixel_spacing_m": 13.93254,
+      "classification": "DOCUMENTED",
+      "range_pixel_spacing_m": 2.329562
+    },
+    "relative_registration": {
+      "classification": "DOCUMENTED",
+      "reason": "primary groups share one native registration identity"
+    },
+    "sar_geolocation_model": {
+      "classification": "DOCUMENTED",
+      "reason": "acquisition bilinear geolocation grid with incidence metadata"
+    },
+    "support_rasterization": {
+      "classification": "DOCUMENTED",
+      "reason": "support cells are native cell centers; half-cell sampling"
+    }
+  },
+  "independent_combination_assumed": false,
+  "observed_relative_displacements_m": [
+    4.076616352929076,
+    3.164962222741247,
+    5.792009820534019,
+    4.076616352929076,
+    3.164962222741247,
+    5.792009820534019
+  ],
+  "relative_support_uncertainty": {
+    "classification": "ESTIMATED",
+    "half_pixel_azimuth_m": 6.96627,
+    "half_pixel_diagonal_m": 7.062976177990479,
+    "half_pixel_range_m": 1.164781,
+    "registration_offset_m": 0.0
+  },
+  "schema": "railway-longitudinal-physical-support-validation/uncertainty-budget/1",
+  "zero_uncertainty_assigned_to_missing_metadata": false
+}

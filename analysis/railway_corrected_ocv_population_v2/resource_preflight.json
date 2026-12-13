@@ -1,0 +1,42 @@
+{
+  "bounded_execution_permitted": true,
+  "checks": {
+    "checkpoint_storage_available": true,
+    "expected_volume_reconciled": true,
+    "private_storage_sufficient_for_full_retrieval": false,
+    "retained_raw_evidence_supports_full_population": false,
+    "source_access_authorization_present": true
+  },
+  "full_retrieval_started": false,
+  "host": {
+    "cpu_count": 8,
+    "mem_available_kb": "11127584 kB",
+    "mem_total_kb": "15995720 kB"
+  },
+  "private_storage": {
+    "free_bytes": 12647714816,
+    "root": "/home/projects",
+    "total_bytes": 160980459520,
+    "used_bytes": 141741801472
+  },
+  "retained_raw_source_evidence": {
+    "bytes": 23349704,
+    "complete_products": 0,
+    "files": 841,
+    "note": "Only bounded complex byte ranges and derived metadata are retained. The historical 3.34 TB payload set was transient and has been evicted.",
+    "private_root": "/home/projects/railway_ocv_end_to_end_private_v1"
+  },
+  "schema": "railway-corrected-ocv-population-v2/resource-preflight/1",
+  "stage_id": "RAILWAY_CORRECTED_OCV_POPULATION_V2",
+  "uncontrolled_retrieval_started": false,
+  "verdict": "BLOCKED_RESOURCE_CAPACITY",
+  "workload": {
+    "catalogue_inventory_acquisitions": 84227,
+    "distinct_frozen_source_products": 2380,
+    "frozen_observations": 25887,
+    "historical_source_bytes_retrieved": 3339381809816,
+    "maximum_individual_slc_bytes": 4306916456,
+    "planning_inventory_acquisitions": 84227,
+    "planning_potential_source_bytes": 14949529284380
+  }
+}

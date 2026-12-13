@@ -1,0 +1,84 @@
+{
+  "audit_id": "MORPHOLOGY_P_MASK_IMPLEMENTATION_AUDIT_V1",
+  "classification": "PARTIALLY_VALIDATED",
+  "created": "2026-12-07",
+  "dimensions": {
+    "A": {
+      "counts": {
+        "annotation_mismatch": 3476,
+        "on_multi_annotation_supports": 3562,
+        "present": 6832
+      },
+      "formula": "count of qualified echo cells",
+      "single_acquisition_support_validity": "PARTIALLY_VALIDATED",
+      "support_dependent": true,
+      "temporal_comparability": "INVALIDATED_FOR_REUSED_SUPPORTS"
+    },
+    "D": {
+      "counts": {
+        "annotation_mismatch": 3476,
+        "on_multi_annotation_supports": 3562,
+        "present": 6832
+      },
+      "formula": "A / bounding-box area",
+      "single_acquisition_support_validity": "PARTIALLY_VALIDATED",
+      "support_dependent": true,
+      "temporal_comparability": "INVALIDATED_FOR_REUSED_SUPPORTS"
+    },
+    "F": {
+      "counts": {
+        "annotation_mismatch": 3476,
+        "on_multi_annotation_supports": 3562,
+        "present": 6832
+      },
+      "formula": "8-connected component count",
+      "single_acquisition_support_validity": "PARTIALLY_VALIDATED",
+      "support_dependent": true,
+      "temporal_comparability": "INVALIDATED_FOR_REUSED_SUPPORTS"
+    },
+    "P": {
+      "classification": "INVALIDATED",
+      "counts": {
+        "annotation_mismatch": 3473,
+        "on_multi_annotation_supports": 3558,
+        "present": 3558
+      },
+      "formula": "mean mask-cell recurrence",
+      "single_acquisition_support_validity": "NOT_APPLICABLE_SERIES_METRIC",
+      "support_dependent": true,
+      "temporal_comparability": "INVALIDATED"
+    },
+    "S": {
+      "counts": {
+        "annotation_mismatch": 3476,
+        "on_multi_annotation_supports": 3562,
+        "present": 6832
+      },
+      "formula": "centroid to GLOBAL_WINDOW_PEAK distance",
+      "paper2_note": "Paper 2 defines the band peak, not the global window peak.",
+      "single_acquisition_support_validity": "PARTIALLY_VALIDATED",
+      "support_dependent": true,
+      "temporal_comparability": "INVALIDATED_FOR_REUSED_SUPPORTS"
+    },
+    "gamma2": {
+      "counts": {
+        "annotation_mismatch": 3476,
+        "on_multi_annotation_supports": 3562,
+        "present": 6832
+      },
+      "formula": "frozen coherence reducer on mask cells",
+      "single_acquisition_support_validity": "PARTIALLY_VALIDATED",
+      "support_dependent": true,
+      "temporal_comparability": "INVALIDATED_FOR_REUSED_SUPPORTS"
+    }
+  },
+  "schema": "morphology-p-mask-implementation-audit-other-dimensions-assessment/1",
+  "summary": {
+    "affected_assets": 193,
+    "available_ocv_observations": 6832,
+    "available_on_multi_annotation_supports": 3562,
+    "available_with_annotation_mismatch": 3476,
+    "conclusion": "A/D/F/S/gamma2 are partially validated: the single-acquisition support subset is valid, but 3476 available observations used a support built from a different acquisition annotation. P is invalidated for all 3558 observations.",
+    "valid_reference_acquisition_subset": 3356
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "created": "2026-12-08",
+  "excluded": [
+    "structural damage diagnosis",
+    "structural safety classification",
+    "intervention detection",
+    "predictive model calibration",
+    "change detection"
+  ],
+  "p_policy": {
+    "reason": "P availability is an outcome dependent on corrected longitudinal compatibility, not a guaranteed sampling property",
+    "sampling_target": false
+  },
+  "primary_estimands": [
+    {
+      "estimand": "fraction of bridges/acquisitions with computable correct OCV evidence",
+      "id": "R1",
+      "name": "Observability coverage",
+      "sampling_requirement": "representative across morphology, length, geometry",
+      "unit_of_inference": "bridge"
+    },
+    {
+      "estimand": "between-morphology-class differences in A/D/F/gamma2",
+      "id": "R2",
+      "name": "Morphology-dependent OCV signatures",
+      "sampling_requirement": "adequate per-class bridge counts; rare classes retained",
+      "unit_of_inference": "bridge (between-asset), not observation"
+    },
+    {
+      "estimand": "interaction between morphology class and frozen bridge length",
+      "id": "R3",
+      "name": "Morphology x bridge-dimension interaction",
+      "sampling_requirement": "length coverage within class; confounding quantified",
+      "unit_of_inference": "bridge"
+    },
+    {
+      "estimand": "within-bridge temporal variability and its dependence on cadence/geometry",
+      "id": "R4",
+      "name": "Temporal OCV variability",
+      "sampling_requirement": "repeated acquisitions per bridge; ASC/DESC not pooled",
+      "unit_of_inference": "bridge"
+    }
+  ],
+  "s_policy": {
+    "numerical_sampling_target": false,
+    "reason": "railway reference geometry not established; S = NOT_ASSESSABLE"
+  },
+  "schema": "railway-ocv-minimum-population-calibration-v1/scientific-targets/1",
+  "secondary_estimands": [
+    "acquisition-geometry dependence (ASC vs DESC, relative orbit, subswath)",
+    "cross-asset OCV differences",
+    "longitudinal P availability (outcome, not guaranteed)"
+  ],
+  "stage_id": "RAILWAY_OCV_MINIMUM_POPULATION_CALIBRATION_V1",
+  "units_note": "Thousands of observations are not thousands of independent bridges; precision is design-based at the bridge level."
+}

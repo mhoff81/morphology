@@ -1,0 +1,34 @@
+{
+  "conclusion": "'1' and '2' are different scientific versions of the same projected-support contract (area vs linear), not interchangeable; complex-window contract is a separate V1.",
+  "contracts": [
+    {
+      "consumer": "support cache; OCV mask",
+      "geometry": "area (default)",
+      "id": "erlking-ocv-projected-support",
+      "name": "ASSET_PROJECTED_OCV_SUPPORT_V1",
+      "producer": "application.BuildSupport via projected.ContractForGeometry",
+      "schema": "paper3-real-slc-support/1",
+      "scientific": "area-geometry projected support",
+      "version": "1"
+    },
+    {
+      "consumer": "support cache; OCV mask",
+      "geometry": "LineString/MultiLineString",
+      "id": "erlking-ocv-projected-support",
+      "name": "ASSET_PROJECTED_OCV_SUPPORT_V2",
+      "producer": "application.BuildSupport via projected.ContractForGeometry",
+      "schema": "paper3-real-slc-support/1",
+      "scientific": "linear-geometry projected support (railway morphology)",
+      "version": "2"
+    },
+    {
+      "id": "erlking-complex-observation-window",
+      "name": "ComplexObservationWindowV1",
+      "note": "distinct contract; not the source of version 2",
+      "scientific": "serialization/window contract (not the support contract)",
+      "version": "1"
+    }
+  ],
+  "schema": "erlking-support-cache-audit/contracts/1",
+  "stage": "ERLKING_SAR_SUPPORT_CACHE_CONTRACT_COMPATIBILITY_AUDIT_V1"
+}

@@ -1,0 +1,158 @@
+{
+  "capacity_model": {
+    "estimated_product_bytes": 1600000000,
+    "go_capacity_gate": "CapacityGate.capacityRequirement",
+    "per_product_not_cumulative": true,
+    "python_capacity_gate": "_capacity_gate",
+    "safety_margin_bytes": 1073741824,
+    "source_product_concurrency": 1,
+    "workspace_overhead_bytes": 67108864
+  },
+  "cleanup_mechanism": {
+    "materializer": {
+      "file": "paper3/tools/go/cmd/paper3realslc/materialize.go",
+      "function": "materializer.evictSource",
+      "postcondition": "staged source bytes == 0",
+      "preconditions": [
+        "materialization_results.json committed",
+        "results and per-burst derivative artifacts written"
+      ],
+      "scope": "staging/<source_product_id>",
+      "trigger": "AFTER_DURABLE_ARTIFACT_COMMIT"
+    },
+    "orchestration": {
+      "file": "paper3/scripts/_corrected_ocv_population.py",
+      "function": "execute_products",
+      "postcondition": "per-product temporary roots removed in finally",
+      "preconditions": [
+        "Go runner reports slc_bytes_after_eviction == 0",
+        "no complex window files remain",
+        "durable aggregate written to work/completed/<id>.json"
+      ],
+      "scope": "work/products/<id>, work/active/<id>, work/workspace/<id>",
+      "trigger": "AFTER_DURABLE_ARTIFACT_COMMIT"
+    },
+    "primary": {
+      "file": "paper3/tools/go/cmd/paper3streamingsource/engine_evict.go",
+      "function": "Engine.evictProduct",
+      "idempotent": true,
+      "postcondition": "payloadPresent == false; state EVICTED; lease released",
+      "preconditions": [
+        "state.ManifestCommitted == true",
+        "state.FanoutVerified == true",
+        "no active lease owned by another worker"
+      ],
+      "scope": "staged payload directory for one source product only",
+      "trigger": "AFTER_DURABLE_ARTIFACT_COMMIT"
+    }
+  },
+  "cleanup_timing_decision": "AFTER_DURABLE_ARTIFACT_COMMIT",
+  "evidence": {
+    "go_test_dirs": [
+      "paper3/tools/go/cmd/paper3streamingsource",
+      "paper3/tools/go/cmd/paper3realslc"
+    ],
+    "lifecycle_go_tests": [
+      "TestStreamingLifecycleEvictsAfterManifest",
+      "TestMaterializationFailureKeepsPayload",
+      "TestPartialFanoutKeepsPayload",
+      "TestCapacityGuardStopsBeforeRetrieval",
+      "TestResumeBeforeManifestCommitReusesCommittedDerivatives"
+    ]
+  },
+  "files": [
+    {
+      "functions_of_interest": [
+        "evictCommitted",
+        "evictProduct"
+      ],
+      "path": "paper3/tools/go/cmd/paper3streamingsource/engine_evict.go",
+      "role": "staged-payload eviction after manifest commit and fanout verification",
+      "sha256": "67edc47afbfc7a2838f800d3042ebfdc1650cd42e919eb5d63d03504b45b5f99"
+    },
+    {
+      "functions_of_interest": [
+        "evictPayload",
+        "payloadPresent",
+        "safeComponent",
+        "stagingDirectory"
+      ],
+      "path": "paper3/tools/go/cmd/paper3streamingsource/staging.go",
+      "role": "safe staging paths, payload hashing, idempotent evictPayload",
+      "sha256": "cd8903b91f632675edc2a731bd57632168870debdceb69590abbd22829e86a61"
+    },
+    {
+      "functions_of_interest": [
+        "acquireLease",
+        "releaseLease",
+        "transition"
+      ],
+      "path": "paper3/tools/go/cmd/paper3streamingsource/state.go",
+      "role": "per-product lifecycle state machine and lease fencing",
+      "sha256": "b2be8ce5f94c5e46029810c4c09f3ab447dc7b27daef4ebd93f05da430df254b"
+    },
+    {
+      "functions_of_interest": [
+        "capacityRequirement",
+        "check"
+      ],
+      "path": "paper3/tools/go/cmd/paper3streamingsource/capacity.go",
+      "role": "per-product bounded capacity gate (never sums inventory)",
+      "sha256": "d0227553db24c310d95a0dbfafeb5093a74a76171ba3339dc83ada394cf7ed5c"
+    },
+    {
+      "functions_of_interest": [
+        "checkCapacity",
+        "evictSource"
+      ],
+      "path": "paper3/tools/go/cmd/paper3realslc/materialize.go",
+      "role": "materialize, commit manifest, then evictSource",
+      "sha256": "d3582c593dc473ba72ee0947b9c17e7d71ed700726275914f5f03e6a10318b6f"
+    },
+    {
+      "functions_of_interest": [
+        "_aggregate",
+        "_capacity_gate",
+        "_clean_stale_work",
+        "_run_go_with_retries",
+        "execute_products"
+      ],
+      "path": "paper3/scripts/_corrected_ocv_population.py",
+      "role": "Python orchestration: capacity gate, durable aggregate, finally cleanup, resume",
+      "sha256": "788f44e9b99b3378e42dcf06810957ba2ee7143a056697fbd22de292be21906e"
+    }
+  ],
+  "implementation_root": "/home/projects/erlking_mvp",
+  "not_after": [
+    "AFTER_EXTRACTION",
+    "AFTER_MASK_COMPUTATION",
+    "AFTER_OCV_COMPUTATION"
+  ],
+  "ownership": {
+    "early_eviction_rejection": "NO_EARLY_EVICTION",
+    "lease_fencing": "ProductState.Lease{Owner, FencingToken, ExpiresAt}",
+    "stale_worker_rejection": "STALE_WORKER_REJECTED"
+  },
+  "repository_revision": "32e53901164b598a75791eaba9a2e60469473a18",
+  "resume": {
+    "completed_marker": "work/completed/<source_product_id>.json",
+    "failed_marker": "work/failed/<source_product_id>.json",
+    "startup_scan": "_clean_stale_work (work/active, work/products, work/workspace)"
+  },
+  "retry": {
+    "attempts": 3,
+    "durable_failure_codes": [
+      "SOURCE_IDENTITY_MISMATCH",
+      "SOURCE_CHANNEL_AMBIGUOUS",
+      "ANNOTATION_MISSING",
+      "ANNOTATION_INVALID",
+      "INVALID_",
+      "WINDOW_SPEC",
+      "DISK_CAPACITY",
+      "GLOBAL_CAPACITY"
+    ],
+    "function": "_run_go_with_retries"
+  },
+  "schema": "railway-ocv-temporary-slc-lifecycle-fix/historical-lifecycle-audit/1",
+  "stage_id": "RAILWAY_OCV_TEMPORARY_SLC_LIFECYCLE_FIX_V1"
+}

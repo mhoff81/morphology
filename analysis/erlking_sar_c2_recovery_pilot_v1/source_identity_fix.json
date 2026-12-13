@@ -1,0 +1,10 @@
+{
+  "fix": "pin fresh per-product CDSECatalogueResolver.PinnedProductID in source_retrieval.go and burst_exec.go",
+  "observed_failure": "SOURCE_IDENTITY_MISMATCH IW1|VV: catalogue burst source is ambiguous",
+  "process_global_pin": false,
+  "result": "RESOLVED",
+  "retested": "cal2 then MATERIALIZED",
+  "root_cause": "burst_exec.go built a fresh resolver without the per-product pin; shared-burst catalogue records were not filtered",
+  "schema": "erlking-c2-pilot/source-identity/1",
+  "stage": "ERLKING_SAR_C2_RECOVERY_PILOT_V1"
+}

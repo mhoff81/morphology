@@ -1,0 +1,183 @@
+{
+  "active_execution_applied": true,
+  "active_stage_allowed_mutable_failures": [
+    {
+      "path": "execution_progress.json",
+      "reason": "size"
+    },
+    {
+      "path": "input_inventory.json",
+      "reason": "sha256"
+    }
+  ],
+  "active_stage_execution_state": "ACTIVE_EXECUTION",
+  "active_stage_status": "PASS",
+  "active_stage_unexpected_failures": null,
+  "allowed_mutable_paths": [
+    "execution_progress.json",
+    "input_inventory.json",
+    "validation.json"
+  ],
+  "authorization_state": "ACTIVE_EXECUTION",
+  "authorized_active_stage": "railway_corrected_ocv_population_v2_continuation",
+  "authorizing_stage": "railway_ocv_r1_r4_v2_compatibility_hardening_v1",
+  "authorizing_stage_execution_state": "FROZEN",
+  "authorizing_stage_status": "PASS",
+  "execution_marker": {
+    "path": "analysis/railway_corrected_ocv_population_v2_continuation/execution_progress.json",
+    "require_milestone": "FULL_POPULATION",
+    "require_milestone_field": "milestone",
+    "require_non_null": "current_product_id"
+  },
+  "finalization": {
+    "permanent_exception_allowed": false,
+    "requires_manifest_canonical": true,
+    "requires_no_artifact_failures": true,
+    "requires_validation_pass": true,
+    "transition": "ACTIVE_EXECUTION -> FINALIZED"
+  },
+  "finalization_transition_required": true,
+  "frozen_dependency_count": 27,
+  "frozen_stage_failures": {},
+  "frozen_stage_statuses": {
+    "asset_dimension_audit_v1": {
+      "execution_state": "FROZEN",
+      "status": "PASS"
+    },
+    "morphology_identifiability_v1": {
+      "execution_state": "FROZEN",
+      "status": "PASS"
+    },
+    "morphology_p_mask_implementation_audit_v1": {
+      "execution_state": "FROZEN",
+      "status": "PASS"
+    },
+    "ocv_physical_attribution_claim_boundary_v1": {
+      "execution_state": "FROZEN",
+      "status": "PASS"
+    },
+    "paper2_ocv_formula_reference_v1": {
+      "execution_state": "FROZEN",
+      "status": "PASS"
+    },
+    "r1_observability_coverage_v1": {
+      "execution_state": "FROZEN",
+      "status": "PASS"
+    },
+    "r2_ocv_signatures_v1": {
+      "execution_state": "FROZEN",
+      "status": "PASS"
+    },
+    "r3_morphology_geometry_v1": {
+      "execution_state": "FROZEN",
+      "status": "PASS"
+    },
+    "r4_temporal_ocv_variability_v1": {
+      "execution_state": "FROZEN",
+      "status": "PASS"
+    },
+    "railway_bridge_geometry_reference_validation_v1": {
+      "execution_state": "FROZEN",
+      "status": "PASS"
+    },
+    "railway_corrected_ocv_population_v2": {
+      "execution_state": "FROZEN",
+      "status": "PASS"
+    },
+    "railway_corrected_ocv_reprocessing_pilot_v1": {
+      "execution_state": "FROZEN",
+      "status": "PASS"
+    },
+    "railway_longitudinal_physical_support_validation_v1": {
+      "execution_state": "FROZEN",
+      "status": "PASS"
+    },
+    "railway_ocv_corrected_parallel_engine_v1": {
+      "execution_state": "FROZEN",
+      "status": "PASS"
+    },
+    "railway_ocv_end_to_end_slc_validation_v1": {
+      "execution_state": "FROZEN",
+      "status": "PASS"
+    },
+    "railway_ocv_minimum_population_calibration_v1": {
+      "execution_state": "FROZEN",
+      "status": "PASS"
+    },
+    "railway_ocv_r1_r4_pretest_v1": {
+      "execution_state": "FROZEN",
+      "status": "PASS"
+    },
+    "railway_ocv_temporary_slc_lifecycle_fix_v1": {
+      "execution_state": "FROZEN",
+      "status": "PASS"
+    },
+    "railway_s_future_reference_evidence_v1": {
+      "execution_state": "FROZEN",
+      "status": "PASS"
+    },
+    "railway_s_reference_parameterization_v1": {
+      "execution_state": "FROZEN",
+      "status": "PASS"
+    },
+    "railway_s_sparse_intensity_evidence_v1": {
+      "execution_state": "FROZEN",
+      "status": "PASS"
+    },
+    "railway_slc_max_product_capacity_validation_v1": {
+      "execution_state": "FROZEN",
+      "status": "PASS"
+    },
+    "railway_slc_product_pinned_source_resolution_v1": {
+      "execution_state": "FROZEN",
+      "status": "PASS"
+    },
+    "s_asset_reference_geometry_audit_v1": {
+      "execution_state": "FROZEN",
+      "status": "PASS"
+    },
+    "truss_length_matched_v1": {
+      "execution_state": "FROZEN",
+      "status": "PASS"
+    }
+  },
+  "overall_registry_status": "PASS",
+  "permanent_exception": false,
+  "registry_backup_sha256": "8fcd402ee4fb60cc3cb57c0fa5852691be9353690672a466adb8616b846ad976",
+  "registry_code_changes": {
+    "added_constants": [
+      "ACTIVE_EXECUTION_AUTHORIZATION_OWNER",
+      "ACTIVE_EXECUTION_AUTHORIZATION_RELATIVE"
+    ],
+    "added_functions": [
+      "_load_active_execution_authorization",
+      "_active_execution_marker",
+      "_active_execution_assessment"
+    ],
+    "change": "loads the scoped authorization, applies ACTIVE_EXECUTION only to the exact running V2 stage when the live marker is present and every failure is an expected mutable path; otherwise strict FROZEN/FINALIZED checks remain. At finalization, the authorized stage alone may record validation_status=PASS instead of status=PASS.",
+    "frozen_golden_hashes_changed": false,
+    "modified_function": "verify_relocated_analysis_stages",
+    "unknown_directory_rejection_preserved": true
+  },
+  "registry_path": "/home/projects/erlking_mvp/paper3/scripts/_ocv_reproducibility.py",
+  "safety_tests": {
+    "registry_suite": {
+      "failed": 0,
+      "passed": 32,
+      "status": "PASS"
+    },
+    "suite_status": "PASS",
+    "t01_t12_covered": true
+  },
+  "schema": "railway-ocv-r1-r4-v2-compatibility-hardening/registry-state-contract/1",
+  "scoped_to_exact_stage": true,
+  "stage_id": "RAILWAY_OCV_R1_R4_V2_COMPATIBILITY_HARDENING_V1",
+  "states": [
+    "FROZEN",
+    "ACTIVE_EXECUTION",
+    "FINALIZED"
+  ],
+  "unexpected_analysis_dirs": [],
+  "unknown_directories_fail_closed": true,
+  "wildcard_exclusions": false
+}

@@ -1,0 +1,42 @@
+{
+  "artifact_writer": "sar/materializer/geometry_support.go: supportArtifactOf",
+  "files": {
+    "contracts/evidence/ocv_v2.go": {
+      "lines": 98,
+      "sha256": "751ba8c5686912b1a0ec148b297c5dd67e4d671da293d70416ff3e9c7e6d049d"
+    },
+    "contracts/observation/complex_observation_window.go": {
+      "lines": 200,
+      "sha256": "fa0754557164a89f7d2ee1a7abae4c64caaedc7df266126e8c7219ab22687102"
+    },
+    "internal/evidence/ocv/application/support.go": {
+      "lines": 136,
+      "sha256": "8119bbdc05588b273f7b3c5d01040b5ad096abdd51dc918a99ee284f06cd8a8f"
+    },
+    "internal/evidence/ocv/projected/project.go": {
+      "lines": 246,
+      "sha256": "53014bd939b1f8e0384be8698c2a27a24a1a14bb2221938684c8b035085c9c93"
+    },
+    "sar/materializer/geometry_support.go": {
+      "lines": 267,
+      "sha256": "c28edd812f2ea5b77cfd8958453a0367b5deae0860fb581f8d589f7309fec9a6"
+    },
+    "sar/materializer/measure.go": {
+      "lines": 276,
+      "sha256": "d27ff577f8c23363f2fc852d46bc2e8e26a332343c4e74dcc1073fb0cb91ae12"
+    },
+    "sar/materializer/support_cache.go": {
+      "lines": 59,
+      "sha256": "26afe520c0c44a442cd2d73c06b32f909dedcff31842da5b04ed6745f4c6aa8f"
+    },
+    "sar/materializer/support_cache_identity_test.go": {
+      "lines": 141,
+      "sha256": "c69964c31a5fbf2b7801e9b23e29800833987d5a07f679957af092d6a0b210fc"
+    }
+  },
+  "identity_builder": "sar/materializer/support_cache.go: resolveSupport",
+  "key_function": "sar/materializer/geometry_support.go: supportKey(supportCacheIdentity)",
+  "schema": "erlking-support-cache-audit/impl/1",
+  "stage": "ERLKING_SAR_SUPPORT_CACHE_CONTRACT_COMPATIBILITY_AUDIT_V1",
+  "verify_function": "sar/materializer/geometry_support.go: verifySupportIdentity"
+}

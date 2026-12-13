@@ -1,0 +1,149 @@
+{
+  "analysis_id": "r1_observability_coverage_v1",
+  "artifacts": {
+    "asset_coverage.csv": {
+      "bytes": 83781,
+      "sha256": "6eb89105023d38384118a25dc99e9ad0a1e05e901ee40bdab7544fcefa1e875f"
+    },
+    "asset_geometry_coverage.csv": {
+      "bytes": 85588,
+      "sha256": "cf01636adf0477dcc0ded0b3d96fd60b3d116b481d89ad45eec5f3c0d3a6b319"
+    },
+    "geometry_stratification.json": {
+      "bytes": 16517,
+      "sha256": "9ff562263a2464dad446ff4f4357694362c9d3c89607783d79d5a3299fe67a53"
+    },
+    "input_inventory.json": {
+      "bytes": 9472,
+      "sha256": "f4bb7f5dfb0cedc46da7e4f1c30094ead6442d139cb1667f6a5cddcd4e08d8f8"
+    },
+    "metric_contract.json": {
+      "bytes": 3597,
+      "sha256": "593d5e5a999d1b6dbc72e689f0a4a219aab4d9906cdea8c518853a53e2c3704b"
+    },
+    "missingness_analysis.json": {
+      "bytes": 56031,
+      "sha256": "46e0eff48cdcb1584599ebadf6e6e1c56d0856a80517a575a9288b8d38ed98bb"
+    },
+    "morphology_coverage.csv": {
+      "bytes": 8507,
+      "sha256": "578a0086e336d39ef37b098c4e93623913be7d5278540920fa60366818a93175"
+    },
+    "morphology_mapping.json": {
+      "bytes": 199930,
+      "sha256": "73da9e5b8e8322888d2823e713ad201ee5a430fa5183b0cbe487ea77cb22b95c"
+    },
+    "observation_coverage.csv": {
+      "bytes": 14115051,
+      "sha256": "4dc312ddd66f3f75f0ff22d87d040b4141a59f909b73f32b30a95b383eec2467"
+    },
+    "population_accounting.json": {
+      "bytes": 3530,
+      "sha256": "7508f0415bbbf0da53d955abdc2fe77b997cb450163b028e9dc325f9b89c3560"
+    },
+    "readiness_assessment.json": {
+      "bytes": 4792,
+      "sha256": "2bf5a032637f27843ecef7a594bd56d6f73ddaf7702543e66a532d6383eb9ea2"
+    },
+    "report.md": {
+      "bytes": 5915,
+      "sha256": "89592674e7e0182f1c6465ab6bc2ba86d7dd2f6ded19beb1eef729c0a3614aed"
+    },
+    "statistical_summary.json": {
+      "bytes": 3988,
+      "sha256": "5d489154bd784b51c3ede6ee747c1477fea9982c52a1484296df77b0eac22d95"
+    },
+    "support_coverage.csv": {
+      "bytes": 26748,
+      "sha256": "dc4530a705b16c68b8044dc789d639dd0cfce16c45216a403316211bbb42c24b"
+    },
+    "temporal_coverage.csv": {
+      "bytes": 41047,
+      "sha256": "afa50babbb92f01ac0472dc3cdfc81b60646e63e2e52b64481c38dbc41fda9b9"
+    },
+    "validation.json": {
+      "bytes": 2831,
+      "sha256": "85db1098c016d7d27ef4365adec8f9479bdc73aa7437bdc83b398e6dafeb9347"
+    }
+  },
+  "canonical_result_sha256": "90cd0d0dcc035d579834c589b026c7ca87a09d7f7a1875e5b8b9643903c75ae2",
+  "counts": {
+    "assets": 238,
+    "classes": 6,
+    "observations": 25887,
+    "ocv_masks": 16772,
+    "persistence_series": 186,
+    "projected_support_observations": 16772,
+    "source_products": 2380
+  },
+  "figures": {
+    "fig01": {
+      "bytes": 12455,
+      "name": "fig01_morphology_class_distribution.svg",
+      "sha256": "d1bf1082b96bbac4d2352666185a179ccd695f47f74eafa3e0d31f9aecbc67d7"
+    },
+    "fig02": {
+      "bytes": 19369,
+      "name": "fig02_assessability_by_class.svg",
+      "sha256": "f1fb6bb7df5409cf87491ab1c0ab5071945834a6ab3119346c35c85efe37322c"
+    },
+    "fig03": {
+      "bytes": 19272,
+      "name": "fig03_echo_qualification_by_class.svg",
+      "sha256": "6baad0e847164104838d2d9a4bfbbf48eb0b2d9fbb3692fac9940d01cabb16b6"
+    },
+    "fig04": {
+      "bytes": 19852,
+      "name": "fig04_full_partial_availability.svg",
+      "sha256": "a23350c7321243f2b1c77e977dfd1965bb3ec7295ff745f3f61e4af1455662f7"
+    },
+    "fig05": {
+      "bytes": 14313,
+      "name": "fig05_no_echo_vs_not_assessable.svg",
+      "sha256": "f62e62c82dd7523b6350acc17a4ef6fdf314d4bbd18ea0e18b4940d57ed7fb0e"
+    },
+    "fig06": {
+      "bytes": 18464,
+      "name": "fig06_qualified_support_coverage.svg",
+      "sha256": "10ac634f14c66606514ccbf0dd770b16b9dd9ac11cafb54c1b715a74c8977323"
+    },
+    "fig07": {
+      "bytes": 22584,
+      "name": "fig07_temporal_coverage.svg",
+      "sha256": "0bc5ffaf025d4e82a83ba0f5ea063b937197f590f65c61d8b9771ad26e26131e"
+    },
+    "fig08": {
+      "bytes": 18156,
+      "name": "fig08_morphology_geometry_coverage.svg",
+      "sha256": "b01deed8f10bb3aeca9fb62adf2e75d8ca8a74b75cd3c2041b2cee07320aed7a"
+    },
+    "fig09": {
+      "bytes": 71511,
+      "name": "fig09_asset_level_distributions.svg",
+      "sha256": "1350428ecb2edb1699314d5cbeda7a412e1546a355f39fd40539f06405d3daac"
+    },
+    "fig10": {
+      "bytes": 16829,
+      "name": "fig10_readiness.svg",
+      "sha256": "667a076c70fae5a153b44879de85a74c22cac104e000a28a384a3f6d1a75fc1e"
+    }
+  },
+  "input": {
+    "morphology_population_sha256": "ae8e84a6f441c4d91420ba7b70f848f4e23e281853cac07a0e7fecb87f497141",
+    "morphology_sample_freeze_sha256": "3c13b539f47c0e2cd03c07351247b927e8f47d2e8534ff32b5a17cd363926be7",
+    "population_canonical_full_run_sha256": "55fe8e363477757a3e8747941805b39fc36c66e7742a6f20715df72cc32573c5",
+    "population_manifest_sha256": "25cf0af6392def23cf236154ff5171c3f2f88557c642f30c1a664fb7772b02a3",
+    "sampling_contract_sha256": "4009140f74e91784969ad1af7e6ce6cdced10658674e9aca086a14f6146d6c3a",
+    "selected_ids_sha256": "81a100aa468ec300c1d320be91b1f6eafe8baf3a507d1423f3d35330e4524e05",
+    "status_contract_sha256": "b7a87807a26949e7e2be3f4f03df1d72e960dcc04838c5bf87e59e7d4c53e1ef",
+    "taxonomy_contract_sha256": "87bc2f707042632730def77c6d78977e2ee96b7c6527c183666c24e332be8904"
+  },
+  "manifest_sha256": "4f8755a174d7e73954720d5cb1ee4066cf84cd96e56ff8a577124c9b65fde5e0",
+  "paths": {
+    "contracts_root": "/home/projects/research/morphology/contracts",
+    "morphology_root": "/home/projects/research/morphology/data/morphology",
+    "population_root": "/home/projects/research/morphology/data/21_corrected_ocv_population"
+  },
+  "schema": "paper3-r1-observability-coverage-manifest/1",
+  "status": "PASS"
+}

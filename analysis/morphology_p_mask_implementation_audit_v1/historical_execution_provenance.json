@@ -1,0 +1,264 @@
+{
+  "audit_id": "MORPHOLOGY_P_MASK_IMPLEMENTATION_AUDIT_V1",
+  "classification": {
+    "CURRENT_IMPLEMENTATION": "working-tree files recorded above",
+    "EXTERNAL_DEPENDENCY": "observability-platform packages imported by paper3/tools/go via a local replace directive",
+    "HISTORICAL_IMPLEMENTATION": "Go runner HEAD 548d4cc (2026-12-02) plus the Python orchestration files present on 2026-12-03; exact Python working-tree commit was never made",
+    "IMPLEMENTATION_NOT_RECOVERED": [
+      "the exact uncommitted Python working-tree state at the 2026-12-03 finalization",
+      "the exact Go working-tree state on 2026-12-03 (current Go files were modified on 2026-12-07 after the population run)"
+    ]
+  },
+  "created": "2026-12-07",
+  "evidence": {
+    "go_head_date": "2026-12-02T17:58:02Z",
+    "go_worktree_modified_after_run": [
+      "internal/evidence/ocv/application/support.go",
+      "internal/evidence/ocv/application/identity.go",
+      "internal/evidence/ocv/application/mask.go",
+      "internal/evidence/ocv/application/support_provenance.go"
+    ],
+    "limitation": "The historical implementation is established at file-hash and code-path level, not at an exact committed revision for the Python orchestration.",
+    "population_artifacts_mtime": "2026-12-03 (data directories); manifest content rewritten byte-identically on 2026-12-07 by the recovery audit",
+    "python_modified_after_run": [
+      "_ocv_reproducibility.py (2026-12-04)"
+    ]
+  },
+  "population_generation": {
+    "canonical_full_run_sha256": "55fe8e363477757a3e8747941805b39fc36c66e7742a6f20715df72cc32573c5",
+    "contract_id": "paper3-corrected-ocv-population",
+    "contract_version": "1.0.0",
+    "counts": {
+      "a_reproductions_pass": 6832,
+      "assets": 238,
+      "d_reproductions_pass": 6832,
+      "database_reads": 0,
+      "database_writes": 0,
+      "f_reproductions_pass": 6832,
+      "gamma2_reproductions_pass": 6832,
+      "incomplete_measurement_support": 2902,
+      "no_qualified_echo": 7038,
+      "not_assessable": 12017,
+      "observations": 25887,
+      "observations_reconciled": 25887,
+      "ocv_available": 3558,
+      "ocv_hash_reproductions_pass": 16772,
+      "ocv_masks": 16772,
+      "p_calculated": 3558,
+      "p_reproductions_pass": 3558,
+      "partially_available": 3274,
+      "persistence_series": 186,
+      "s_reproductions_pass": 6832,
+      "source_products": 2380,
+      "source_products_retrieved": 1768,
+      "source_products_reused": 8,
+      "source_products_unavailable": 604,
+      "source_requirements_expected": 9585,
+      "source_requirements_reconciled": 9585,
+      "source_requirements_successful": 8204,
+      "support_available": 13870,
+      "typed_failures": 604
+    },
+    "database": {
+      "reads": 0,
+      "writes": 0
+    },
+    "frozen_inputs": {
+      "full_processing_plan_v1.json": "7e63f45d6cb0efeba49f6a7ef4ec0cc0056bbfd92e1748224ed13e54847fc909",
+      "geometry_backfill_v1.csv": "dc43f80cbfe5f8be553921ae1d5ba9f954870ff7cbee69c7b61f7fd819eea383",
+      "observations_v2.csv": "144378dcc5ce2e7f9a26137d5b279cb417fce175aa49e9815e9f38376946b152",
+      "source_products_v2.csv": "bf3046fa7b90eb73020370dfe2a9a6e238a676fa08a52bcc85748e0aa7a1b65c",
+      "source_requirements_v2.csv": "d0efa5a1a4e4f7107d5d754e154d7fa832c076e07d3dafe113b8bdb3f0d576a0"
+    },
+    "multichannel_validation_manifest_sha256": "07ea1c1ba342b6eb15435a9579828c89926dfb0aaeb76b5b65ed29010e6a7bab",
+    "plan_sha256": "bb914f0a6088ebed33c491712ba0c45908ea81338d00f348b451bcb59605b8ab",
+    "replay": {
+      "counts": {
+        "a_pass": 6832,
+        "applicable": 6832,
+        "d_pass": 6832,
+        "f_pass": 6832,
+        "gamma2_pass": 6832,
+        "geolocation_hash_pass": 16772,
+        "mask_hash_pass": 16772,
+        "observations": 16772,
+        "ocv_hash_pass": 16772,
+        "p_pass": 3558,
+        "p_pending": 13214,
+        "pass": 16772,
+        "persistence_series": 186,
+        "s_pass": 6832,
+        "sufficient_statistics_hash_pass": 16772,
+        "window_specification_hash_pass": 16772
+      },
+      "database_reads": 0,
+      "database_writes": 0,
+      "downloads": 0,
+      "status": "PASS"
+    },
+    "scientific_contracts": {
+      "mask": "OCVEchoMaskV2",
+      "ocv_profile": "PEAK_MEDIAN_NUMPY_V1/1",
+      "persistence": "EXACT_CHANNEL_COMPATIBLE_MASK_SERIES",
+      "projected_support": "ASSET_PROJECTED_OCV_SUPPORT_V2",
+      "sufficient_statistics": "erlking-ocv-sufficient-statistics/1"
+    },
+    "status": "FROZEN",
+    "validation_manifest_sha256": "40cef0682f0684db4f8ef185ef39836638fb6d75afbefa7e333215cce4bbbffa"
+  },
+  "revisions": {
+    "erlking_mvp": {
+      "head": "32e53901164b598a75791eaba9a2e60469473a18",
+      "head_date": "2026-11-30T14:57:47Z",
+      "head_subject": "Paper-3 2,380-product Sentinel-1 OCV run",
+      "repository": "erlking_mvp",
+      "working_tree_status": "M paper3/scripts/24_corrected_ocv_population.py\n M paper3/scripts/26_full_population_driver.py\n M paper3/scripts/_corrected_ocv_population.py\n M paper3/scripts/_ocv_reproducibility.py\n M paper3/scripts/_research_paths.py\n M tests/test_paper3_multichannel_validation.py\n?? tests/test_paper3_analysis_freeze_boundary.py\n?? tests/test_paper3_corrected_ocv_population.py"
+    },
+    "morphology": {
+      "head": "b4c296f2144891e5957c9f9fa29666d565ef60b4",
+      "head_date": "2026-12-04T16:59:17Z",
+      "head_subject": "morphology r1-r3",
+      "repository": "research/morphology",
+      "working_tree_status": ""
+    },
+    "observability_core_vector": {
+      "head": "e2cd93d5fe4922c175f4215933125b8bc8d9c8f8",
+      "head_date": "2026-11-08T06:33:37Z",
+      "head_subject": "impact support ring and acqisition geometry to SDS",
+      "repository": "research/observability-core-vector",
+      "working_tree_status": "?? code/lumo/lumo_D_bbox_decomposition.py\n?? data/lumo/lumo_D_bbox_decomposition.csv\n?? data/lumo/lumo_D_bbox_decomposition.json\n?? data/lumo/lumo_D_bbox_decomposition.json.sha256\n?? data/lumo/lumo_D_bbox_decomposition.md"
+    },
+    "observability_platform": {
+      "head": "548d4ccdb83791f67e32ce2aa03547163d1d5a16",
+      "head_date": "2026-12-02T17:58:02Z",
+      "head_subject": "ocv extension r_g and r_b",
+      "repository": "observability-platform",
+      "working_tree_status": "M internal/api/service/errors_map.go\n M internal/evidence/ocv/application/descriptor.go\n M internal/evidence/ocv/application/descriptor_artifact.go\n M internal/evidence/ocv/application/identity.go\n M internal/evidence/ocv/application/mask.go\n M internal/evidence/ocv/application/pipeline_test.go\n M internal/evidence/ocv/application/support.go\n M internal/evidence/ocv/profile/canonical.go\n M internal/evidence/ocv/projected/project.go\n M internal/execution/errors.go\n M internal/execution/retry.go\n M internal/registeredcell/select.go\n M internal/worker/executors/ocvv2_common.go\n M internal/worker/executors/ocvv2_mask.go\n?? internal/evidence/ocv/application/support_context_test.go\n?? internal/evidence/ocv/application/support_provenance.go\n?? internal/registeredcell/hardening_test.go\n?? internal/worker/executors/ocvv2_hardening_test.go"
+    }
+  },
+  "schema": "morphology-p-mask-implementation-audit-historical-execution-provenance/1",
+  "source_records": {
+    "go_scientific": [
+      {
+        "git_head_blob": "b7c01176705e84b5d502529efcdb4916a9e32e85",
+        "git_worktree_clean_for_file": true,
+        "path": "erlking_mvp/paper3/tools/go/cmd/paper3realslc/materialize.go",
+        "sha256": "d3582c593dc473ba72ee0947b9c17e7d71ed700726275914f5f03e6a10318b6f"
+      },
+      {
+        "git_head_blob": "7ab39bc5cfb782a1c28208fc3b4ac46df4dd4847",
+        "git_worktree_clean_for_file": true,
+        "path": "erlking_mvp/paper3/tools/go/cmd/paper3realslc/batch.go",
+        "sha256": "ff525a50496ded23e6ad55491f598ad3aa1d8fb502451f8f3538239a1ff4eb8d"
+      },
+      {
+        "git_head_blob": "fe7d274fd39bdcf9ed03ba8732b2ed11d8bf2bdd",
+        "git_worktree_clean_for_file": true,
+        "path": "erlking_mvp/paper3/tools/go/cmd/paper3realslc/types.go",
+        "sha256": "c5ab205c602dde3800cec33e8c2b585940f966b1c6ca8e3dcae64e4fda9561f4"
+      },
+      {
+        "git_head_blob": "6cae9c391f6b73a558d7d21875dbc8f93f57d496",
+        "git_worktree_clean_for_file": true,
+        "path": "observability-platform/internal/evidence/ocv/profile/persistence.go",
+        "sha256": "caaf3e40f3072d2089c266178327e620f6690f037099c1a33c568c3d712da526"
+      },
+      {
+        "git_head_blob": "17d1bbc2266bd9ac27fde5fab50b4571ab955732",
+        "git_worktree_clean_for_file": true,
+        "path": "observability-platform/internal/evidence/ocv/profile/peakmedian.go",
+        "sha256": "646b2c70ca7dd3fb89a16480b2cc90dacaa65192ec34aa5695bc307f09a04018"
+      },
+      {
+        "git_head_blob": "886692d479e3cf03d998a6ce699fbb28b39f3f66",
+        "git_worktree_clean_for_file": true,
+        "path": "observability-platform/internal/evidence/ocv/profile/metrics.go",
+        "sha256": "9b28d3ac60ce974f5b4f9e8893220907dffc6e4eefdf6f6ce1de5c69c2fcb818"
+      },
+      {
+        "git_head_blob": "a3cf5838c9d76f6426cf03eb27d7a5756b84d6b2",
+        "git_worktree_clean_for_file": true,
+        "path": "observability-platform/internal/evidence/ocv/projected/hash_linear.go",
+        "sha256": "36e60ea1d9bd86f227f484b265ca04bb97f31612509628330a92d42a7d412be6"
+      },
+      {
+        "git_head_blob": "4fdb21cfa0929450d1d6d52c86a3f1885c96a1d1",
+        "git_worktree_clean_for_file": false,
+        "path": "observability-platform/internal/evidence/ocv/application/support.go",
+        "sha256": "8119bbdc05588b273f7b3c5d01040b5ad096abdd51dc918a99ee284f06cd8a8f"
+      },
+      {
+        "git_head_blob": "102260fcb17cae3a44b453b3fc248e6d0a105359",
+        "git_worktree_clean_for_file": false,
+        "path": "observability-platform/internal/evidence/ocv/application/mask.go",
+        "sha256": "3c9812a6291db31cdb9f988f388b7b96e93fdc05bc97d8a6555dbc412d000707"
+      }
+    ],
+    "python_orchestration": [
+      {
+        "bytes": 7710,
+        "git_head_blob": "bfe89cb637bcaee0333fc4d5daf2b827ef098376",
+        "git_worktree_clean_for_file": false,
+        "mtime_utc": 1796313757.6663196,
+        "path": "erlking_mvp/paper3/scripts/24_corrected_ocv_population.py",
+        "sha256": "0cb7bbf0587ef3061776aea94d28a61852b4c7aa63e67a23edbec3006e6485b8"
+      },
+      {
+        "bytes": 7317,
+        "git_head_blob": "5a85078e81bbc1570885e6eb74b862eebe3ab747",
+        "git_worktree_clean_for_file": false,
+        "mtime_utc": 1796313758.1863167,
+        "path": "erlking_mvp/paper3/scripts/26_full_population_driver.py",
+        "sha256": "c9224419112ad89c1a658b6c51842859b0eb009028ba461d200de76abc712d9e"
+      },
+      {
+        "bytes": 71050,
+        "git_head_blob": "2b9793e7264efb7e54c225282dd8f655b8462f8b",
+        "git_worktree_clean_for_file": false,
+        "mtime_utc": 1796313757.1343226,
+        "path": "erlking_mvp/paper3/scripts/_corrected_ocv_population.py",
+        "sha256": "788f44e9b99b3378e42dcf06810957ba2ee7143a056697fbd22de292be21906e"
+      },
+      {
+        "bytes": 58354,
+        "git_head_blob": "8bacad66d75ae8a85ff348c46a8a1367bbbb7f72",
+        "git_worktree_clean_for_file": true,
+        "mtime_utc": 1796037202.5276651,
+        "path": "erlking_mvp/paper3/scripts/_real_slc_batch.py",
+        "sha256": "f1201cd6e99f68be34923bc38c995564d4330bfe1ed154863a91bbcff0c3eca9"
+      },
+      {
+        "bytes": 43129,
+        "git_head_blob": "cc42dceb8d68d24df41af2041044036a233a9389",
+        "git_worktree_clean_for_file": true,
+        "mtime_utc": 1796029729.2344887,
+        "path": "erlking_mvp/paper3/scripts/_real_slc_smoke.py",
+        "sha256": "a581a3da10719c064977901af88d335e59fbb12fdb3c50ce528d66ffeb04cd62"
+      },
+      {
+        "bytes": 3410,
+        "git_head_blob": "16d26ca429f65b9db38bf85f14d889b08445c5e4",
+        "git_worktree_clean_for_file": false,
+        "mtime_utc": 1796313755.770331,
+        "path": "erlking_mvp/paper3/scripts/_research_paths.py",
+        "sha256": "0f706bc42500d8b8b7fd9df95d1569e7f81735ff4d0b99dbc9dc2c88025974f2"
+      },
+      {
+        "bytes": 51115,
+        "git_head_blob": "191f86810b8898dd4546a4dd4b826c44e604e00d",
+        "git_worktree_clean_for_file": true,
+        "mtime_utc": 1795893132.6758761,
+        "path": "erlking_mvp/paper3/scripts/_g06c_p1.py",
+        "sha256": "f50ff86bd7fe781733e6b66e735194e59ae482a1aa4ba64dd55b29c6335b61a0"
+      }
+    ],
+    "stage_registry": {
+      "git_head_blob": "7b74b1b4b9373899ce9a1667ab938c7e5cf32c77",
+      "hash_excluded_from_canonical": true,
+      "note": "The audit stage is registered additively here after the audit outputs are finalized.",
+      "path": "paper3/scripts/_ocv_reproducibility.py",
+      "role": "non-scientific analysis stage registry",
+      "working_tree_modified": true
+    }
+  }
+}

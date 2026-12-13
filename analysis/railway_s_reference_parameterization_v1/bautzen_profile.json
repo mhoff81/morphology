@@ -1,0 +1,27 @@
+{
+  "anchor": "rows//2, cols//2",
+  "category": "BAUTZEN_REFERENCE",
+  "constants": {
+    "ANCHOR_HALF": 4,
+    "BAND_HALF": 1,
+    "COL_HALF": 4,
+    "CONTRAST_DETECT": 1.5,
+    "K_LOCAL": 1.5,
+    "MIN_N_MASKED": 2,
+    "REFERENCE_FALLBACK": 1.0
+  },
+  "explicit_selection_required": true,
+  "golden_parity": {
+    "all_pass": true,
+    "fixtures": 12
+  },
+  "implicit_default": false,
+  "peak_selection": "argmax inside the band, row-major tie",
+  "preserved_published_results": true,
+  "profile_id": "BAUTZEN_OPENBRIDGELAB_S_V1",
+  "qualification": "band & (intensity >= 1.5 * median(ROI minus band))",
+  "reference_region": "centered 3x9 deck band",
+  "schema": "railway-s-reference-parameterization/bautzen-profile/1",
+  "source": "Paper-2 published code archive code/bautzen/bautzen_ocv_masks.py",
+  "source_sha256": "9c63b5e89e1f51255c66f8e950bdb506da05f8be90de8cce292028a34ab796a7"
+}

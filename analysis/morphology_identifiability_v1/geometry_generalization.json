@@ -1,0 +1,276 @@
+{
+  "cross_direction": {
+    "train_ASCENDING_test_DESCENDING|M1": {
+      "balanced_accuracy": 0.30736263736263736,
+      "class_distribution_test": {
+        "ARCH": 28,
+        "BEAM": 4,
+        "BOX_GIRDER": 13,
+        "FRAME": 25,
+        "PLATE_GIRDER": 26,
+        "TRUSS": 11
+      },
+      "class_distribution_train": {
+        "ARCH": 19,
+        "BEAM": 12,
+        "BOX_GIRDER": 7,
+        "FRAME": 20,
+        "PLATE_GIRDER": 18,
+        "TRUSS": 37
+      },
+      "log_loss": 1.6262167019715166,
+      "macro_f1": 0.21891607959461132,
+      "n_test": 107,
+      "n_train": 113,
+      "selected_hyperparameter": 0.03
+    },
+    "train_ASCENDING_test_DESCENDING|M2": {
+      "balanced_accuracy": 0.14926739926739926,
+      "class_distribution_test": {
+        "ARCH": 28,
+        "BEAM": 4,
+        "BOX_GIRDER": 13,
+        "FRAME": 25,
+        "PLATE_GIRDER": 26,
+        "TRUSS": 11
+      },
+      "class_distribution_train": {
+        "ARCH": 19,
+        "BEAM": 12,
+        "BOX_GIRDER": 7,
+        "FRAME": 20,
+        "PLATE_GIRDER": 18,
+        "TRUSS": 37
+      },
+      "log_loss": 1.7274962908444895,
+      "macro_f1": 0.09223692322283872,
+      "n_test": 107,
+      "n_train": 113,
+      "selected_hyperparameter": 1.0
+    },
+    "train_ASCENDING_test_DESCENDING|M3": {
+      "balanced_accuracy": 0.35084748584748576,
+      "class_distribution_test": {
+        "ARCH": 28,
+        "BEAM": 4,
+        "BOX_GIRDER": 13,
+        "FRAME": 25,
+        "PLATE_GIRDER": 26,
+        "TRUSS": 11
+      },
+      "class_distribution_train": {
+        "ARCH": 19,
+        "BEAM": 12,
+        "BOX_GIRDER": 7,
+        "FRAME": 20,
+        "PLATE_GIRDER": 18,
+        "TRUSS": 37
+      },
+      "log_loss": 1.633609257211007,
+      "macro_f1": 0.24882396764580672,
+      "n_test": 107,
+      "n_train": 113,
+      "selected_hyperparameter": 0.03
+    },
+    "train_DESCENDING_test_ASCENDING|M1": {
+      "balanced_accuracy": 0.26573603678866836,
+      "class_distribution_test": {
+        "ARCH": 19,
+        "BEAM": 12,
+        "BOX_GIRDER": 7,
+        "FRAME": 20,
+        "PLATE_GIRDER": 18,
+        "TRUSS": 37
+      },
+      "class_distribution_train": {
+        "ARCH": 28,
+        "BEAM": 4,
+        "BOX_GIRDER": 13,
+        "FRAME": 25,
+        "PLATE_GIRDER": 26,
+        "TRUSS": 11
+      },
+      "log_loss": 1.6706241629537215,
+      "macro_f1": 0.22361368137480078,
+      "n_test": 113,
+      "n_train": 107,
+      "selected_hyperparameter": 0.03
+    },
+    "train_DESCENDING_test_ASCENDING|M2": {
+      "balanced_accuracy": 0.2347704847704848,
+      "class_distribution_test": {
+        "ARCH": 19,
+        "BEAM": 12,
+        "BOX_GIRDER": 7,
+        "FRAME": 20,
+        "PLATE_GIRDER": 18,
+        "TRUSS": 37
+      },
+      "class_distribution_train": {
+        "ARCH": 28,
+        "BEAM": 4,
+        "BOX_GIRDER": 13,
+        "FRAME": 25,
+        "PLATE_GIRDER": 26,
+        "TRUSS": 11
+      },
+      "log_loss": 1.884849969705228,
+      "macro_f1": 0.18345035723084502,
+      "n_test": 113,
+      "n_train": 107,
+      "selected_hyperparameter": 0.1
+    },
+    "train_DESCENDING_test_ASCENDING|M3": {
+      "balanced_accuracy": 0.2855283855283855,
+      "class_distribution_test": {
+        "ARCH": 19,
+        "BEAM": 12,
+        "BOX_GIRDER": 7,
+        "FRAME": 20,
+        "PLATE_GIRDER": 18,
+        "TRUSS": 37
+      },
+      "class_distribution_train": {
+        "ARCH": 28,
+        "BEAM": 4,
+        "BOX_GIRDER": 13,
+        "FRAME": 25,
+        "PLATE_GIRDER": 26,
+        "TRUSS": 11
+      },
+      "log_loss": 1.6992727232291125,
+      "macro_f1": 0.21932476694381456,
+      "n_test": 113,
+      "n_train": 107,
+      "selected_hyperparameter": 0.03
+    }
+  },
+  "notes": [
+    "Stratified performance uses the same OOF predictions; it is descriptive and not an independent validation split.",
+    "Cross-direction transfer is a predeclared geometry-group split; class representation differs by direction.",
+    "Do not claim geometry generalization where class/geometry overlap is inadequate."
+  ],
+  "schema": "paper3-identifiability-geometry-generalization/1",
+  "stratified_performance": {
+    "availability_band": {
+      "high_availability": {
+        "balanced_accuracy": 0.5121615226878384,
+        "log_loss": 1.378250302398384,
+        "macro_f1": 0.4445700683984019,
+        "n": 108,
+        "per_class_recall": {
+          "ARCH": 0.18181818181818182,
+          "BEAM": 0.8571428571428571,
+          "BOX_GIRDER": 0.6923076923076923,
+          "FRAME": 0.2,
+          "PLATE_GIRDER": 0.6153846153846154,
+          "TRUSS": 0.5263157894736842
+        }
+      },
+      "low_availability": {
+        "balanced_accuracy": 0.4474586106844171,
+        "log_loss": 1.2976851583241962,
+        "macro_f1": 0.42089405262779866,
+        "n": 112,
+        "per_class_recall": {
+          "ARCH": 0.04,
+          "BEAM": 0.7777777777777778,
+          "BOX_GIRDER": 0.7142857142857143,
+          "FRAME": 0.43333333333333335,
+          "PLATE_GIRDER": 0.41935483870967744,
+          "TRUSS": 0.3
+        }
+      }
+    },
+    "incidence_band": {
+      "high_incidence": {
+        "balanced_accuracy": 0.50119825708061,
+        "log_loss": 1.2355938794416452,
+        "macro_f1": 0.4749442893206377,
+        "n": 102,
+        "per_class_recall": {
+          "ARCH": 0.2,
+          "BEAM": 0.8333333333333334,
+          "BOX_GIRDER": 0.8,
+          "FRAME": 0.2,
+          "PLATE_GIRDER": 0.4444444444444444,
+          "TRUSS": 0.5294117647058824
+        }
+      },
+      "low_incidence": {
+        "balanced_accuracy": 0.4224910394265233,
+        "log_loss": 1.4250948702397257,
+        "macro_f1": 0.3753808252565502,
+        "n": 118,
+        "per_class_recall": {
+          "ARCH": 0.0,
+          "BEAM": 0.75,
+          "BOX_GIRDER": 0.4,
+          "FRAME": 0.43333333333333335,
+          "PLATE_GIRDER": 0.5,
+          "TRUSS": 0.45161290322580644
+        }
+      }
+    },
+    "orbit_direction": {
+      "ASCENDING": {
+        "balanced_accuracy": 0.4454157164683481,
+        "log_loss": 1.460235341010317,
+        "macro_f1": 0.3894563876034843,
+        "n": 113,
+        "per_class_recall": {
+          "ARCH": 0.05263157894736842,
+          "BEAM": 0.8333333333333334,
+          "BOX_GIRDER": 0.42857142857142855,
+          "FRAME": 0.4,
+          "PLATE_GIRDER": 0.4444444444444444,
+          "TRUSS": 0.5135135135135135
+        }
+      },
+      "DESCENDING": {
+        "balanced_accuracy": 0.4871078921078921,
+        "log_loss": 1.2073381014688749,
+        "macro_f1": 0.49788691174257743,
+        "n": 107,
+        "per_class_recall": {
+          "ARCH": 0.14285714285714285,
+          "BEAM": 0.75,
+          "BOX_GIRDER": 0.8461538461538461,
+          "FRAME": 0.32,
+          "PLATE_GIRDER": 0.5,
+          "TRUSS": 0.36363636363636365
+        }
+      }
+    },
+    "orientation_band": {
+      "high_azimuth": {
+        "balanced_accuracy": 0.5008509003074221,
+        "log_loss": 1.3282419109522452,
+        "macro_f1": 0.46864963969853396,
+        "n": 110,
+        "per_class_recall": {
+          "ARCH": 0.16666666666666666,
+          "BEAM": 0.9090909090909091,
+          "BOX_GIRDER": 0.75,
+          "FRAME": 0.375,
+          "PLATE_GIRDER": 0.30434782608695654,
+          "TRUSS": 0.5
+        }
+      },
+      "low_azimuth": {
+        "balanced_accuracy": 0.46240510697032433,
+        "log_loss": 1.3462287289689858,
+        "macro_f1": 0.42096620809739144,
+        "n": 110,
+        "per_class_recall": {
+          "ARCH": 0.043478260869565216,
+          "BEAM": 0.6,
+          "BOX_GIRDER": 0.6666666666666666,
+          "FRAME": 0.3333333333333333,
+          "PLATE_GIRDER": 0.6666666666666666,
+          "TRUSS": 0.4642857142857143
+        }
+      }
+    }
+  }
+}

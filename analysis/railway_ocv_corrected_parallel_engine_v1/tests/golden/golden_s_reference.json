@@ -1,0 +1,2098 @@
+{
+  "created": "2026-12-08",
+  "fixtures": [
+    {
+      "derivation_method": "MANUAL_ANALYTICAL",
+      "eligibility_status": "HAS_MASK",
+      "expected_result": {
+        "S": 3.1622776601683795,
+        "band": [
+          3,
+          5,
+          0,
+          8
+        ],
+        "band_contrast": 2.0,
+        "band_peak": [
+          3,
+          1
+        ],
+        "centroid": [
+          4.0,
+          4.0
+        ],
+        "has_mask": true,
+        "reference": 1.0,
+        "status": "DEFINED"
+      },
+      "explanation": "Band cells all 2.0 and (3,1)=10. Reference median=1, threshold=1.5; mask=all 27 band cells; centroid=(4,4); band peak=(3,1); S=hypot(1,3)=sqrt(10).",
+      "fixture_id": "S01",
+      "fixture_sha256": "0105348bd0a517183b9d6ee78227bb6165cd84ca77e28108f2b16740763d10f2",
+      "input": {
+        "intensity": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            2.0,
+            10.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ],
+          [
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ],
+          [
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        ],
+        "valid": null
+      },
+      "kind": "SYNTHETIC_MATHEMATICAL_FIXTURE",
+      "missingness_status": "DEFINED",
+      "numerical_tolerance": 1e-12,
+      "paper2_equation_ref": "S.operator.shift",
+      "reference_result": {
+        "S": 3.1622776601683795,
+        "band": [
+          3,
+          5,
+          0,
+          8
+        ],
+        "band_contrast": 2.0,
+        "band_peak": [
+          3,
+          1
+        ],
+        "centroid": [
+          4.0,
+          4.0
+        ],
+        "has_mask": true,
+        "reference": 1.0,
+        "status": "DEFINED"
+      },
+      "title": "Peak inside the Paper-2 band"
+    },
+    {
+      "derivation_method": "MANUAL_ANALYTICAL",
+      "eligibility_status": "HAS_MASK",
+      "expected_result": {
+        "S": 0.0,
+        "band": [
+          3,
+          5,
+          0,
+          8
+        ],
+        "band_contrast": 2.0,
+        "band_peak": [
+          4,
+          4
+        ],
+        "centroid": [
+          4.0,
+          4.0
+        ],
+        "has_mask": true,
+        "reference": 1.0,
+        "status": "DEFINED"
+      },
+      "explanation": "Band cells all 2.0 with band peak 5 at (4,4); the global maximum 100 is outside the band at (0,0) with neighbours 60 at (0,1),(0,2). Paper 2 uses the band peak, so S=hypot(0,0)=0. The global-window convention on the same Paper-2 mask gives sqrt(32); the historical threshold pipeline builds a 3-cell outside-band mask and gives S=1.",
+      "fixture_id": "S02",
+      "fixture_sha256": "930ff5d1ed6c3ad689747986c4d3d9ce52dfd4b1c3118c0d5d578eae11365b49",
+      "input": {
+        "intensity": [
+          [
+            100.0,
+            60.0,
+            60.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ],
+          [
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            5.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ],
+          [
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        ],
+        "valid": null
+      },
+      "kind": "SYNTHETIC_MATHEMATICAL_FIXTURE",
+      "missingness_status": "DEFINED",
+      "numerical_tolerance": 1e-12,
+      "paper2_equation_ref": "S.operator.shift",
+      "reference_result": {
+        "S": 0.0,
+        "band": [
+          3,
+          5,
+          0,
+          8
+        ],
+        "band_contrast": 2.0,
+        "band_peak": [
+          4,
+          4
+        ],
+        "centroid": [
+          4.0,
+          4.0
+        ],
+        "has_mask": true,
+        "reference": 1.0,
+        "status": "DEFINED"
+      },
+      "title": "Larger global peak outside the Paper-2 band"
+    },
+    {
+      "derivation_method": "MANUAL_ANALYTICAL",
+      "eligibility_status": "HAS_MASK",
+      "expected_result": {
+        "S": 3.1622776601683795,
+        "band": [
+          3,
+          5,
+          0,
+          8
+        ],
+        "band_contrast": 2.0,
+        "band_peak": [
+          3,
+          1
+        ],
+        "centroid": [
+          4.0,
+          4.0
+        ],
+        "has_mask": true,
+        "reference": 1.0,
+        "status": "DEFINED"
+      },
+      "explanation": "Two equal band maxima at (3,1) and (5,7). Row-major first picks (3,1); centroid=(4,4); S=sqrt(10).",
+      "fixture_id": "S03",
+      "fixture_sha256": "159f46bcb53f0d982d33f2ce8cc9eb8e1b0f5f7624d1d005c2c72a5bb9aa1555",
+      "input": {
+        "intensity": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            2.0,
+            10.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ],
+          [
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ],
+          [
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            10.0,
+            2.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        ],
+        "valid": null
+      },
+      "kind": "SYNTHETIC_MATHEMATICAL_FIXTURE",
+      "missingness_status": "DEFINED",
+      "numerical_tolerance": 1e-12,
+      "paper2_equation_ref": "S.operator.shift",
+      "reference_result": {
+        "S": 3.1622776601683795,
+        "band": [
+          3,
+          5,
+          0,
+          8
+        ],
+        "band_contrast": 2.0,
+        "band_peak": [
+          3,
+          1
+        ],
+        "centroid": [
+          4.0,
+          4.0
+        ],
+        "has_mask": true,
+        "reference": 1.0,
+        "status": "DEFINED"
+      },
+      "title": "Multiple equal band peaks"
+    },
+    {
+      "derivation_method": "MANUAL_ANALYTICAL",
+      "eligibility_status": "NO_MASK_OR_UNDEFINED",
+      "expected_result": {
+        "S": null,
+        "band": [
+          3,
+          5,
+          0,
+          8
+        ],
+        "band_contrast": 1.0,
+        "band_peak": [
+          3,
+          0
+        ],
+        "centroid": null,
+        "has_mask": false,
+        "reference": 1.0,
+        "status": "NO_QUALIFIED_ECHO"
+      },
+      "explanation": "All intensity 1.0, reference=1, threshold=1.5; every band cell fails; mask empty, S undefined.",
+      "fixture_id": "S04",
+      "fixture_sha256": "ec0187b06cb52243f797c4b3efba6e8912d56a8324f05007fd440e6a1a0e3c8c",
+      "input": {
+        "intensity": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        ],
+        "valid": null
+      },
+      "kind": "SYNTHETIC_MATHEMATICAL_FIXTURE",
+      "missingness_status": "NO_QUALIFIED_ECHO",
+      "numerical_tolerance": 1e-12,
+      "paper2_equation_ref": "S.operator.shift",
+      "reference_result": {
+        "S": null,
+        "band": [
+          3,
+          5,
+          0,
+          8
+        ],
+        "band_contrast": 1.0,
+        "band_peak": [
+          3,
+          0
+        ],
+        "centroid": null,
+        "has_mask": false,
+        "reference": 1.0,
+        "status": "NO_QUALIFIED_ECHO"
+      },
+      "title": "No qualified echo cells"
+    },
+    {
+      "derivation_method": "MANUAL_ANALYTICAL",
+      "eligibility_status": "NO_MASK_OR_UNDEFINED",
+      "expected_result": {
+        "S": 0.0,
+        "band": [
+          3,
+          5,
+          0,
+          8
+        ],
+        "band_contrast": 1.0,
+        "band_peak": [
+          4,
+          2
+        ],
+        "centroid": [
+          4.0,
+          2.0
+        ],
+        "has_mask": false,
+        "reference": 1.0,
+        "status": "DEFINED"
+      },
+      "explanation": "One band cell (4,2)=2 passes; n_masked=1<2 so has_mask=false, but the own mask is non-empty: centroid=(4,2), band peak=(4,2), S=0.",
+      "fixture_id": "S05",
+      "fixture_sha256": "ee031fd7131b4397e7ca5e3e9253004c71286edb606b718916161a364bb88860",
+      "input": {
+        "intensity": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            2.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        ],
+        "valid": null
+      },
+      "kind": "SYNTHETIC_MATHEMATICAL_FIXTURE",
+      "missingness_status": "DEFINED",
+      "numerical_tolerance": 1e-12,
+      "paper2_equation_ref": "S.operator.shift",
+      "reference_result": {
+        "S": 0.0,
+        "band": [
+          3,
+          5,
+          0,
+          8
+        ],
+        "band_contrast": 1.0,
+        "band_peak": [
+          4,
+          2
+        ],
+        "centroid": [
+          4.0,
+          2.0
+        ],
+        "has_mask": false,
+        "reference": 1.0,
+        "status": "DEFINED"
+      },
+      "title": "Single qualified echo cell"
+    },
+    {
+      "derivation_method": "MANUAL_ANALYTICAL",
+      "eligibility_status": "HAS_MASK",
+      "expected_result": {
+        "S": 4.123105625617661,
+        "band": [
+          3,
+          5,
+          0,
+          8
+        ],
+        "band_contrast": 2.0,
+        "band_peak": [
+          3,
+          0
+        ],
+        "centroid": [
+          4.0,
+          4.0
+        ],
+        "has_mask": true,
+        "reference": 1.0,
+        "status": "DEFINED"
+      },
+      "explanation": "Peak on the inclusive band boundary at (3,0); centroid=(4,4); S=hypot(1,4)=sqrt(17).",
+      "fixture_id": "S06",
+      "fixture_sha256": "0b6398ac66e130ebd3d351939d2adc03d5bfc728d8cfa07e23fb9fb697a89941",
+      "input": {
+        "intensity": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            10.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ],
+          [
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ],
+          [
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        ],
+        "valid": null
+      },
+      "kind": "SYNTHETIC_MATHEMATICAL_FIXTURE",
+      "missingness_status": "DEFINED",
+      "numerical_tolerance": 1e-12,
+      "paper2_equation_ref": "S.operator.shift",
+      "reference_result": {
+        "S": 4.123105625617661,
+        "band": [
+          3,
+          5,
+          0,
+          8
+        ],
+        "band_contrast": 2.0,
+        "band_peak": [
+          3,
+          0
+        ],
+        "centroid": [
+          4.0,
+          4.0
+        ],
+        "has_mask": true,
+        "reference": 1.0,
+        "status": "DEFINED"
+      },
+      "title": "Band boundary"
+    },
+    {
+      "derivation_method": "MANUAL_ANALYTICAL",
+      "eligibility_status": "HAS_MASK",
+      "expected_result": {
+        "S": 4.123105625617661,
+        "band": [
+          4,
+          6,
+          1,
+          9
+        ],
+        "band_contrast": 2.0,
+        "band_peak": [
+          4,
+          1
+        ],
+        "centroid": [
+          5.0,
+          5.0
+        ],
+        "has_mask": true,
+        "reference": 1.0,
+        "status": "DEFINED"
+      },
+      "explanation": "Anchor=(5,5); ROI rows 1..9, cols 1..9; band rows 4..6, cols 1..9. Peak (4,1), centroid (5,5), S=sqrt(17).",
+      "fixture_id": "S07",
+      "fixture_sha256": "ce93f223156389ee95d01af7988c7c3ca4da05fa9c316e925cb88e0de771daf9",
+      "input": {
+        "intensity": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            10.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            1.0
+          ],
+          [
+            1.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            1.0
+          ],
+          [
+            1.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        ],
+        "valid": null
+      },
+      "kind": "SYNTHETIC_MATHEMATICAL_FIXTURE",
+      "missingness_status": "DEFINED",
+      "numerical_tolerance": 1e-12,
+      "paper2_equation_ref": "S.operator.shift",
+      "reference_result": {
+        "S": 4.123105625617661,
+        "band": [
+          4,
+          6,
+          1,
+          9
+        ],
+        "band_contrast": 2.0,
+        "band_peak": [
+          4,
+          1
+        ],
+        "centroid": [
+          5.0,
+          5.0
+        ],
+        "has_mask": true,
+        "reference": 1.0,
+        "status": "DEFINED"
+      },
+      "title": "Different window dimensions (11x11)"
+    },
+    {
+      "derivation_method": "MANUAL_ANALYTICAL",
+      "eligibility_status": "HAS_MASK",
+      "expected_result": {
+        "S": 4.123105625617661,
+        "band": [
+          3,
+          5,
+          6,
+          14
+        ],
+        "band_contrast": 2.0,
+        "band_peak": [
+          3,
+          6
+        ],
+        "centroid": [
+          4.0,
+          10.0
+        ],
+        "has_mask": true,
+        "reference": 1.0,
+        "status": "DEFINED"
+      },
+      "explanation": "Anchor=(4,10); ROI rows 0..8, cols 6..14; band rows 3..5, cols 6..14 remains 3x9. Peak (3,6), centroid (4,10), S=sqrt(17).",
+      "fixture_id": "S08",
+      "fixture_sha256": "39a0a4bf245ed0359ade49123a4f1bb92c98bbbeeb43bff6d1617f38448f4850",
+      "input": {
+        "intensity": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            10.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        ],
+        "valid": null
+      },
+      "kind": "SYNTHETIC_MATHEMATICAL_FIXTURE",
+      "missingness_status": "DEFINED",
+      "numerical_tolerance": 1e-12,
+      "paper2_equation_ref": "S.operator.shift",
+      "reference_result": {
+        "S": 4.123105625617661,
+        "band": [
+          3,
+          5,
+          6,
+          14
+        ],
+        "band_contrast": 2.0,
+        "band_peak": [
+          3,
+          6
+        ],
+        "centroid": [
+          4.0,
+          10.0
+        ],
+        "has_mask": true,
+        "reference": 1.0,
+        "status": "DEFINED"
+      },
+      "title": "Different window dimensions (9x21, fixed 3x9 band)"
+    },
+    {
+      "derivation_method": "MANUAL_ANALYTICAL",
+      "eligibility_status": "NO_MASK_OR_UNDEFINED",
+      "expected_result": {
+        "S": null,
+        "band": null,
+        "band_contrast": null,
+        "band_peak": null,
+        "centroid": null,
+        "has_mask": false,
+        "reference": null,
+        "status": "MISSING_BAND_SUPPORT"
+      },
+      "explanation": "An 8x8 chip cannot contain the anchored 9x9 ROI; S is undefined.",
+      "fixture_id": "S09",
+      "fixture_sha256": "f5634a1badc6490690606020682c8ac5290ca7491da6d3d58f4c9fecfded4396",
+      "input": {
+        "intensity": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        ],
+        "valid": null
+      },
+      "kind": "SYNTHETIC_MATHEMATICAL_FIXTURE",
+      "missingness_status": "MISSING_BAND_SUPPORT",
+      "numerical_tolerance": 1e-12,
+      "paper2_equation_ref": "S.operator.shift",
+      "reference_result": {
+        "S": null,
+        "band": [
+          3,
+          5,
+          0,
+          8
+        ],
+        "band_contrast": null,
+        "band_peak": null,
+        "centroid": null,
+        "has_mask": false,
+        "reference": null,
+        "status": "MISSING_BAND_SUPPORT"
+      },
+      "title": "Missing band support (8x8)"
+    },
+    {
+      "derivation_method": "MANUAL_ANALYTICAL",
+      "eligibility_status": "NO_MASK_OR_UNDEFINED",
+      "expected_result": {
+        "S": null,
+        "band": [
+          3,
+          5,
+          0,
+          8
+        ],
+        "band_contrast": null,
+        "band_peak": null,
+        "centroid": null,
+        "has_mask": false,
+        "reference": null,
+        "status": "INVALID_MEASUREMENT_SUPPORT"
+      },
+      "explanation": "One band cell is outside the measurement support; the reference returns typed missingness instead of a value.",
+      "fixture_id": "S10",
+      "fixture_sha256": "dda311830344bd50c4718f2c8d3ca8d106df5965d51c012a85b8101a5f1c9b2a",
+      "input": {
+        "intensity": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ],
+          [
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ],
+          [
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        ],
+        "valid": [
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        ]
+      },
+      "kind": "SYNTHETIC_MATHEMATICAL_FIXTURE",
+      "missingness_status": "INVALID_MEASUREMENT_SUPPORT",
+      "numerical_tolerance": 1e-12,
+      "paper2_equation_ref": "S.operator.shift",
+      "reference_result": {
+        "S": null,
+        "band": [
+          3,
+          5,
+          0,
+          8
+        ],
+        "band_contrast": null,
+        "band_peak": null,
+        "centroid": null,
+        "has_mask": false,
+        "reference": null,
+        "status": "INVALID_MEASUREMENT_SUPPORT"
+      },
+      "title": "Invalid measurement support"
+    },
+    {
+      "derivation_method": "MANUAL_ANALYTICAL",
+      "eligibility_status": "NO_MASK_OR_UNDEFINED",
+      "expected_result": {
+        "S": null,
+        "band": [
+          3,
+          5,
+          0,
+          8
+        ],
+        "band_contrast": null,
+        "band_peak": null,
+        "centroid": null,
+        "has_mask": false,
+        "reference": null,
+        "status": "INVALID_INPUT"
+      },
+      "explanation": "A NaN band intensity is nonfinite; the reference returns typed missingness. The JSON input records the nonfinite cell separately.",
+      "fixture_id": "S11",
+      "fixture_sha256": "f2517e08cb815d4f535423cfd6fc925454ec286e522cb9838ff30650722e3662",
+      "input": {
+        "intensity": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ],
+          [
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ],
+          [
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        ],
+        "nonfinite_cells": [
+          [
+            4,
+            4,
+            "NaN"
+          ]
+        ],
+        "valid": null
+      },
+      "kind": "SYNTHETIC_MATHEMATICAL_FIXTURE",
+      "missingness_status": "INVALID_INPUT",
+      "numerical_tolerance": 1e-12,
+      "paper2_equation_ref": "S.operator.shift",
+      "reference_result": {
+        "S": null,
+        "band": [
+          3,
+          5,
+          0,
+          8
+        ],
+        "band_contrast": null,
+        "band_peak": null,
+        "centroid": null,
+        "has_mask": false,
+        "reference": null,
+        "status": "INVALID_INPUT"
+      },
+      "title": "Nonfinite input"
+    },
+    {
+      "derivation_method": "MANUAL_ANALYTICAL",
+      "eligibility_status": "HAS_MASK",
+      "expected_result": {
+        "S": 4.123105625617661,
+        "band": [
+          3,
+          5,
+          0,
+          8
+        ],
+        "band_contrast": 2.0,
+        "band_peak": [
+          3,
+          0
+        ],
+        "centroid": [
+          4.0,
+          4.0
+        ],
+        "has_mask": true,
+        "reference": 1.0,
+        "status": "DEFINED"
+      },
+      "explanation": "Reference median is 0, so the contract fallback is 1.0; threshold 1.5; mask=all band cells; all band values tie at 2, so the band peak is row-major first (3,0); centroid=(4,4); S=sqrt(17).",
+      "fixture_id": "S12",
+      "fixture_sha256": "2b3d4e97164d8e5d6565f1d2bdca59e15ccb306700e6395da0c293622005bbef",
+      "input": {
+        "intensity": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ],
+          [
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ],
+          [
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "valid": null
+      },
+      "kind": "SYNTHETIC_MATHEMATICAL_FIXTURE",
+      "missingness_status": "DEFINED",
+      "numerical_tolerance": 1e-12,
+      "paper2_equation_ref": "S.operator.shift",
+      "reference_result": {
+        "S": 4.123105625617661,
+        "band": [
+          3,
+          5,
+          0,
+          8
+        ],
+        "band_contrast": 2.0,
+        "band_peak": [
+          3,
+          0
+        ],
+        "centroid": [
+          4.0,
+          4.0
+        ],
+        "has_mask": true,
+        "reference": 1.0,
+        "status": "DEFINED"
+      },
+      "title": "Normalization edge case (reference median zero)"
+    }
+  ],
+  "historical_go_used_as_expected_truth": false,
+  "schema": "paper2-ocv-formula-reference-golden-s-reference/1",
+  "source_authority": "Paper-2 published code archive date_mask",
+  "stage_id": "PAPER2_OCV_FORMULA_REFERENCE_V1"
+}

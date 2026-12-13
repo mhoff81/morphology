@@ -1,0 +1,54 @@
+paper2_field,paper3_field,mapping_type,semantic_change,notes
+acquisition_date,acquisition_date,IDENTICAL,false,"Formula, threshold and numerical meaning unchanged."
+orbit_direction,orbit_direction,IDENTICAL,false,"Formula, threshold and numerical meaning unchanged."
+band_contrast,band_contrast,IDENTICAL,false,"Formula, threshold and numerical meaning unchanged."
+peak_row,peak_row,IDENTICAL,false,"Formula, threshold and numerical meaning unchanged."
+peak_row_offset,peak_row_offset,IDENTICAL,false,"Formula, threshold and numerical meaning unchanged."
+n_masked,n_masked,IDENTICAL,false,"Formula, threshold and numerical meaning unchanged."
+n_masked_house,n_masked_house,IDENTICAL,false,"Formula, threshold and numerical meaning unchanged."
+n_components,n_components,IDENTICAL,false,"Formula, threshold and numerical meaning unchanged."
+largest_component,largest_component,IDENTICAL,false,"Formula, threshold and numerical meaning unchanged."
+has_mask,has_mask,IDENTICAL,false,"Formula, threshold and numerical meaning unchanged."
+centroid_row,centroid_row,IDENTICAL,false,"Formula, threshold and numerical meaning unchanged."
+centroid_col,centroid_col,IDENTICAL,false,"Formula, threshold and numerical meaning unchanged."
+band_peak_r,band_peak_r,IDENTICAL,false,"Formula, threshold and numerical meaning unchanged."
+band_peak_c,band_peak_c,IDENTICAL,false,"Formula, threshold and numerical meaning unchanged."
+A,A,IDENTICAL,false,"Formula, threshold and numerical meaning unchanged."
+D,D,IDENTICAL,false,"Formula, threshold and numerical meaning unchanged."
+F,F,IDENTICAL,false,"Formula, threshold and numerical meaning unchanged."
+S,S,IDENTICAL,false,"Formula, threshold and numerical meaning unchanged."
+P,P,IDENTICAL,false,"Formula, threshold and numerical meaning unchanged."
+P_frac_ge_50pct,P_frac_ge_50pct,IDENTICAL,false,"Formula, threshold and numerical meaning unchanged."
+P_frac_ge_30pct,P_frac_ge_30pct,IDENTICAL,false,"Formula, threshold and numerical meaning unchanged."
+gamma2_band_raw,gamma2_band_raw,IDENTICAL,false,"Formula, threshold and numerical meaning unchanged."
+gamma2_band_floor_corrected,gamma2_band_floor_corrected,IDENTICAL,false,"Formula, threshold and numerical meaning unchanged."
+n_band,n_band,IDENTICAL,false,"Formula, threshold and numerical meaning unchanged."
+gamma2_house_raw,gamma2_house_raw,IDENTICAL,false,"Formula, threshold and numerical meaning unchanged."
+gamma2_house_floor_corrected,gamma2_house_floor_corrected,IDENTICAL,false,"Formula, threshold and numerical meaning unchanged."
+n_house,n_house,IDENTICAL,false,"Formula, threshold and numerical meaning unchanged."
+mask_rows,mask_rows,IDENTICAL,false,"Formula, threshold and numerical meaning unchanged."
+mask_cols,mask_cols,IDENTICAL,false,"Formula, threshold and numerical meaning unchanged."
+bbox_area,bbox_area,IDENTICAL,false,"Formula, threshold and numerical meaning unchanged."
+row_span,row_span,IDENTICAL,false,"Formula, threshold and numerical meaning unchanged."
+col_span,col_span,IDENTICAL,false,"Formula, threshold and numerical meaning unchanged."
+mask_pixels,mask_pixels,IDENTICAL,false,"Formula, threshold and numerical meaning unchanged."
+state,paper2_state,DEPRECATED,true,Paper-2 state is the Bautzen RS/DS1/DS2 monitoring state; it is not reused as echo_state.
+site,study_asset_id,RENAMED,true,Paper-3 observation unit is study asset x acquisition.
+series,track_id,RENAMED,true,Paper-2 bridge/control series become canonical tracks.
+rect_file,,NOT_APPLICABLE,true,No rect file persists; source and burst identity replace it.
+month,acquisition_date,DEPRECATED,false,Derived from acquisition_date; not stored separately.
+,echo_state,EXTENDED,true,Categorical ECHO / NO_ECHO / NOT_ASSESSABLE state.
+,echo_mask_status,EXTENDED,true,Frozen mutually exclusive echo-mask status.
+,assessability_status,EXTENDED,true,Scientific assessability kept separate from pipeline status.
+,quality_status,EXTENDED,true,Technical quality status.
+,measurement_support_result_id,EXTENDED,true,Spatial Measurement Support identity; never support_S.
+,guard_result_id,EXTENDED,true,Guard/reference domain identity.
+,background_result_id,EXTENDED,true,Background annulus identity.
+,echo_mask_sha256,EXTENDED,false,Deterministic hash of the discrete echo-mask representation.
+,measurement_metric_contract_id,EXTENDED,false,Frozen Paper-2 metric-contract identity.
+,measurement_metric_contract_version,EXTENDED,false,Frozen Paper-2 metric-contract version.
+,measurement_metric_contract_sha256,EXTENDED,false,Frozen Paper-2 metric-contract canonical hash.
+,grid_id,EXTENDED,true,Links row/column coordinates to the grid registry.
+,source_product_id,EXTENDED,true,Sentinel-1 source product identity.
+,source_product_sha256,EXTENDED,true,Deterministic source product identity hash.
+,canonical_result_sha256,EXTENDED,false,Canonical observation hash excluding volatile timestamps.

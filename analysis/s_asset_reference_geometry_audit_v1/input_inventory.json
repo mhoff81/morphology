@@ -1,0 +1,175 @@
+{
+  "checks": {
+    "audit_artifacts": true,
+    "audit_canonical": true,
+    "bautzen_source_sha": true,
+    "contracts_present": true,
+    "engine_artifacts": true,
+    "engine_canonical": true,
+    "engine_manifest": true,
+    "engine_registered": true,
+    "engine_s_go_hash": true,
+    "golden_p_sha": true,
+    "golden_s_sha": true,
+    "paper2_artifacts": true,
+    "paper2_canonical": true,
+    "paper2_manifest": true,
+    "population_canonical": true,
+    "population_result_files": true
+  },
+  "corrected_engine": {
+    "artifact_failures": [],
+    "canonical_declared": "c75b8f7f0b9783b02f277c9aa384343b40f44512a1421d96ec0e873393d12814",
+    "canonical_expected": "c75b8f7f0b9783b02f277c9aa384343b40f44512a1421d96ec0e873393d12814",
+    "canonical_match": true,
+    "golden_parity_all_match": true,
+    "manifest_declared": "bc123a5029bf7a8afe6775501215850cde6f56173be27143b2563a9fa8b2524a",
+    "manifest_expected": "bc123a5029bf7a8afe6775501215850cde6f56173be27143b2563a9fa8b2524a",
+    "manifest_match": true,
+    "path": "/home/projects/research/morphology/analysis/railway_ocv_corrected_parallel_engine_v1",
+    "registered_canonical": "c75b8f7f0b9783b02f277c9aa384343b40f44512a1421d96ec0e873393d12814",
+    "registered_match": true,
+    "s_go_inventory_sha256": "941fa4e3c9f3f417e88de5b31fc61e40af1c8c33b41de4273915fb4548c2e61f",
+    "s_go_matches_inventory": true,
+    "s_go_sha256": "941fa4e3c9f3f417e88de5b31fc61e40af1c8c33b41de4273915fb4548c2e61f"
+  },
+  "created": "2026-12-08",
+  "golden_fixtures": {
+    "golden_p": {
+      "expected_sha256": "6b8017093d87d44223c40c8f306aad8405d31e211600c0011acc1936568fbe62",
+      "path": "/home/projects/research/morphology/analysis/paper2_ocv_formula_reference_v1/golden_p_reference.json",
+      "sha256": "6b8017093d87d44223c40c8f306aad8405d31e211600c0011acc1936568fbe62"
+    },
+    "golden_s": {
+      "expected_sha256": "09f6f2dd264d3cf145cc537b71ffc0273516e17f38f64089516b4135c74ef5f8",
+      "fixtures": 12,
+      "path": "/home/projects/research/morphology/analysis/paper2_ocv_formula_reference_v1/golden_s_reference.json",
+      "sha256": "09f6f2dd264d3cf145cc537b71ffc0273516e17f38f64089516b4135c74ef5f8"
+    }
+  },
+  "historical_paper3": {
+    "canonical_sha256": "52137400a47d397d9182dc0c66df561d39ec84be19bbe31b1d74b57b7562377d",
+    "source": "frozen r5 manifest"
+  },
+  "implementation_audit": {
+    "artifact_failures": [],
+    "canonical_expected": "d5d958fcc6242c684774fd765242736c523c06a1ac6c50c1e632d50056e60290",
+    "canonical_match": true,
+    "canonical_recomputed": "d5d958fcc6242c684774fd765242736c523c06a1ac6c50c1e632d50056e60290",
+    "manifest_match": true,
+    "manifest_recomputed": "ce9e457977a4ad304ece05637b3a35fdaef1bf4b2949db65d538f5e86339029a",
+    "path": "/home/projects/research/morphology/analysis/morphology_p_mask_implementation_audit_v1"
+  },
+  "input_integrity": "PASS",
+  "paper2_formula_reference": {
+    "artifact_failures": [],
+    "canonical_expected": "f712b05971390f5cbb99dc5eab20ce6b05413b848f4b2851adead358f178011d",
+    "canonical_match": true,
+    "canonical_recomputed": "f712b05971390f5cbb99dc5eab20ce6b05413b848f4b2851adead358f178011d",
+    "manifest_expected": "976582352ccc0e7807a1423f6d9be6eee61de19f07058c555a97ed9139bf6ee3",
+    "manifest_match": true,
+    "manifest_recomputed": "976582352ccc0e7807a1423f6d9be6eee61de19f07058c555a97ed9139bf6ee3",
+    "path": "/home/projects/research/morphology/analysis/paper2_ocv_formula_reference_v1"
+  },
+  "population": {
+    "canonical_declared": "55fe8e363477757a3e8747941805b39fc36c66e7742a6f20715df72cc32573c5",
+    "canonical_match": true,
+    "path": "/home/projects/research/morphology/data/21_corrected_ocv_population",
+    "result_file_failures": [],
+    "result_files_checked": 6
+  },
+  "published_code": {
+    "archive": "/home/projects/research/morphology/analysis/paper2_ocv_formula_reference_v1/provenance/zenodo_observability-core-vector_v1.0.0.zip",
+    "bautzen_expected_sha256": "9c63b5e89e1f51255c66f8e950bdb506da05f8be90de8cce292028a34ab796a7",
+    "bautzen_match": true,
+    "bautzen_module": "/home/projects/research/morphology/analysis/paper2_ocv_formula_reference_v1/provenance/zenodo_bautzen_ocv_masks.py",
+    "bautzen_sha256": "9c63b5e89e1f51255c66f8e950bdb506da05f8be90de8cce292028a34ab796a7"
+  },
+  "railway_geometry_statistics": {
+    "asset_count": 238,
+    "azimuth_pixel_spacing_m": {
+      "iqr": 0.03611499999999879,
+      "mad": 0.009134999999999671,
+      "max": 13.93662,
+      "mean": 13.913814537815126,
+      "median": 13.92678,
+      "min": 13.85531,
+      "n": 238,
+      "q1": 13.896385,
+      "q3": 13.9325,
+      "sd": 0.021291980037575337
+    },
+    "incidence_mid_deg": {
+      "iqr": 5.357424250000001,
+      "mad": 0.2690495000000013,
+      "max": 43.79676,
+      "mean": 36.45027277310924,
+      "median": 33.8688305,
+      "min": 33.544302,
+      "n": 238,
+      "q1": 33.70774225,
+      "q3": 39.065166500000004,
+      "sd": 3.2190540063900643
+    },
+    "observation_geometry_group_count": 18,
+    "range_pixel_spacing_m": {
+      "iqr": 0.0,
+      "mad": 0.0,
+      "max": 2.329562,
+      "mean": 2.329562,
+      "median": 2.329562,
+      "min": 2.329562,
+      "n": 238,
+      "q1": 2.329562,
+      "q3": 2.329562,
+      "sd": 0.0
+    },
+    "relative_orientation_definition": "Angle between the dominant bridge axis and the derived ground-range look direction, modulo 180 degrees.",
+    "relative_orientation_deg": {
+      "iqr": 38.52797596990612,
+      "mad": 19.788976296170112,
+      "max": 89.86653492681648,
+      "mean": 47.75371941833197,
+      "median": 47.35851418864665,
+      "min": 0.27365870025812455,
+      "n": 238,
+      "q1": 29.786623269535752,
+      "q3": 68.31459923944188,
+      "sd": 24.74820419215745
+    }
+  },
+  "repository_revisions": {
+    "erlking_mvp": {
+      "revision": "32e53901164b598a75791eaba9a2e60469473a18",
+      "status_sha256": "5bab81561c22b1d47be656c05427dac9fe1b11299c91bb84cd872ef157413a7b"
+    },
+    "observability_platform": {
+      "revision": "548d4ccdb83791f67e32ce2aa03547163d1d5a16",
+      "working_tree_diff_sha256": "3d7c62137b2423258fc134116efa9ae540ff21136056c16097bcf77a6bf4e43d"
+    },
+    "research_morphology": {
+      "revision": "b4c296f2144891e5957c9f9fa29666d565ef60b4",
+      "status_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "research_contracts": {
+    "echo_mask_grid_contract_v1.json": {
+      "path": "/home/projects/research/morphology/contracts/echo_mask_grid_contract_v1.json",
+      "sha256": "b33813897c7607a52066f8e4b11143f55ac1d845b7d48ee1c8c7b830cddf187d"
+    },
+    "paper2_echo_mask_processing_contract_v1.json": {
+      "path": "/home/projects/research/morphology/contracts/paper2_echo_mask_processing_contract_v1.json",
+      "sha256": "60532a324d40c759ac5f8c7096ab8887ec14f158256d24c6ad432d7598bb52e1"
+    },
+    "paper2_measurement_metrics_v1.json": {
+      "path": "/home/projects/research/morphology/contracts/paper2_measurement_metrics_v1.json",
+      "sha256": "7b56593cc57db3671c9d05601f22eabe86512946da96c9e33ca76edeaec97067"
+    },
+    "support_guard_background_contract_v1.json": {
+      "path": "/home/projects/research/morphology/contracts/support_guard_background_contract_v1.json",
+      "sha256": "faec07277c4beb2b5590d8bcebf0795dcf8c7cdb7b7d5a92da3f9cb110ecdd0e"
+    }
+  },
+  "schema": "s-reference-geometry-audit/input-inventory/1",
+  "stage_id": "S_ASSET_REFERENCE_GEOMETRY_AUDIT_V1"
+}

@@ -1,0 +1,54 @@
+{
+  "canonical_result_sha256": "c30be07a2ebc8652e2779cb3e4d17f7428f5aba5956eb929714c0c40aa770381",
+  "contract_id": "paper3-echo-collection-registry",
+  "contract_version": "1.0.0",
+  "contracts": {
+    "burst_selection_multi_burst": "contracts/burst_selection_multi_burst_contract_v1.json",
+    "echo_mask_grid": "contracts/echo_mask_grid_contract_v1.json",
+    "echo_status": "contracts/echo_status_contract_v1.json",
+    "observation_plan": "contracts/echo_observation_plan_contract_v1.json",
+    "paper2_echo_mask_processing": "contracts/paper2_echo_mask_processing_contract_v1.json",
+    "pilot_selection": "contracts/pilot_selection_contract_v1.json",
+    "support_guard_background": "contracts/support_guard_background_contract_v1.json",
+    "temporal_window": "contracts/temporal_window_contract_v1.json",
+    "track_selection": "contracts/track_selection_contract_v1.json",
+    "transient_burst_retention": "contracts/transient_burst_retention_contract_v1.json",
+    "working_set": "contracts/working_set_contract_v1.json"
+  },
+  "created_at": "2026-11-23T14:49:03Z",
+  "execution_gates": {
+    "full_run": {
+      "cleanup_no_unexpected_transient_payload": true,
+      "contracts_verified": true,
+      "critical_software_defects": 0,
+      "explicit_full_run_approval_artifact": true,
+      "high_software_defects": 0,
+      "multi_burst_contract_approved": true,
+      "observation_plan_frozen": true,
+      "paper2_regression": "PASS",
+      "pilot_verified": true,
+      "temporal_window_contract_approved": true,
+      "transient_retention_contract_approved": true,
+      "worker_storage_envelope_sufficient": true
+    },
+    "pilot": {
+      "contracts_verified": true,
+      "full_run_approval_required": false,
+      "paper2_regression": "PASS",
+      "pilot_plan_frozen": true
+    }
+  },
+  "required_upstream_freezes": {
+    "db_infrago_source_freeze": "sources/db_infrago/source_freeze_v1.json",
+    "morphology_sample_freeze": "data/morphology/morphology_sample_freeze_v1.json",
+    "morphology_sampling_contract": "contracts/morphology_sampling_contract_v1.json",
+    "morphology_taxonomy_contract": "contracts/morphology_taxonomy_v1.json",
+    "observation_inventory": "data/observations/observation_inventory.csv",
+    "temporal_window_recommendation": "data/observations/temporal_window_recommendation.json",
+    "track_inventory": "data/observations/track_inventory.csv"
+  },
+  "schema": "paper3-echo-collection-contract-registry/1",
+  "status": "FROZEN_FOR_PILOT",
+  "status_after_pilot": "FULL_MORPHOLOGY_RUN_AWAITING_HUMAN_APPROVAL",
+  "study_id": "paper3-morphology-study-v1"
+}

@@ -1,0 +1,135 @@
+{
+  "analysis_id": "RAILWAY_V2_TARGETED_RECOVERY_COMPLETION_V1",
+  "artifacts": {
+    "bounded_recovery_validation.json": {
+      "bytes": 608,
+      "sha256": "e0c345c7cb15e6cd78ebcdf8a044c3c030cb301e6a18447c0fdf5c5be6b32856"
+    },
+    "determinism_report.json": {
+      "bytes": 604,
+      "sha256": "f4ac6701e95bd67a57598cb7a8be988641769deb578385d354fe4eecf707060b"
+    },
+    "freeze_boundary.json": {
+      "bytes": 648,
+      "sha256": "2a037384955fa8d25f8f65fe512857670ac6e3f05bfcc5858ac0cd04fdd5bddd"
+    },
+    "lifecycle_validation.json": {
+      "bytes": 353,
+      "sha256": "363d63a7a3dd4dc2532be3dd77808bcb45a01658f8ca7465f817cb3e814ade00"
+    },
+    "observation_status_inventory.json": {
+      "bytes": 558,
+      "sha256": "b028d0121edaa07f5013c3b3f28045bef849d4c5a07b334ab6d044b2714cce75"
+    },
+    "p_finalization_readiness.json": {
+      "bytes": 787,
+      "sha256": "82af54562dc3ff6c68b11b5ad0523423cd47a8e2dfb385d6dfec893ee082e9dd"
+    },
+    "population_coverage.json": {
+      "bytes": 693,
+      "sha256": "dac8316948024009e50eba41a87b2c2e536f1d8009fd4bef0aaa5485bc52c371"
+    },
+    "product_recovery.json": {
+      "bytes": 4111,
+      "sha256": "23eaadaba8fb988282b6b3373ab0ad89921e408d23da0f2c45b2da981fb41862"
+    },
+    "recovered_population.json": {
+      "bytes": 241934,
+      "sha256": "f1ad18bb2e01f76d0740e1382d28e680c3a25936f0bf84b45c3c7adc7128f54b"
+    },
+    "recovery_dependency_graph.json": {
+      "bytes": 28496,
+      "sha256": "461fc67b682657d9b25aa893174ba9854d2cc6305a49be15ecfe9129d4e5dc6a"
+    },
+    "recovery_execution.json": {
+      "bytes": 8976,
+      "sha256": "6a93bac962568132d72b9f6015b40752a8858b645f292d2220636eee0a242941"
+    },
+    "recovery_inventory.json": {
+      "bytes": 2548725,
+      "sha256": "61102f1197fce996fd89b7113b1bd71a6a3de9cad0949bfc8731e64011a87439"
+    },
+    "report.md": {
+      "bytes": 4452,
+      "sha256": "915f68babb4cc2d499de435c87f91ec80d072fedb83214a8d58b5d8fa044cb37"
+    },
+    "scientific_regression.json": {
+      "bytes": 1039,
+      "sha256": "32b092bc7abcf282f754612d4d55785021db3365c3e804d77cada874ae80c975"
+    },
+    "scientific_validity.json": {
+      "bytes": 708,
+      "sha256": "fe818a6d40a50a6f29592ef9adaa19fec018e7bad5d979124a1bf785e18e91d5"
+    },
+    "sparse_evidence_budget.json": {
+      "bytes": 397,
+      "sha256": "be128fc826cdbd4b6a7ca4729c4589f10640da3b880030bc614ff3c765dcdb43"
+    },
+    "sparse_evidence_recovery.json": {
+      "bytes": 555,
+      "sha256": "f4b6d17590c9a6636a569718fa69877f0539888d9953b46a93f1ca89a90f4567"
+    },
+    "support_cache_contract.json": {
+      "bytes": 707,
+      "sha256": "b5c88374225218c073cb1005a37e0f1b1621a8db86794267d60107893790d7cf"
+    },
+    "support_recovery.json": {
+      "bytes": 837,
+      "sha256": "bb1f37f3c8082b178d73292bf869f2d8bc8637f96a46c4b9aba96257d6ee4196"
+    }
+  },
+  "canonical_result_sha256": "a2d612e189e38ffb1855745cfdac9c5463ff83e4a381a24dec95be4f00434df5",
+  "classification": {
+    "final_population_p_calculated": false,
+    "full_targeted_recovery_executed": false,
+    "scope": "bounded completion + exact remaining inventory + P cohort",
+    "sparse_sidecar_integrated": false,
+    "v1_modified": false,
+    "v2_modified": false
+  },
+  "counts": {
+    "batch_products": 4,
+    "batch_recovered": 4,
+    "new_recovered_observations": 91,
+    "original_v2_observations": 12330,
+    "p_cohort_empty_masks": 1955,
+    "p_cohort_nonempty_masks": 1882,
+    "remaining_recoverable_products": 1190,
+    "remaining_support_cache_observations": 5099,
+    "sparse_evidence_bytes": 0
+  },
+  "created": "2026-12-10",
+  "figures": {},
+  "final_status": "DONE_PARTIAL_TARGETED_RECOVERY",
+  "input_hashes": {
+    "engine": "c75b8f7f0b9783b02f277c9aa384343b40f44512a1421d96ec0e873393d12814",
+    "paper2": "f712b05971390f5cbb99dc5eab20ce6b05413b848f4b2851adead358f178011d",
+    "population": "55fe8e363477757a3e8747941805b39fc36c66e7742a6f20715df72cc32573c5",
+    "v1": "5223ac8e7635485abd66be817d30bc02b614860c85bf0851efe738f13591ae5c",
+    "v2": "4eee89e7d4db5e2d9247593c4586d6ca8f9ee185e0fef70b961f383aa2fd4d16"
+  },
+  "manifest_sha256": "a2d612e189e38ffb1855745cfdac9c5463ff83e4a381a24dec95be4f00434df5",
+  "schema": "railway-v2-targeted-recovery-completion/manifest/1",
+  "validation_status": "PASS",
+  "volatile_artifacts_excluded_from_canonical": {
+    "execution_progress.json": {
+      "bytes": 665,
+      "reason": "operational progress; excluded from canonical",
+      "sha256": "a22297aff9d4dfd7d86292de873829986f5e72ac3f59b3d9287c476f93a92246"
+    },
+    "input_inventory.json": {
+      "bytes": 4469,
+      "reason": "live registry/progress provenance",
+      "sha256": "1ce4c5bc302ef072493f9942e14cda3d632821cff98e19ecbda7763e3659e680"
+    },
+    "resource_preflight.json": {
+      "bytes": 600,
+      "reason": "live disk measurement; excluded from canonical",
+      "sha256": "76d2e6265b0a0dfbb77e10a87c0f1611cfa7b2df73d46493fae1470bc476e15c"
+    },
+    "validation.json": {
+      "bytes": 3531,
+      "sha256": "7b61da9a468872828af8dd5bc4b31631ca55e288a763c32a094184c2d8abe51d"
+    }
+  }
+}

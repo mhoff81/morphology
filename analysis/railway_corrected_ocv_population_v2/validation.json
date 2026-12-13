@@ -1,0 +1,74 @@
+{
+  "bounded_real_slc_reprocessing_executed": true,
+  "checks": {
+    "acquisitions_25887": true,
+    "all_acquisitions_terminal": true,
+    "bounded_engine_parity": true,
+    "corrected_masks_available": true,
+    "deterministic_replay": true,
+    "full_population_blocked_by_capacity": true,
+    "git_diff_check": true,
+    "go_suites": true,
+    "historical_values_not_inputs": true,
+    "input_integrity": true,
+    "morphology_tests": true,
+    "no_frozen_modification": true,
+    "p_only_compatible": true,
+    "paper2_golden": true,
+    "population_238_assets": true,
+    "s_not_assessable": true
+  },
+  "created": "2026-12-08",
+  "final_status": "BLOCKED_RESOURCE_CAPACITY",
+  "full_population_reprocessing_executed": false,
+  "git_diff_check": {
+    "erlking_mvp": {
+      "output": "",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    "observability_platform": {
+      "output": "",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    "research_morphology": {
+      "output": "",
+      "returncode": 0,
+      "status": "PASS"
+    }
+  },
+  "go_suites": {
+    "engine": {
+      "go_test_output": "?   \trailwayocv/cmd/ocvbench\t[no test files]\n?   \trailwayocv/cmd/ocvdeterminism\t[no test files]\n?   \trailwayocv/cmd/ocvgolden\t[no test files]\nok  \trailwayocv/internal/atomicio\t(cached)\n?   \trailwayocv/internal/canon\t[no test files]\nok  \trailwayocv/internal/engine\t(cached)\nok  \trailwayocv/internal/paper2\t(cached)\nok  \trailwayocv/internal/support\t(cached)\n",
+      "go_test_pass": true,
+      "go_test_race_output": "?   \trailwayocv/cmd/ocvbench\t[no test files]\n?   \trailwayocv/cmd/ocvdeterminism\t[no test files]\n?   \trailwayocv/cmd/ocvgolden\t[no test files]\nok  \trailwayocv/internal/atomicio\t(cached)\n?   \trailwayocv/internal/canon\t[no test files]\nok  \trailwayocv/internal/engine\t(cached)\nok  \trailwayocv/internal/paper2\t(cached)\nok  \trailwayocv/internal/support\t(cached)\n",
+      "go_test_race_pass": true,
+      "go_vet_output": "",
+      "go_vet_pass": true
+    },
+    "s_param": {
+      "go_test_output": "ok  \trailwaysref/internal/atomicio\t(cached)\n?   \trailwaysref/internal/canon\t[no test files]\nok  \trailwaysref/internal/engine\t(cached)\nok  \trailwaysref/internal/paper2\t(cached)\nok  \trailwaysref/internal/support\t(cached)\n",
+      "go_test_pass": true,
+      "go_test_race_output": "ok  \trailwaysref/internal/atomicio\t(cached)\n?   \trailwaysref/internal/canon\t[no test files]\nok  \trailwaysref/internal/engine\t(cached)\nok  \trailwaysref/internal/paper2\t(cached)\nok  \trailwaysref/internal/support\t(cached)\n",
+      "go_test_race_pass": true,
+      "go_vet_output": "",
+      "go_vet_pass": true
+    }
+  },
+  "input_integrity": "PASS",
+  "physical_attribution_validated": false,
+  "population_canonical_sha256": "55fe8e363477757a3e8747941805b39fc36c66e7742a6f20715df72cc32573c5",
+  "private_root": "/home/projects/railway_ocv_corrected_population_v2_private",
+  "python_suites": {
+    "morphology_output": "..............                                                           [100%]\n=============================== warnings summary ===============================\n../../../../../../usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14\n  /usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.\n  The CallSpec2 alias will be removed in pytest 10.\n  Update imports to use CallSpec instead.\n  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed\n    from _pytest.python import CallSpec2\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n14 passed, 1 warning in 1.11s\n",
+    "morphology_pass": true,
+    "paper2_golden_pass": true,
+    "paper2_output": "..............................................                           [100%]\n=============================== warnings summary ===============================\n../../../../../../usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14\n  /usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.\n  The CallSpec2 alias will be removed in pytest 10.\n  Update imports to use CallSpec instead.\n  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed\n    from _pytest.python import CallSpec2\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n46 passed, 1 warning in 0.17s\n"
+  },
+  "railway_s_readiness_claimed": false,
+  "replay_status": "PASS",
+  "schema": "railway-corrected-ocv-population-v2/validation/1",
+  "stage_id": "RAILWAY_CORRECTED_OCV_POPULATION_V2",
+  "status": "PASS"
+}

@@ -1,0 +1,80 @@
+{
+  "limitation": "paper3realslc failed: paper3realslc: SOURCE_IDENTITY_MISMATCH IW1|VV: catalogue burst source is ambiguous",
+  "results": {
+    "bursts": [
+      {
+        "burst_id": "14148683",
+        "observation_count": 2,
+        "requirement_id": "req:9adc4e1a03e49117719aa8e0",
+        "status": "SOURCE_RETRIEVAL_FAILED"
+      }
+    ],
+    "counts": {
+      "database_reads": 0,
+      "database_writes": 0,
+      "no_qualified_echo": 0,
+      "not_assessable": 2,
+      "observations_expected": 2,
+      "observations_reconciled": 2,
+      "ocv_available": 0,
+      "real_ocv_masks": 0,
+      "real_projected_supports": 0,
+      "source_requirements_expected": 1,
+      "source_requirements_reconciled": 1,
+      "support_available": 0
+    },
+    "database": {
+      "reads": 0,
+      "writes": 0
+    },
+    "observations": [
+      {
+        "OCV_status": "NOT_ASSESSABLE",
+        "acquisition_id": "acq:13e520f2c643cad0e4b4e1db",
+        "acquisition_time": "2026-03-02T17:06:42.215984Z",
+        "asset_id": "study-bridge:709471c0595c28e073c2924a",
+        "geometry_sha256": "93642aae35d31b235a753c2e0543da16193424d0fecb24b0b4e2512df174efa8",
+        "geometry_version_id": "temp:geometry/93642aae35d31b23",
+        "mask_status": "NOT_ATTEMPTED",
+        "observation_geometry_id": "track:ASCENDING:117:IW1",
+        "orbit_direction": "ASCENDING",
+        "polarization": "VV",
+        "readiness_status": "BLOCKED_SOURCE_RETRIEVAL",
+        "relative_orbit": 117,
+        "subswath": "IW1",
+        "support_status": "NOT_ATTEMPTED",
+        "typed_limitation": "SOURCE_RETRIEVAL_FAILED: paper3realslc failed: paper3realslc: SOURCE_IDENTITY_MISMATCH IW1|VV: catalogue burst source is ambiguous"
+      },
+      {
+        "OCV_status": "NOT_ASSESSABLE",
+        "acquisition_id": "acq:13e520f2c643cad0e4b4e1db",
+        "acquisition_time": "2026-03-02T17:06:42.215984Z",
+        "asset_id": "study-bridge:d341d92a4f41576abb932c68",
+        "geometry_sha256": "6afe2ddcd2fa408dd64a50aef4dd0d5cf250ecd8eba3b623c3036203e3d2baf6",
+        "geometry_version_id": "temp:geometry/6afe2ddcd2fa408d",
+        "mask_status": "NOT_ATTEMPTED",
+        "observation_geometry_id": "track:ASCENDING:117:IW1",
+        "orbit_direction": "ASCENDING",
+        "polarization": "VV",
+        "readiness_status": "BLOCKED_SOURCE_RETRIEVAL",
+        "relative_orbit": 117,
+        "subswath": "IW1",
+        "support_status": "NOT_ATTEMPTED",
+        "typed_limitation": "SOURCE_RETRIEVAL_FAILED: paper3realslc failed: paper3realslc: SOURCE_IDENTITY_MISMATCH IW1|VV: catalogue burst source is ambiguous"
+      }
+    ],
+    "source": {
+      "retrieved_bytes": 0,
+      "retrieved_source_sha256": "",
+      "slc_bytes_after_eviction": 0,
+      "source_product_id": "6d487b16-232a-460b-85e8-1d5b21679a6f",
+      "source_product_name": ""
+    },
+    "status": "FAILED",
+    "temporary": {
+      "complex_window_bytes_after_eviction": 0
+    }
+  },
+  "source_product_id": "6d487b16-232a-460b-85e8-1d5b21679a6f",
+  "status": "SOURCE_RETRIEVAL_FAILED"
+}

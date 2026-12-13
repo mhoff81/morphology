@@ -1,0 +1,26 @@
+{
+  "final_status": "DONE_SUPPORT_CACHE_CONTRACT_AUDIT_WITH_LIMITATIONS",
+  "gates": {
+    "G10_risks_classified": "PASS",
+    "G11_corrective_recommendation": "PASS",
+    "G12_deterministic_replay": "PASS",
+    "G13_frozen_inputs_unchanged": "PASS",
+    "G14_no_sar_processing": "PASS",
+    "G1_input_integrity": "PASS",
+    "G2_contract_versions_identified": "PASS",
+    "G3_scientific_vs_serialization": "PASS",
+    "G4_current_key_reconstructed": "PASS",
+    "G5_post_hit_verification": "PASS (assessed)",
+    "G6_compatibility": "NOT_FULLY_ESTABLISHED",
+    "G7_historical_artifacts": "PASS",
+    "G8_negative_controls": "FAIL (E and H not enforced)",
+    "G9_resume_compatibility": "NOT_ESTABLISHED"
+  },
+  "limitations": [
+    "Contract id/version and artifact schema are not bound in key/verification",
+    "No active incompatible artifact observed, but reuse of a mismatched contract/schema is not prevented"
+  ],
+  "production_authorized": false,
+  "schema": "erlking-support-cache-audit/validation/1",
+  "stage": "ERLKING_SAR_SUPPORT_CACHE_CONTRACT_COMPATIBILITY_AUDIT_V1"
+}

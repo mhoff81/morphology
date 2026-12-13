@@ -1,0 +1,187 @@
+{
+  "audit_id": "MORPHOLOGY_P_MASK_IMPLEMENTATION_AUDIT_V1",
+  "created": "2026-12-07",
+  "edges": [
+    {
+      "contract": "paper3-real-slc-materialization-plan/1",
+      "executor": "Python _g06c_p1.py / plan",
+      "from": "PHYSICAL_BRIDGE_GEOMETRY",
+      "provenance": [
+        "AssetID",
+        "GeometryVersionID",
+        "canonical_geometry_sha256"
+      ],
+      "status": "VERIFIED",
+      "to": "SAR_ACQUISITION"
+    },
+    {
+      "contract": "erlking-sentinel-geolocation-annotation/1",
+      "executor": "Go materializer channelPathsFromManifest / support.ParseAnnotation",
+      "from": "SAR_ACQUISITION",
+      "provenance": [
+        "AcquisitionID",
+        "annotation_sha256",
+        "annotation_geometry_sha256"
+      ],
+      "status": "VERIFIED",
+      "to": "ACQUISITION_ANNOTATION"
+    },
+    {
+      "contract": "erlking-ocv-projected-support/2",
+      "executor": "Go application.BuildSupport / projected.Build",
+      "from": "ACQUISITION_ANNOTATION",
+      "provenance": [
+        "AnnotationSHA256",
+        "GeometrySHA256",
+        "channel",
+        "height",
+        "uncertainty"
+      ],
+      "status": "VERIFIED_FOR_NEW_SUPPORT",
+      "to": "SAR_PROJECTION"
+    },
+    {
+      "contract": "erlking-observation-window-specification/1",
+      "executor": "Go materializer window specification",
+      "from": "SAR_PROJECTION",
+      "provenance": [
+        "LineStart",
+        "LineCount",
+        "SampleStart",
+        "SampleCount",
+        "registration_sha256"
+      ],
+      "status": "VERIFIED",
+      "to": "NATIVE_READ_WINDOW"
+    },
+    {
+      "contract": "paper3-real-slc-canonical-support/1",
+      "executor": "Go supportKey / reuseSupport / rememberSupport",
+      "from": "NATIVE_READ_WINDOW",
+      "missing": [
+        "acquisition annotation identity is not compared",
+        "support key omits AcquisitionID and AnnotationSHA256"
+      ],
+      "provenance": [
+        "SupportID",
+        "support_sha256",
+        "cells_sha256"
+      ],
+      "status": "UNVERIFIED_ON_REUSE",
+      "to": "MEASUREMENT_SUPPORT"
+    },
+    {
+      "contract": "OCVEchoMaskV2 / PEAK_MEDIAN_NUMPY_V1",
+      "executor": "Go profile.BuildMask",
+      "from": "MEASUREMENT_SUPPORT",
+      "missing": [
+        "physical acquisition-specific support validity"
+      ],
+      "provenance": [
+        "SupportID",
+        "Support.SHA256",
+        "Window.SHA256",
+        "mask_sha256"
+      ],
+      "status": "VERIFIED_IDENTITY_ONLY",
+      "to": "QUALIFIED_ECHO_MASK"
+    },
+    {
+      "contract": "EXACT_CHANNEL_COMPATIBLE_MASK_SERIES",
+      "executor": "Go batch.groupSeries / BuildPersistenceField",
+      "from": "QUALIFIED_ECHO_MASK",
+      "provenance": [
+        "support_sha256",
+        "registration_sha256",
+        "mask_sha256",
+        "contributing_set_sha256"
+      ],
+      "status": "VERIFIED_IDENTITY_ONLY",
+      "to": "PERSISTENCE_SERIES"
+    },
+    {
+      "contract": "Paper-2 add_persistence (P definition unchanged)",
+      "executor": "Go profile.ApplyPersistence",
+      "from": "PERSISTENCE_SERIES",
+      "missing": [
+        "unavailable masks are excluded from the Paper-2 denominator"
+      ],
+      "provenance": [
+        "P",
+        "persistence_contributing_set_sha256"
+      ],
+      "status": "FORMULA_DIVERGENT",
+      "to": "CANONICAL_P"
+    },
+    {
+      "contract": "R5 frozen analysis",
+      "executor": "probabilistic_ocv R5 / R5.1",
+      "from": "CANONICAL_P",
+      "provenance": [
+        "asset",
+        "target_acquisition",
+        "P"
+      ],
+      "status": "VERIFIED_IDENTITY_ONLY",
+      "to": "R5_PREDICTION"
+    }
+  ],
+  "missing_or_unverifiable_links": [
+    "support reuse does not bind the current acquisition annotation",
+    "support identity excludes AnnotationSHA256 and AcquisitionID",
+    "P denominator differs from the frozen Paper-2 definition",
+    "historical exact Python revision is not committed"
+  ],
+  "nodes": [
+    {
+      "description": "canonical asset geometry + version",
+      "id": "PHYSICAL_BRIDGE_GEOMETRY"
+    },
+    {
+      "description": "frozen source product / acquisition",
+      "id": "SAR_ACQUISITION"
+    },
+    {
+      "description": "source annotation geolocation",
+      "id": "ACQUISITION_ANNOTATION"
+    },
+    {
+      "description": "asset-projected support projection",
+      "id": "SAR_PROJECTION"
+    },
+    {
+      "description": "window origin/dimensions + registration",
+      "id": "NATIVE_READ_WINDOW"
+    },
+    {
+      "description": "ASSET_PROJECTED_OCV_SUPPORT_V2",
+      "id": "MEASUREMENT_SUPPORT"
+    },
+    {
+      "description": "OCVEchoMaskV2 inside support",
+      "id": "QUALIFIED_ECHO_MASK"
+    },
+    {
+      "description": "exact channel-compatible mask series",
+      "id": "PERSISTENCE_SERIES"
+    },
+    {
+      "description": "cell-frequency mean over own mask",
+      "id": "CANONICAL_P"
+    },
+    {
+      "description": "probabilistic OCV trajectory",
+      "id": "R5_PREDICTION"
+    }
+  ],
+  "schema": "morphology-p-mask-implementation-audit-calculation-dependency-graph/1",
+  "support_reuse_counts": {
+    "mask_bearing_observations": 16772,
+    "max_acquisitions_per_support": 60,
+    "multi_acquisition_assets": 193,
+    "multi_acquisition_observations": 7437,
+    "multi_acquisition_supports": 193,
+    "single_acquisition_supports": 6433,
+    "unique_support_artifacts_used": 6626
+  }
+}

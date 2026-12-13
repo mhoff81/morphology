@@ -1,0 +1,44 @@
+{
+  "final_status": "DONE_NATIVE_MATERIALIZER_EXTRACTION_WITH_LIMITATIONS",
+  "gates": {
+    "G10_ledger": true,
+    "G11_scientific_checkpoint": true,
+    "G12_evidence_checkpoint": true,
+    "G13_eviction": true,
+    "G14_legacy_parity": true,
+    "G15_ocv_parity": true,
+    "G16_p_inputs": true,
+    "G17_los": true,
+    "G18_race": true,
+    "G19_determinism": true,
+    "G1_input_integrity": true,
+    "G20_frozen": true,
+    "G21_no_C2": true,
+    "G2_importable_library": true,
+    "G3_no_child_materializer": true,
+    "G4_compute_hot_path": true,
+    "G5_persistence_hot_path": true,
+    "G6_io_bound": true,
+    "G7_ownership": true,
+    "G8_support_isolation": true,
+    "G9_index_concurrency": true
+  },
+  "limitations": [
+    "The historical CLI still contains a frozen copy of the old pipeline solely to satisfy Paper-2 frozen input hashes; the active CLI is a thin library caller.",
+    "Sparse evidence is still written by the validated Python sidecar; Go serializes it under the shared index lock, but external Python writers could bypass the lock.",
+    "Only C1 was executed; C2 remains unauthorized."
+  ],
+  "schema": "erlking-native-extraction/validation/1",
+  "status": "PASS",
+  "tests": {
+    "go_test": "PASS",
+    "legacy": "PASS",
+    "lifecycle": "PASS",
+    "morphology": "PASS",
+    "paper2": "PASS",
+    "race": "PASS",
+    "sparse": "PASS",
+    "vet": "PASS"
+  },
+  "validation_status": "PASS"
+}

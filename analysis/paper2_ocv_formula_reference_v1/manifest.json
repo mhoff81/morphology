@@ -1,0 +1,156 @@
+{
+  "analysis_id": "PAPER2_OCV_FORMULA_REFERENCE_V1",
+  "artifacts": {
+    "canonical_p_contract.json": {
+      "bytes": 2836,
+      "sha256": "471042aa38de07df7252b57862bb04672efeff2867b8759c32ed657156bbf37f"
+    },
+    "canonical_s_contract.json": {
+      "bytes": 2378,
+      "sha256": "55a95065f1d41e34a9624e7135befeb2da7b3b1fb86c0af114e9e6af23a6b9a0"
+    },
+    "differential_test_results.json": {
+      "bytes": 24716,
+      "sha256": "dfed6abca6e08bf75c335bec5734e54370a2c5654e9bd4b91574c0d2381490bd"
+    },
+    "golden_p_reference.json": {
+      "bytes": 34123,
+      "sha256": "6b8017093d87d44223c40c8f306aad8405d31e211600c0011acc1936568fbe62"
+    },
+    "golden_s_reference.json": {
+      "bytes": 40249,
+      "sha256": "09f6f2dd264d3cf145cc537b71ffc0273516e17f38f64089516b4135c74ef5f8"
+    },
+    "historical_implementation_comparison.json": {
+      "bytes": 4969,
+      "sha256": "793217f93abb49158fe53c660590f6931fcb6b182bc78e0207dedda5d33325a4"
+    },
+    "historical_p_sensitivity.json": {
+      "bytes": 1092,
+      "sha256": "f5b2cae921a91b5922faf180d9a304fd88f3de2c968d3355ce86a7903c1ba8df"
+    },
+    "historical_s_sensitivity.json": {
+      "bytes": 1100,
+      "sha256": "8568804e9b66bf738fdb6468e076402ec86f9467c516dc1676cd20c6132624ab"
+    },
+    "independent_validation.json": {
+      "bytes": 11752,
+      "sha256": "deae994bee0f4cee3145f6a1c1ab3cfe91da2d1ad4c4003889d47c316f0f9af0"
+    },
+    "input_inventory.json": {
+      "bytes": 6895,
+      "sha256": "d3afe93d3220427c3bfa0e68eccc5b2ce6cb22b9fb55a85c568a9463f1c45868"
+    },
+    "mathematical_invariants.json": {
+      "bytes": 2256,
+      "sha256": "16d422945722392804c3833dbf1ef325ca644715338fdbde27404df23443621a"
+    },
+    "paper2_formula_extraction.json": {
+      "bytes": 6345,
+      "sha256": "e3e9c24cb789b16f41adcc63314479ae7e150bd4ce8f2fc7350e81407e766583"
+    },
+    "provenance/source_hashes.json": {
+      "bytes": 3250,
+      "sha256": "e0c77f221cf26f925bc195dce42490ace3676aa0a32a30ecbf8411af057674df"
+    },
+    "provenance/stage_registration.json": {
+      "bytes": 530,
+      "sha256": "b8002f862a87ecaf8cc0752e2865b555a56142446b7469bf4a94d20640009ced"
+    },
+    "report.md": {
+      "bytes": 5115,
+      "sha256": "362bd98e4bd92bb5eb278ceff6f223233313b84eba63f1c561ca988c161b4ba1"
+    },
+    "reprocessing_acceptance_contract.json": {
+      "bytes": 2926,
+      "sha256": "b64cc799f0e494c37c8f46648e4d50bcebc937cec58cc9e57fe3e9ebe28b8586"
+    },
+    "results/p_fixture_results.json": {
+      "bytes": 2221,
+      "sha256": "5dcc43a1de107fde913a4598820a487c18504a194bfa808a399eca11d53c17f7"
+    },
+    "results/s_fixture_results.json": {
+      "bytes": 2557,
+      "sha256": "6f64af844abeef6d779b55659aaee8b19cb0c3e3e1cacadbc4eabd4c67d3608f"
+    }
+  },
+  "canonical_result_sha256": "f712b05971390f5cbb99dc5eab20ce6b05413b848f4b2851adead358f178011d",
+  "classification": {
+    "final_status": "DONE_PAPER2_FORMULA_REFERENCE_VALIDATED",
+    "historical_s_sensitivity": "NOT_QUANTIFIED",
+    "paper2_p": "IDENTICAL_TO_PUBLISHED_CONTRACT_DIFFERENT_FROM_HISTORICAL_GO",
+    "paper2_s": "BAND_PEAK_DIFFERENT_FROM_HISTORICAL_GLOBAL_WINDOW"
+  },
+  "counts": {
+    "differential_p_rows": 40,
+    "differential_s_rows": 12,
+    "p_fixtures": 15,
+    "p_observations_in_frozen_audit": 3558,
+    "p_values_changed_under_paper2": 3211,
+    "s_fixtures": 12
+  },
+  "created": "2026-12-08",
+  "figures": {
+    "fig1_p_denominator_semantics.png": {
+      "bytes": 33307,
+      "caption": "Synthetic P fixtures. Empty eligible dates remain in n_used.",
+      "name": "fig1_p_denominator_semantics.png",
+      "sha256": "64356bbe34e54662968951d771a5ea39e4f6362f9ee285e8956ead54a0ca9d18",
+      "synthetic_fixture_only": true,
+      "title": "Paper-2 P denominator semantics"
+    },
+    "fig2_empty_vs_unavailable.png": {
+      "bytes": 24207,
+      "caption": "Synthetic P fixtures. Empty stays in the denominator; unavailable is excluded.",
+      "name": "fig2_empty_vs_unavailable.png",
+      "sha256": "846fa68fda9f26ec1bfa2ac7e9958a3dfa5f736d489605c2a6339f85685b5341",
+      "synthetic_fixture_only": true,
+      "title": "Eligible empty versus unavailable observations"
+    },
+    "fig3_paper2_vs_historical_p.png": {
+      "bytes": 33915,
+      "caption": "Synthetic P fixtures. Off-diagonal points are denominator or grouping differences.",
+      "name": "fig3_paper2_vs_historical_p.png",
+      "sha256": "48c1114996418b484b03851880de6be2655577e5e497b3b15fcd91c233794037",
+      "synthetic_fixture_only": true,
+      "title": "Paper-2 versus historical Go P"
+    },
+    "fig4_s_band_vs_global_peak.png": {
+      "bytes": 27133,
+      "caption": "Critical synthetic S fixture S02. The outside-band maximum changes the historical S but not the Paper-2 S.",
+      "name": "fig4_s_band_vs_global_peak.png",
+      "sha256": "0140f0bdab124d92b62e3aad7e16b66a419175d606a5f2462b8871dfeceff78c",
+      "synthetic_fixture_only": true,
+      "title": "Paper-2 S band peak versus global window peak"
+    },
+    "fig5_fixture_validation.png": {
+      "bytes": 20438,
+      "caption": "All synthetic P and S fixtures meet their manual expectations.",
+      "name": "fig5_fixture_validation.png",
+      "sha256": "91db780a0cb5d79e6d08ee2d05f84f2d302263e9545ed755a6125f980d989ce1",
+      "synthetic_fixture_only": true,
+      "title": "Reference fixture validation"
+    },
+    "fig6_acceptance_gates.png": {
+      "bytes": 46793,
+      "caption": "G1-G10 are defined for the next corrected pilot; the pilot is not implemented here.",
+      "name": "fig6_acceptance_gates.png",
+      "sha256": "ce33e57fa305e10ef5b316534c961a39a9a7f9ff266c99e85851e5d57d44bcbc",
+      "synthetic_fixture_only": true,
+      "title": "Reprocessing acceptance gates"
+    }
+  },
+  "final_status": "DONE_PAPER2_FORMULA_REFERENCE_VALIDATED",
+  "input_hashes": {
+    "audit": "d5d958fcc6242c684774fd765242736c523c06a1ac6c50c1e632d50056e60290",
+    "historical_paper3": "52137400a47d397d9182dc0c66df561d39ec84be19bbe31b1d74b57b7562377d",
+    "paper2_contract": "7b56593cc57db3671c9d05601f22eabe86512946da96c9e33ca76edeaec97067",
+    "paper2_pdf": "1d45973c006344f55dd0c31cb617608f2734a4342d13832c7db0736c59e3228e",
+    "paper2_reference_code": "9c63b5e89e1f51255c66f8e950bdb506da05f8be90de8cce292028a34ab796a7",
+    "population": "55fe8e363477757a3e8747941805b39fc36c66e7742a6f20715df72cc32573c5"
+  },
+  "manifest_sha256": "976582352ccc0e7807a1423f6d9be6eee61de19f07058c555a97ed9139bf6ee3",
+  "schema": "paper2-ocv-formula-reference-manifest/1",
+  "status": "PASS",
+  "validation_status": "PASS"
+}

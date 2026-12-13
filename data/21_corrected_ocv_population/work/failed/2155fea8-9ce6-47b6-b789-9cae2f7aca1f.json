@@ -1,0 +1,103 @@
+{
+  "limitation": "paper3realslc failed: paper3realslc: SOURCE_IDENTITY_MISMATCH: burst 122896603 absent from 2155fea8-9ce6-47b6-b789-9cae2f7aca1f",
+  "results": {
+    "bursts": [
+      {
+        "burst_id": "122896602",
+        "observation_count": 3,
+        "requirement_id": "req:298d91269fa17c45e00c9bf5",
+        "status": "SOURCE_RETRIEVAL_FAILED"
+      },
+      {
+        "burst_id": "122896603",
+        "observation_count": 0,
+        "requirement_id": "req:0e673be90255fbe575a57d9d",
+        "status": "SOURCE_RETRIEVAL_FAILED"
+      }
+    ],
+    "counts": {
+      "database_reads": 0,
+      "database_writes": 0,
+      "no_qualified_echo": 0,
+      "not_assessable": 3,
+      "observations_expected": 3,
+      "observations_reconciled": 3,
+      "ocv_available": 0,
+      "real_ocv_masks": 0,
+      "real_projected_supports": 0,
+      "source_requirements_expected": 2,
+      "source_requirements_reconciled": 2,
+      "support_available": 0
+    },
+    "database": {
+      "reads": 0,
+      "writes": 0
+    },
+    "observations": [
+      {
+        "OCV_status": "NOT_ASSESSABLE",
+        "acquisition_id": "acq:4df4e2c71fd85349b4b8c07b",
+        "acquisition_time": "2024-12-30T05:17:37.956876Z",
+        "asset_id": "study-bridge:6c1bb551c04afd09588dca75",
+        "geometry_sha256": "5540d8a68cf09b493696ee2305dd024f90a2420315ea02003ea6691dfc1fd552",
+        "geometry_version_id": "temp:geometry/5540d8a68cf09b49",
+        "mask_status": "NOT_ATTEMPTED",
+        "observation_geometry_id": "track:DESCENDING:95:IW2",
+        "orbit_direction": "DESCENDING",
+        "polarization": "VV",
+        "readiness_status": "BLOCKED_SOURCE_RETRIEVAL",
+        "relative_orbit": 95,
+        "subswath": "IW2",
+        "support_status": "NOT_ATTEMPTED",
+        "typed_limitation": "SOURCE_RETRIEVAL_FAILED: paper3realslc failed: paper3realslc: SOURCE_IDENTITY_MISMATCH: burst 122896603 absent from 2155fea8-9ce6-47b6-b789-9cae2f7aca1f"
+      },
+      {
+        "OCV_status": "NOT_ASSESSABLE",
+        "acquisition_id": "acq:4df4e2c71fd85349b4b8c07b",
+        "acquisition_time": "2024-12-30T05:17:37.956876Z",
+        "asset_id": "study-bridge:ac36b98c7920f6082106216a",
+        "geometry_sha256": "dec79ddf75bba669785d4cbcf9aa44d2c6e4bbcb728a72cdd7f45a2c57955dc4",
+        "geometry_version_id": "temp:geometry/dec79ddf75bba669",
+        "mask_status": "NOT_ATTEMPTED",
+        "observation_geometry_id": "track:DESCENDING:95:IW2",
+        "orbit_direction": "DESCENDING",
+        "polarization": "VV",
+        "readiness_status": "BLOCKED_SOURCE_RETRIEVAL",
+        "relative_orbit": 95,
+        "subswath": "IW2",
+        "support_status": "NOT_ATTEMPTED",
+        "typed_limitation": "SOURCE_RETRIEVAL_FAILED: paper3realslc failed: paper3realslc: SOURCE_IDENTITY_MISMATCH: burst 122896603 absent from 2155fea8-9ce6-47b6-b789-9cae2f7aca1f"
+      },
+      {
+        "OCV_status": "NOT_ASSESSABLE",
+        "acquisition_id": "acq:4df4e2c71fd85349b4b8c07b",
+        "acquisition_time": "2024-12-30T05:17:37.956876Z",
+        "asset_id": "study-bridge:ead53223c5e834f2e00c2473",
+        "geometry_sha256": "e15a2aae0bd01d9935f7be3df681a963750838aa8ce6d4c82d983f9979a8fdf8",
+        "geometry_version_id": "temp:geometry/e15a2aae0bd01d99",
+        "mask_status": "NOT_ATTEMPTED",
+        "observation_geometry_id": "track:DESCENDING:95:IW2",
+        "orbit_direction": "DESCENDING",
+        "polarization": "VV",
+        "readiness_status": "BLOCKED_SOURCE_RETRIEVAL",
+        "relative_orbit": 95,
+        "subswath": "IW2",
+        "support_status": "NOT_ATTEMPTED",
+        "typed_limitation": "SOURCE_RETRIEVAL_FAILED: paper3realslc failed: paper3realslc: SOURCE_IDENTITY_MISMATCH: burst 122896603 absent from 2155fea8-9ce6-47b6-b789-9cae2f7aca1f"
+      }
+    ],
+    "source": {
+      "retrieved_bytes": 0,
+      "retrieved_source_sha256": "",
+      "slc_bytes_after_eviction": 0,
+      "source_product_id": "2155fea8-9ce6-47b6-b789-9cae2f7aca1f",
+      "source_product_name": ""
+    },
+    "status": "FAILED",
+    "temporary": {
+      "complex_window_bytes_after_eviction": 0
+    }
+  },
+  "source_product_id": "2155fea8-9ce6-47b6-b789-9cae2f7aca1f",
+  "status": "SOURCE_RETRIEVAL_FAILED"
+}

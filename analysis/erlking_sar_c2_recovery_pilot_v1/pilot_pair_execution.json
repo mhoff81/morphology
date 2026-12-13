@@ -1,0 +1,82 @@
+{
+  "backpressure_events": 0,
+  "both_active": true,
+  "compute_peak_active": 2,
+  "compute_workers": 3,
+  "disk_preflight": {
+    "available_bytes": 12539482112,
+    "free_bytes": 19130425344,
+    "free_inodes": 8847876,
+    "passed": true,
+    "path": "/home/projects/_erlking_sar_c2_operational_readiness_private/out_pair",
+    "required_bytes": 8442450944,
+    "required_inodes": 200000
+  },
+  "disk_stats": {
+    "active_reservations": 0,
+    "available_bytes": 12539138048,
+    "backpressure_events": 0,
+    "peak_reserved": 6768645052,
+    "rejected_events": 0,
+    "reserve_bytes": 1073741824,
+    "reserved_bytes": 0,
+    "wait_millis": 0
+  },
+  "max_products": 2,
+  "memory_stats": {
+    "active_reservations": 0,
+    "available_bytes": 12067766272,
+    "backpressure_events": 0,
+    "peak_reserved": 2607895484,
+    "rejected_events": 0,
+    "reserve_bytes": 1073741824,
+    "reserved_bytes": 0,
+    "wait_millis": 0
+  },
+  "overlap_seconds": 40.86,
+  "peak_process_tree_rss_bytes": 2389037056,
+  "per_product": [
+    {
+      "Backpressure": 0,
+      "CanonicalSHA": "",
+      "ElapsedSeconds": 40.861816544,
+      "EndUnixNano": 1796989244992055445,
+      "OutputRoot": "/home/projects/_erlking_sar_c2_operational_readiness_private/out_pair/4922e1a8-c250-402b-b42a-5275ec3bff12",
+      "PeakRSSBytes": 2361135104,
+      "PeakTempBytes": 2244808399,
+      "ProductID": "4922e1a8-c250-402b-b42a-5275ec3bff12",
+      "Rejected": 0,
+      "ResultsPath": "/home/projects/_erlking_sar_c2_operational_readiness_private/out_pair/4922e1a8-c250-402b-b42a-5275ec3bff12/results/materialization_results.json",
+      "StartUnixNano": 1796989204130050933,
+      "Status": "MATERIALIZED",
+      "WaitMillis": 0
+    },
+    {
+      "Backpressure": 0,
+      "CanonicalSHA": "",
+      "ElapsedSeconds": 40.859138503,
+      "EndUnixNano": 1796989244987955543,
+      "OutputRoot": "/home/projects/_erlking_sar_c2_operational_readiness_private/out_pair/9484cbcc-c1d0-48d8-0de6-0107560caf95",
+      "PeakRSSBytes": 2361122816,
+      "PeakTempBytes": 2144046892,
+      "ProductID": "9484cbcc-c1d0-48d8-0de6-0107560caf95",
+      "Rejected": 0,
+      "ResultsPath": "/home/projects/_erlking_sar_c2_operational_readiness_private/out_pair/9484cbcc-c1d0-48d8-0de6-0107560caf95/results/materialization_results.json",
+      "StartUnixNano": 1796989204128735335,
+      "Status": "MATERIALIZED",
+      "WaitMillis": 0
+    }
+  ],
+  "persistence_peak_active": 2,
+  "persistence_workers": 4,
+  "products": [
+    "4922e1a8-c250-402b-b42a-5275ec3bff12",
+    "9484cbcc-c1d0-48d8-0de6-0107560caf95"
+  ],
+  "rejected_events": 0,
+  "sar_io_workers": 2,
+  "schema": "erlking-c2-pilot/pair/1",
+  "stage": "ERLKING_SAR_C2_RECOVERY_PILOT_V1",
+  "union_span_seconds": 40.86,
+  "wall_seconds": 41.046
+}

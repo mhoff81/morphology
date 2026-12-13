@@ -1,0 +1,48 @@
+{
+  "all_pass": true,
+  "cases": {
+    "A": {
+      "pass": true,
+      "test": "TestPinnedFilterSelectsJanuary"
+    },
+    "B": {
+      "pass": true,
+      "test": "TestPinnedFilterSelectsDecember"
+    },
+    "C": {
+      "pass": true,
+      "test": "TestPinnedFilterNoFallback"
+    },
+    "D": {
+      "pass": true,
+      "test": "TestPinnedFilterOrderingIndependent"
+    },
+    "E": {
+      "pass": true,
+      "test": "TestPinnedFilterEmptyKeepsDefault"
+    },
+    "E2": {
+      "pass": true,
+      "test": "TestNewResolverCarriesPinnedProduct"
+    },
+    "F": {
+      "pass": true,
+      "test": "TestChannelPathsDuplicateAnnotationFailsClosed"
+    }
+  },
+  "collision_burst_id": "12316985",
+  "cross_product_fallback": false,
+  "ordering_decides": false,
+  "products": [
+    {
+      "date": "2026-01-03",
+      "product_id": "37fefbfc-9d0b-4018-a8e3-5654f7837396"
+    },
+    {
+      "date": "2026-12-03",
+      "product_id": "3be4358c-e6ab-4b31-9c18-7b497830cbd8"
+    }
+  ],
+  "schema": "railway-slc-product-pinned-source/product-collision-regression/1",
+  "stage_id": "RAILWAY_SLC_PRODUCT_PINNED_SOURCE_RESOLUTION_V1"
+}

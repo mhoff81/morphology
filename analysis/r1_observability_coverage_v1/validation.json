@@ -1,0 +1,120 @@
+{
+  "checks": [
+    {
+      "check": "assets_reconciled",
+      "detail": {
+        "mapping": 238,
+        "observation_assets": 238
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "observations_reconciled",
+      "detail": {
+        "observations": 25887
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "frozen_canonical_hash",
+      "detail": {
+        "canonical": "55fe8e363477757a3e8747941805b39fc36c66e7742a6f20715df72cc32573c5"
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "morphology_mapping_complete",
+      "detail": {
+        "mapped_assets": 238
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "status_counts_reconciled",
+      "detail": {
+        "available": 3558,
+        "no_echo": 7038,
+        "not_assessable": 12017,
+        "partial": 3274
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "status_contract_semantics",
+      "detail": {
+        "contract": "paper3-echo-status",
+        "version": "1.0.0"
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "no_duplicate_observations",
+      "detail": {
+        "unique_keys": 25887
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "asset_level_rows",
+      "detail": {
+        "asset_rows": 238
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "geometry_group_rows",
+      "detail": {
+        "geometry_rows": 238,
+        "unique_geometry_ids": 18
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "class_sum_counts",
+      "detail": {
+        "assets": 238,
+        "classes": 6,
+        "observations": 25887
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "support_cell_accounting",
+      "detail": {
+        "eligible_support_cells": 1384664,
+        "median_observation_support_fraction": 0.0,
+        "median_observation_support_fraction_given_qualified_echo": 0.07692307692307693,
+        "n_observations_with_eligible_support_cells": 13870,
+        "n_observations_with_qualified_echo": 6832,
+        "n_observations_with_support_artifact": 16772,
+        "qualified_echo_cells": 41505,
+        "qualified_support_fraction": {
+          "availability": "AVAILABLE",
+          "denominator": 1384664,
+          "numerator": 41505,
+          "rate": 0.029974780885471133
+        },
+        "unique_support_artifacts": 6874
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "no_source_modifications",
+      "detail": {
+        "morphology": "ae8e84a6f441c4d91420ba7b70f848f4e23e281853cac07a0e7fecb87f497141",
+        "result_files": 6
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "deterministic_serialization",
+      "detail": {
+        "canonical_json": "sort_keys + compact separators"
+      },
+      "status": "PASS"
+    }
+  ],
+  "failed_checks": [],
+  "schema": "paper3-r1-validation/1",
+  "status": "PASS"
+}

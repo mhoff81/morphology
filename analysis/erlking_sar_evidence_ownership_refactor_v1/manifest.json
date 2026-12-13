@@ -1,0 +1,133 @@
+{
+  "analysis_id": "ERLKING_SAR_EVIDENCE_OWNERSHIP_REFACTOR_V1",
+  "artifacts": {
+    "best_effort_validation.json": {
+      "bytes": 225,
+      "sha256": "1c40c2ce48176525b2984a386bc6129e5eab1c0de338a172334b1293a0da3145"
+    },
+    "crash_recovery_validation.json": {
+      "bytes": 354,
+      "sha256": "93cc2f037222f1507e4ee0fb5dcba911fa6e6dec44a7402d747e6304075933ea"
+    },
+    "cross_process_validation.json": {
+      "bytes": 249,
+      "sha256": "3e67f278ce2a11798e0cde47ca3ac6c0c0f7c801a35fcaaae506c6b8e8f64644"
+    },
+    "determinism_report.json": {
+      "bytes": 227,
+      "sha256": "74d00e3c01ec5695614a35f0dcfd537295d667e7d8221276b679c5292ffe828a"
+    },
+    "evidence_commit_protocol.json": {
+      "bytes": 390,
+      "sha256": "86418dc453d61589a267b23a0fe87f1f4d7e46e0be307d24217b3f4c1ab67f95"
+    },
+    "go_evidence_component.json": {
+      "bytes": 1731,
+      "sha256": "c50ddb9801ce618b3e36b7491f388fac63fd6be209c42ab65cf5f746aa932c60"
+    },
+    "idempotency_validation.json": {
+      "bytes": 238,
+      "sha256": "000a870d5d77842ef5b14fde2c1c735a121dd5e9bfcafd7a026d43463f7009b2"
+    },
+    "index_authority_validation.json": {
+      "bytes": 270,
+      "sha256": "dba89a555c6d998d58402c1b8e435d4af6c8e498c13a275ba29637bfc02c47ad"
+    },
+    "ledger_validation.json": {
+      "bytes": 238,
+      "sha256": "91f0d6559107f237be67809d4c09b4f569efb0e4e798824bd45c8b14a86f31b3"
+    },
+    "legacy_adapter_decision.json": {
+      "bytes": 220,
+      "sha256": "d0cefbfa480bb44688aac00692b22795bbf6ec78458e9b94ca28a5bd11c49309"
+    },
+    "lock_order_validation.json": {
+      "bytes": 248,
+      "sha256": "c881203f807b3a26b928885275481da6795acc8278ae0898371a77c6f393ff3b"
+    },
+    "ownership_contract.json": {
+      "bytes": 492,
+      "sha256": "4df791513ff85c38e4338b9f442cf409fe17888c5e44bfb78cf49b855c202e97"
+    },
+    "performance_regression.json": {
+      "bytes": 337,
+      "sha256": "81700ba6e1df02434de21f9fdd96754f048673dffd0c767eb46b30eed569df93"
+    },
+    "report.md": {
+      "bytes": 631,
+      "sha256": "9c7fed8e8014a2cab010dd663d562371f9ffcda5d9d74971bf6fb02bcaf377d3"
+    },
+    "scientific_parity.json": {
+      "bytes": 303,
+      "sha256": "3c345063fbf33a7ec308e47d5977ed8565bdb46252a0139f6040a86082495f5a"
+    },
+    "sidecar_contract.json": {
+      "bytes": 473,
+      "sha256": "90a4d219a1421f7952574455c4bb4f2701337fdf0626d550841dd894a251a5ae"
+    },
+    "sidecar_result_validation.json": {
+      "bytes": 378,
+      "sha256": "ef5211f2ae3bfe009deb8d8a92b0312089b9dcd0ddb9ee3d760636ed8f0abae0"
+    },
+    "validation.json": {
+      "bytes": 988,
+      "sha256": "e9c8ab72576107b8fea05c8b6d6b2ba89172b9b85fde9e92be2eedf293c63e31"
+    },
+    "worker_regression.json": {
+      "bytes": 297,
+      "sha256": "74a09ed7d3227925f062a5060d567d800618af31665b778973e3aee4acf2214f"
+    },
+    "writer_inventory.json": {
+      "bytes": 1857,
+      "sha256": "1532ab950e416a3e78c8fb2141e8508312e0ae8a1eec0f3b4a5206b72bb07669"
+    }
+  },
+  "c1": {
+    "ledger_bytes": 775032,
+    "peak_rss": 3884003328,
+    "scientific_identical": true,
+    "sparse_identical": true,
+    "wall_seconds": 53.163
+  },
+  "canonical_result_sha256": "28f2f37856b4e15ceb2d4190b0e14f997526563b0597d3f5be0c93c91dbc9172",
+  "deterministic": true,
+  "final_status": "DONE_EVIDENCE_OWNERSHIP_REFACTOR_VALIDATED",
+  "go_evidence_source": {
+    "cmd/sar-executor/main.go": {
+      "bytes": 2781,
+      "sha256": "8ce4d45ff8b7ba6b50d5db97750b116a5a23f29d4e2c7efff46122f363baede4"
+    },
+    "internal/sar/productexecutor/evidenceindex.go": {
+      "bytes": 3463,
+      "sha256": "0d94384bbd1561ecbe51616c4cc185050eddcda7db991ed4cc5517201d4498b0"
+    },
+    "internal/sar/productexecutor/executor.go": {
+      "bytes": 8434,
+      "sha256": "82e0682adba3e102cc77ded7cf1acaf9ef6051bd77a0c5abe989eddc73dabaac"
+    },
+    "sar/materializer/evidence_store.go": {
+      "bytes": 19971,
+      "sha256": "a61f1d348f79d9669985ae2591383685057b8393230aefc7bde23e1dabfaa8f0"
+    },
+    "sar/materializer/evidence_store_test.go": {
+      "bytes": 4132,
+      "sha256": "451432af64a956d89f0ec2a4414b03f38fdb2c2c47d1884d391444887596ee66"
+    },
+    "sar/materializer/materialize.go": {
+      "bytes": 59999,
+      "sha256": "a159c1b407e19ba6159d1c4f2325a080f523e5558311e5b9b87184b7a35f1270"
+    },
+    "sar/materializer/sparse_artifact_producer.py": {
+      "bytes": 6252,
+      "sha256": "12e864e0d814ed96410de5133746a05eb56dfc071eb3c2628bc5e4cbac6043af"
+    },
+    "sar/materializer/sparse_capture.go": {
+      "bytes": 13504,
+      "sha256": "27edc9aad0fe99404b1ebfc2a33bb5bca85f78b8bd00b66995564fe4f544c6aa"
+    }
+  },
+  "input_integrity": true,
+  "manifest_sha256": "28f2f37856b4e15ceb2d4190b0e14f997526563b0597d3f5be0c93c91dbc9172",
+  "schema": "erlking-evidence-ownership/manifest/1",
+  "validation_status": "PASS"
+}

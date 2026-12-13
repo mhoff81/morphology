@@ -1,0 +1,50 @@
+{
+  "all_verified": true,
+  "endurance_state": "/home/projects/_erlking_sar_c2_operational_readiness_private/endurance/state.json",
+  "inputs": {
+    "erlking_sar_c2_recovery_larger_pair_v1": {
+      "actual": "68520374928c9cb607a6a7eb90d290c2c94747907544ad83ffed558ccb691e62",
+      "expected": null,
+      "match": true,
+      "status": "DONE_RECOVERY_LARGER_PAIR_VALIDATED"
+    },
+    "erlking_sar_c2_recovery_pilot_v1": {
+      "actual": "8d834b7304496d85ddf24867e5d94e9d3f38888417a228896cf1b321102ac637",
+      "expected": null,
+      "match": true,
+      "status": "DONE_RECOVERY_PILOT_TWO_SMALL_PRODUCTS_VALIDATED"
+    },
+    "erlking_sar_controlled_c2_full_tranche_v1": {
+      "actual": "e04cf02af38fe0e35e0a661abb4910d5731feed152b7d60dcdf66b49204313c6",
+      "expected": "e04cf02af38fe0e35e0a661abb4910d5731feed152b7d60dcdf66b49204313c6",
+      "match": true,
+      "status": "DONE_FULL_C2_TRANCHE_VALIDATED_NOT_PRODUCTION_AUTHORIZED"
+    },
+    "erlking_sar_controlled_c2_tranche_a_v1": {
+      "actual": "dd92b080bd42f18e3daa98ffaf8241f417ad42c22de2adff1e47fe539dbc7b90",
+      "expected": "dd92b080bd42f18e3daa98ffaf8241f417ad42c22de2adff1e47fe539dbc7b90",
+      "match": true,
+      "status": "DONE_C2_TRANCHE_A_PASSED_CONDITIONAL_FULL_GO"
+    },
+    "erlking_sar_interrupted_staging_resume_hardening_v1": {
+      "actual": "424f5662c10180a1d12dd940624b12ee2e877d8047a127673aaa01cc6b3f0865",
+      "expected": "424f5662c10180a1d12dd940624b12ee2e877d8047a127673aaa01cc6b3f0865",
+      "match": true,
+      "status": "DONE_INTERRUPTED_STAGING_RESUME_HARDENED"
+    },
+    "erlking_sar_memory_aware_admission_v1": {
+      "actual": "29221e7f29badf5ebf2bff4d1f8ab2d6c34a203cede61603cc3f437cae5d9f55",
+      "expected": "29221e7f29badf5ebf2bff4d1f8ab2d6c34a203cede61603cc3f437cae5d9f55",
+      "match": true,
+      "status": "DONE_MEMORY_AWARE_ADMISSION_CALIBRATED_AND_LOCKED"
+    },
+    "erlking_sar_support_cache_acquisition_identity_v1": {
+      "actual": "9e840dae0326ad312badd1aaa08b5c424c2e390d67434e3e59236d839fd14226",
+      "expected": null,
+      "match": true,
+      "status": "DONE_SUPPORT_CACHE_IDENTITY_HARDENED"
+    }
+  },
+  "schema": "erlking-c2-correctness/inputs/1",
+  "stage": "ERLKING_SAR_C2_ADMISSION_AND_RESUME_CORRECTNESS_V1"
+}

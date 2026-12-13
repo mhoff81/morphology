@@ -1,0 +1,69 @@
+{
+  "blocker_id": "FROZEN_RUNNER_SINGLE_CHANNEL_ONLY",
+  "discovered_during": "full-population execution after validation gate PASS",
+  "evidence": {
+    "failure_artifact": "work/failed/0080190b-7c62-4293-8737-6aaf767ce4b2.json",
+    "limitation": "paper3realslc failed: paper3realslc: SOURCE_IDENTITY_MISMATCH: mixed channel plan",
+    "source_product_id": "0080190b-7c62-4293-8737-6aaf767ce4b2",
+    "status": "SOURCE_RETRIEVAL_FAILED"
+  },
+  "frozen_population": {
+    "assets": 238,
+    "channel_histogram": {
+      "1_subswath": 1548,
+      "2_subswaths": 590,
+      "3_subswaths": 242
+    },
+    "multi_channel_observations": 15192,
+    "multi_channel_products": 832,
+    "observations": 25887,
+    "single_channel_observations": 10652,
+    "single_channel_products": 1548,
+    "source_products": 2380,
+    "source_requirements": 9585
+  },
+  "measured_throughput": {
+    "estimated_sequential_hours_lower_bound": 24,
+    "estimated_sequential_hours_upper_bound": 70,
+    "estimated_total_source_bytes": 3213000000000,
+    "heavy_52_fanout_product_seconds": 353.4,
+    "heavy_product_bytes": 1252399104,
+    "single_observation_product_bytes": 1450333237,
+    "single_observation_product_seconds": 36.8,
+    "source_product_concurrency": 1
+  },
+  "non_claims": [
+    "no OCV scientific semantic was changed",
+    "no historical baseline or private R_E output was modified",
+    "no database was used"
+  ],
+  "partial_canonical_full_run_sha256": "ec433af292d6ee3a2644aeade738fd923d7ad46cebd38f0167919d6f32366511",
+  "partial_progress": {
+    "assets": 113,
+    "database_reads": 0,
+    "database_writes": 0,
+    "incomplete_measurement_support": 38,
+    "no_qualified_echo": 97,
+    "not_assessable": 146,
+    "observations": 312,
+    "observations_reconciled": 312,
+    "ocv_available": 27,
+    "ocv_masks": 204,
+    "p_calculated": 27,
+    "partially_available": 42,
+    "persistence_series": 11,
+    "source_products": 12,
+    "source_products_retrieved": 1,
+    "source_products_reused": 8,
+    "source_products_unavailable": 3,
+    "source_requirements_expected": 69,
+    "source_requirements_reconciled": 69,
+    "support_available": 166,
+    "typed_failures": 3
+  },
+  "required_authorization": "Extend the frozen validated real-SLC materializer to resolve and materialize every authoritative (subswath,polarization) channel of a multi-channel source product, without changing ASSET_PROJECTED_OCV_SUPPORT_V2, OCVEchoMaskV2 or erlking-ocv-sufficient-statistics/1 semantics, then re-validate the 10-product batch before resuming.",
+  "resume": "python3 paper3/scripts/24_corrected_ocv_population.py --execute (durable per-product manifests); then --finalize",
+  "schema": "paper3-corrected-ocv-global-blocker/1",
+  "status": "BLOCKED",
+  "validation_manifest_sha256": "40cef0682f0684db4f8ef185ef39836638fb6d75afbefa7e333215cce4bbbffa"
+}

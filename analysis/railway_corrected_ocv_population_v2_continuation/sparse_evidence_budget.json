@@ -1,0 +1,29 @@
+{
+  "MAX_DURABLE_S_EVIDENCE_BYTES": 2000000000,
+  "S_EVIDENCE_STATUS": "NOT_RETAINED_SCOPE_BOUNDED",
+  "artifacts": 0,
+  "committed_bytes": 0,
+  "deduplicated_artifacts": 0,
+  "double_counting": false,
+  "evidence_failure_invalidates_ocv": false,
+  "historical_validated_ledger": {
+    "committed_bytes": 287704,
+    "counted_in_continuation_budget": false,
+    "path": "/home/projects/railway_s_sparse_evidence_v1_private/budget/ledger.json",
+    "reason": "historical validated evidence is outside this stage's scope"
+  },
+  "ledger_contract": "VALIDATED_TRANSACTIONAL_BUDGET_LEDGER",
+  "overshoot": false,
+  "remaining_bytes": 2000000000,
+  "reserved_bytes": 0,
+  "schema": "railway-corrected-ocv-population-v2-continuation/sparse-evidence-budget/1",
+  "stage_id": "RAILWAY_CORRECTED_OCV_POPULATION_V2_CONTINUATION",
+  "stale_reservations": 0,
+  "states": [
+    "RESERVED",
+    "WRITTEN",
+    "VERIFIED",
+    "COMMITTED",
+    "ROLLED_BACK"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "collision_path": {
+    "defect": "product identity was inferred from burst identity instead of being the primary lookup constraint",
+    "entry": "materializer.retrieveSource",
+    "file": "paper3/tools/go/cmd/paper3realslc/materialize.go",
+    "fix": "paper3realslc main.go calls sentinel.SetPinnedSourceProduct(plan.SourceProductID) before retrieval; CDSECatalogueResolver.ResolveBurst filters every catalogue burst result to PinnedProductID, so SafeProvider.resolveBurst only ever sees the pinned product and there is no cross-product fallback",
+    "old_behavior": "provider.Resolve re-queried the global CDSE Bursts catalogue by absolute burst id and required a single product, so a burst present in two products produced SOURCE_IDENTITY_MISMATCH (catalogue burst source is ambiguous)"
+  },
+  "files": [
+    {
+      "functions": "retrieveSource, catalogueRecords, channelPathsFromManifest",
+      "path": "/home/projects/erlking_mvp/paper3/tools/go/cmd/paper3realslc/materialize.go",
+      "role": "frozen materializer source retrieval (unchanged, sha d3582c59)",
+      "sha256": "d3582c593dc473ba72ee0947b9c17e7d71ed700726275914f5f03e6a10318b6f"
+    },
+    {
+      "functions": "run",
+      "path": "/home/projects/erlking_mvp/paper3/tools/go/cmd/paper3realslc/main.go",
+      "role": "PRODUCT_PINNED_SOURCE_V1: sets pinned product from the plan",
+      "sha256": "c2b51727e666ab90ef55d938b3ede4cfa33fb0f37cc677eafaaf7c9caa1df790"
+    },
+    {
+      "functions": "CDSECatalogueResolver.ResolveBurst, filterPinnedRecords, SetPinnedSourceProduct",
+      "path": "/home/projects/observability-platform/adapters/sentinel/cdse_catalogue.go",
+      "role": "product-pinned catalogue burst filter",
+      "sha256": "9e825fa433e73de0180d911a7e3d0ebcf7d68966b51b171cbf888ffc6adc4061"
+    },
+    {
+      "functions": "SafeProvider.Resolve, SafeProvider.resolveBurst",
+      "path": "/home/projects/observability-platform/adapters/sentinel/safe_provider.go",
+      "role": "ambiguity rejection (unchanged)",
+      "sha256": "95934120c112aab385a25135b432fad9f560ac90244378382048e31ae4382196"
+    }
+  ],
+  "global_lookup_after_pinning": false,
+  "input_schema": {
+    "plan_fields": [
+      "source_product_id",
+      "bursts[].burst_id",
+      "bursts[].subswath",
+      "bursts[].polarization",
+      "bursts[].observations[].asset_id",
+      "bursts[].observations[].acquisition_id"
+    ],
+    "request": [
+      "CatalogueBurstID",
+      "Polarization",
+      "Subswath"
+    ]
+  },
+  "no_cross_product_fallback": true,
+  "observability_revision": "548d4ccdb83791f67e32ce2aa03547163d1d5a16",
+  "output_schema": {
+    "record_fields": [
+      "Provider",
+      "ProductID",
+      "ProductName",
+      "ProductRoot",
+      "BurstID",
+      "AzimuthTime",
+      "RelativeOrbit",
+      "OrbitDirection",
+      "Mode",
+      "Subswath",
+      "Polarization"
+    ]
+  },
+  "repository_revision": "32e53901164b598a75791eaba9a2e60469473a18",
+  "resolver_contract_version": "PRODUCT_PINNED_SOURCE_V1",
+  "schema": "railway-slc-product-pinned-source/resolver-inventory/1",
+  "stage_id": "RAILWAY_SLC_PRODUCT_PINNED_SOURCE_RESOLUTION_V1"
+}

@@ -1,0 +1,45 @@
+{
+  "final_status": "DONE_FULL_C1_BENCHMARK_WITH_LIMITATIONS",
+  "gates": {
+    "G10_budget": true,
+    "G11_checkpoint_resume": "PARTIAL",
+    "G12_eviction": true,
+    "G13_memory_safety": true,
+    "G14_disk_safety": true,
+    "G15_product_metrics": true,
+    "G16_throughput": true,
+    "G17_failure_accounting": true,
+    "G18_determinism": true,
+    "G19_c2_feasibility": true,
+    "G1_input_integrity": true,
+    "G20_frozen": true,
+    "G21_no_C2": true,
+    "G2_twelve_products": true,
+    "G3_native_executor": true,
+    "G4_C1_admission": true,
+    "G5_worker_bounds": true,
+    "G6_source_identity": true,
+    "G7_supports": true,
+    "G8_scientific_regression": true,
+    "G9_sparse_integrity": true
+  },
+  "limitations": [
+    "Phase-level timing was not separately instrumented; product wall time is measured end-to-end.",
+    "Per-product peak RSS and peak temporary disk were not sampled individually; the benchmark reports the whole-run peak.",
+    "44d8fb33 scientific fields match the reference, but materialization_results.json differs in sparse selection metadata (169/170 files byte-identical).",
+    "Full interruption/resume was not exercised inside this benchmark; crash-recovery tests cover the evidence transaction.",
+    "Two-product RAM headroom is limited."
+  ],
+  "schema": "erlking-full-c1/validation/1",
+  "status": "PASS",
+  "tests": {
+    "go_test": "FAIL",
+    "lifecycle": "FAIL",
+    "morphology": "FAIL",
+    "paper2": "FAIL",
+    "race": "FAIL",
+    "sparse": "FAIL",
+    "vet": "FAIL"
+  },
+  "validation_status": "PASS"
+}

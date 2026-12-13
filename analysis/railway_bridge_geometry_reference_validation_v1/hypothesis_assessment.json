@@ -1,0 +1,30 @@
+{
+  "hypotheses": {
+    "H1_independent_physical_bridge_geometry_available": {
+      "evidence": "independent OSM railway bridge ways and, for Bridge B, a man_made=bridge polygon",
+      "status": "SUPPORTED"
+    },
+    "H2_verified_deck_footprint_established": {
+      "evidence": "Bridge B has an approximate OSM footprint; Bridge A has centerline only; neither is survey verified",
+      "status": "INCONCLUSIVE"
+    },
+    "H3_deck_elevation_with_documented_vertical_reference": {
+      "evidence": "Bridge B has an OSM height tag without a vertical datum; Bridge A has no deck height",
+      "status": "NOT_SUPPORTED"
+    },
+    "H4_independent_geolocation_confirms_support_location": {
+      "qualifier": "relative location only; absolute attribution not established",
+      "status": "SUPPORTED"
+    },
+    "H5_height_and_layover_uncertainty_bounded": {
+      "evidence": "Bridge B height tag implies a large height-dependent range shift; no vertical datum or local slope",
+      "status": "NOT_SUPPORTED"
+    },
+    "H6_at_least_one_P_series_gains_absolute_attribution": {
+      "evidence": "absolute attribution is NOT_ESTABLISHED for A and LIMITED for B",
+      "status": "NOT_SUPPORTED"
+    }
+  },
+  "positive_findings_forced": false,
+  "schema": "railway-bridge-geometry-reference-validation/hypothesis-assessment/1"
+}

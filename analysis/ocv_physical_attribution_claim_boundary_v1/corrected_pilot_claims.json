@@ -1,0 +1,88 @@
+{
+  "claims": [
+    {
+      "claim": "Independent real-SLC OCV recomputation succeeded.",
+      "claim_id": "CP1",
+      "status": "SUPPORTED"
+    },
+    {
+      "claim": "Railway S is NOT_ASSESSABLE.",
+      "claim_id": "CP2",
+      "status": "SUPPORTED"
+    },
+    {
+      "claim": "Two three-acquisition series are technically P-compatible.",
+      "claim_id": "CP3",
+      "status": "SUPPORTED"
+    },
+    {
+      "claim": "Relative longitudinal support consistency is established.",
+      "claim_id": "CP4",
+      "status": "SUPPORTED_WITH_LIMITATIONS"
+    },
+    {
+      "claim": "Absolute physical attribution is complete.",
+      "claim_id": "CP5",
+      "status": "NOT_ESTABLISHED"
+    },
+    {
+      "claim": "Physical scatterer identity is established.",
+      "claim_id": "CP6",
+      "status": "NOT_ESTABLISHED"
+    },
+    {
+      "claim": "Structural state can be inferred from OCV.",
+      "claim_id": "CP7",
+      "status": "NOT_SUPPORTED"
+    },
+    {
+      "claim": "The two-bridge pilot can be generalized to the full population.",
+      "claim_id": "CP8",
+      "status": "NOT_SUPPORTED"
+    }
+  ],
+  "evidence": {
+    "P_groups": [
+      {
+        "asset_id": "study-bridge:0622ea225424b863bd11261a",
+        "n_used": 0,
+        "p_status": "NOT_ASSESSABLE",
+        "registration": "6e3d5b29702d1fa526b30a5614eb760274c4d867c6aa1a95fe9b59968d0974dc"
+      },
+      {
+        "asset_id": "study-bridge:0622ea225424b863bd11261a",
+        "n_used": 3,
+        "p_status": "ASSESSABLE",
+        "registration": "a0fed24f3686e1abdf3808901853bb2c213cdca9682c69dbbaa0ef3411c5c01c"
+      },
+      {
+        "asset_id": "study-bridge:61624f49c656f5c4fe99cec3",
+        "n_used": 0,
+        "p_status": "NOT_ASSESSABLE",
+        "registration": "6e3d5b29702d1fa526b30a5614eb760274c4d867c6aa1a95fe9b59968d0974dc"
+      },
+      {
+        "asset_id": "study-bridge:61624f49c656f5c4fe99cec3",
+        "n_used": 3,
+        "p_status": "ASSESSABLE",
+        "registration": "a0fed24f3686e1abdf3808901853bb2c213cdca9682c69dbbaa0ef3411c5c01c"
+      }
+    ],
+    "S_not_assessable": true,
+    "independent_complex_slc_decoding": true,
+    "independent_mask_ocv_matches": 8,
+    "longitudinal_group_statuses": [
+      "LONGITUDINAL_SUPPORT_LIMITED",
+      "LONGITUDINAL_SUPPORT_LIMITED",
+      "LONGITUDINAL_SUPPORT_NOT_ESTABLISHED",
+      "LONGITUDINAL_SUPPORT_NOT_ESTABLISHED"
+    ]
+  },
+  "generalizes_full_population": false,
+  "population": {
+    "bridges": 2,
+    "observations": 8,
+    "products": 4
+  },
+  "schema": "ocv-physical-attribution-claim-boundary/corrected-pilot-claims/1"
+}

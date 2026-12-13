@@ -1,0 +1,123 @@
+{
+  "checks": [
+    {
+      "check": "assets_reconciled",
+      "detail": {
+        "assets": 238
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "classes_reconciled",
+      "detail": {
+        "ARCH": 50,
+        "BEAM": 16,
+        "BOX_GIRDER": 22,
+        "FRAME": 50,
+        "PLATE_GIRDER": 50,
+        "TRUSS": 50
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "feature_eligibility_accounted",
+      "detail": {
+        "complete": 220,
+        "missing": 18
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "population_integrity",
+      "detail": {
+        "canonical": "55fe8e363477757a3e8747941805b39fc36c66e7742a6f20715df72cc32573c5"
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "r1_integrity",
+      "detail": {
+        "artifacts_checked": 16,
+        "canonical_result_sha256": "90cd0d0dcc035d579834c589b026c7ca87a09d7f7a1875e5b8b9643903c75ae2",
+        "figures_checked": 10,
+        "manifest_sha256": "085f561ad81d92d3a021ff8c5b17fefedea91d94c61dce969e017254b04030fe",
+        "status": "PASS",
+        "validation_status": "PASS"
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "r2_integrity",
+      "detail": {
+        "artifacts_checked": 15,
+        "canonical_result_sha256": "e0f9c5a8d053a2d727abfd2ade710bb877283c4523f5089f76116f14c75ee2a8",
+        "figures_checked": 12,
+        "manifest_sha256": "9913ccc557e0cfc40f34fb129b917117f82bc969827fc369748031b670456ad1",
+        "status": "PASS",
+        "validation_status": "PASS"
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "asset_grouped_folds",
+      "detail": {
+        "cohort": 220,
+        "outer_folds": 5
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "no_asset_leakage",
+      "detail": {
+        "disjoint": true
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "probability_normalization",
+      "detail": {
+        "models": [
+          "M0",
+          "M1",
+          "M2",
+          "M3",
+          "M4",
+          "M5"
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "class_weighting_present",
+      "detail": {
+        "weighting": "balanced within training fold"
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "permutation_complete",
+      "detail": {
+        "permutations": 100,
+        "tests": 3
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "historical_freeze_unchanged",
+      "detail": {
+        "historical_analysis_sha256": "52137400a47d397d9182dc0c66df561d39ec84be19bbe31b1d74b57b7562377d"
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "no_frozen_modifications",
+      "detail": {
+        "frozen_population": "unchanged"
+      },
+      "status": "PASS"
+    }
+  ],
+  "failed_checks": [],
+  "schema": "paper3-identifiability-validation/1",
+  "status": "PASS"
+}

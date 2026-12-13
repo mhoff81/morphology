@@ -1,0 +1,29 @@
+{
+  "command": [
+    "env",
+    "GODEBUG=gctrace=1",
+    "/home/projects/_erlking_native_c1/sar-executor",
+    "--manifest",
+    "/home/projects/_erlking_native_c1/manifest2.json",
+    "--sparse-enabled",
+    "--sparse-root",
+    "/home/projects/_erlking_native_c1/sparse_evidence2",
+    "--sparse-sidecar",
+    "/home/projects/observability-platform/sar/materializer/sparse_artifact_producer.py",
+    "--sparse-selection",
+    "/home/projects/_railway_v2_targeted_recovery_execution_private/selection_44d8fb33-8903-42a6-8b58-3b34c9785393.json"
+  ],
+  "peak_child_rss_bytes": {
+    "python3": 33673216
+  },
+  "peak_process_tree_rss_bytes": 3970027520,
+  "peak_root_rss_bytes": 3947991040,
+  "returncode": 0,
+  "rusage": {
+    "maxrss_bytes": 3948642304,
+    "system_seconds": 16.206,
+    "user_seconds": 84.85
+  },
+  "samples": 424,
+  "wall_seconds": 60.953
+}

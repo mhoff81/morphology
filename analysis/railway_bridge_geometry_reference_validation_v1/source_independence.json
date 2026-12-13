@@ -1,0 +1,49 @@
+{
+  "independent_mapping_available": true,
+  "independent_survey_available": false,
+  "schema": "railway-bridge-geometry-reference-validation/source-independence/1",
+  "sources": [
+    {
+      "counts_as_independent_elevation_validation": false,
+      "counts_as_independent_geometry_validation": false,
+      "independence": "DERIVED_FROM_EXISTING_ASSET_GEOMETRY",
+      "notes": "Same source as the frozen DB centerline; not independent geometry.",
+      "source_id": "db-infrago-mobilithek-infrastrukturdaten"
+    },
+    {
+      "counts_as_independent_elevation_validation": false,
+      "counts_as_independent_geometry_validation": true,
+      "independence": "INDEPENDENT_MAPPING_SOURCE",
+      "notes": "Independent mapping source; mapping accuracy not documented.",
+      "source_id": "openstreetmap-bridge-a-bbox-snapshot"
+    },
+    {
+      "counts_as_independent_elevation_validation": false,
+      "counts_as_independent_geometry_validation": true,
+      "independence": "INDEPENDENT_MAPPING_SOURCE",
+      "notes": "Independent mapping source; mapping accuracy not documented.",
+      "source_id": "openstreetmap-bridge-b-overpass-snapshot"
+    },
+    {
+      "counts_as_independent_elevation_validation": true,
+      "counts_as_independent_geometry_validation": true,
+      "independence": "INDEPENDENT_MAPPING_SOURCE",
+      "notes": "Independent mapping source; mapping accuracy not documented.",
+      "source_id": "opentopodata-srtm90m"
+    },
+    {
+      "counts_as_independent_elevation_validation": true,
+      "counts_as_independent_geometry_validation": true,
+      "independence": "INDEPENDENT_MAPPING_SOURCE",
+      "notes": "Independent mapping source; mapping accuracy not documented.",
+      "source_id": "opentopodata-eudem25m"
+    },
+    {
+      "counts_as_independent_elevation_validation": false,
+      "counts_as_independent_geometry_validation": false,
+      "independence": "DERIVED_FROM_SAR",
+      "notes": "Same SAR geolocation family; not independent.",
+      "source_id": "frozen-sar-geolocation-grid"
+    }
+  ]
+}

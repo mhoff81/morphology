@@ -1,0 +1,81 @@
+{
+  "audit_id": "MORPHOLOGY_P_MASK_IMPLEMENTATION_AUDIT_V1",
+  "cases": [
+    {
+      "case": "A",
+      "corrected_reuse_accepts": false,
+      "description": "same support identity, different acquisition annotation",
+      "expected_safe_behaviour": "reject and rebuild",
+      "fixture": "SYNTHETIC_METADATA",
+      "historical_reuse_accepts": true,
+      "result": "HISTORICAL_DEFECT_REPRODUCED"
+    },
+    {
+      "case": "B",
+      "description": "same native grid/window, different physical projection",
+      "expected_safe_behaviour": "reject because physical projection differs",
+      "fixture": "SYNTHETIC_METADATA + REAL_GEOLOCATION_EVIDENCE",
+      "historical_reuse_accepts": true,
+      "physical_displacement_m": 120.0,
+      "result": "HISTORICAL_DEFECT_REPRODUCED"
+    },
+    {
+      "case": "C",
+      "corrected_reuse_accepts": false,
+      "description": "different native grid, same intended physical target",
+      "expected_safe_behaviour": "reject and rebuild",
+      "fixture": "SYNTHETIC_METADATA",
+      "historical_reuse_accepts": false,
+      "result": "SAFE_REBUILD"
+    },
+    {
+      "case": "D",
+      "corrected_reuse_accepts": true,
+      "description": "correct acquisition-specific support",
+      "expected_safe_behaviour": "reuse only when physical support is the same",
+      "fixture": "SYNTHETIC_METADATA",
+      "historical_reuse_accepts": true,
+      "physical_displacement_m": 0.0,
+      "result": "VALID"
+    },
+    {
+      "case": "E",
+      "corrected_reuse_accepts": false,
+      "description": "missing acquisition annotation provenance",
+      "expected_safe_behaviour": "fail closed",
+      "fixture": "SYNTHETIC_METADATA",
+      "historical_reuse_accepts": true,
+      "result": "HISTORICAL_DEFECT_REPRODUCED"
+    },
+    {
+      "case": "F",
+      "description": "reference support reused across multiple acquisitions",
+      "fixture": "REAL_FROZEN_ARTIFACTS",
+      "multi_annotation_supports": 193,
+      "observations": 7437,
+      "physical_violations": 186,
+      "result": "DEFECT_OBSERVED_IN_FROZEN_POPULATION",
+      "series": 186
+    },
+    {
+      "case": "G",
+      "description": "different support SHA, same intended physical bridge",
+      "fixture": "SYNTHETIC_METADATA",
+      "result": "IDENTITY_IS_NOT_A_PHYSICAL_ORACLE",
+      "same_hash": false,
+      "same_physical_target": true,
+      "support_sha_a": "synthetic-support-A",
+      "support_sha_b": "synthetic-support-B"
+    }
+  ],
+  "created": "2026-12-07",
+  "schema": "morphology-p-mask-implementation-audit-diagnostic-test-results/1",
+  "summary": {
+    "cases": 7,
+    "historical_defect_reproduced": 3,
+    "no_historical_mask_modified": true,
+    "no_replacement_ocv_generated": true,
+    "safe_cases": 2,
+    "synthetic_fixtures_are_labelled": true
+  }
+}

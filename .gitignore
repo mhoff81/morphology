@@ -1,51 +1,44 @@
-# Python
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Python caches and virtual environments
 __pycache__/
 *.py[cod]
 .pytest_cache/
 .venv/
-.DS_Store
-*.partial-*
+venv/
 
-# Temporary caches
+# Temporary / partial files
+*.partial-*
+*.tmp
+tmp/
 cache/
 
-# Private research and production artifacts
-config/
-contracts/
-provenance/
-qa/
-results/
-sources/
+# Regenerable acquisition cache (not research data)
+data/cache/
 
-# Ignore research data by default; data/analysis is historical-only/private
-data/*
-data/analysis/
+# Regenerable top-level deliverables are not versioned.
+# Analysis-stage figures ARE reproducibility artifacts and remain trackable.
+/figures/
 
-# Versioned research analysis is private by default
-# R5/R5.1 retired to research/probabilistic_ocv and no longer approved here.
-analysis/*
+# Required Paper-3 reproducibility inputs (must remain trackable)
+!data/21_corrected_ocv_population/
+!data/recovered_ocv_population/
+!data/paper3_population/
+!data/morphology/
+!data/observations/
+!analysis/
+!contracts/
+!provenance/
 
-# Explicitly approved analysis stages (carry-forward of existing approval)
-!analysis/r1_observability_coverage_v1/
-!analysis/r2_ocv_signatures_v1/
-!analysis/r3_morphology_geometry_v1/
-!analysis/asset_dimension_audit_v1/
-!analysis/morphology_identifiability_v1/
-!analysis/truss_length_matched_v1/
-!analysis/r4_temporal_ocv_variability_v1/
+# Transient frozen-population workspaces (not needed for replay)
+data/21_corrected_ocv_population/work/active/
+data/21_corrected_ocv_population/work/products/
+data/21_corrected_ocv_population/work/workspace/
 
-# Shared non-sensitive path resolver used by approved stage code
-!analysis/analysis_paths.py
-
-# Within approved stages, track code and tests only
-analysis/*/*
-!analysis/*/code/
-!analysis/*/tests/
-
-# Never publish generated data or private evidence
-data/21_corrected_ocv_population/
-data/morphology/
-data/observations/
-analysis/*/results/
-analysis/*/provenance/
-analysis/*/figures/
+# Removed non-reproducibility directories (top-level only)
+/qa/
+/results/

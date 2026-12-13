@@ -1,0 +1,36 @@
+{
+  "command": [
+    "/home/projects/_erlking_sar_c2_full_private/bin/sar-executor",
+    "--manifest",
+    "/home/projects/_erlking_sar_c2_full_private/manifest_phaseB_pair3.json",
+    "--sparse-enabled",
+    "--sparse-root",
+    "/home/projects/_erlking_sar_c2_full_private/sparse",
+    "--sparse-sidecar",
+    "/home/projects/observability-platform/sar/materializer/sparse_artifact_producer.py",
+    "--sparse-selection",
+    "/home/projects/_erlking_sar_c2_full_private/selection_phaseB_pair3.json",
+    "--available-ram",
+    "11804020736",
+    "--free-disk",
+    "12597469184",
+    "--envelope-rss",
+    "3221225472",
+    "--envelope-temp",
+    "2147483648",
+    "--authorize-c2"
+  ],
+  "peak_child_rss_bytes": {
+    "python3": 33832960
+  },
+  "peak_process_tree_rss_bytes": 3429142528,
+  "peak_root_rss_bytes": 3428671488,
+  "returncode": 0,
+  "rusage": {
+    "maxrss_bytes": 3436666880,
+    "system_seconds": 41.265,
+    "user_seconds": 173.929
+  },
+  "samples": 369,
+  "wall_seconds": 87.945
+}

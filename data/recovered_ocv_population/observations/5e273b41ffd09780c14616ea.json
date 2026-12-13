@@ -1,0 +1,87 @@
+{
+  "TenantID": "tenant:paper3-morphology",
+  "AssetID": "study-bridge:e0e93e2f2a2f19dd4d1adba4",
+  "GeometryVersionID": "temp:geometry/06a02d0e15e1d823",
+  "ObservationGeometryID": "track:ASCENDING:117:IW1",
+  "AcquisitionID": "acq:9bf82b67d5ac04d173344a14",
+  "Timestamp": "2025-11-26T17:06:48.454546Z",
+  "ProfileID": "PEAK_MEDIAN_NUMPY_V1",
+  "ProfileVersion": "1",
+  "Mask": {
+    "MaskSHA256": "ef3bad01a24871727509cf3e6332b04a212c0670c8a019e760e48879d689c480",
+    "WindowSHA256": "50df040d1fc4666d952b7142985b537b7c8378920967fee7520f149cce2bd526",
+    "WindowRegistrationSHA256": "",
+    "SupportSHA256": "09a2b361c3eef07db79a1e1cf6082939db3782ee16c93159271adf0dd19907f9"
+  },
+  "Gamma2": {
+    "Value": 0.33570539821113504,
+    "Present": true
+  },
+  "P": {
+    "Value": 0,
+    "Present": false
+  },
+  "sufficient_statistics": {
+    "schema": "erlking-ocv-sufficient-statistics/1",
+    "contract_id": "erlking-ocv-sufficient-statistics",
+    "contract_version": "1",
+    "tenant_id": "tenant:paper3-morphology",
+    "asset_id": "study-bridge:e0e93e2f2a2f19dd4d1adba4",
+    "geometry_version_id": "temp:geometry/06a02d0e15e1d823",
+    "observation_geometry_id": "track:ASCENDING:117:IW1",
+    "acquisition_id": "acq:9bf82b67d5ac04d173344a14",
+    "profile_id": "PEAK_MEDIAN_NUMPY_V1",
+    "profile_version": "1",
+    "mask_sha256": "ef3bad01a24871727509cf3e6332b04a212c0670c8a019e760e48879d689c480",
+    "window_sha256": "50df040d1fc4666d952b7142985b537b7c8378920967fee7520f149cce2bd526",
+    "support_sha256": "09a2b361c3eef07db79a1e1cf6082939db3782ee16c93159271adf0dd19907f9",
+    "n_masked": 4,
+    "sum_real": -137,
+    "sum_imag": 336,
+    "sum_abs_squared": 98051,
+    "numeric_precision": "FLOAT64_IEEE754_BINARY64",
+    "summation_convention": "SEQUENTIAL_MASK_CELL_ROW_MAJOR_ASCENDING_NO_COMPENSATION",
+    "canonical_sha256": "1f7443a88ec7657ce092c7a5f47996daad53ee440ceec4aa5fb6f5c54ee4608c"
+  },
+  "D": {
+    "Value": 1,
+    "Present": true
+  },
+  "F": {
+    "Value": 1,
+    "Present": true
+  },
+  "A": {
+    "Value": 4,
+    "Present": true
+  },
+  "S": {
+    "Value": 0.7071067811865476,
+    "Present": true
+  },
+  "Status": "PARTIALLY_AVAILABLE",
+  "Limitations": [
+    "PERSISTENCE_ABSENT"
+  ],
+  "ContractID": "erlking-ocv-observation",
+  "ContractVersion": "2",
+  "Implementation": "erlking-ocv-v2/1",
+  "CanonicalSHA256": "1cc1c270d561e52689382569fcba13998279dc158e4b58a615fd42553f959f81",
+  "Provenance": {
+    "Gamma2Convention": "GAMMA2_RAW_AND_FLOOR_CORRECTED_UNCLAMPED",
+    "PeakConvention": "GLOBAL_WINDOW_PEAK",
+    "PersistenceConvention": "MASK_CELL_FREQUENCY",
+    "Pattern": {
+      "OrbitDirection": "ASCENDING",
+      "RelativeOrbit": 117,
+      "Polarization": "VV"
+    },
+    "PixelSpacing": {
+      "RangeGroundM": 4.194824361398211,
+      "AzimuthSampleM": 13.93505,
+      "Present": true
+    },
+    "PersistenceContributing": null,
+    "PersistenceContributingSHA": ""
+  }
+}

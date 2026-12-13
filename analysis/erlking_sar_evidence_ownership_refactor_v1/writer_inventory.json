@@ -1,0 +1,37 @@
+{
+  "input_integrity": "PASS",
+  "inputs": {
+    "native_extraction": {
+      "canonical": "1c00f2c7b247d319373c5b936742433719df85607a94cb9c8b118bb9a700d9ef",
+      "expected": "1c00f2c7b247d319373c5b936742433719df85607a94cb9c8b118bb9a700d9ef",
+      "match": true,
+      "path": "/home/projects/research/morphology/analysis/erlking_sar_native_materializer_extraction_v1"
+    },
+    "prior_integration": {
+      "canonical": "f1f544e8d6be967d442fda825aaa67234f44a0e1fb83fb6092ffbef3ece981aa",
+      "expected": "f1f544e8d6be967d442fda825aaa67234f44a0e1fb83fb6092ffbef3ece981aa",
+      "match": true,
+      "path": "/home/projects/research/morphology/analysis/erlking_sar_global_worker_and_evidence_integration_v1"
+    },
+    "sparse_integration": {
+      "canonical": "629526b8d5a4cd6e016d1b861d7be30e2fc88032ec6341d10ada6dee6745664b",
+      "expected": "629526b8d5a4cd6e016d1b861d7be30e2fc88032ec6341d10ada6dee6745664b",
+      "match": true,
+      "path": "/home/projects/research/morphology/analysis/railway_s_sparse_capture_materializer_integration_v1"
+    },
+    "sparse_optimization": {
+      "canonical": "f542781522c3efc2fb390d5d483963f89c4049e937ee09ecd11570a33247acea",
+      "expected": "f542781522c3efc2fb390d5d483963f89c4049e937ee09ecd11570a33247acea",
+      "match": true,
+      "path": "/home/projects/research/observability_platform_audits/erlking_sparse_capture_working_set_optimization_v1"
+    }
+  },
+  "schema": "erlking-evidence-ownership/writers/1",
+  "writers": {
+    "go_evidence_store": "ledger, publication, index, checkpoint",
+    "go_product_executor": "single evidence transaction authority",
+    "legacy_cli": "same native library path",
+    "legacy_python_sidecar": "frozen legacy path; not used by the native executor and rejects --staging-root",
+    "python_artifact_producer": "staging artifact only; returns metadata"
+  }
+}

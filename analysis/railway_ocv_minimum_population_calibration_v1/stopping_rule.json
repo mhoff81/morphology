@@ -1,0 +1,44 @@
+{
+  "all_required": true,
+  "conditions": [
+    {
+      "condition": "required morphology, length and geometry strata are represented",
+      "id": "S1"
+    },
+    {
+      "condition": "inventory representativeness criteria are satisfied (each dimension reported separately)",
+      "id": "S2"
+    },
+    {
+      "condition": "corrected OCV precision criteria are satisfied using only corrected observations",
+      "id": "S3"
+    },
+    {
+      "condition": "morphology and length estimates are stable across the last expansion increment",
+      "id": "S4"
+    },
+    {
+      "condition": "observation missingness is adequately characterized by stratum",
+      "id": "S5"
+    },
+    {
+      "condition": "source-selection bias has been evaluated and bounded",
+      "id": "S6"
+    },
+    {
+      "condition": "no critical scientific validity gate remains unresolved",
+      "id": "S7"
+    }
+  ],
+  "created": "2026-12-08",
+  "maximum_size": 238,
+  "prohibited_stopping_bases": [
+    "stopping because morphology effects are small",
+    "stopping because results match historical findings",
+    "using arbitrary P coverage as a stopping target",
+    "declaring a minimum from Phase A alone"
+  ],
+  "prospective": true,
+  "schema": "railway-ocv-minimum-population-calibration-v1/stopping-rule/1",
+  "stage_id": "RAILWAY_OCV_MINIMUM_POPULATION_CALIBRATION_V1"
+}

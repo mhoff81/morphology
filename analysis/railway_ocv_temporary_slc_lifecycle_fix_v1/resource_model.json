@@ -1,0 +1,23 @@
+{
+  "cumulative_volume_used_as_peak": false,
+  "historical_concurrency": 1,
+  "historical_peak_transient_bytes": 4306916456,
+  "note": "The historical materializer processed one source product at a time and evicted the staged payload after committing durable derivatives; it never required the 3.34 TB archive at once.",
+  "peak_demand_formula": "max_concurrent_source_jobs * (max_temporary_extraction + per_worker_scratch) + durable_buffer + checkpoint_overhead + safety_reserve",
+  "principle": "total source volume is not simultaneous local storage",
+  "quantities": {
+    "CHECKPOINT_STORAGE_bytes": null,
+    "DURABLE_OUTPUT_STORAGE_bytes": 406438353,
+    "MAX_CONCURRENT_SOURCE_JOBS": 1,
+    "MAX_INDIVIDUAL_SLC_bytes": 4306916456,
+    "PEAK_LOCAL_STORAGE_concurrency_1_bytes": 5447767144,
+    "PEAK_MEMORY_model_bytes": 6442450944,
+    "SAFETY_RESERVE_bytes": 1073741824,
+    "TEMPORARY_WORKSPACE_OVERHEAD_bytes": 67108864,
+    "TOTAL_NETWORK_TRANSFER_bytes": 3339381809816,
+    "TOTAL_SOURCE_VOLUME_bytes": 3339381809816
+  },
+  "requires_all_products_locally": false,
+  "schema": "railway-ocv-temporary-slc-lifecycle-fix/resource-model/1",
+  "stage_id": "RAILWAY_OCV_TEMPORARY_SLC_LIFECYCLE_FIX_V1"
+}

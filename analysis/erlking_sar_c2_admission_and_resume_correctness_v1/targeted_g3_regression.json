@@ -1,0 +1,85 @@
+{
+  "clean_drill": {
+    "abort": {
+      "interrupted": true,
+      "label": "abort"
+    },
+    "baseline": {
+      "failures": {},
+      "label": "baseline",
+      "peak_rss": 1488912384,
+      "products": [
+        {
+          "Backpressure": 0,
+          "CanonicalSHA": "",
+          "ElapsedSeconds": 30.879463459,
+          "EndUnixNano": 1796998327178783401,
+          "OutputRoot": "/home/projects/_erlking_sar_interrupted_staging_resume_private/baseline/4922e1a8-c250-402b-b42a-5275ec3bff12",
+          "PeakRSSBytes": 1488912384,
+          "PeakTempBytes": 2244808941,
+          "ProductID": "4922e1a8-c250-402b-b42a-5275ec3bff12",
+          "Rejected": 0,
+          "ResultsPath": "/home/projects/_erlking_sar_interrupted_staging_resume_private/baseline/4922e1a8-c250-402b-b42a-5275ec3bff12/results/materialization_results.json",
+          "StartUnixNano": 1796998296299016352,
+          "Status": "MATERIALIZED",
+          "WaitMillis": 0
+        }
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "wall": 30.971
+    },
+    "parity": {
+      "scientific_identical": true,
+      "sparse_artifact_sets_identical": true,
+      "sparse_artifacts_baseline": 1,
+      "sparse_artifacts_c2": 1,
+      "sparse_identical": true,
+      "support_mask_observation_files_identical": true,
+      "terminal_observation_ids_identical": true
+    },
+    "quarantine_entries": [
+      "4922e1a8-c250-402b-b42a-5275ec3bff12-1796998335345794436"
+    ],
+    "resume": {
+      "failures": {},
+      "label": "resume",
+      "peak_rss": 1488748544,
+      "products": [
+        {
+          "Backpressure": 0,
+          "CanonicalSHA": "",
+          "ElapsedSeconds": 38.680958951,
+          "EndUnixNano": 1796998374025193876,
+          "OutputRoot": "/home/projects/_erlking_sar_interrupted_staging_resume_private/c2/4922e1a8-c250-402b-b42a-5275ec3bff12",
+          "PeakRSSBytes": 1488748544,
+          "PeakTempBytes": 2244808941,
+          "ProductID": "4922e1a8-c250-402b-b42a-5275ec3bff12",
+          "Rejected": 0,
+          "ResultsPath": "/home/projects/_erlking_sar_interrupted_staging_resume_private/c2/4922e1a8-c250-402b-b42a-5275ec3bff12/results/materialization_results.json",
+          "StartUnixNano": 1796998335343855301,
+          "Status": "MATERIALIZED",
+          "WaitMillis": 0
+        }
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "wall": 38.833
+    }
+  },
+  "drill": {
+    "parity": {
+      "scientific_identical": true,
+      "sparse_artifact_files_identical": true,
+      "sparse_identical": true,
+      "support_mask_observation_files_identical": true,
+      "terminal_observation_ids_identical": true
+    },
+    "quarantine_entries": 44,
+    "status": "DONE",
+    "victim": "9484cbcc-c1d0-48d8-0de6-0107566d1215"
+  },
+  "result": "PASS",
+  "schema": "erlking-c2-correctness/g3/1",
+  "stage": "ERLKING_SAR_C2_ADMISSION_AND_RESUME_CORRECTNESS_V1"
+}

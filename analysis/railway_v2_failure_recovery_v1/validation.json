@@ -1,0 +1,167 @@
+{
+  "batch": {
+    "attempted": 5,
+    "failed": 0,
+    "recovered": 5,
+    "skipped": 0
+  },
+  "checks": {
+    "bounded_batch_recovered": true,
+    "failure_count_1221": true,
+    "frozen_population_unchanged": true,
+    "git_diff_check": true,
+    "ocv_count_1827": true,
+    "p_golden": true,
+    "p_recovered": true,
+    "support_mismatch_5178": true,
+    "tests_pass": true,
+    "v2_finalized_unchanged": true
+  },
+  "external_replay": {
+    "canonical_result_sha256": [
+      "5223ac8e7635485abd66be817d30bc02b614860c85bf0851efe738f13591ae5c",
+      "5223ac8e7635485abd66be817d30bc02b614860c85bf0851efe738f13591ae5c"
+    ],
+    "identical": true,
+    "method": "two independent full builds from the same finalized V2 and recovery batch",
+    "runs": 2
+  },
+  "final_status": "DONE_V2_FAILURE_RECOVERY_PARTIAL",
+  "git_diff_check": {
+    "erlking_mvp": {
+      "output": "",
+      "status": "PASS"
+    },
+    "research_morphology": {
+      "output": "",
+      "status": "PASS"
+    }
+  },
+  "input_integrity": "PASS",
+  "limitations": [
+    "Only a bounded representative subset of the 1,196 verified recoverable products was reprocessed.",
+    "P recovery covers the existing corrected V2 mask cohort and recovered masks; unavailable products remain unavailable.",
+    "Sparse evidence remains zero under BEST_EFFORT; sidecar not invoked.",
+    "No full end-to-end source replay after SLC eviction; P and selection determinism are validated separately.",
+    "S remains NOT_ASSESSABLE; physical attribution remains NOT_ESTABLISHED."
+  ],
+  "p_counts": {
+    "P_observations_defined": 27,
+    "assessable_series": 20,
+    "conflict_series": 0,
+    "empty_observations_in_denominator": 3733,
+    "not_assessable_series": 3712,
+    "series": 3732
+  },
+  "schema": "railway-v2-failure-recovery/validation/1",
+  "stage_id": "RAILWAY_V2_FAILURE_RECOVERY_V1",
+  "status": "PASS",
+  "suites": {
+    "go": {
+      "engine": {
+        "race": {
+          "output": "?   \trailwayocv/cmd/ocvbench\t[no test files]\n?   \trailwayocv/cmd/ocvdeterminism\t[no test files]\n?   \trailwayocv/cmd/ocvgolden\t[no test files]\nok  \trailwayocv/internal/atomicio\t(cached)\n?   \trailwayocv/internal/canon\t[no test files]\nok  \trailwayocv/internal/engine\t(cached)\nok  \trailwayocv/internal/paper2\t(cached)\nok  \trailwayocv/internal/support\t(cached)\n",
+          "status": "PASS"
+        },
+        "status": "PASS",
+        "test": {
+          "output": "?   \trailwayocv/cmd/ocvbench\t[no test files]\n?   \trailwayocv/cmd/ocvdeterminism\t[no test files]\n?   \trailwayocv/cmd/ocvgolden\t[no test files]\nok  \trailwayocv/internal/atomicio\t(cached)\n?   \trailwayocv/internal/canon\t[no test files]\nok  \trailwayocv/internal/engine\t(cached)\nok  \trailwayocv/internal/paper2\t(cached)\nok  \trailwayocv/internal/support\t(cached)\n",
+          "status": "PASS"
+        },
+        "vet": {
+          "output": "",
+          "status": "PASS"
+        }
+      },
+      "materializer": {
+        "race": {
+          "output": "ok  \terlking/paper3tools/cmd/paper3geometrybackfill\t(cached)\nok  \terlking/paper3tools/cmd/paper3ocv\t(cached)\nok  \terlking/paper3tools/cmd/paper3realslc\t(cached)\nok  \terlking/paper3tools/cmd/paper3sourcebackfill\t(cached)\nok  \terlking/paper3tools/cmd/paper3sourceinventory\t(cached)\nok  \terlking/paper3tools/cmd/paper3streamingsource\t(cached)\nok  \terlking/paper3tools/tests/boundary\t(cached)\n",
+          "status": "PASS"
+        },
+        "status": "PASS",
+        "test": {
+          "output": "ok  \terlking/paper3tools/cmd/paper3geometrybackfill\t(cached)\nok  \terlking/paper3tools/cmd/paper3ocv\t(cached)\nok  \terlking/paper3tools/cmd/paper3realslc\t(cached)\nok  \terlking/paper3tools/cmd/paper3sourcebackfill\t(cached)\nok  \terlking/paper3tools/cmd/paper3sourceinventory\t(cached)\nok  \terlking/paper3tools/cmd/paper3streamingsource\t(cached)\nok  \terlking/paper3tools/tests/boundary\t(cached)\n",
+          "status": "PASS"
+        },
+        "vet": {
+          "output": "",
+          "status": "PASS"
+        }
+      },
+      "s_param": {
+        "race": {
+          "output": "ok  \trailwaysref/internal/atomicio\t(cached)\n?   \trailwaysref/internal/canon\t[no test files]\nok  \trailwaysref/internal/engine\t(cached)\nok  \trailwaysref/internal/paper2\t(cached)\nok  \trailwaysref/internal/support\t(cached)\n",
+          "status": "PASS"
+        },
+        "status": "PASS",
+        "test": {
+          "output": "ok  \trailwaysref/internal/atomicio\t(cached)\n?   \trailwaysref/internal/canon\t[no test files]\nok  \trailwaysref/internal/engine\t(cached)\nok  \trailwaysref/internal/paper2\t(cached)\nok  \trailwaysref/internal/support\t(cached)\n",
+          "status": "PASS"
+        },
+        "vet": {
+          "output": "",
+          "status": "PASS"
+        }
+      },
+      "sparse": {
+        "race": {
+          "output": "ok  \tsparsecapture/sparse\t(cached)\n",
+          "status": "PASS"
+        },
+        "status": "PASS",
+        "test": {
+          "output": "ok  \tsparsecapture/sparse\t(cached)\n",
+          "status": "PASS"
+        },
+        "vet": {
+          "output": "",
+          "status": "PASS"
+        }
+      }
+    },
+    "lifecycle": {
+      "failed": 0,
+      "output": "..................                                                       [100%]\n=============================== warnings summary ===============================\n../../../../usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14\n  /usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.\n  The CallSpec2 alias will be removed in pytest 10.\n  Update imports to use CallSpec instead.\n  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed\n    from _pytest.python import CallSpec2\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n18 passed, 1 warning in 0.07s\n",
+      "passed": 18,
+      "status": "PASS",
+      "summary": "18 passed, 1 warning in 0.07s"
+    },
+    "morphology": {
+      "failed": 0,
+      "output": "..............                                                           [100%]\n=============================== warnings summary ===============================\n../../../../usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14\n  /usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.\n  The CallSpec2 alias will be removed in pytest 10.\n  Update imports to use CallSpec instead.\n  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed\n    from _pytest.python import CallSpec2\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n14 passed, 1 warning in 1.02s\n",
+      "passed": 14,
+      "status": "PASS",
+      "summary": "14 passed, 1 warning in 1.02s"
+    },
+    "paper2": {
+      "failed": 0,
+      "output": "..............................................                           [100%]\n=============================== warnings summary ===============================\n../../../../usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14\n  /usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.\n  The CallSpec2 alias will be removed in pytest 10.\n  Update imports to use CallSpec instead.\n  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed\n    from _pytest.python import CallSpec2\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n46 passed, 1 warning in 0.15s\n",
+      "passed": 46,
+      "status": "PASS",
+      "summary": "46 passed, 1 warning in 0.15s"
+    },
+    "pinning": {
+      "failed": 0,
+      "output": ".......                                                                  [100%]\n=============================== warnings summary ===============================\n../../../../usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14\n  /usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.\n  The CallSpec2 alias will be removed in pytest 10.\n  Update imports to use CallSpec instead.\n  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed\n    from _pytest.python import CallSpec2\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n7 passed, 1 warning in 0.22s\n",
+      "passed": 7,
+      "status": "PASS",
+      "summary": "7 passed, 1 warning in 0.22s"
+    },
+    "recovery": {
+      "failed": 0,
+      "output": "..........................                                               [100%]\n=============================== warnings summary ===============================\n../../../../usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14\n  /usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.\n  The CallSpec2 alias will be removed in pytest 10.\n  Update imports to use CallSpec instead.\n  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed\n    from _pytest.python import CallSpec2\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n26 passed, 1 warning in 0.10s\n",
+      "passed": 26,
+      "status": "PASS",
+      "summary": "26 passed, 1 warning in 0.10s"
+    },
+    "sparse": {
+      "failed": 0,
+      "output": "..............................                                           [100%]\n=============================== warnings summary ===============================\n../../../../usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14\n  /usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.\n  The CallSpec2 alias will be removed in pytest 10.\n  Update imports to use CallSpec instead.\n  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed\n    from _pytest.python import CallSpec2\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n30 passed, 1 warning in 0.18s\n",
+      "passed": 30,
+      "status": "PASS",
+      "summary": "30 passed, 1 warning in 0.18s"
+    },
+    "status": "PASS"
+  },
+  "validation_status": "PASS"
+}

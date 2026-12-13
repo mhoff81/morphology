@@ -1,0 +1,166 @@
+{
+  "acquisition_dependent_inputs": [
+    "acquisition annotation SHA-256 and annotation geometry SHA-256",
+    "orbit direction",
+    "relative orbit",
+    "subswath",
+    "polarization",
+    "native window line/sample origin",
+    "native window width/height",
+    "observation-geometry identity"
+  ],
+  "asset_dependent_inputs": [
+    "canonical asset geometry",
+    "GeometryVersionID",
+    "geometry SHA-256",
+    "registered height / assumed dimension"
+  ],
+  "audit_id": "MORPHOLOGY_P_MASK_IMPLEMENTATION_AUDIT_V1",
+  "classification": {
+    "ACQUISITION_SPECIFIC": 6433,
+    "OTHER": 0,
+    "REFERENCE_REUSED": 193,
+    "SERIES_SHARED": 0,
+    "conclusion": "193 supports are reference-reused across acquisitions with distinct annotations."
+  },
+  "construction_code_path": {
+    "builder": "observability-platform/internal/evidence/ocv/projected/project.go:Build",
+    "envelope": "observability-platform/internal/evidence/ocv/application/support.go:BuildSupport",
+    "invocation": "paper3/tools/go/cmd/paper3realslc/materialize.go:949",
+    "key": "paper3/tools/go/cmd/paper3realslc/materialize.go:1182-1190",
+    "python_seed": "paper3/scripts/_real_slc_batch.py:157-165,413-429",
+    "reuse_decision": "paper3/tools/go/cmd/paper3realslc/materialize.go:1193-1225"
+  },
+  "counts": {
+    "acquisitions_per_support_distribution": {
+      "1": 6433,
+      "11": 1,
+      "14": 1,
+      "16": 1,
+      "18": 1,
+      "2": 2,
+      "22": 1,
+      "23": 15,
+      "25": 1,
+      "26": 8,
+      "27": 1,
+      "29": 8,
+      "30": 11,
+      "31": 7,
+      "32": 10,
+      "33": 8,
+      "34": 1,
+      "35": 2,
+      "39": 1,
+      "40": 6,
+      "48": 1,
+      "5": 9,
+      "50": 3,
+      "54": 4,
+      "55": 1,
+      "58": 50,
+      "59": 24,
+      "60": 1,
+      "7": 2,
+      "8": 11,
+      "9": 1
+    },
+    "annotations_per_support_distribution": {
+      "1": 6433,
+      "11": 1,
+      "14": 1,
+      "16": 1,
+      "18": 1,
+      "2": 2,
+      "22": 1,
+      "23": 15,
+      "25": 1,
+      "26": 8,
+      "27": 1,
+      "29": 8,
+      "30": 11,
+      "31": 7,
+      "32": 10,
+      "33": 8,
+      "34": 1,
+      "35": 2,
+      "39": 1,
+      "40": 6,
+      "48": 1,
+      "5": 9,
+      "50": 3,
+      "54": 4,
+      "55": 1,
+      "58": 50,
+      "59": 24,
+      "60": 1,
+      "7": 2,
+      "8": 11,
+      "9": 1
+    },
+    "mask_bearing_observations": 16772,
+    "max_acquisitions_per_support": 60,
+    "multi_acquisition_assets": 193,
+    "multi_acquisition_observations": 7437,
+    "multi_acquisition_supports": 193,
+    "observation_annotation_mismatch": 7244,
+    "observations_with_gt_50m_displacement": 7435,
+    "single_acquisition_supports": 6433,
+    "support_artifacts_present": 6874,
+    "unique_support_artifacts_used": 6626
+  },
+  "created": "2026-12-07",
+  "physical_evidence": {
+    "correction": "The prior recovery imported proxy pair counts; the authoritative supports yield 186 violations and 0 unresolved.",
+    "max_displacement_m": 2592.951,
+    "median_series_max_displacement_m": 531.155,
+    "multi_annotation_assets": 193,
+    "multi_annotation_observations": 7437,
+    "multi_annotation_supports": 193,
+    "p_series": 186,
+    "p_series_unresolved": 0,
+    "p_series_validated": 0,
+    "p_series_violation": 186,
+    "prior_recovery_reported": {
+      "PHYSICAL_SUPPORT_VIOLATION": 183,
+      "PHYSICAL_VALIDITY_UNRESOLVED": 3
+    }
+  },
+  "reuse_validation": {
+    "checks": [
+      "SupportStatus == ACCEPTED",
+      "CanonicalSHA256 non-empty",
+      "CellCount > 0",
+      "window line origin equals request",
+      "window bin origin equals request",
+      "window width equals request",
+      "window height equals request"
+    ],
+    "classification": "ANNOTATION_NOT_VALIDATED",
+    "not_checked": [
+      "artifact.annotation_sha256 versus request.Annotation.SHA256",
+      "artifact.geometry_sha256 versus current asset geometry",
+      "orbit direction / relative orbit / subswath / polarization versus current request",
+      "support cells versus a support rebuilt from the current acquisition"
+    ]
+  },
+  "schema": "morphology-p-mask-implementation-audit-support-construction-audit/1",
+  "support_key": {
+    "acquisition_identity_present": false,
+    "annotation_identity_present": false,
+    "excluded": [
+      "AcquisitionID",
+      "AnnotationSHA256",
+      "AnnotationGeometrySHA256",
+      "window origin",
+      "relative orbit (separately encoded in track token)",
+      "source product"
+    ],
+    "formula": "sha256('paper3-real-slc-canonical-support/1\\0' + AssetID + '\\0' + GeometryVersionID + '\\0' + ObservationGeometryID)[:24]",
+    "included": [
+      "AssetID",
+      "GeometryVersionID",
+      "ObservationGeometryID (track token)"
+    ]
+  }
+}

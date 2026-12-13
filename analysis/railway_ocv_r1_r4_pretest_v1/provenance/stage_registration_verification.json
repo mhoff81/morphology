@@ -1,0 +1,30 @@
+{
+  "canonical": "cb06198ad05299a6bf80e369f5e1f4ab78871229de8221e84e4ac6b02e86e055",
+  "canonical_match": true,
+  "frozen_stage_failures": {},
+  "our_stage_status": "PASS",
+  "overall_registry_status": "FAIL",
+  "overall_registry_status_note": "FAIL is expected while the V2 continuation is mutable; all frozen stages and this pretest are verified independently.",
+  "registered": true,
+  "registered_canonical": "cb06198ad05299a6bf80e369f5e1f4ab78871229de8221e84e4ac6b02e86e055",
+  "registry_path": "/home/projects/erlking_mvp/paper3/scripts/_ocv_reproducibility.py",
+  "schema": "railway-ocv-r1-r4-pretest-v1/registration/1",
+  "status": "PASS",
+  "v2_failures_are_expected_mutable_artifacts": true,
+  "v2_mutable_failures": [
+    {
+      "path": "execution_progress.json",
+      "reason": "size"
+    },
+    {
+      "path": "input_inventory.json",
+      "reason": "sha256"
+    },
+    {
+      "path": "validation.json",
+      "reason": "validation_status",
+      "status": null
+    }
+  ],
+  "v2_mutable_status": "FAIL"
+}

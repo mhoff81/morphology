@@ -1,0 +1,37 @@
+{
+  "audit_id": "MORPHOLOGY_P_MASK_IMPLEMENTATION_AUDIT_V1",
+  "created": "2026-12-07",
+  "hypotheses": {
+    "H1": {
+      "assessment": "NOT_SUPPORTED",
+      "evidence": "The historical path does not implement P in Python; the Go implementation excludes empty masks from the Paper-2 denominator, changing 3211 of 3558 P values.",
+      "statement": "The historical Python pipeline implements the Paper-2 P formula correctly."
+    },
+    "H2": {
+      "assessment": "SUPPORTED",
+      "evidence": "193 supports are used by more than one acquisition; 7437 mask-bearing observations depend on them.",
+      "statement": "The historical pipeline reuses reference supports across acquisition-specific SAR annotations."
+    },
+    "H3": {
+      "assessment": "SUPPORTED",
+      "evidence": "reuseSupport checks only the native window; support identity excludes AnnotationSHA256 and AcquisitionID.",
+      "statement": "The pipeline lacks sufficient physical support validation before mask consumption."
+    },
+    "H4": {
+      "assessment": "SUPPORTED",
+      "evidence": "186/186 P series violate physical support coverage when the recovered authoritative support is resampled through each acquisition geolocation.",
+      "statement": "The identified mechanism explains the recovered railway P-support violations."
+    },
+    "H5": {
+      "assessment": "NOT_SUPPORTED",
+      "evidence": "A/D/F/S/gamma2 are support-dependent; 3476 of 6832 available observations used a support built from a different annotation. 3270 single-acquisition observations remain valid.",
+      "statement": "The other five OCV dimensions remain physically valid."
+    },
+    "H6": {
+      "assessment": "SUPPORTED",
+      "evidence": "The corrections enforce the existing Paper-2 P definition and the existing acquisition-specific support contract; binding annotation identity requires an additive support-contract version, not a change to the mathematical definitions.",
+      "statement": "The required correction can be implemented without changing canonical OCV mathematical semantics."
+    }
+  },
+  "schema": "morphology-p-mask-implementation-audit-hypothesis-assessment/1"
+}

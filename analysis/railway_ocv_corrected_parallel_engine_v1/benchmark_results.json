@@ -1,0 +1,133 @@
+{
+  "acquisitions": 96,
+  "configurations_required": [
+    "4 IO / 4 Compute / 2 P",
+    "4 IO / 8 Compute / 4 P",
+    "8 IO / 8 Compute / 4 P"
+  ],
+  "data_label": "SYNTHETIC_ENGINE_BENCHMARK_NOT_SCIENTIFIC_EVIDENCE",
+  "identical_workload": true,
+  "measured": [
+    "acquisition_throughput",
+    "compute_throughput",
+    "p_aggregation_total_ms",
+    "peak_heap_bytes",
+    "queue_wait",
+    "worker_utilization",
+    "cache_reuse",
+    "retry_count"
+  ],
+  "measurements": [
+    {
+      "acquisition_throughput": 1073.1077215264895,
+      "acquisitions": 96,
+      "cache_reuse": {
+        "reuse_ratio": 1,
+        "second_run_fetches": 0,
+        "second_run_resumed": 96
+      },
+      "compute_throughput": 1073.1077215264895,
+      "config": {
+        "name": "io4_compute4_persist2",
+        "ocv_compute_workers": 4,
+        "persistence_workers": 2,
+        "queue_capacity": 32,
+        "sar_io_workers": 4
+      },
+      "failed_count": 0,
+      "p_aggregation_avg_ms": 0.6986465833333333,
+      "p_aggregation_total_ms": 8.383759,
+      "peak_heap_bytes": 3185920,
+      "queue_wait": {
+        "compute_avg_ms": 0.024452572916666665,
+        "persist_avg_ms": 2.291083083333333,
+        "sar_avg_ms": 21.78608046875
+      },
+      "retry_count": 10,
+      "series": 12,
+      "wall_seconds": 0.089459798,
+      "worker_utilization": {
+        "ocv_compute": 0.013496799981596202,
+        "persistence": 0.04685769019956875,
+        "sar_io": 0.8894194518525517
+      }
+    },
+    {
+      "acquisition_throughput": 1132.2271874708872,
+      "acquisitions": 96,
+      "cache_reuse": {
+        "reuse_ratio": 1,
+        "second_run_fetches": 0,
+        "second_run_resumed": 96
+      },
+      "compute_throughput": 1132.2271874708872,
+      "config": {
+        "name": "io4_compute8_persist4",
+        "ocv_compute_workers": 8,
+        "persistence_workers": 4,
+        "queue_capacity": 32,
+        "sar_io_workers": 4
+      },
+      "failed_count": 0,
+      "p_aggregation_avg_ms": 0.28204158333333335,
+      "p_aggregation_total_ms": 3.384499,
+      "peak_heap_bytes": 3330312,
+      "queue_wait": {
+        "compute_avg_ms": 0.018210281249999998,
+        "persist_avg_ms": 0.5756030833333333,
+        "sar_avg_ms": 21.402746760416665
+      },
+      "retry_count": 10,
+      "series": 12,
+      "wall_seconds": 0.084788637,
+      "worker_utilization": {
+        "ocv_compute": 0.0038011564568492828,
+        "persistence": 0.009979223395229246,
+        "sar_io": 0.9206543030052482
+      }
+    },
+    {
+      "acquisition_throughput": 1835.2828657437246,
+      "acquisitions": 96,
+      "cache_reuse": {
+        "reuse_ratio": 1,
+        "second_run_fetches": 0,
+        "second_run_resumed": 96
+      },
+      "compute_throughput": 1835.2828657437246,
+      "config": {
+        "name": "io8_compute8_persist4",
+        "ocv_compute_workers": 8,
+        "persistence_workers": 4,
+        "queue_capacity": 32,
+        "sar_io_workers": 8
+      },
+      "failed_count": 0,
+      "p_aggregation_avg_ms": 0.7135725833333333,
+      "p_aggregation_total_ms": 8.562871,
+      "peak_heap_bytes": 3039688,
+      "queue_wait": {
+        "compute_avg_ms": 0.0370485625,
+        "persist_avg_ms": 0.6361555833333333,
+        "sar_avg_ms": 10.930439739583333
+      },
+      "retry_count": 10,
+      "series": 12,
+      "wall_seconds": 0.052308013,
+      "worker_utilization": {
+        "ocv_compute": 0.00637958184341661,
+        "persistence": 0.04092523548925477,
+        "sar_io": 0.7943810014347132
+      }
+    }
+  ],
+  "notes": [
+    "Identical synthetic workload for every configuration.",
+    "Peak heap sampled from runtime.MemStats during the run.",
+    "Cache reuse measured by a second run against the same private store.",
+    "Timings are volatile and excluded from scientific hashes."
+  ],
+  "schema": "railway-ocv-benchmark-results/1",
+  "series": 12,
+  "synthetic_delay_ns": 2000000
+}

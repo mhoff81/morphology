@@ -1,0 +1,44 @@
+{
+  "checks": {
+    "cumulative_volume_used_as_peak": false,
+    "free_exceeds_required_peak": true,
+    "inodes_available": true,
+    "reserve_maintained_at_retrieval": true
+  },
+  "full_population_not_declared": true,
+  "lifecycle_aware": true,
+  "measured": {
+    "free_bytes": 12630540288,
+    "inodes_free": 8951494,
+    "inodes_total": 9771504,
+    "mem_available": "11158752 kB",
+    "mem_total": "15995720 kB",
+    "swap_total": "0 kB",
+    "temporary_root": "/home/projects/railway_ocv_corrected_temp_v1",
+    "total_bytes": 160980459520
+  },
+  "measured_retrieval": {
+    "evicted": true,
+    "min_free_bytes": 8328077312,
+    "peak_local_storage_bytes": 4374025320,
+    "peak_rss_hwm_kb": 15428,
+    "peak_staging_bytes": 4306916456
+  },
+  "planned": {
+    "consumer_count": 27,
+    "expected_product_bytes": 4306916456,
+    "required_peak_bytes": 5447767144,
+    "safety_reserve_bytes": 1073741824,
+    "worker_configuration": {
+      "MAX_CONCURRENT_SOURCE_PRODUCTS": 1,
+      "OCV_COMPUTE_WORKERS": 8,
+      "PERSISTENCE_WORKERS": 4,
+      "QUEUE_CAPACITY": 32,
+      "SAR_IO_WORKERS": 1
+    },
+    "workspace_overhead_bytes": 67108864
+  },
+  "resource_status": "SUFFICIENT_WITH_THROTTLING",
+  "schema": "railway-slc-max-product-capacity/resource-preflight/1",
+  "stage_id": "RAILWAY_SLC_MAX_PRODUCT_CAPACITY_VALIDATION_V1"
+}

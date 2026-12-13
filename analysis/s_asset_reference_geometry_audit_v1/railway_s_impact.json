@@ -1,0 +1,32 @@
+{
+  "asset_count": 238,
+  "assets_with_at_least_one_s": 220,
+  "assets_without_s": 18,
+  "configuration_coverage": {
+    "bautzen_3x9_band": 0,
+    "explicit_asset_s_reference_region": 0,
+    "global_window_peak_over_projected_support": 6832,
+    "unknown_reference_configuration": 0
+  },
+  "do_not_invent_alternative_reference": true,
+  "historical_peak_convention": "GLOBAL_WINDOW_PEAK",
+  "historical_profile": "PEAK_MEDIAN_NUMPY_V1/1",
+  "impact_statement": "All 6832 historical S observations depend on a global-window peak over the asset-projected measurement support. None uses the Bautzen 3x9 band and none stores an explicit per-asset S reference region. Substituting the Bautzen band would change the measurement configuration for every asset and is not a like-for-like recomputation.",
+  "incomplete_support_observations": 2902,
+  "mask_available_observations": 6832,
+  "no_qualified_echo_observations": 7038,
+  "not_assessable_observations": 12017,
+  "observation_count": 25887,
+  "ocv_available_observations": 3558,
+  "provenance_completeness": {
+    "explicit_reference_region_present": 0,
+    "geometry_sha_present": 25887,
+    "mask_sha_present_for_available": 6832,
+    "morphology_class_populated_in_population_results": false,
+    "support_sha_present_for_accepted": 13870
+  },
+  "recomputation_performed": false,
+  "s_observations": 6832,
+  "schema": "s-reference-geometry-audit/railway-s-impact/1",
+  "support_accepted_observations": 13870
+}

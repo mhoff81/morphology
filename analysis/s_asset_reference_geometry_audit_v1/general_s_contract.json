@@ -1,0 +1,50 @@
+{
+  "asset_independent": [
+    "centroid of the qualified echo mask",
+    "Euclidean distance to the reference peak",
+    "centroid-to-reference-peak concept",
+    "no normalization"
+  ],
+  "asset_or_observation_dependent": [
+    "reference search domain",
+    "reference peak selection domain",
+    "anchor position",
+    "qualification threshold and background reference",
+    "coordinate grid and SAR projection"
+  ],
+  "conceptual_definition": "S = distance(qualified_echo_centroid, reference_peak)",
+  "general_elements": {
+    "coordinate_system": "native SAR chip pixel row/column (observation-specific)",
+    "distance_metric": "Euclidean pixel distance hypot(d_row, d_col)",
+    "missingness": {
+      "empty_mask": "S null; NO_QUALIFIED_ECHO",
+      "invalid_measurement_support": "S null; INVALID_MEASUREMENT_SUPPORT",
+      "missing_band_support": "S null; MISSING_BAND_SUPPORT",
+      "nonfinite_input": "S null; INVALID_INPUT"
+    },
+    "normalization": "none",
+    "observation_eligibility": "separate has_mask/gate from whether a non-empty mask admits a defined S",
+    "qualified_echo_population": "echo-mask cells qualified by the measurement rule",
+    "reference_peak": "brightest pixel inside the configured reference search domain",
+    "reference_search_domain": "configuration parameter; Paper 2 does not define a universal construction",
+    "spatial_centroid": "mean row and column of the qualified echo-mask cells"
+  },
+  "general_reference_rule": "GENERAL_REFERENCE_RULE_NOT_ESTABLISHED",
+  "paper2_authority": {
+    "appendix_a": "axis label 'centroid-to-peak shift S [px]' (p. 17)",
+    "doi": "10.21203/rs.3.rs-11612080/v1",
+    "numbered_equation": null,
+    "paper": "Observability Core Vector Trajectories for Structural Health Monitoring: From Stable States to Structural Change",
+    "table_1": "S = 'Displacement of the echo mask relative to a reference position'; interpretation 'Spatial displacement' (p. 3)"
+  },
+  "required_parameters": [
+    "qualified echo qualification rule",
+    "reference search domain",
+    "reference peak selection rule and tie-break",
+    "coordinate system and projection",
+    "missingness and eligibility policy"
+  ],
+  "schema": "s-reference-geometry-audit/general-s-contract/1",
+  "statement": "Paper 2 defines S conceptually as centroid-to-reference-peak displacement. Neither the paper text nor the published archive establishes an asset-independent reference-region construction; the published code uses site-specific configurations.",
+  "symbol": "S"
+}

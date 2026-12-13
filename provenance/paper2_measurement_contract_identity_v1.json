@@ -1,0 +1,111 @@
+{
+  "schema": "paper2-measurement-contract-identity/1",
+  "created_at": "2026-11-23T15:25:11Z",
+  "contract_id": "paper2-observability-core-vector-measurement-metrics",
+  "contract_version": "1.0.1",
+  "contract_file": "contracts/paper2_measurement_metrics_v1.json",
+  "contract_file_sha256": "7b56593cc57db3671c9d05601f22eabe86512946da96c9e33ca76edeaec97067",
+  "contract_canonical_sha256": "00de4e5a7a5dc67666617f1efac5a1e6506fc2ecf47b4d2d9bdf1b4de7f78983",
+  "repository_logical_name": "observability-core-vector",
+  "source_revision": "e2cd93d5fe4922c175f4215933125b8bc8d9c8f8",
+  "source_revision_date": "2026-11-08T06:33:37Z",
+  "working_tree_clean_for_metric_sources": true,
+  "tracked_metric_sources_modified": false,
+  "reference_mode": "neighbour",
+  "source_files": {
+    "code/bautzen/bautzen_ocv_masks.py": {
+      "sha256": "9c63b5e89e1f51255c66f8e950bdb506da05f8be90de8cce292028a34ab796a7",
+      "functions": [
+        "anchor_of",
+        "reference_mask",
+        "largest_component",
+        "gamma2",
+        "house_mask",
+        "date_mask",
+        "add_persistence"
+      ]
+    },
+    "code/bautzen/bautzen_ocv_channels_csv.py": {
+      "sha256": "3122c3797bd9a6823e77dfd8a586aab950d051ccc1e6225a20a014ae2ebc943a",
+      "functions": [
+        "build",
+        "_pixels_str",
+        "_ring_for"
+      ]
+    },
+    "code/bautzen/bautzen_ocv_stats.py": {
+      "sha256": "2f689f95cf5c10c97dbe9320d646db19be1f3141c2ff38365c78ff94608dbe00",
+      "functions": [
+        "median_iqr",
+        "wilson"
+      ]
+    },
+    "code/bautzen/bautzen_ocv_core.py": {
+      "sha256": "34719a0190a418a95e546a1f4e8bccf0365731c68279d44fb025c89e2cc877cf",
+      "functions": [
+        "geom_of",
+        "state_of",
+        "month_of"
+      ]
+    }
+  },
+  "reference_outputs": {
+    "data/bautzen/bautzen_ocv_channels.csv": {
+      "sha256": "32b2180cc28551ae85056c8b5994d6dedf02cc724353b2d130880230078c37fa"
+    },
+    "data/bautzen/bautzen_ocv_channels_meta.json": {
+      "sha256": "115ebf82a235326c7a26f378fafafce3f046fb1dab6350eb7eb9e2a7ed1b81dc"
+    },
+    "data/bautzen/bautzen_rects_asc_iw2.txt": {
+      "sha256": "8657db203cfca7e7324b498f515b377963cbab66bc9c8ad3bac6386542fb4ab5"
+    },
+    "data/bautzen/bautzen_rects_desc_iw3.txt": {
+      "sha256": "ea430cb8338f972fbe8313937ba5724b2f9fa68e5fde587fb2503f293c2ec021"
+    },
+    "data/bautzen/bautzen_rects_asc_ctrl_500m_east.txt": {
+      "sha256": "54da6d5f1d8d9cbecdfa62d04b46dc9390f7738a45002e5f60febd07700dc2c3"
+    },
+    "data/bautzen/bautzen_rects_ctrl_500m_east.txt": {
+      "sha256": "1653ba18064c91815910fd8a980e2b50b5c2cdc3941b09e620736e097c294751"
+    },
+    "data/bautzen/reference/bautzen_deck_edge_mask.json": {
+      "sha256": "bb1d78b8fff06c87ff4b739695844d6a1968e3722e1ba467105c27e0041094ea"
+    },
+    "data/bautzen/reference/bautzen_deck_edge_state.json": {
+      "sha256": "f03e7014b0319125d16ab9bcec3155f4b0b82230c77dfe309baf0031952e0dab"
+    }
+  },
+  "function_names": [
+    "anchor_of",
+    "reference_mask",
+    "largest_component",
+    "gamma2",
+    "house_mask",
+    "date_mask",
+    "add_persistence"
+  ],
+  "measurement_contract_canonical_hash_definition": "contract_canonical_sha256",
+  "canonical_result_sha256": "161e8a0150229bdb8af532179c31dd5dd477ed25857a6f52f0a1d6bbaa6ff92b",
+  "previous_contract": {
+    "contract_id": "paper2-observability-core-vector-measurement-metrics",
+    "contract_version": "1.0.0",
+    "canonical_sha256": "f3f0873feeaac392cbb7c7b28bcd4d51932fdaf75f45a58c4037b310c74f1241",
+    "file_sha256": "20890fb64e281ca7c622e36807a3d2490ea4f3f193d9618c0b9a77fd2e8a13e3",
+    "file": "contracts/paper2_measurement_metrics_v1_0_0_superseded.json"
+  },
+  "change_record": {
+    "change_type": "DOMAIN_DESCRIPTION_CORRECTION",
+    "previous_contract_version": "1.0.0",
+    "corrected_contract_version": "1.0.1",
+    "previous_canonical_sha256": "f3f0873feeaac392cbb7c7b28bcd4d51932fdaf75f45a58c4037b310c74f1241",
+    "corrected_canonical_sha256": "00de4e5a7a5dc67666617f1efac5a1e6506fc2ecf47b4d2d9bdf1b4de7f78983",
+    "previous_file_sha256": "20890fb64e281ca7c622e36807a3d2490ea4f3f193d9618c0b9a77fd2e8a13e3",
+    "corrected_file_sha256": "7b56593cc57db3671c9d05601f22eabe86512946da96c9e33ca76edeaec97067",
+    "formula_changed": false,
+    "reference_outputs_changed": false,
+    "numerical_values_changed": false,
+    "domain_semantics": "CLARIFIED",
+    "reason": "gamma2_band uses z[full], the qualified deck-edge echo mask, not all 27 geometric band pixels. n_band = n_masked.",
+    "reference_evidence": "142/142 reference rows have n_band == n_masked."
+  }
+}

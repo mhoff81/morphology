@@ -1,0 +1,27 @@
+{
+  "artifact_verification": [
+    "support_status=ACCEPTED",
+    "canonical_sha256 non-empty",
+    "cell_count>0",
+    "identity equality",
+    "window equality"
+  ],
+  "conclusion": "Matching identity/hash does not establish scientific contract compatibility; contract and schema are not checked.",
+  "key_isolation": [
+    "ProductID",
+    "AssetID",
+    "AcquisitionID",
+    "AnnotationIdentity",
+    "GeometryVersionID",
+    "ObservationGeometryID",
+    "ProfileID/Version",
+    "window"
+  ],
+  "not_verified": [
+    "ScientificContractID/Version",
+    "artifact schema",
+    "recomputed canonical support SHA"
+  ],
+  "schema": "erlking-support-cache-audit/verify/1",
+  "stage": "ERLKING_SAR_SUPPORT_CACHE_CONTRACT_COMPATIBILITY_AUDIT_V1"
+}

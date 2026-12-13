@@ -1,0 +1,216 @@
+{
+  "analysis_id": "RAILWAY_CORRECTED_OCV_POPULATION_V2",
+  "artifacts": {
+    "acquisition_inventory.json": {
+      "bytes": 13975175,
+      "sha256": "af7e75a7ebfa800d9e7dafb48d7e01d9e38f18139579d29919498f172774a204"
+    },
+    "acquisition_selection.json": {
+      "bytes": 10492597,
+      "sha256": "6dc2c71aeaeb1592f382187de3c817b852ce9f00117a5304ee09b31c370ea554"
+    },
+    "corrected_ocv_observations.csv": {
+      "bytes": 4851,
+      "sha256": "7480bb7444682e1b610644605f159c5710f824e73f0a5ccf87742ea66076254a"
+    },
+    "corrected_p_observations.json": {
+      "bytes": 5329,
+      "sha256": "b8c488448fb7757aaff04ffaa7f4b6000751c8cacfb640381d2991601d4a5817"
+    },
+    "corrected_series_inventory.json": {
+      "bytes": 1870,
+      "sha256": "6354e45105a3669b420a134a8d86ed1a179bd3f756e7ef74d8b9b982199563c0"
+    },
+    "determinism_report.json": {
+      "bytes": 688,
+      "sha256": "4a70b248d258208f76d29752ba93876358d5b533e77c75026a7bb1404d8f0566"
+    },
+    "execution_partitions.json": {
+      "bytes": 1052393,
+      "sha256": "b2d569a7d9affb879e371ccc847a72d3c5ba6c799626d3fa86eea56bffa1d6b3"
+    },
+    "historical_comparison.json": {
+      "bytes": 9951,
+      "sha256": "834c7746fabcf7f4413a53d76db7eee66b304f9d8f644daddcc8a782d5d6582d"
+    },
+    "input_inventory.json": {
+      "bytes": 6414,
+      "sha256": "acf2078909b9d1e89c94d0ba893bd882bbb4a9b6b29bf9d1836cfcae7b57eeca"
+    },
+    "population_contract.json": {
+      "bytes": 110121,
+      "sha256": "35aac33c375697f4d82a818fb046d72ae8152412290916063537633ae7e63731"
+    },
+    "population_coverage.json": {
+      "bytes": 641,
+      "sha256": "a8b6dff7b7ed810379bdf6e9bd0a5a27e86809875f0439ca73c5d4bdec5d38fa"
+    },
+    "report.md": {
+      "bytes": 5884,
+      "sha256": "571a71ee890449b32c8d84ac149c72932537471a3b030731747898b255641df2"
+    },
+    "scientific_validity.json": {
+      "bytes": 1632,
+      "sha256": "1a52b926dfd7ed6b75496b57ef5959111e717d4cb2407d358fd9f5ea9880ed16"
+    }
+  },
+  "canonical_result_sha256": "f1929b1a2dab76076d1225d309773a9b705a60778e9b77110a704761925c50f6",
+  "classification": {
+    "full_population": "BLOCKED_RESOURCE_CAPACITY",
+    "physical_attribution": "NOT_ESTABLISHED",
+    "railway_s_scientifically_ready": false,
+    "s": "NOT_ASSESSABLE / REFERENCE_GEOMETRY_NOT_ESTABLISHED",
+    "source": "original complex Sentinel-1 SLC (bounded retained subset)"
+  },
+  "counts": {
+    "assets": 238,
+    "corrected_observations": 8,
+    "frozen_observations": 25887,
+    "p_series": 4,
+    "reprocessed_bounded": 8
+  },
+  "created": "2026-12-08",
+  "deterministic_artifact_hashes": {
+    "corrected_ocv_observations.csv": "7480bb7444682e1b610644605f159c5710f824e73f0a5ccf87742ea66076254a",
+    "corrected_p_observations.json": "b8c488448fb7757aaff04ffaa7f4b6000751c8cacfb640381d2991601d4a5817"
+  },
+  "figures": {
+    "fig01_population_accounting": {
+      "bytes": 16747,
+      "name": "fig01_population_accounting.png",
+      "sha256": "88b596e8248caf2c9c2c9bdd7d64daf0b34ad8ff1a6a476bf651d7d733054bfe"
+    },
+    "fig02_acquisition_availability": {
+      "bytes": 20332,
+      "name": "fig02_acquisition_availability.png",
+      "sha256": "24e1d8c5be2a6e78cf67d3e4901564ddbae934129ec6d009af32792e30ccb687"
+    },
+    "fig03_source_retrieval": {
+      "bytes": 18707,
+      "name": "fig03_source_retrieval.png",
+      "sha256": "30118ae114aa95238602dbb419bec1ca53bdca1a0e28b417a271afce8b9852f7"
+    },
+    "fig04_support_validity": {
+      "bytes": 11136,
+      "name": "fig04_support_validity.png",
+      "sha256": "c6d3fae940d695bd9c592b7cf54a9313527cc3c590476b61628cf08745e10e7d"
+    },
+    "fig05_mask_availability": {
+      "bytes": 14117,
+      "name": "fig05_mask_availability.png",
+      "sha256": "0fb85c62341143587b4bbb45dcc82364e18d3aca54e25872158e1577a1b4de79"
+    },
+    "fig06_A": {
+      "bytes": 14437,
+      "name": "fig06_A.png",
+      "sha256": "0ecc853339d922b4d85638ccdc618f425ba9cdbb360f99c00c461e50110e88ea"
+    },
+    "fig07_D": {
+      "bytes": 14692,
+      "name": "fig07_D.png",
+      "sha256": "668664f68e5568c9277cccbf0f3412f73f25e7b6dc53db9bd4637228f1060226"
+    },
+    "fig08_F": {
+      "bytes": 13461,
+      "name": "fig08_F.png",
+      "sha256": "e32adaa45358fe59824b3ac47b7bd71a6e732df5f846f47da32e1373e444ea7b"
+    },
+    "fig09_gamma2": {
+      "bytes": 15691,
+      "name": "fig09_gamma2.png",
+      "sha256": "7471b402e755fc6d67d74402712097fa4dde9e67a84955b6d3fdd5f15fc4e0d8"
+    },
+    "fig10_p_availability": {
+      "bytes": 16106,
+      "name": "fig10_p_availability.png",
+      "sha256": "6ef0c81230d1f25f8269b737d023f62a7766839fffd352d861bac0cd2316db1e"
+    },
+    "fig11_longitudinal": {
+      "bytes": 14046,
+      "name": "fig11_longitudinal.png",
+      "sha256": "3d5b89fab2573297f7e4ed9f79e4dff5de512bbc601ff60f30269bc0bc934a74"
+    },
+    "fig12_historical_corrected": {
+      "bytes": 15920,
+      "name": "fig12_historical_corrected.png",
+      "sha256": "8e3ac75b21974e7dece5537f9af300447bd168f2e728f1b5e6c41ffb3c26896d"
+    },
+    "fig13_missingness": {
+      "bytes": 18077,
+      "name": "fig13_missingness.png",
+      "sha256": "2684c9e73fc6a30febc006f256717cd33fbef6e7ccb7185fda7f159aba9e113c"
+    },
+    "fig14_physical_attribution": {
+      "bytes": 12120,
+      "name": "fig14_physical_attribution.png",
+      "sha256": "fed8f6f992fdd9e3a9bea0462b4917fa1a03edc16554d093ceb47c8e71014bd8"
+    },
+    "fig15_worker_throughput": {
+      "bytes": 19387,
+      "name": "fig15_worker_throughput.png",
+      "sha256": "8ee75d98ec572a74c8b8c93dddcf32ea60361878c5176594e27ac10ccc559cc6"
+    },
+    "fig16_scientific_summary": {
+      "bytes": 26403,
+      "name": "fig16_scientific_summary.png",
+      "sha256": "9813d7a20f718c8adddede70648778fd1e9cbe0222c28310cea6ed25ef5af9b7"
+    }
+  },
+  "final_status": "BLOCKED_RESOURCE_CAPACITY",
+  "input_hashes": {
+    "claim_boundary": {
+      "canonical_result_sha256": "196db3bb58a179426ecc3382c5e10db0faf0d7c1d493c0bd09699c8d71d69d5b"
+    },
+    "end_to_end": {
+      "canonical_result_sha256": "5b70941387ec03a25ecc358820cb4170a93b256d7eb0a404cace3426ad7d58c9"
+    },
+    "engine": {
+      "canonical_result_sha256": "c75b8f7f0b9783b02f277c9aa384343b40f44512a1421d96ec0e873393d12814"
+    },
+    "geometry_reference": {
+      "canonical_result_sha256": "ee068be3f117714bc24eb9aa252cbe52f6b12fee8d177a5c38605d063f51d7cb"
+    },
+    "longitudinal": {
+      "canonical_result_sha256": "f68bd384b6b1e6598119a0c6a3ead79118b7bbe302c001d026eb8af27c76107d"
+    },
+    "morphology_audit": {
+      "canonical_result_sha256": "d5d958fcc6242c684774fd765242736c523c06a1ac6c50c1e632d50056e60290"
+    },
+    "paper2": {
+      "canonical_result_sha256": "f712b05971390f5cbb99dc5eab20ce6b05413b848f4b2851adead358f178011d"
+    },
+    "pilot": {
+      "canonical_result_sha256": "fb3ffe2015cb1af71e6e7189a755e2c4698c8b04245abc3b6940d6140419ad61"
+    },
+    "population": {
+      "canonical_result_sha256": "55fe8e363477757a3e8747941805b39fc36c66e7742a6f20715df72cc32573c5"
+    },
+    "real_slc_batch": {
+      "canonical_result_sha256": "40cef0682f0684db4f8ef185ef39836638fb6d75afbefa7e333215cce4bbbffa"
+    },
+    "s_param": {
+      "canonical_result_sha256": "5fce1136eaa807a82a2b442295e0b3041e289bb6eea400eb82948ab3640fa8b7"
+    }
+  },
+  "manifest_sha256": "f1929b1a2dab76076d1225d309773a9b705a60778e9b77110a704761925c50f6",
+  "schema": "railway-corrected-ocv-population-v2/manifest/1",
+  "validation_status": "PASS",
+  "volatile_artifacts_excluded_from_canonical": {
+    "performance_report.json": {
+      "bytes": 1096,
+      "sha256": "703e423c2731b69f62e9a6e82eeef41a4408425f75fb27a2b287e759d9d1e67d"
+    },
+    "private_artifact_manifest.json": {
+      "bytes": 7611,
+      "sha256": "392745d4059ef37eab4fa318dfd43592a2dc6404c4e4ec6610246cb63449638c"
+    },
+    "resource_preflight.json": {
+      "bytes": 1506,
+      "sha256": "fb96525b257f27312000c4ea3100e6da4fa3677c0f03338dceb6c68314082642"
+    },
+    "validation.json": {
+      "bytes": 4742,
+      "sha256": "b43b999fbb6412cf2df0d3d5bbd8ad83537a778a6b037ed49fd662f078bd081c"
+    }
+  }
+}

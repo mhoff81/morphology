@@ -1,0 +1,39 @@
+{
+  "changes": [
+    "verified staging completion marker",
+    "product-scoped quarantine of incomplete/unverified staging",
+    "never blanket-delete _staging (other products untouched)",
+    "typed SOURCE_STAGING_INCOMPLETE",
+    "evidence ledger reconcile retained (EvidenceStore.Reconcile)"
+  ],
+  "files": {
+    "sar/materializer/burst_exec.go": {
+      "lines": 281,
+      "sha256": "850c15d06606560a9ac8909b1fd76dc2dca14360e147932747789d435d3564e6"
+    },
+    "sar/materializer/materialize.go": {
+      "lines": 190,
+      "sha256": "79816261063bf922289926e248cf7c123e0c0fb1e9c6c848ea065701bf57ccd8"
+    },
+    "sar/materializer/source_catalogue.go": {
+      "lines": 61,
+      "sha256": "f14e63442b7af53765532b8557aac43db037c619ed2fc110faece5f4f632ef79"
+    },
+    "sar/materializer/source_retrieval.go": {
+      "lines": 248,
+      "sha256": "ff9d89d9518e56f02f933187a4bce987182a755e05db1f57bcdab18285133a79"
+    },
+    "sar/materializer/staging_recovery.go": {
+      "lines": 137,
+      "sha256": "efae0f14fc77aaa94064c2cebc4203719ee7faddf3cdb21341a5f3c0c6b37d2c"
+    },
+    "sar/materializer/staging_recovery_test.go": {
+      "lines": 103,
+      "sha256": "340e1e6ea655a720f5a13af02551e61bdbde4bca56a6f45c7f68c522482380ef"
+    }
+  },
+  "git_revision": "1c4d3c841c870f27de4c672017f15bef34b43d7e",
+  "process_group_abort": true,
+  "schema": "erlking-staging-resume/implementation/1",
+  "stage": "ERLKING_SAR_INTERRUPTED_STAGING_RESUME_HARDENING_V1"
+}

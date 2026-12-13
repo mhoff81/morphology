@@ -1,0 +1,22 @@
+{
+  "c1_recorded_committed_bytes": 21451005,
+  "explanation": "The historical C1 ledger recorded 21,451,005 committed bytes for 255 entries (~84,122 B/entry). Under the frozen formula the same 255 artifacts reconcile exactly to 3,529,466 B: 685,512 artifact bytes + 1,217,309 support-JSON bytes + 321,045 checkpoint bytes + 1,305,600 fixed allowance. The difference is therefore in the support/checkpoint payload sizes recorded by the historical C1 ledger (~75 KB/entry implied), not in artifact bytes; the original C1 support tree was deleted, so its per-entry decomposition cannot be recovered. Artifact bytes and counts are deterministic and byte-identical across all three re-runs.",
+  "formula": "committed_bytes = artifact_bytes + support_json_bytes + checkpoint_bytes + 5120",
+  "reconciled": {
+    "artifact_bytes": 685512,
+    "checkpoint_bytes": 321045,
+    "fixed_allowance_bytes": 1305600,
+    "ledger_total_bytes": 3529466,
+    "reconcile_mismatch": 0,
+    "support_json_bytes": 1217309
+  },
+  "residual_bytes": 17921539,
+  "schema": "erlking-memory-admission/ledger-explanation/1",
+  "sparse_audit_reference": {
+    "artifacts": 34,
+    "budget_committed_bytes": 767389,
+    "note": "Between our 13,841 B/entry and the C1 84,122 B/entry; ledger totals are representation-sensitive.",
+    "per_entry": 22570
+  },
+  "stage": "ERLKING_SAR_MEMORY_AWARE_ADMISSION_V1"
+}

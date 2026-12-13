@@ -1,0 +1,220 @@
+{
+  "checks": {
+    "all_observations_terminal": true,
+    "corrected_observations_written": true,
+    "deterministic_subset_replay": true,
+    "git_diff_check": true,
+    "go_suites": true,
+    "input_integrity": true,
+    "no_evidence_budget_overshoot": true,
+    "no_historical_mask_reuse": true,
+    "no_historical_modification": true,
+    "p_only_compatible": true,
+    "physical_attribution_not_established": true,
+    "population_238_assets": true,
+    "population_25887_observations": true,
+    "population_scope_documented": true,
+    "python_suites": true,
+    "s_not_assessable": true,
+    "source_products_2380": true,
+    "staging_clean": true,
+    "temporary_source_evicted": true,
+    "unresolved_43": true
+  },
+  "coverage_counts": {
+    "assets": 238,
+    "assets_with_assessable_p": 0,
+    "assets_with_corrected_ocv": 204,
+    "attempted_products": 2380,
+    "corrected_observations": 12330,
+    "corrected_ocv_observations": 1827,
+    "evidence_budget_exclusions": 0,
+    "failed_products": 1221,
+    "materialized_products": 1159,
+    "not_attempted_by_materializer_observations": 0,
+    "observations": 25887,
+    "s_not_assessable_observations": 25887,
+    "sparse_evidence_observations": 0,
+    "unavailable_observations": 13514,
+    "unprocessed_observations": 0,
+    "unresolved_source_identity_observations": 43
+  },
+  "final_status": "DONE_CORRECTED_POPULATION_WITH_LIMITATIONS",
+  "frozen_hashes_after": {
+    "blocked_v2": "f1929b1a2dab76076d1225d309773a9b705a60778e9b77110a704761925c50f6",
+    "claims": "196db3bb58a179426ecc3382c5e10db0faf0d7c1d493c0bd09699c8d71d69d5b",
+    "engine": "c75b8f7f0b9783b02f277c9aa384343b40f44512a1421d96ec0e873393d12814",
+    "lifecycle": "f62aa3a6bd4244f13d27f95e82d228a5354e0bf9dc301a45a79114ac3d9965e9",
+    "morphology_audit": "d5d958fcc6242c684774fd765242736c523c06a1ac6c50c1e632d50056e60290",
+    "paper2": "f712b05971390f5cbb99dc5eab20ce6b05413b848f4b2851adead358f178011d",
+    "pinned": "729a38f7d46f7f65b9daaae54c6cd27a61c192081fb1dd6b0204b363e3ee0740",
+    "population": "55fe8e363477757a3e8747941805b39fc36c66e7742a6f20715df72cc32573c5",
+    "s_param": "5fce1136eaa807a82a2b442295e0b3041e289bb6eea400eb82948ab3640fa8b7",
+    "sparse": "3edcd02ffcd2e29a7abe2c29834ad5041c3bd9f2d0fb953a1a466377826ab2db"
+  },
+  "frozen_hashes_before": {
+    "blocked_v2": "f1929b1a2dab76076d1225d309773a9b705a60778e9b77110a704761925c50f6",
+    "claims": "196db3bb58a179426ecc3382c5e10db0faf0d7c1d493c0bd09699c8d71d69d5b",
+    "engine": "c75b8f7f0b9783b02f277c9aa384343b40f44512a1421d96ec0e873393d12814",
+    "lifecycle": "f62aa3a6bd4244f13d27f95e82d228a5354e0bf9dc301a45a79114ac3d9965e9",
+    "morphology_audit": "d5d958fcc6242c684774fd765242736c523c06a1ac6c50c1e632d50056e60290",
+    "paper2": "f712b05971390f5cbb99dc5eab20ce6b05413b848f4b2851adead358f178011d",
+    "pinned": "729a38f7d46f7f65b9daaae54c6cd27a61c192081fb1dd6b0204b363e3ee0740",
+    "population": "55fe8e363477757a3e8747941805b39fc36c66e7742a6f20715df72cc32573c5",
+    "s_param": "5fce1136eaa807a82a2b442295e0b3041e289bb6eea400eb82948ab3640fa8b7",
+    "sparse": "3edcd02ffcd2e29a7abe2c29834ad5041c3bd9f2d0fb953a1a466377826ab2db"
+  },
+  "frozen_unchanged": true,
+  "full_population_reprocessing_executed": true,
+  "git_diff_check": {
+    "erlking_mvp": {
+      "output": "",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    "observability_platform": {
+      "output": "",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    "research_morphology": {
+      "output": "",
+      "returncode": 0,
+      "status": "PASS"
+    }
+  },
+  "go_suites": {
+    "engine": {
+      "go_test": {
+        "returncode": 0,
+        "status": "PASS",
+        "stderr": "",
+        "stdout": "?   \trailwayocv/cmd/ocvbench\t[no test files]\n?   \trailwayocv/cmd/ocvdeterminism\t[no test files]\n?   \trailwayocv/cmd/ocvgolden\t[no test files]\nok  \trailwayocv/internal/atomicio\t(cached)\n?   \trailwayocv/internal/canon\t[no test files]\nok  \trailwayocv/internal/engine\t(cached)\nok  \trailwayocv/internal/paper2\t(cached)\nok  \trailwayocv/internal/support\t(cached)\n"
+      },
+      "go_test_race": {
+        "returncode": 0,
+        "status": "PASS",
+        "stderr": "",
+        "stdout": "?   \trailwayocv/cmd/ocvbench\t[no test files]\n?   \trailwayocv/cmd/ocvdeterminism\t[no test files]\n?   \trailwayocv/cmd/ocvgolden\t[no test files]\nok  \trailwayocv/internal/atomicio\t(cached)\n?   \trailwayocv/internal/canon\t[no test files]\nok  \trailwayocv/internal/engine\t(cached)\nok  \trailwayocv/internal/paper2\t(cached)\nok  \trailwayocv/internal/support\t(cached)\n"
+      },
+      "go_vet": {
+        "returncode": 0,
+        "status": "PASS",
+        "stderr": "",
+        "stdout": ""
+      },
+      "path": "/home/projects/research/morphology/analysis/railway_ocv_corrected_parallel_engine_v1/code",
+      "status": "PASS"
+    },
+    "materializer": {
+      "go_test": {
+        "returncode": 0,
+        "status": "PASS",
+        "stderr": "",
+        "stdout": "ok  \terlking/paper3tools/cmd/paper3geometrybackfill\t(cached)\nok  \terlking/paper3tools/cmd/paper3ocv\t(cached)\nok  \terlking/paper3tools/cmd/paper3realslc\t(cached)\nok  \terlking/paper3tools/cmd/paper3sourcebackfill\t(cached)\nok  \terlking/paper3tools/cmd/paper3sourceinventory\t(cached)\nok  \terlking/paper3tools/cmd/paper3streamingsource\t(cached)\nok  \terlking/paper3tools/tests/boundary\t(cached)\n"
+      },
+      "go_test_race": {
+        "returncode": 0,
+        "status": "PASS",
+        "stderr": "",
+        "stdout": "ok  \terlking/paper3tools/cmd/paper3geometrybackfill\t(cached)\nok  \terlking/paper3tools/cmd/paper3ocv\t(cached)\nok  \terlking/paper3tools/cmd/paper3realslc\t(cached)\nok  \terlking/paper3tools/cmd/paper3sourcebackfill\t(cached)\nok  \terlking/paper3tools/cmd/paper3sourceinventory\t(cached)\nok  \terlking/paper3tools/cmd/paper3streamingsource\t(cached)\nok  \terlking/paper3tools/tests/boundary\t(cached)\n"
+      },
+      "go_vet": {
+        "returncode": 0,
+        "status": "PASS",
+        "stderr": "",
+        "stdout": ""
+      },
+      "path": "/home/projects/erlking_mvp/paper3/tools/go",
+      "status": "PASS"
+    },
+    "s_param": {
+      "go_test": {
+        "returncode": 0,
+        "status": "PASS",
+        "stderr": "",
+        "stdout": "ok  \trailwaysref/internal/atomicio\t(cached)\n?   \trailwaysref/internal/canon\t[no test files]\nok  \trailwaysref/internal/engine\t(cached)\nok  \trailwaysref/internal/paper2\t(cached)\nok  \trailwaysref/internal/support\t(cached)\n"
+      },
+      "go_test_race": {
+        "returncode": 0,
+        "status": "PASS",
+        "stderr": "",
+        "stdout": "ok  \trailwaysref/internal/atomicio\t(cached)\n?   \trailwaysref/internal/canon\t[no test files]\nok  \trailwaysref/internal/engine\t(cached)\nok  \trailwaysref/internal/paper2\t(cached)\nok  \trailwaysref/internal/support\t(cached)\n"
+      },
+      "go_vet": {
+        "returncode": 0,
+        "status": "PASS",
+        "stderr": "",
+        "stdout": ""
+      },
+      "path": "/home/projects/research/morphology/analysis/railway_s_reference_parameterization_v1/code",
+      "status": "PASS"
+    },
+    "sparse": {
+      "go_test": {
+        "returncode": 0,
+        "status": "PASS",
+        "stderr": "",
+        "stdout": "ok  \tsparsecapture/sparse\t(cached)\n"
+      },
+      "go_test_race": {
+        "returncode": 0,
+        "status": "PASS",
+        "stderr": "",
+        "stdout": "ok  \tsparsecapture/sparse\t(cached)\n"
+      },
+      "go_vet": {
+        "returncode": 0,
+        "status": "PASS",
+        "stderr": "",
+        "stdout": ""
+      },
+      "path": "/home/projects/research/morphology/analysis/railway_s_sparse_intensity_evidence_v1/code/go",
+      "status": "PASS"
+    },
+    "status": "PASS"
+  },
+  "input_integrity": "PASS",
+  "physical_attribution_validated": false,
+  "population_accounting": {
+    "assets": 238,
+    "distinct_acquisitions": 8561,
+    "distinct_source_products": 2380,
+    "observations": 25887,
+    "unresolved_inventory_records": 43
+  },
+  "python_suites": {
+    "continuation": {
+      "output": ".........                                                                [100%]\n=============================== warnings summary ===============================\n../../../../usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14\n  /usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.\n  The CallSpec2 alias will be removed in pytest 10.\n  Update imports to use CallSpec instead.\n  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed\n    from _pytest.python import CallSpec2\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n9 passed, 1 warning in 9.41s\n",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    "morphology_contract": {
+      "output": "..............                                                           [100%]\n=============================== warnings summary ===============================\n../../../../usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14\n  /usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.\n  The CallSpec2 alias will be removed in pytest 10.\n  Update imports to use CallSpec instead.\n  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed\n    from _pytest.python import CallSpec2\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n14 passed, 1 warning in 1.11s\n",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    "paper2_golden": {
+      "output": "..............................................                           [100%]\n=============================== warnings summary ===============================\n../../../../usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14\n  /usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.\n  The CallSpec2 alias will be removed in pytest 10.\n  Update imports to use CallSpec instead.\n  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed\n    from _pytest.python import CallSpec2\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n46 passed, 1 warning in 0.24s\n",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    "status": "PASS"
+  },
+  "railway_s_scientifically_ready": false,
+  "schema": "railway-corrected-ocv-population-v2-continuation/validation/1",
+  "stage_id": "RAILWAY_CORRECTED_OCV_POPULATION_V2_CONTINUATION",
+  "tranche": {
+    "completed": 1159,
+    "estimated_full_population_remaining_hours": 14.6,
+    "failed": 1221,
+    "label": "FULL_POPULATION",
+    "measured_throughput_bytes_per_s": 21018876.697,
+    "observations": 12330,
+    "order_end": 2380,
+    "order_start": 1,
+    "products": 2380,
+    "source_bytes": 2153463831677
+  },
+  "validation_status": "PASS"
+}

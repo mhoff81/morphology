@@ -1,0 +1,47 @@
+{
+  "dataset_date": "UNSTATED",
+  "dataset_version": "UNVERSIONED_MOBILITHEK_SNAPSHOT",
+  "distribution": "Mobilithek Infrastrukturdaten.csv.zip",
+  "frozen_at": "2026-11-23T14:34:07Z",
+  "license": {
+    "id": "UNVERIFIED",
+    "name": "Not stated in the frozen Mobilithek archive",
+    "note": "The frozen archive contains only the six CSV members. Provider license terms must be confirmed before publication or redistribution.",
+    "status": "UNVERIFIED_REQUIRES_PROVIDER_TERMS"
+  },
+  "notes": [
+    "The source table is a downstream enrichment source; it does not modify Population P0.",
+    "No live DB InfraGO query is performed during replay."
+  ],
+  "population": {
+    "canonical_assets": 36501,
+    "duplicate_grouping_contract_ref": "paper3-source-duplicate-grouping@1.0.0",
+    "duplicate_grouping_contract_sha256": "dbc1f7506cf744b235e7fcac736ecf5b7f45c5290987f00c2e06e7780f2ad5b3",
+    "duplicate_grouping_policy": "Byte-identical source records are grouped into one canonical asset; source_bridge_ids preserves every source record.",
+    "exact_duplicate_source_records": 34,
+    "source_records": 36535
+  },
+  "primary_bridge_table": {
+    "columns": 19,
+    "decimal_separator": ",",
+    "delimiter": ";",
+    "encoding": "UTF-8 with BOM",
+    "name": "M1 Eisenbahnbrücken.csv",
+    "path": "sources/db_infrago/extracted/M1 Eisenbahnbrücken.csv",
+    "rows": 36535,
+    "sha256": "38f3e2abf1db528914ffcada8d208435958f387957fecbc7aef73e7be63ca2be",
+    "size_bytes": 20849616
+  },
+  "provider": "DB InfraGO AG",
+  "raw_archive": {
+    "name": "Infrastrukturdaten.csv.zip",
+    "path": "sources/db_infrago/raw/Infrastrukturdaten.csv.zip",
+    "sha256": "a16091f324468930dd5d2f4dea1ecd78d1c768c42a93ff2dbae6ab82a653ccee",
+    "size_bytes": 104216852
+  },
+  "retrieved_at": "2026-11-23",
+  "schema": "paper3-db-infrago-source-freeze/1",
+  "source_dataset_id": "db-infrago-mobilithek-infrastrukturdaten",
+  "source_snapshot_id": "db-infrago-mobilithek-sha256:38f3e2abf1db528914ffcada8d208435958f387957fecbc7aef73e7be63ca2be",
+  "source_snapshot_sha256": "38f3e2abf1db528914ffcada8d208435958f387957fecbc7aef73e7be63ca2be"
+}

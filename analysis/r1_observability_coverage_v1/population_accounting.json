@@ -1,0 +1,138 @@
+{
+  "assessable_observations": 13870,
+  "canonical_full_run_sha256": "55fe8e363477757a3e8747941805b39fc36c66e7742a6f20715df72cc32573c5",
+  "counts": {
+    "assets": 238,
+    "observations": 25887,
+    "observations_reconciled": 25887,
+    "ocv_masks": 16772,
+    "persistence_series": 186,
+    "projected_support_observations": 16772,
+    "source_products_in_observations": 2380,
+    "source_products_manifest": 2380,
+    "unique_ocv_hashes_nonempty": 16772,
+    "unique_support_artifacts": 6874
+  },
+  "geometry_groups_per_asset": {
+    "assets_with_one_group": 238,
+    "max": 1,
+    "min": 1
+  },
+  "manifest_status": "FROZEN",
+  "mask_status_values": {
+    "AVAILABLE": 6832,
+    "INCOMPLETE_MEASUREMENT_SUPPORT": 2902,
+    "NOT_ATTEMPTED": 9115,
+    "NO_QUALIFIED_ECHO": 7038
+  },
+  "mask_status_values_list": [
+    "AVAILABLE",
+    "INCOMPLETE_MEASUREMENT_SUPPORT",
+    "NOT_ATTEMPTED",
+    "NO_QUALIFIED_ECHO"
+  ],
+  "not_assessable_observations": 12017,
+  "ocv_status_canonical": {
+    "AVAILABLE": 3558,
+    "NOT_ASSESSABLE": 12017,
+    "NO_QUALIFIED_ECHO": 7038,
+    "PARTIALLY_AVAILABLE": 3274
+  },
+  "ocv_status_raw": {
+    "AVAILABLE": 3558,
+    "NOT_ASSESSABLE": 12017,
+    "NOT_AVAILABLE": 7038,
+    "PARTIALLY_AVAILABLE": 3274
+  },
+  "overall_metrics": {
+    "assessability": {
+      "availability": "AVAILABLE",
+      "denominator": 25887,
+      "numerator": 13870,
+      "rate": 0.5357901649476571
+    },
+    "echo_qualification": {
+      "availability": "AVAILABLE",
+      "denominator": 13870,
+      "numerator": 6832,
+      "rate": 0.49257390050468636
+    },
+    "full_ocv_availability": {
+      "availability": "AVAILABLE",
+      "denominator": 25887,
+      "numerator": 3558,
+      "rate": 0.13744350446169892
+    },
+    "no_qualified_echo": {
+      "availability": "AVAILABLE",
+      "denominator": 13870,
+      "numerator": 7038,
+      "rate": 0.5074260994953136
+    },
+    "not_assessable": {
+      "availability": "AVAILABLE",
+      "denominator": 25887,
+      "numerator": 12017,
+      "rate": 0.46420983505234287
+    },
+    "partial_availability": {
+      "availability": "AVAILABLE",
+      "denominator": 25887,
+      "numerator": 3274,
+      "rate": 0.12647274693861785
+    }
+  },
+  "reconciliation_status": "PASS",
+  "schema": "paper3-r1-population-accounting/1",
+  "status_by_class": {
+    "ARCH": {
+      "AVAILABLE": 797,
+      "NOT_ASSESSABLE": 2285,
+      "NO_QUALIFIED_ECHO": 1657,
+      "PARTIALLY_AVAILABLE": 740
+    },
+    "BEAM": {
+      "AVAILABLE": 253,
+      "NOT_ASSESSABLE": 665,
+      "NO_QUALIFIED_ECHO": 700,
+      "PARTIALLY_AVAILABLE": 299
+    },
+    "BOX_GIRDER": {
+      "AVAILABLE": 286,
+      "NOT_ASSESSABLE": 1181,
+      "NO_QUALIFIED_ECHO": 448,
+      "PARTIALLY_AVAILABLE": 610
+    },
+    "FRAME": {
+      "AVAILABLE": 668,
+      "NOT_ASSESSABLE": 2865,
+      "NO_QUALIFIED_ECHO": 1688,
+      "PARTIALLY_AVAILABLE": 305
+    },
+    "PLATE_GIRDER": {
+      "AVAILABLE": 558,
+      "NOT_ASSESSABLE": 2705,
+      "NO_QUALIFIED_ECHO": 1550,
+      "PARTIALLY_AVAILABLE": 385
+    },
+    "TRUSS": {
+      "AVAILABLE": 996,
+      "NOT_ASSESSABLE": 2316,
+      "NO_QUALIFIED_ECHO": 995,
+      "PARTIALLY_AVAILABLE": 935
+    }
+  },
+  "support_status_values": {
+    "ACCEPTED": 13870,
+    "INCOMPLETE_MEASUREMENT_SUPPORT": 2902,
+    "NOT_ATTEMPTED": 9115
+  },
+  "support_status_values_list": [
+    "ACCEPTED",
+    "INCOMPLETE_MEASUREMENT_SUPPORT",
+    "NOT_ATTEMPTED"
+  ],
+  "unique_acquisitions": 8561,
+  "unique_observation_geometry_ids": 18,
+  "unique_observation_keys": 25887
+}

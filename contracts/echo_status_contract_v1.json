@@ -1,0 +1,96 @@
+{
+  "schema": "paper3-echo-status-contract/1",
+  "contract_id": "paper3-echo-status",
+  "contract_version": "1.0.0",
+  "status": "FROZEN",
+  "study_id": "paper3-morphology-study-v1",
+  "created_at": "2026-11-23T14:49:03Z",
+  "echo_mask_status_values": [
+    "AVAILABLE",
+    "NO_QUALIFIED_ECHO",
+    "INSUFFICIENT_COMPONENT_SUPPORT",
+    "NOT_ASSESSABLE",
+    "SOURCE_UNAVAILABLE",
+    "PARTIAL_MULTI_BURST",
+    "PIPELINE_FAILED"
+  ],
+  "echo_mask_status_rules": [
+    {
+      "status": "AVAILABLE",
+      "condition": "has_mask is true"
+    },
+    {
+      "status": "INSUFFICIENT_COMPONENT_SUPPORT",
+      "condition": "mask is non-empty and (n_masked < MIN_N_MASKED or largest_component < MIN_N_MASKED)"
+    },
+    {
+      "status": "NO_QUALIFIED_ECHO",
+      "condition": "valid processing, mask is empty or band_contrast < CONTRAST_DETECT"
+    },
+    {
+      "status": "NOT_ASSESSABLE",
+      "condition": "measurement support empty or invalid"
+    },
+    {
+      "status": "SOURCE_UNAVAILABLE",
+      "condition": "required source product, burst, annotation or measurement is absent"
+    },
+    {
+      "status": "PARTIAL_MULTI_BURST",
+      "condition": "multi-burst acquisition with at least one processed burst and at least one unavailable or failed required burst"
+    },
+    {
+      "status": "PIPELINE_FAILED",
+      "condition": "unexpected technical exception"
+    }
+  ],
+  "echo_mask_status_rules_mutually_exclusive": true,
+  "echo_state_values": [
+    "ECHO",
+    "NO_ECHO",
+    "NOT_ASSESSABLE"
+  ],
+  "assessability_status_values": [
+    "ASSESSABLE",
+    "NOT_ASSESSABLE",
+    "INSUFFICIENT_SUPPORT",
+    "INSUFFICIENT_COVERAGE",
+    "SOURCE_UNAVAILABLE"
+  ],
+  "quality_status_values": [
+    "VALID",
+    "DEGRADED",
+    "EXCLUDED_BY_CONTRACT",
+    "FAILED"
+  ],
+  "assessability_rules": {
+    "AVAILABLE": "ASSESSABLE",
+    "NO_QUALIFIED_ECHO": "ASSESSABLE",
+    "INSUFFICIENT_COMPONENT_SUPPORT": "ASSESSABLE",
+    "PARTIAL_MULTI_BURST": "ASSESSABLE",
+    "NOT_ASSESSABLE": "INSUFFICIENT_SUPPORT",
+    "SOURCE_UNAVAILABLE": "SOURCE_UNAVAILABLE",
+    "PIPELINE_FAILED": ""
+  },
+  "quality_rules": {
+    "AVAILABLE": "VALID",
+    "NO_QUALIFIED_ECHO": "DEGRADED",
+    "INSUFFICIENT_COMPONENT_SUPPORT": "DEGRADED",
+    "PARTIAL_MULTI_BURST": "DEGRADED",
+    "NOT_ASSESSABLE": "EXCLUDED_BY_CONTRACT",
+    "SOURCE_UNAVAILABLE": "EXCLUDED_BY_CONTRACT",
+    "PIPELINE_FAILED": "FAILED"
+  },
+  "software_limitation_is_not_scientific_not_assessable": true,
+  "has_mask_alone_is_not_sufficient": true,
+  "sampling_status_is_separate": true,
+  "sampling_status_values": [
+    "SELECTED",
+    "NOT_SELECTED"
+  ],
+  "notes": [
+    "PIPELINE_FAILED is never converted to NOT_ASSESSABLE.",
+    "A selected bridge with echo_mask_status != AVAILABLE remains in the sample; mask unavailability may be a scientific outcome."
+  ],
+  "canonical_result_sha256": "8400d2c4ae75f1b41cb47e96ccd9db5cb5d3ecaa6cfe4d5c5f471ecb19a3d4b0"
+}

@@ -1,0 +1,36 @@
+{
+  "canonical_result_sha256": "3edcd02ffcd2e29a7abe2c29834ad5041c3bd9f2d0fb953a1a466377826ab2db",
+  "checks": {
+    "complete_validity_semantics": true,
+    "crash_recovery": true,
+    "deduplication": true,
+    "deterministic_replay": true,
+    "deterministic_retention": true,
+    "durable_support_dependency": true,
+    "exact_intensity_preservation": true,
+    "exact_reference_cell_containment": true,
+    "exact_source_identity": true,
+    "exact_support_cell_ordering": true,
+    "frozen_research_unchanged": true,
+    "global_peak_resource_preflight": true,
+    "independent_decoder": true,
+    "independent_statuses": true,
+    "input_integrity": true,
+    "s_remains_not_assessable": true,
+    "scientific_regression": true,
+    "transactional_budget": true
+  },
+  "created": "2026-12-08",
+  "determinism_status": "PASS",
+  "final_status": "DONE_SPARSE_EVIDENCE_WITH_LIMITATIONS",
+  "input_integrity": "PASS",
+  "limitations": [
+    "Raw complex windows were evicted; exactness is validated against the retained independently decoded full-window intensity evidence whose provenance was validated against raw CInt16.",
+    "Full-population retention feasibility is FEASIBLE_WITH_LIMITATIONS, not guaranteed, because corrected supports do not yet exist.",
+    "The retained support-cell domain is a storage domain, not an approved railway S reference geometry; railway S remains NOT_ASSESSABLE."
+  ],
+  "schema": "railway-s-sparse-intensity-evidence-v1/validation/1",
+  "scientific_regression_all_pass": true,
+  "stage_id": "RAILWAY_S_SPARSE_INTENSITY_EVIDENCE_V1",
+  "status": "PASS"
+}

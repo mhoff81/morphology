@@ -1,0 +1,22 @@
+{
+  "full_population_end_to_end_replay_performed": false,
+  "limitation": "Temporary SLC payloads are evicted after each product. A complete end-to-end replay of the bounded tranche would require re-download; one product was independently materialized twice during this stage and compared. Artifact-level persistence replay is deterministic. No full-population end-to-end determinism is claimed.",
+  "replays": {
+    "artifact_level_deterministic": true,
+    "artifact_level_replay": {
+      "P_computed_count": 0,
+      "persistence_report_sha256": "b8ef4db5d71c530a1fd1e82a24829d5572e0edcc2fe5905133eef665067c0748",
+      "series": 0
+    },
+    "digest": "5dbbb9ca037c131d8f8420f8cd340eb635b3d244bb98026fc983f38ea3550075",
+    "end_to_end_source_replay_products": 1,
+    "identical": true,
+    "probe_source_sha256": "eb4c3fbef0ed948c943abe5e4b0099819e4243eef75a02b2cca8651dccd2ee6f",
+    "product": "009f527a-5c24-4acc-a301-7e732c82dce8",
+    "replay_source_sha256": "eb4c3fbef0ed948c943abe5e4b0099819e4243eef75a02b2cca8651dccd2ee6f"
+  },
+  "schema": "railway-corrected-ocv-population-v2-continuation/determinism-report/1",
+  "source_redownloaded_solely_for_determinism": false,
+  "stage_id": "RAILWAY_CORRECTED_OCV_POPULATION_V2_CONTINUATION",
+  "volatile_timings_excluded_from_canonical": true
+}

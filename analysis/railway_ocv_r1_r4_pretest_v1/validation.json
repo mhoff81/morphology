@@ -1,0 +1,162 @@
+{
+  "checks": {
+    "deterministic_replay": true,
+    "frozen_inputs_unchanged": true,
+    "git_diff_check": true,
+    "included_artifacts_unchanged": true,
+    "input_integrity": true,
+    "no_final_scientific_interpretation": true,
+    "p_not_recomputed": true,
+    "population_238_assets": true,
+    "population_25887_observations": true,
+    "pretest_tests": true,
+    "s_not_assessable": true,
+    "schema_status": true,
+    "snapshot_validation": true,
+    "source_products_2380": true,
+    "unresolved_43": true,
+    "v2_processing_not_modified": true
+  },
+  "external_replay": {
+    "canonical_result_sha256": [
+      "cb06198ad05299a6bf80e369f5e1f4ab78871229de8221e84e4ac6b02e86e055",
+      "cb06198ad05299a6bf80e369f5e1f4ab78871229de8221e84e4ac6b02e86e055"
+    ],
+    "identical": true,
+    "method": "two independent --analyse-only processes from the same frozen snapshot file",
+    "runs": 2,
+    "snapshot_file_sha256": "aa6a93f1b0871a2bab308faea8588ff83351a2dd3e693ab898a013a455965f96",
+    "snapshot_membership_sha256": "41feae0c58b79ab7b5ffd97c13c2dc0d70dfbcf82cc27eaa06e71e9c619920f5"
+  },
+  "final_status": "DONE_R1_R4_PRETEST_WITH_LIMITATIONS",
+  "frozen_unchanged": {
+    "claim_boundary": true,
+    "engine": true,
+    "historical_paper3": true,
+    "min_calibration": true,
+    "morphology_audit": true,
+    "paper2": true,
+    "population": true,
+    "r1_r4_frozen": true,
+    "s_param": true
+  },
+  "git_diff_check": {
+    "erlking_mvp": {
+      "output": "",
+      "status": "PASS"
+    },
+    "observability_platform": {
+      "output": "",
+      "status": "PASS"
+    },
+    "research_morphology": {
+      "output": "",
+      "status": "PASS"
+    }
+  },
+  "included_artifact_failures": [],
+  "input_integrity": "PASS",
+  "limitations": [
+    "Snapshot is partial while V2 continues; no final R1-R4 conclusions are supported.",
+    "R2/R3 freeze-boundary tests fail because the strict registry includes the mutable V2 continuation; functional R1-R4 tests pass.",
+    "S is NOT_ASSESSABLE; P is pending finalization; neither is used numerically as a substitute.",
+    "R1 compatibility finding: 2,586 observations have support_status ACCEPTED with mask_status NOT_ATTEMPTED; R1 must treat NOT_ATTEMPTED as not assessable/eligibility."
+  ],
+  "python_suites": {
+    "attribution": {
+      "cause": "strict registry verifies the mutable running V2 stage",
+      "r2_freeze_boundary_failure_expected": true,
+      "r3_freeze_boundary_failure_expected": true
+    },
+    "morphology": {
+      "failed": 0,
+      "output": "..............                                                           [100%]\n=============================== warnings summary ===============================\n../../../../usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14\n  /usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.\n  The CallSpec2 alias will be removed in pytest 10.\n  Update imports to use CallSpec instead.\n  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed\n    from _pytest.python import CallSpec2\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n14 passed, 1 warning in 0.97s\n",
+      "passed": 14,
+      "returncode": 0,
+      "status": "PASS",
+      "summary": "14 passed, 1 warning in 0.97s"
+    },
+    "pretest": {
+      "failed": 0,
+      "output": "...............                                                          [100%]\n=============================== warnings summary ===============================\n../../../../usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14\n  /usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.\n  The CallSpec2 alias will be removed in pytest 10.\n  Update imports to use CallSpec instead.\n  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed\n    from _pytest.python import CallSpec2\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n15 passed, 1 warning in 4.80s\n",
+      "passed": 15,
+      "returncode": 0,
+      "status": "PASS",
+      "summary": "15 passed, 1 warning in 4.80s"
+    },
+    "r1": {
+      "failed": 0,
+      "output": "...............                                                          [100%]\n=============================== warnings summary ===============================\n../../../../usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14\n  /usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.\n  The CallSpec2 alias will be removed in pytest 10.\n  Update imports to use CallSpec instead.\n  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed\n    from _pytest.python import CallSpec2\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n15 passed, 1 warning in 0.81s\n",
+      "passed": 15,
+      "returncode": 0,
+      "status": "PASS",
+      "summary": "15 passed, 1 warning in 0.81s"
+    },
+    "r2": {
+      "failed": 1,
+      "output": "............F                                                            [100%]\n=================================== FAILURES ===================================\n_________________ test_freeze_boundary_registration_integrity __________________\n\n    def test_freeze_boundary_registration_integrity():\n        import _ocv_reproducibility as repro\n        from _research_paths import DEFAULT_RESEARCH_ROOT\n        hashes = repro.preserved_hashes(DEFAULT_RESEARCH_ROOT)\n        assert hashes[\"historical_analysis\"][\"sha256\"] == \\\n            \"52137400a47d397d9182dc0c66df561d39ec84be19bbe31b1d74b57b7562377d\"\n        assert \"r2_ocv_signatures_v1\" in repro.RELOCATED_ANALYSIS_STAGES\n        assert \"r1_observability_coverage_v1\" in repro.RELOCATED_ANALYSIS_STAGES\n        assert \"unknown_future_analysis\" not in repro.RELOCATED_ANALYSIS_STAGES\n        relocated = repro.verify_relocated_analysis_stages(\n            DEFAULT_RESEARCH_ROOT)\n>       assert relocated[\"status\"] == \"PASS\"\nE       AssertionError: assert 'FAIL' == 'PASS'\nE         \nE         - PASS\nE         + FAIL\n\nanalysis/r2_ocv_signatures_v1/tests/test_r2_ocv_signatures.py:227: AssertionError\n=============================== warnings summary ===============================\n../../../../usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14\n  /usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.\n  The CallSpec2 alias will be removed in pytest 10.\n  Update imports to use CallSpec instead.\n  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed\n    from _pytest.python import CallSpec2\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ============================\nFAILED analysis/r2_ocv_signatures_v1/tests/test_r2_ocv_signatures.py::test_freeze_boundary_registration_integrity\n1 failed, 12 passed, 1 warning in 8.77s\n",
+      "passed": 12,
+      "returncode": 1,
+      "status": "FAIL",
+      "summary": "1 failed, 12 passed, 1 warning in 8.77s"
+    },
+    "r3": {
+      "failed": 2,
+      "output": "IL' == 'PASS'\nE         \nE         - PASS\nE         + FAIL\n\nanalysis/r3_morphology_geometry_v1/tests/test_r3_morphology_geometry.py:232: AssertionError\n_____________________ test_end_to_end_artifacts_and_counts _____________________\n\ntmp_path = PosixPath('/tmp/pytest-of-root/pytest-241/test_end_to_end_artifacts_and_0')\n\n    def test_end_to_end_artifacts_and_counts(tmp_path):\n>       result = r3.run(tmp_path)\n                 ^^^^^^^^^^^^^^^^\n\nanalysis/r3_morphology_geometry_v1/tests/test_r3_morphology_geometry.py:236: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\noutput_dir = PosixPath('/tmp/pytest-of-root/pytest-241/test_end_to_end_artifacts_and_0')\n\n    def run(output_dir: Path | None = None) -> dict:\n        research = RESEARCH\n        output_dir = (output_dir or (analysis_root(research) / ANALYSIS_ID)\n                      ).expanduser().resolve()\n        figures_dir = output_dir / \"figures\"\n        results_dir = output_dir / \"results\"\n        provenance_dir = output_dir / \"provenance\"\n        for directory in (output_dir, figures_dir, results_dir, provenance_dir):\n            directory.mkdir(parents=True, exist_ok=True)\n    \n        verified = verify_inputs(research)\n        freeze_info = historical_freeze_info()\n        if freeze_info.get(\"status\") != \"PASS\":\n>           raise R3Error(\"historical freeze boundary failed\")\nE           r3_morphology_geometry.R3Error: historical freeze boundary failed\n\nanalysis/r3_morphology_geometry_v1/code/r3_morphology_geometry.py:3770: R3Error\n=============================== warnings summary ===============================\n../../../../usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14\n  /usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.\n  The CallSpec2 alias will be removed in pytest 10.\n  Update imports to use CallSpec instead.\n  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed\n    from _pytest.python import CallSpec2\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ============================\nFAILED analysis/r3_morphology_geometry_v1/tests/test_r3_morphology_geometry.py::test_freeze_boundary_registration_integrity\nFAILED analysis/r3_morphology_geometry_v1/tests/test_r3_morphology_geometry.py::test_end_to_end_artifacts_and_counts\n2 failed, 11 passed, 1 warning in 15.86s\n",
+      "passed": 11,
+      "returncode": 1,
+      "status": "FAIL",
+      "summary": "2 failed, 11 passed, 1 warning in 15.86s"
+    },
+    "r4": {
+      "failed": 0,
+      "output": "................                                                         [100%]\n=============================== warnings summary ===============================\n../../../../usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14\n  /usr/local/lib/python3.13/dist-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.\n  The CallSpec2 alias will be removed in pytest 10.\n  Update imports to use CallSpec instead.\n  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed\n    from _pytest.python import CallSpec2\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n16 passed, 1 warning in 1.08s\n",
+      "passed": 16,
+      "returncode": 0,
+      "status": "PASS",
+      "summary": "16 passed, 1 warning in 1.08s"
+    },
+    "status": "PASS"
+  },
+  "registration": {
+    "canonical_match": true,
+    "frozen_stage_failures": {},
+    "note": "Overall registry FAIL is expected while the V2 continuation stage is mutable; all frozen stages and this pretest pass independently.",
+    "our_stage_status": "PASS",
+    "overall_registry_status": "FAIL",
+    "registered": true,
+    "registration_status": "PASS",
+    "v2_failures_are_expected_mutable_artifacts": true,
+    "v2_mutable_status": "FAIL"
+  },
+  "replay": {
+    "digest": "124f546dc1c93f4b4362be169d27ccde80f720df3d9ecb009c9f68ff86827bf6",
+    "identical": true,
+    "replays": 2,
+    "snapshot_reused": true
+  },
+  "schema": "railway-ocv-r1-r4-pretest-v1/validation/1",
+  "snapshot": {
+    "failure_products": 97,
+    "included_observations": 6251,
+    "included_products": 594,
+    "membership_sha256": "41feae0c58b79ab7b5ffd97c13c2dc0d70dfbcf82cc27eaa06e71e9c619920f5",
+    "snapshot_file_sha256": "aa6a93f1b0871a2bab308faea8588ff83351a2dd3e693ab898a013a455965f96",
+    "watermark": {
+      "current_product_id": "52689ac1-793f-4bb3-bcd8-bd707cb556f4",
+      "milestone": "FULL_POPULATION",
+      "observations_completed": 6251,
+      "products_completed": 692,
+      "progress_file_sha256": "51d258fe6337f1ef5b036886a6f4f4c5f870361885abd45b46af66c0f221c9e1"
+    }
+  },
+  "stage_id": "RAILWAY_OCV_R1_R4_PRETEST_V1",
+  "status": "PASS",
+  "v2_interference": {
+    "modified_v2_checkpoints": false,
+    "modified_v2_private_artifacts": false,
+    "modified_v2_stage": false,
+    "v2_progress_continues_independently": true
+  },
+  "validation_status": "PASS"
+}

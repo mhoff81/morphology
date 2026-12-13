@@ -1,0 +1,41 @@
+{
+  "FULL_RETENTION_FEASIBILITY": "FEASIBLE_WITH_LIMITATIONS",
+  "assumptions": [
+    "One acquisition-specific support per corrected observation; historical support reuse is NOT assumed (corrected supports are acquisition-specific).",
+    "Corrected support cell counts are unknown; the conservative upper bound doubles the maximum observed historical cell count and doubles metadata overhead.",
+    "Exact support-cell coordinates are embedded in the artifact as the durable reconstruction fallback, so full support JSON copies are not required or counted per observation; a lightweight durable support reference is counted. Overhead includes metadata, coordinate varint bytes, checkpoint, index entry and one filesystem block per artifact.",
+    "Global fixed bytes cover ledger and index roots.",
+    "No lossy compression is assumed; zlib measurements are reported separately and are not part of the canonical bound."
+  ],
+  "budget_bytes": 2000000000,
+  "complete_238_bridge_evidence_coverage_claimed": false,
+  "downgrade_reason": "Corrected support cell counts are unavailable; the bound is a documented conservative scenario, not a guarantee.",
+  "observation_count": 25887,
+  "per_observation_bytes": {
+    "conservative_max_cells_doubled": 53229,
+    "expected_mean": 7611,
+    "lower_p10": 7058,
+    "upper_max_observed": 29324
+  },
+  "retention_policy_required": true,
+  "scenarios_bytes": {
+    "CONSERVATIVE_UPPER_BOUND_BYTES": 1382939123,
+    "EXPECTED_BYTES": 202025957,
+    "LOWER_BOUND_BYTES": 187710446,
+    "conservative_upper_fraction_of_budget": 0.6914695615,
+    "expected_fraction_of_budget": 0.1010129785,
+    "lower_fraction_of_budget": 0.093855223,
+    "upper_max_observed_scenario": 764110388
+  },
+  "schema": "railway-s-sparse-evidence/population-storage-preflight/1",
+  "support_cell_counts": {
+    "max": 4347,
+    "mean": 132.19,
+    "median": 35,
+    "min": 0,
+    "p10": 25,
+    "p95": 403,
+    "p99": 4347
+  },
+  "support_records_used": 6874
+}

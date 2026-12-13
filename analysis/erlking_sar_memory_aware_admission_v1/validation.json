@@ -1,0 +1,24 @@
+{
+  "c2_executed": false,
+  "final_status": "DONE_MEMORY_AWARE_ADMISSION_CALIBRATED_AND_LOCKED",
+  "gates": {
+    "G10_c2_locked": "PASS",
+    "G11_frozen_research_unchanged": "PASS",
+    "G1_memory_envelopes_calibrated": "PASS",
+    "G2_disk_envelopes_corrected": "PASS",
+    "G3_shared_grid_reservations_preserved": "PASS",
+    "G4_ledger_byte_difference_explained": "PASS",
+    "G5_ledger_accounting_deterministic": "PASS",
+    "G6_c1_scientific_parity_preserved": "PASS (12/12)",
+    "G7_c1_sparse_parity_preserved": "PASS (12/12, 255 artifacts)",
+    "G8_c1_count_parity": "PASS (12/12)",
+    "G9_c2_resource_plan_updated": "PASS"
+  },
+  "limitations": [
+    "Historical C1 support/checkpoint payloads are unrecoverable; the ledger byte difference is explained by representation, not artifact bytes.",
+    "Calibrated C2 plan remains resource-limited; C2 stays locked."
+  ],
+  "production_deployment_authorized": false,
+  "schema": "erlking-memory-admission/validation/1",
+  "stage": "ERLKING_SAR_MEMORY_AWARE_ADMISSION_V1"
+}

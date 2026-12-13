@@ -1,0 +1,155 @@
+{
+  "canonical_plan_sha256": "36b46d5a2cdbb657b19878dfadebc38fea48a400f4a189c1c863c3a7ed8f4366",
+  "canonical_result_sha256": "9c1adf1bf8cfcaec70ad10673f1db927c8ec4502f2d3d74a03783c1ed4b3756b",
+  "contract_refs": {
+    "multi_burst": "paper3-burst-selection-multi-burst@1.0.0",
+    "paper2_processing": "paper3-paper2-echo-mask-processing@1.0.0",
+    "temporal_window": "paper3-temporal-window@1.0.0",
+    "track_selection": "paper3-track-selection@1.0.0"
+  },
+  "counts": {
+    "acquisitions": 72,
+    "ambiguous_acquisitions": 0,
+    "assets": 6,
+    "bursts": 76,
+    "multi_burst_acquisitions": 4,
+    "no_intersecting_acquisitions": 0,
+    "single_burst_acquisitions": 68
+  },
+  "created_at": "2026-11-23T16:04:48Z",
+  "max_acquisitions_per_asset": 12,
+  "measurement_metric_contract": {
+    "contract_canonical_sha256": "00de4e5a7a5dc67666617f1efac5a1e6506fc2ecf47b4d2d9bdf1b4de7f78983",
+    "contract_id": "paper2-observability-core-vector-measurement-metrics",
+    "contract_version": "1.0.1",
+    "reference_mode": "neighbour",
+    "source_revision": "e2cd93d5fe4922c175f4215933125b8bc8d9c8f8",
+    "source_revision_date": "2026-11-08T06:33:37Z",
+    "status": "VERIFIED"
+  },
+  "n_rows": 72,
+  "observation_inventory_sha256": "d930279c64e86493309142f7d96db888c0f25ee14518bf8547997f3aecdf1749",
+  "pilot_selection": {
+    "assets": [
+      {
+        "categories": [
+          "ARCH",
+          "ONE_SINGLE_BURST_ASSET"
+        ],
+        "multi_burst_acquisitions": 0,
+        "single_burst_acquisitions": 102,
+        "structure_class": "ARCH",
+        "study_asset_id": "study-bridge:0034b0309f6eecf58b7067f2"
+      },
+      {
+        "categories": [
+          "PLATE_GIRDER"
+        ],
+        "multi_burst_acquisitions": 0,
+        "single_burst_acquisitions": 101,
+        "structure_class": "PLATE_GIRDER",
+        "study_asset_id": "study-bridge:040b807fa8c3a4e7985261e6"
+      },
+      {
+        "categories": [
+          "BEAM"
+        ],
+        "multi_burst_acquisitions": 0,
+        "single_burst_acquisitions": 105,
+        "structure_class": "BEAM",
+        "study_asset_id": "study-bridge:089bf962e410a5583466a9ea"
+      },
+      {
+        "categories": [
+          "FRAME",
+          "ONE_MULTI_BURST_ASSET"
+        ],
+        "multi_burst_acquisitions": 41,
+        "single_burst_acquisitions": 120,
+        "structure_class": "FRAME",
+        "study_asset_id": "study-bridge:099c65f6cdb347ae5ea96882"
+      },
+      {
+        "categories": [
+          "TRUSS"
+        ],
+        "multi_burst_acquisitions": 0,
+        "single_burst_acquisitions": 101,
+        "structure_class": "TRUSS",
+        "study_asset_id": "study-bridge:155a434996ce50fca5ff051d"
+      },
+      {
+        "categories": [
+          "BOX_GIRDER"
+        ],
+        "multi_burst_acquisitions": 41,
+        "single_burst_acquisitions": 120,
+        "structure_class": "BOX_GIRDER",
+        "study_asset_id": "study-bridge:1ad1a9a4f1164b77e994f588"
+      }
+    ],
+    "canonical_result_sha256": "bf44973cde5f49522a3a2f1ddf0f81fb9fa8be35de49ec23e4fc26f752ba4308",
+    "categories_covered": [
+      "ARCH",
+      "BEAM",
+      "BOX_GIRDER",
+      "FRAME",
+      "ONE_MULTI_BURST_ASSET",
+      "ONE_SINGLE_BURST_ASSET",
+      "PLATE_GIRDER",
+      "TRUSS"
+    ],
+    "prohibited_inputs": [
+      "echo mask",
+      "OCV",
+      "persistence",
+      "band contrast",
+      "processing outcome",
+      "download cost used to change the sample"
+    ],
+    "required_categories": [
+      "ONE_SINGLE_BURST_ASSET",
+      "ONE_MULTI_BURST_ASSET",
+      "BOX_GIRDER",
+      "PLATE_GIRDER",
+      "ARCH",
+      "FRAME",
+      "TRUSS",
+      "BEAM"
+    ],
+    "selected_asset_ids": [
+      "study-bridge:0034b0309f6eecf58b7067f2",
+      "study-bridge:040b807fa8c3a4e7985261e6",
+      "study-bridge:089bf962e410a5583466a9ea",
+      "study-bridge:099c65f6cdb347ae5ea96882",
+      "study-bridge:155a434996ce50fca5ff051d",
+      "study-bridge:1ad1a9a4f1164b77e994f588"
+    ],
+    "selection_rule": "FROZEN_PRE_OUTCOME_VERTICAL_SLICE"
+  },
+  "plan_artifact": "pilot_observation_plan_v1.csv",
+  "plan_sha256": "467d864e280368650c1d6f1ba2996b4ffd38d8e84944369f0ab8ddc7cd2fe0ab",
+  "plan_type": "PILOT",
+  "sample_asset_count": 238,
+  "sample_class_counts": {
+    "ARCH": 50,
+    "BEAM": 16,
+    "BOX_GIRDER": 22,
+    "FRAME": 50,
+    "PLATE_GIRDER": 50,
+    "TRUSS": 50
+  },
+  "sample_freeze_sha256": "3c13b539f47c0e2cd03c07351247b927e8f47d2e8534ff32b5a17cd363926be7",
+  "schema": "paper3-echo-observation-plan-freeze/1",
+  "status": "FROZEN",
+  "study_id": "paper3-morphology-study-v1",
+  "temporal_window": {
+    "contract": "paper3-temporal-window@1.0.0",
+    "duration_months": 24,
+    "end": "2026-06-30T23:59:59Z",
+    "start": "2024-07-01T00:00:00Z",
+    "status": "FROZEN_FOR_PILOT",
+    "window_id": "TW24-2024-07-01_2026-06-30"
+  },
+  "track_inventory_sha256": "20281ecf32ea1bb7b5f95b7af15b1ab441e4f3aa483879c49a08b715c59b8c44"
+}

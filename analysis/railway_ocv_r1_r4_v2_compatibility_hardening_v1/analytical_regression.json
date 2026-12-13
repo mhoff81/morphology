@@ -1,0 +1,162 @@
+{
+  "adapter_id": "RAILWAY_OCV_V2_ANALYSIS_ADAPTER_V1",
+  "canonical_bundle_sha256": "5749fc5a8ced15e030981e1ab0fda73a7c4ba1469f2706cf382ad891bacb4972",
+  "diagnostic_only": true,
+  "dimension_missingness": {
+    "A_STATUS": {
+      "AVAILABLE": 947,
+      "NOT_ASSESSABLE_EMPTY_MASK": 1003,
+      "NOT_ASSESSABLE_INCOMPLETE_SUPPORT": 1079,
+      "NOT_ASSESSABLE_MASK_NOT_ATTEMPTED": 3222,
+      "PROCESSING_PENDING": 18483,
+      "SOURCE_UNRESOLVED": 43,
+      "TERMINAL_FAILURE": 1110
+    },
+    "D_STATUS": {
+      "AVAILABLE": 947,
+      "NOT_ASSESSABLE_EMPTY_MASK": 1003,
+      "NOT_ASSESSABLE_INCOMPLETE_SUPPORT": 1079,
+      "NOT_ASSESSABLE_MASK_NOT_ATTEMPTED": 3222,
+      "PROCESSING_PENDING": 18483,
+      "SOURCE_UNRESOLVED": 43,
+      "TERMINAL_FAILURE": 1110
+    },
+    "F_STATUS": {
+      "AVAILABLE": 947,
+      "NOT_ASSESSABLE_EMPTY_MASK": 1003,
+      "NOT_ASSESSABLE_INCOMPLETE_SUPPORT": 1079,
+      "NOT_ASSESSABLE_MASK_NOT_ATTEMPTED": 3222,
+      "PROCESSING_PENDING": 18483,
+      "SOURCE_UNRESOLVED": 43,
+      "TERMINAL_FAILURE": 1110
+    },
+    "Gamma2_STATUS": {
+      "AVAILABLE": 947,
+      "NOT_ASSESSABLE_EMPTY_MASK": 1003,
+      "NOT_ASSESSABLE_INCOMPLETE_SUPPORT": 1079,
+      "NOT_ASSESSABLE_MASK_NOT_ATTEMPTED": 3222,
+      "PROCESSING_PENDING": 18483,
+      "SOURCE_UNRESOLVED": 43,
+      "TERMINAL_FAILURE": 1110
+    },
+    "P_STATUS": {
+      "NOT_ASSESSABLE": 19636,
+      "PENDING_FINALIZATION": 6251
+    },
+    "S_STATUS": {
+      "NOT_ASSESSABLE": 25887,
+      "S": null,
+      "S_REASON": "REFERENCE_GEOMETRY_NOT_ESTABLISHED"
+    }
+  },
+  "final_P_population_statistics_reported": false,
+  "final_confidence_intervals_reported": false,
+  "final_effect_estimates_computed": false,
+  "final_p_values_reported": false,
+  "final_temporal_variability_reported": false,
+  "paper3_conclusions_drawn": false,
+  "r1_denominators": {
+    "ASSET_POPULATION": 238,
+    "FROZEN_OBSERVATION_POPULATION": 25887,
+    "MASK_ATTEMPTED_OBSERVATIONS": 1950,
+    "MASK_QUALIFIED_OBSERVATIONS": 947,
+    "OCV_AVAILABLE_OBSERVATIONS": 947,
+    "PROCESSING_COMPLETED_OBSERVATIONS": 7361,
+    "SOURCE_AVAILABLE_OBSERVATIONS": 6251,
+    "SOURCE_BOUND_OBSERVATIONS": 25844,
+    "SUPPORT_ELIGIBLE_OBSERVATIONS": 4536
+  },
+  "r2_dimension_availability": {
+    "A": {
+      "eligible_assets": 194,
+      "eligible_observations": 947
+    },
+    "D": {
+      "eligible_assets": 194,
+      "eligible_observations": 947
+    },
+    "F": {
+      "eligible_assets": 194,
+      "eligible_observations": 947
+    },
+    "Gamma2": {
+      "eligible_assets": 194,
+      "eligible_observations": 947
+    }
+  },
+  "r2_morphology_classes": {
+    "ARCH": 50,
+    "BEAM": 16,
+    "BOX_GIRDER": 22,
+    "FRAME": 50,
+    "PLATE_GIRDER": 50,
+    "TRUSS": 50
+  },
+  "r3_design_diagnostics": {
+    "columns": [
+      "intercept",
+      "z_log_length",
+      "orbit_DESCENDING",
+      "class:BEAM",
+      "class:BOX_GIRDER",
+      "class:FRAME",
+      "class:PLATE_GIRDER",
+      "class:TRUSS"
+    ],
+    "condition_number": 7.394512498096403,
+    "empty_factor_levels": [],
+    "full_column_rank": true,
+    "identifiability": "IDENTIFIABLE",
+    "missing_length_assets": 0,
+    "missing_orbit_assets": 0,
+    "model_fitted": false,
+    "n_assets_with_A": 194,
+    "n_columns": 8,
+    "observation_geometry_count": 18,
+    "rank": 8,
+    "relative_orbit_levels": [
+      "117",
+      "139",
+      "146",
+      "15",
+      "168",
+      "37",
+      "44",
+      "66",
+      "73",
+      "95"
+    ],
+    "repeated_measure_dependence_present": true
+  },
+  "r4_series_counts": {
+    "INSUFFICIENT_OBSERVATIONS": 165,
+    "PARTIAL_SERIES": 154
+  },
+  "schema": "railway-ocv-v2-analysis-adapter/1/analytical-regression/1",
+  "scientific_validity_axes": {
+    "ABSOLUTE_ATTRIBUTION": {
+      "NOT_ESTABLISHED": 6251
+    },
+    "COMPUTATIONAL_VALIDITY": {
+      "LIMITED": 1003,
+      "NOT_ASSESSABLE": 4301,
+      "PASS": 947
+    },
+    "GEOMETRIC_ASSET_ASSOCIATION": {
+      "NOT_ESTABLISHED": 1715,
+      "PASS": 4536
+    },
+    "LONGITUDINAL_COMPARABILITY": {
+      "NOT_ESTABLISHED": 6251
+    },
+    "PHYSICAL_SCATTERER_IDENTITY": {
+      "NOT_ESTABLISHED": 6251
+    }
+  },
+  "status_counts": {
+    "COMPLETED": 6251,
+    "PROCESSING_PENDING": 18483,
+    "SOURCE_UNRESOLVED": 43,
+    "TERMINAL_FAILURE": 1110
+  }
+}
